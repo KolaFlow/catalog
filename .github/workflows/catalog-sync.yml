@@ -85,7 +85,7 @@ jobs:
           /tmp/feeds build-notes --snapshot-dir "$OUT"
 
           if [ -f "$META" ]; then
-            jq -c '{scriptUrls: (.scriptUrls // [])}' "$META" > "${OUT}/script-urls.json"
+            jq '{scriptUrls: (.scriptUrls // [])}' "$META" > "${OUT}/script-urls.json"
             cp "$META" "$PREV_META"
           fi
 
