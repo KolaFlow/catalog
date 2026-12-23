@@ -1,14 +1,22 @@
 {
-  "schemaVersion": 1,
   "catalog": {
-    "lastSuccessAt": "2026-12-23T10:19:45Z",
-    "snapshotVersion": "snap-4ede6ec8c294",
-    "totalSources": 62,
-    "totalModules": 1744,
+    "added": 8,
     "fallbackSources": 0,
-    "unmappedCount": 360,
-    "added": 0,
-    "updated": 0,
-    "removed": 8
-  }
+    "lastSuccessAt": "2026-12-23T10:25:28Z",
+    "removed": 0,
+    "snapshotVersion": "snap-d213046d5e46",
+    "totalModules": 1752,
+    "totalSources": 62,
+    "unmappedCount": 362,
+    "updated": 0
+  },
+  "linkCheck": {
+    "dead": 286,
+    "lastSuccessAt": "2026-12-23T10:26:53Z",
+    "note": "链接可达不代表脚本或模块功能有效。",
+    "ok": 1063,
+    "probed": 1394,
+    "unknown": 45
+  },
+  "schemaVersion": 1
 }
