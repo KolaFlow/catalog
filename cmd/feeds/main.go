@@ -17,7 +17,6 @@ import (
 	"github.com/KolaFlow/catalog/internal/mtprotodc"
 	"github.com/KolaFlow/catalog/internal/ruleset"
 	"github.com/KolaFlow/catalog/internal/surgelog"
-	"github.com/KolaFlow/catalog/internal/upstream"
 )
 
 type exitError struct {
@@ -45,8 +44,6 @@ func main() {
 		err = surgeBetaWatchRun(args)
 	case "ruleset-health":
 		err = rulesetHealthRun(args)
-	case "upstream-watch":
-		err = upstreamWatchRun(args)
 	case "track-updates":
 		err = trackUpdatesRun(args)
 	case "check-script-links":
@@ -80,7 +77,6 @@ func usage() {
   dc-source-health  探测三个 DC 表来源并做交叉核对与漂移检查
   surge-beta-watch  抓取 Surge 官方 Beta 频道增量并追加到留档 Markdown
   ruleset-health      基于基线文件检查外部规则集可用性与条目数漂移
-  upstream-watch      采集上游模块内容指纹并比对基线
   track-updates       对比目录快照与分节指纹，更新 status.json 和 changelog.json
   check-script-links  并发只读探测外链脚本可用性，更新 status.json 的 linkCheck
   catalog-sync        纯 Go 构建或校验多源分片目录快照（build / verify）`)
@@ -174,6 +170,7 @@ func dcVerifyRun(args []string) error {
 func surgeBetaWatchRun(args []string) error {
 	flags := flag.NewFlagSet("surge-beta-watch", flag.ExitOnError)
 	archive := flags.String("archive", "surge-logs/beta.md", "Surge Beta 留档 Markdown")
+	indexOut := flags.String("index-out", "", "可选：同步输出结构化 beta-index.json")
 	out := flags.String("out", "", "输出本次增量摘要到文件")
 	feedFile := flags.String("feed-file", "", "复用已抓取的 Telegram 频道 HTML（离线验证）")
 	dryRun := flags.Bool("dry-run", false, "只计算增量，不写留档")
@@ -221,6 +218,11 @@ func surgeBetaWatchRun(args []string) error {
 	}
 	if added == 0 {
 		fmt.Printf("没有新的 Surge Beta 消息（last-seen %d）\n", lastSeen)
+		if *indexOut != "" && !*dryRun {
+			if idxBytes, err := surgelog.MarshalBetaIndexJSON(string(raw)); err == nil {
+				_ = os.WriteFile(*indexOut, idxBytes, 0o644)
+			}
+		}
 		return nil
 	}
 	for _, line := range lines {
@@ -232,6 +234,13 @@ func surgeBetaWatchRun(args []string) error {
 	}
 	if err := os.WriteFile(*archive, []byte(updated), 0o644); err != nil {
 		return fmt.Errorf("写入 Beta 留档失败：%w", err)
+	}
+	if *indexOut != "" {
+		if idxBytes, err := surgelog.MarshalBetaIndexJSON(updated); err == nil {
+			if err := os.WriteFile(*indexOut, idxBytes, 0o644); err != nil {
+				return fmt.Errorf("写入 beta-index.json 失败：%w", err)
+			}
+		}
 	}
 	fmt.Printf("已追加 %d 条消息，last-seen %d → %d\n", added, lastSeen, next)
 	return nil
@@ -263,47 +272,6 @@ func rulesetHealthRun(args []string) error {
 	}
 	if len(problems) > 0 {
 		return fmt.Errorf("发现 %d 个规则集问题", len(problems))
-	}
-	return nil
-}
-
-func upstreamWatchRun(args []string) error {
-	base := repoRoot()
-	flags := flag.NewFlagSet("upstream-watch", flag.ExitOnError)
-	update := flags.Bool("update-baseline", false, "把本次采集写回基线")
-	failOnChange := flags.Bool("fail-on-change", false, "有实质变更时以退出码 1 结束")
-	selfTest := flags.Bool("self-test", false, "用内置夹具自检判定与报告，不访问网络")
-	baseURL := flags.String("base-url", upstream.DefaultBaseURL, "上游 contents API 基址")
-	baseline := flags.String("baseline", filepath.Join(base, "rulesets", "upstream-baseline.json"), "人工核定基线")
-	modulesDir := flags.String("modules-dir", "", "可选本地模块目录；留空时仅比对上游内容指纹")
-	out := flags.String("out", "", "另存一份文本报告到指定路径")
-	if err := flags.Parse(args); err != nil {
-		return err
-	}
-	if *selfTest {
-		if err := upstream.SelfTest(); err != nil {
-			return err
-		}
-		fmt.Println("上游哨兵自检通过")
-		return nil
-	}
-
-	result, err := upstream.Run(upstream.Options{
-		BaseURL:        *baseURL,
-		Token:          os.Getenv("GITHUB_TOKEN"),
-		ModulesDir:     *modulesDir,
-		BaselinePath:   *baseline,
-		Out:            *out,
-		UpdateBaseline: *update,
-	})
-	if err != nil {
-		return exitError{code: 2, err: err}
-	}
-	if len(result.Failures) > 0 {
-		return exitError{code: 2, err: fmt.Errorf("采集失败 %d 个模块：%s", len(result.Failures), result.Failures[0])}
-	}
-	if *failOnChange && len(result.Changes) > 0 {
-		return exitError{code: 1, err: fmt.Errorf("发现 %d 处实质变更", len(result.Changes))}
 	}
 	return nil
 }
