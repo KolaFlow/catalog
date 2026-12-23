@@ -930,6 +930,42 @@
       "minModules": 1,
       "homepage": "https://github.com/yxjxx/Maintaining-Scripts",
       "notes": "独立核验公开仓（2026-12-22；24 个 .sgmodule）"
+    },
+    {
+      "sourceId": "nekosayax-tiebalite",
+      "sourceType": "third_party",
+      "adapter": "github-repo",
+      "name": "nekosayax · TiebaLite",
+      "enabled": true,
+      "owner": "nekosayax",
+      "repo": "nekosayax/TiebaLite",
+      "branch": "main",
+      "license": "AGPL-3.0",
+      "refreshHours": 12,
+      "minModules": 1,
+      "homepage": "https://github.com/nekosayax/TiebaLite",
+      "exclude": [
+        "Tieba.Lite.dev.sgmodule"
+      ],
+      "notes": "独立核验公开仓（2026-12-23），默认仅收录正式版 Tieba.Lite.sgmodule"
+    },
+    {
+      "sourceId": "nekosayax-simplelive",
+      "sourceType": "third_party",
+      "adapter": "github-repo",
+      "name": "nekosayax · SimpleLive",
+      "enabled": true,
+      "owner": "nekosayax",
+      "repo": "nekosayax/simple_live_web",
+      "branch": "main",
+      "license": "AGPL-3.0",
+      "refreshHours": 12,
+      "minModules": 1,
+      "homepage": "https://github.com/nekosayax/simple_live_web",
+      "exclude": [
+        "simplelive.dev.sgmodule"
+      ],
+      "notes": "独立核验公开仓（2026-12-23），默认仅收录正式版 simplelive.sgmodule"
     }
   ]
 }
