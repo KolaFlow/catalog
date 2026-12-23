@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "sourceId": "sukkaw-surge",
+      "name": "SukkaW · Surge Rulesets",
+      "license": "CC-BY-NC-SA-4.0",
+      "homepage": "https://ruleset.skk.moe",
+      "enabled": true,
+      "rulesets": [
+        { "id": "sukkaw:non-ip-reject", "name": "广告拦截（域名）", "category": "adblock", "format": "RULE-SET", "url": "https://ruleset.skk.moe/List/non_ip/reject.conf" },
+        { "id": "sukkaw:non-ip-reject-drop", "name": "广告丢弃（域名）", "category": "adblock", "format": "RULE-SET", "url": "https://ruleset.skk.moe/List/non_ip/reject-drop.conf" },
+        { "id": "sukkaw:non-ip-ai", "name": "AI 服务（域名）", "category": "proxy", "format": "RULE-SET", "url": "https://ruleset.skk.moe/List/non_ip/ai.conf" },
+        { "id": "sukkaw:non-ip-stream", "name": "流媒体（域名）", "category": "proxy", "format": "RULE-SET", "url": "https://ruleset.skk.moe/List/non_ip/stream.conf" },
+        { "id": "sukkaw:non-ip-telegram", "name": "Telegram（域名）", "category": "proxy", "format": "RULE-SET", "url": "https://ruleset.skk.moe/List/non_ip/telegram.conf" },
+        { "id": "sukkaw:non-ip-cdn", "name": "CDN 分流（域名）", "category": "proxy", "format": "RULE-SET", "url": "https://ruleset.skk.moe/List/non_ip/cdn.conf" },
+        { "id": "sukkaw:non-ip-domestic", "name": "国内直连（域名）", "category": "direct", "format": "RULE-SET", "url": "https://ruleset.skk.moe/List/non_ip/domestic.conf" },
+        { "id": "sukkaw:non-ip-global", "name": "海外代理（域名）", "category": "proxy", "format": "RULE-SET", "url": "https://ruleset.skk.moe/List/non_ip/global.conf" },
+        { "id": "sukkaw:ip-china", "name": "中国大陆 IP", "category": "ip", "format": "RULE-SET", "url": "https://ruleset.skk.moe/List/ip/china_ip.conf" },
+        { "id": "sukkaw:ip-telegram", "name": "Telegram IP", "category": "ip", "format": "RULE-SET", "url": "https://ruleset.skk.moe/List/ip/telegram.conf" }
+      ]
+    },
+    {
+      "sourceId": "loyalsoldier-surge-rules",
+      "name": "Loyalsoldier · Surge Rules",
+      "license": "GPL-3.0",
+      "homepage": "https://github.com/Loyalsoldier/surge-rules",
+      "enabled": true,
+      "rulesets": [
+        { "id": "loyalsoldier:reject", "name": "广告域名（DOMAIN-SET）", "category": "adblock", "format": "DOMAIN-SET", "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/reject.txt" },
+        { "id": "loyalsoldier:proxy", "name": "代理域名（DOMAIN-SET）", "category": "proxy", "format": "DOMAIN-SET", "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/proxy.txt" },
+        { "id": "loyalsoldier:direct", "name": "直连域名（DOMAIN-SET）", "category": "direct", "format": "DOMAIN-SET", "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/direct.txt" },
+        { "id": "loyalsoldier:private", "name": "局域网域名", "category": "direct", "format": "DOMAIN-SET", "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/private.txt" },
+        { "id": "loyalsoldier:apple", "name": "Apple 直连域名", "category": "direct", "format": "DOMAIN-SET", "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/apple.txt" },
+        { "id": "loyalsoldier:icloud", "name": "iCloud 域名", "category": "direct", "format": "DOMAIN-SET", "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/icloud.txt" },
+        { "id": "loyalsoldier:gfw", "name": "GFWList 域名", "category": "proxy", "format": "DOMAIN-SET", "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/gfw.txt" },
+        { "id": "loyalsoldier:telegramcidr", "name": "Telegram CIDR", "category": "ip", "format": "RULE-SET", "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/telegramcidr.txt" },
+        { "id": "loyalsoldier:cncidr", "name": "中国大陆 CIDR", "category": "ip", "format": "RULE-SET", "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/cncidr.txt" },
+        { "id": "loyalsoldier:lancidr", "name": "局域网 CIDR", "category": "ip", "format": "RULE-SET", "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/lancidr.txt" }
+      ]
+    }
+  ]
+}

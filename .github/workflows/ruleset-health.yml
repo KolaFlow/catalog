@@ -13,15 +13,44 @@ permissions:
 
 jobs:
   ruleset:
-    name: 规则集体检
+    name: 规则集体检与索引试点
     runs-on: ubuntu-26.04
     timeout-minutes: 10
+    permissions:
+      contents: write
     concurrency:
       group: ruleset-health
       cancel-in-progress: false
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: ./.github/actions/setup-cached-go
+
+      - name: 生成 S4 规则集元数据索引
+        run: |
+          set -euo pipefail
+          go run ./cmd/feeds ruleset-sync \
+            --sources rulesets/sources.json \
+            --out rulesets/dist/ruleset-index.json \
+            --status-file catalog/dist/status.json | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: 提交规则集元数据索引
+        run: |
+          set -euo pipefail
+          git add rulesets/dist/ruleset-index.json catalog/dist/status.json
+          if git diff --cached --quiet; then
+            echo "规则集索引无变化，跳过提交"
+            exit 0
+          fi
+          day="$(date -u +%F)"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit --quiet -m "chore(rulesets): 更新规则集元数据索引（${day}）"
+          for attempt in 1 2 3; do
+            if git push; then exit 0; fi
+            git pull --rebase --autostash origin main
+          done
+          echo "::error::推送失败"
+          exit 1
 
       - name: 检查规则集
         run: |

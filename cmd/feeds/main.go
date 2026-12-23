@@ -16,6 +16,7 @@ import (
 	"github.com/KolaFlow/catalog/internal/dcsource"
 	"github.com/KolaFlow/catalog/internal/mtprotodc"
 	"github.com/KolaFlow/catalog/internal/ruleset"
+	"github.com/KolaFlow/catalog/internal/rulesetsync"
 	"github.com/KolaFlow/catalog/internal/surgelog"
 )
 
@@ -44,6 +45,8 @@ func main() {
 		err = surgeBetaWatchRun(args)
 	case "ruleset-health":
 		err = rulesetHealthRun(args)
+	case "ruleset-sync":
+		err = rulesetSyncRun(args)
 	case "track-updates":
 		err = trackUpdatesRun(args)
 	case "check-script-links":
@@ -77,6 +80,7 @@ func usage() {
   dc-source-health  探测三个 DC 表来源并做交叉核对与漂移检查
   surge-beta-watch  抓取 Surge 官方 Beta 频道增量并追加到留档 Markdown
   ruleset-health      基于基线文件检查外部规则集可用性与条目数漂移
+  ruleset-sync        生成公开规则集纯元数据索引（S4 试点）并更新 status.json
   track-updates       对比目录快照与分节指纹，更新 status.json 和 changelog.json
   check-script-links  并发只读探测外链脚本可用性，更新 status.json 的 linkCheck
   catalog-sync        纯 Go 构建或校验多源分片目录快照（build / verify）`)
@@ -274,6 +278,22 @@ func rulesetHealthRun(args []string) error {
 		return fmt.Errorf("发现 %d 个规则集问题", len(problems))
 	}
 	return nil
+}
+
+func rulesetSyncRun(args []string) error {
+	flags := flag.NewFlagSet("ruleset-sync", flag.ExitOnError)
+	sources := flags.String("sources", "rulesets/sources.json", "规则集来源清单")
+	outFile := flags.String("out", "rulesets/dist/ruleset-index.json", "输出元数据索引路径")
+	statusFile := flags.String("status-file", "catalog/dist/status.json", "同步更新 status.json 的 ruleset 字段")
+	if err := flags.Parse(args); err != nil {
+		return err
+	}
+	_, err := rulesetsync.Run(rulesetsync.Options{
+		SourcesPath: *sources,
+		OutFile:     *outFile,
+		StatusFile:  *statusFile,
+	})
+	return err
 }
 
 func trackUpdatesRun(args []string) error {
