@@ -41,7 +41,7 @@ jobs:
       - name: 提交 linkCheck 状态
         run: |
           set -euo pipefail
-          git add catalog/dist/status.json
+          git add catalog/dist/status.json catalog/dist/dead-links.json
           if git diff --cached --quiet; then
             echo "status.json 无变化，跳过提交"
             exit 0

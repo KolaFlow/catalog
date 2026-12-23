@@ -653,6 +653,7 @@ func CheckScriptLinks(opts LinkCheckOptions) (LinkCheckResult, error) {
 
 	var mu sync.Mutex
 	res := LinkCheckResult{Probed: len(urls)}
+	var deadURLs []string
 	if len(urls) > 0 {
 		jobs := make(chan string, len(urls))
 		for _, u := range urls {
@@ -672,6 +673,7 @@ func CheckScriptLinks(opts LinkCheckOptions) (LinkCheckResult, error) {
 						res.OK++
 					case "dead":
 						res.Dead++
+						deadURLs = append(deadURLs, u)
 					default:
 						res.Unknown++
 					}
@@ -681,14 +683,19 @@ func CheckScriptLinks(opts LinkCheckOptions) (LinkCheckResult, error) {
 		}
 		wg.Wait()
 	}
+	sort.Strings(deadURLs)
+	if deadURLs == nil {
+		deadURLs = []string{}
+	}
 
+	now := utcNow()
 	status := map[string]any{"schemaVersion": 1}
 	if prev, err := readJSONMap(opts.StatusFile); err == nil && prev != nil {
 		status = prev
 	}
 	status["schemaVersion"] = 1
 	status["linkCheck"] = map[string]any{
-		"lastSuccessAt": utcNow(),
+		"lastSuccessAt": now,
 		"probed":        res.Probed,
 		"ok":            res.OK,
 		"dead":          res.Dead,
@@ -696,6 +703,15 @@ func CheckScriptLinks(opts LinkCheckOptions) (LinkCheckResult, error) {
 		"note":          "链接可达不代表脚本或模块功能有效。",
 	}
 	if err := writeJSON(opts.StatusFile, status); err != nil {
+		return LinkCheckResult{}, err
+	}
+	deadPath := filepath.Join(filepath.Dir(opts.StatusFile), "dead-links.json")
+	if err := writeJSON(deadPath, map[string]any{
+		"schemaVersion": 1,
+		"generatedAt":   now,
+		"count":         len(deadURLs),
+		"deadUrls":      deadURLs,
+	}); err != nil {
 		return LinkCheckResult{}, err
 	}
 	return res, nil

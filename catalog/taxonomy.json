@@ -121,7 +121,10 @@
       "Bing": "enhance",
       "Imgur": "enhance",
       "Taobao": "enhance",
-      "微信": "enhance"
+      "微信": "enhance",
+      "ASurge": "network",
+      "Surge": "network",
+      "iBL3ND": "utility"
     },
     "moduleOverrides": {
       "kolaflow:adalliance": "adblock",
@@ -158,7 +161,10 @@
       "aioneas-surge": "enhance",
       "githubdulong-script": "adblock",
       "justyura-surge-modules": "utility",
-      "zhiaon-modules": "utility"
+      "zhiaon-modules": "utility",
+      "nsringo-mapkit": "enhance",
+      "biliverse-global": "enhance",
+      "aoang": "network"
     },
     "tagRules": [
       {
@@ -183,7 +189,13 @@
           "ad removal",
           "block ad",
           "屏蔽",
-          "阻擋"
+          "阻擋",
+          "ad block",
+          "removes ad",
+          "advertising",
+          "video ad",
+          "过滤推广",
+          "黑料"
         ],
         "targetCategoryId": "adblock"
       },
@@ -195,7 +207,13 @@
           "精简",
           "精簡",
           "cleanup",
-          "feed cleanup"
+          "feed cleanup",
+          "cleanse",
+          "去除扰人",
+          "优化显示",
+          "显示优化",
+          "hide vpn",
+          "nsfw"
         ],
         "targetCategoryId": "purify"
       },
@@ -234,7 +252,21 @@
           "抓取流量",
           "boxjs",
           "box.js",
-          "cookie"
+          "cookie",
+          "weather",
+          "天气",
+          "比价",
+          "countdown",
+          "airport_widget",
+          "机场流量",
+          "aqi",
+          "mock",
+          "wskey",
+          "用户数据",
+          "账户管理",
+          "itunes",
+          "备份",
+          "入金"
         ],
         "targetCategoryId": "utility"
       },
@@ -256,7 +288,29 @@
           "直鏈",
           "github 429",
           "http2",
-          "user-agent"
+          "user-agent",
+          "cidr",
+          "mitm",
+          "tun only",
+          "wifi assist",
+          "wi-fi assist",
+          "real ip",
+          "outbound mode",
+          "takeover mode",
+          "all hybrid",
+          "doh",
+          "ssh",
+          "direct ",
+          "重定向",
+          "rewrite",
+          "geo services",
+          "location services",
+          "excluded routes",
+          "禁用 p2p",
+          "net speed",
+          "netspeed",
+          "sub-store",
+          "vpn icon"
         ],
         "targetCategoryId": "network"
       },
@@ -295,7 +349,32 @@
           "積分",
           "抢购",
           "搶購",
-          "答题"
+          "答题",
+          "vvebo",
+          "testflight",
+          "rss",
+          "wikiwand",
+          "biliintl",
+          "全球模式",
+          "bilibili helper",
+          "zhihu",
+          "weibo",
+          "reddit",
+          "samsclub",
+          "达美乐",
+          "奈雪",
+          "微付",
+          "晓晓",
+          "应用安装",
+          "ipa",
+          "ios script",
+          "ios tasks",
+          "region",
+          "区域限制",
+          "quantumult",
+          "迁移",
+          "okx",
+          "emoji"
         ],
         "targetCategoryId": "enhance"
       }
