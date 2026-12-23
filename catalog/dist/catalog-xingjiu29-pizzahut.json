@@ -1,0 +1,6 @@
+{"fields":["id","sourceId","sourceModuleId","sourceType","sourceName","name","description","author","maintainer","categoryId","rawCategory","tags","sourceUrl","canonicalUrl","rawUrl","avatarOwner","version","updatedAt","fetchedAt","platforms","requirements","capabilities","riskFlags","status","reviewStatus"]
+,"rows":[
+["xingjiu29-pizzahut:pizzahut","xingjiu29-pizzahut","pizzahut","third_party","杏九 · 必胜客","必胜客净化","移除必胜客开屏广告、弹窗广告（含福利群/券提醒/互联互通/集团卡升级/点餐领券弹窗）、底部福利群推广横条、右下角悬浮广告球 精简首页 精简我的页 精简搜索页 支持自定义首页/我的页","杏九","xingjiu29","adblock","",[],"https://github.com/xingjiu29/PizzaHut","https://github.com/xingjiu29/PizzaHut/blob/main/PizzaHut.sgmodule","https://raw.githubusercontent.com/xingjiu29/PizzaHut/main/PizzaHut.sgmodule","xingjiu29","","","2026-12-23T19:11:25Z",["Surge iOS","Surge macOS"],["需要开启 MITM 并信任 Surge CA","包含脚本执行"],["MITM","Script","Rule","可配参数"],["mitm_decrypt","remote_script","external_source"],"active","approved"]
+
+],"sourceId":"xingjiu29-pizzahut"
+,"v":1}

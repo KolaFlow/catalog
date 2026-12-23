@@ -1,3 +1,6 @@
-{"fields":["id","sourceId","sourceModuleId","sourceType","sourceName","name","description","author","maintainer","categoryId","rawCategory","tags","sourceUrl","canonicalUrl","rawUrl","avatarOwner","version","updatedAt","fetchedAt","platforms","requirements","capabilities","riskFlags","status","reviewStatus"],"rows":[
-["xingjiu29-kfc:kfc","xingjiu29-kfc","kfc","third_party","杏九 · 肯德基","肯德基去广告","移除启动广告 移除弹窗广告 精简首页 精简会员中心页 精简外送到家/到店自取页 支持自定义首页/会员中心页/外送到家/到店自取页","杏九","xingjiu29","adblock","",[],"https://github.com/xingjiu29/KFC","https://github.com/xingjiu29/KFC/blob/main/KFC.sgmodule","https://raw.githubusercontent.com/xingjiu29/KFC/main/KFC.sgmodule","xingjiu29","","","2026-12-23T12:18:01Z",["Surge iOS","Surge macOS"],["需要开启 MITM 并信任 Surge CA","包含脚本执行"],["MITM","Script","Rule","可配参数"],["mitm_decrypt","remote_script","external_source"],"active","approved"]
-],"sourceId":"xingjiu29-kfc","v":1}
+{"fields":["id","sourceId","sourceModuleId","sourceType","sourceName","name","description","author","maintainer","categoryId","rawCategory","tags","sourceUrl","canonicalUrl","rawUrl","avatarOwner","version","updatedAt","fetchedAt","platforms","requirements","capabilities","riskFlags","status","reviewStatus"]
+,"rows":[
+["xingjiu29-kfc:kfc","xingjiu29-kfc","kfc","third_party","杏九 · 肯德基","肯德基去广告","移除启动广告 移除弹窗广告 精简首页 精简会员中心页 精简外送到家/到店自取页 支持自定义首页/会员中心页/外送到家/到店自取页","杏九","xingjiu29","adblock","",[],"https://github.com/xingjiu29/KFC","https://github.com/xingjiu29/KFC/blob/main/KFC.sgmodule","https://raw.githubusercontent.com/xingjiu29/KFC/main/KFC.sgmodule","xingjiu29","","","2026-12-23T19:11:25Z",["Surge iOS","Surge macOS"],["需要开启 MITM 并信任 Surge CA","包含脚本执行"],["MITM","Script","Rule","可配参数"],["mitm_decrypt","remote_script","external_source"],"active","approved"]
+
+],"sourceId":"xingjiu29-kfc"
+,"v":1}

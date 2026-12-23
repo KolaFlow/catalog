@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "count": 310,
+  "count": 312,
   "notes": {
     "aioneas-surge:module--adguard.mobile-ads": {
       "bullets": [
@@ -799,13 +799,12 @@
       ]
     },
     "hey-sayiwanna:applenews--applenewsbilingual": {
-      "scopes": [
-        "设置"
-      ],
       "bullets": [
-        "v4：支持 Apple News（iOS / iPadOS / macOS，含普通新闻稿与 News+ 杂志）",
-        "修复：补传 Loon 插件脚本参数，使繁体中文、翻译引擎、出口策略与译文样式设置正常生效",
-        "自定义：模块参数（可切换繁体中文）"
+        "v5：支持 Apple News（iOS / iPadOS / macOS，含普通新闻稿与 News+ 杂志）",
+        "主要功能：去除文章内广告，正文原生双语",
+        "提速：Surge 默认改用 jsc 引擎，图片不再排队等脚本，文章翻译照旧",
+        "修复模块参数没生效",
+        "自定义：模块参数（繁体中文、翻译引擎、出口策略、译文样式、脚本引擎）"
       ]
     },
     "hey-sayiwanna:gongkaoleida--gongkaoleidapure": {
@@ -1150,6 +1149,12 @@
         "电视版 YouTube 对 www.youtube.com 和 googlevideo.com 做了证书锁定，MITM",
         "去广告在 Apple TV 上用不了",
         "请在 Surge 里删掉这个模块"
+      ]
+    },
+    "kianuni-appleflow:modules--appleflow-siriai-cha": {
+      "bullets": [
+        "仅面向不使用大陆简体中文 Siri、改为繁体中文（台湾）或英文以开启 iOS 27.3+ 玻璃球 Siri AI (Beta)（含仅改 RegionCode=LL 保留 CH/A 后缀）的场景",
+        "注意：若你使用大陆简体普通话 Siri 与普通话来电筛选，请勿启用本模块，改用标准版 AppleFlow-Full.sgmodule"
       ]
     },
     "limbopro-adblock:adblock4limbo": {
@@ -2246,6 +2251,22 @@
       "bullets": [
         "精简首页及各分页/演出页及各分页/搜索页/我的页",
         "支持自定义首页/搜索页/演出页/我的页"
+      ]
+    },
+    "xingjiu29-pizzahut:pizzahut": {
+      "scopes": [
+        "开屏",
+        "弹窗",
+        "首页",
+        "搜索",
+        "我的"
+      ],
+      "bullets": [
+        "移除必胜客开屏广告、弹窗广告（含福利群/券提醒/互联互通/集团卡升级/点餐领券弹窗）、底部福利群推广横条、右下角悬浮广告球",
+        "精简首页",
+        "精简我的页",
+        "精简搜索页",
+        "支持自定义首页/我的页"
       ]
     },
     "xingjiu29-taobao:taobao": {
