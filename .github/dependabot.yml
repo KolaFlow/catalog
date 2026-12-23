@@ -1,16 +1,18 @@
 version: 2
 
+# Dependabot 积极更新配置：
+# - 覆盖仓库全部依赖生态（github-actions + gomod）
+# - 每日检查最新稳定版本（Asia/Shanghai），无冷却等待，第一时间开 PR
+# - 按 patch+minor / major / security 分组，减少 PR 碎片化
 updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "weekly"
-      day: "monday"
+      interval: "daily"
       time: "09:00"
       timezone: "Asia/Shanghai"
-    open-pull-requests-limit: 5
-    cooldown:
-      default-days: 7
+    open-pull-requests-limit: 10
+    rebase-strategy: "auto"
     commit-message:
       prefix: "chore(ci)"
     labels:
@@ -38,16 +40,12 @@ updates:
   - package-ecosystem: "gomod"
     directory: "/"
     schedule:
-      interval: "weekly"
-      day: "monday"
-      time: "10:00"
+      interval: "daily"
+      time: "09:30"
       timezone: "Asia/Shanghai"
-    open-pull-requests-limit: 5
-    cooldown:
-      default-days: 7
-      semver-patch-days: 7
-      semver-minor-days: 7
-      semver-major-days: 14
+    open-pull-requests-limit: 10
+    rebase-strategy: "auto"
+    versioning-strategy: "increase"
     allow:
       - dependency-type: "all"
     commit-message:

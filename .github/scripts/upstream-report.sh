@@ -122,15 +122,60 @@ case_contains_marker() {
   esac
 }
 
+format_module_report() {
+  local file="$1"
+  local changed_lines
+  changed_lines="$(awk '
+    /^\[相对基线的变化\]/ { flag=1; next }
+    /^\[/ { flag=0 }
+    flag && NF { print }
+  ' "$file")"
+  local change_count
+  change_count="$(printf '%s\n' "$changed_lines" | grep -c '^[[:space:]]*- ' || true)"
+  local total_count
+  total_count="$(awk '
+    /^\[采集\]/ { flag=1; next }
+    /^\[/ { flag=0 }
+    flag && /\.sgmodule/ { c++ }
+    END { print c+0 }
+  ' "$file")"
+
+  echo "| 指标 | 数值 |"
+  echo "| --- | --- |"
+  echo "| 已采集模块 | ${total_count} |"
+  echo "| 相对基线变更 | ${change_count} |"
+  echo
+  if [ "$change_count" -gt 0 ]; then
+    echo "> [!IMPORTANT]"
+    echo "> **检测到实质变更（${change_count} 条）**"
+    echo
+    printf '%s\n' "$changed_lines"
+  else
+    echo "> [!NOTE]"
+    echo "> 本次无相对基线的实质变更。"
+  fi
+  echo
+  echo "<details>"
+  echo "<summary>展开完整采集明细与原始报告（${total_count} 个模块）</summary>"
+  echo
+  echo '```text'
+  cat "$file"
+  echo '```'
+  echo
+  echo "</details>"
+}
+
 {
   echo "$marker_html"
   echo
   echo "## 上游变更报告 · ${now}"
+  echo
+  echo "> 提示：本 Issue 仅用于人工核定上游哨兵变化；小程序「更新」页的模块变动时间线请直接消费 \`catalog/dist/status.json\` 与 \`catalog/dist/changelog.json\`。"
   if [ -n "$module_report" ]; then
     echo
     echo "### 模块级：zhiaon/Modules 内容指纹"
     echo
-    cat "$module_report"
+    format_module_report "$module_report"
     echo
     echo '> 基线与判定规则见 `internal/upstream/watch.go`；核定后请在 PR 中更新 `rulesets/upstream-baseline.json` 并关闭本 issue。'
   fi
