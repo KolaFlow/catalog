@@ -570,12 +570,36 @@ type BuildOptions struct {
 }
 
 func encodeShardRows(sourceID string, rows [][]any) ([]byte, error) {
-	return canonicalJSONBytes(map[string]any{
-		"v":        1,
-		"sourceId": sourceID,
-		"fields":   ShardFields,
-		"rows":     rows,
-	}, true)
+	fieldsRaw, err := canonicalJSONBytes(ShardFields, true)
+	if err != nil {
+		return nil, err
+	}
+	sourceIDRaw, err := canonicalJSONBytes(sourceID, true)
+	if err != nil {
+		return nil, err
+	}
+	var buf bytes.Buffer
+	buf.WriteString(`{"fields":`)
+	buf.Write(fieldsRaw)
+	buf.WriteString(`,"rows":[`)
+	if len(rows) > 0 {
+		buf.WriteByte('\n')
+		for i, row := range rows {
+			rowRaw, err := canonicalJSONBytes(row, true)
+			if err != nil {
+				return nil, err
+			}
+			buf.Write(rowRaw)
+			if i < len(rows)-1 {
+				buf.WriteByte(',')
+			}
+			buf.WriteByte('\n')
+		}
+	}
+	buf.WriteString(`],"sourceId":`)
+	buf.Write(sourceIDRaw)
+	buf.WriteString(`,"v":1}`)
+	return buf.Bytes(), nil
 }
 
 type encodedShard struct {

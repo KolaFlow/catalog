@@ -19,10 +19,10 @@
     "unknown": 44
   },
   "ruleset": {
-    "lastSuccessAt": "2026-12-23T12:24:58Z",
-    "okCount": 19,
-    "totalRulesets": 20,
-    "totalSources": 2
+    "lastSuccessAt": "2026-12-23T13:04:08Z",
+    "okCount": 46,
+    "totalRulesets": 46,
+    "totalSources": 4
   },
   "schemaVersion": 1
 }

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T12:24:58Z",
-  "totalSources": 2,
-  "totalRulesets": 20,
-  "okCount": 19,
+  "generatedAt": "2026-12-23T13:04:08Z",
+  "totalSources": 4,
+  "totalRulesets": 46,
+  "okCount": 46,
   "rulesets": [
     {
       "id": "sukkaw:non-ip-reject",
@@ -25,7 +25,7 @@
         "IP-CIDR6": 4,
         "URL-REGEX": 3
       },
-      "checkedAt": "2026-12-23T12:24:58Z"
+      "checkedAt": "2026-12-23T13:04:08Z"
     },
     {
       "id": "sukkaw:non-ip-reject-drop",
@@ -43,7 +43,27 @@
         "DOMAIN-SUFFIX": 23,
         "DOMAIN-WILDCARD": 1
       },
-      "checkedAt": "2026-12-23T12:24:58Z"
+      "checkedAt": "2026-12-23T13:04:08Z"
+    },
+    {
+      "id": "sukkaw:non-ip-reject-no-drop",
+      "sourceId": "sukkaw-surge",
+      "sourceName": "SukkaW · Surge Rulesets",
+      "license": "CC-BY-NC-SA-4.0",
+      "name": "广告拒绝无丢包（域名）",
+      "category": "adblock",
+      "format": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/non_ip/reject-no-drop.conf",
+      "status": 200,
+      "lines": 51,
+      "types": {
+        "AND": 1,
+        "DOMAIN": 6,
+        "DOMAIN-KEYWORD": 2,
+        "DOMAIN-SUFFIX": 35,
+        "DOMAIN-WILDCARD": 7
+      },
+      "checkedAt": "2026-12-23T13:04:08Z"
     },
     {
       "id": "sukkaw:non-ip-ai",
@@ -62,7 +82,7 @@
         "DOMAIN-SUFFIX": 37,
         "URL-REGEX": 1
       },
-      "checkedAt": "2026-12-23T12:24:58Z"
+      "checkedAt": "2026-12-23T13:04:08Z"
     },
     {
       "id": "sukkaw:non-ip-stream",
@@ -82,7 +102,7 @@
         "PROCESS-NAME": 14,
         "USER-AGENT": 49
       },
-      "checkedAt": "2026-12-23T12:24:58Z"
+      "checkedAt": "2026-12-23T13:04:08Z"
     },
     {
       "id": "sukkaw:non-ip-telegram",
@@ -98,7 +118,7 @@
       "types": {
         "DOMAIN-SUFFIX": 14
       },
-      "checkedAt": "2026-12-23T12:24:58Z"
+      "checkedAt": "2026-12-23T13:04:08Z"
     },
     {
       "id": "sukkaw:non-ip-cdn",
@@ -116,7 +136,75 @@
         "DOMAIN-KEYWORD": 20,
         "DOMAIN-WILDCARD": 61
       },
-      "checkedAt": "2026-12-23T12:24:58Z"
+      "checkedAt": "2026-12-23T13:04:08Z"
+    },
+    {
+      "id": "sukkaw:non-ip-apple-cn",
+      "sourceId": "sukkaw-surge",
+      "sourceName": "SukkaW · Surge Rulesets",
+      "license": "CC-BY-NC-SA-4.0",
+      "name": "Apple 国内直连（域名）",
+      "category": "direct",
+      "format": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/non_ip/apple_cn.conf",
+      "status": 200,
+      "lines": 9,
+      "types": {
+        "DOMAIN": 3,
+        "DOMAIN-SUFFIX": 6
+      },
+      "checkedAt": "2026-12-23T13:04:08Z"
+    },
+    {
+      "id": "sukkaw:non-ip-microsoft",
+      "sourceId": "sukkaw-surge",
+      "sourceName": "SukkaW · Surge Rulesets",
+      "license": "CC-BY-NC-SA-4.0",
+      "name": "Microsoft（域名）",
+      "category": "direct",
+      "format": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/non_ip/microsoft.conf",
+      "status": 200,
+      "lines": 83,
+      "types": {
+        "DOMAIN-KEYWORD": 3,
+        "DOMAIN-SUFFIX": 80
+      },
+      "checkedAt": "2026-12-23T13:04:08Z"
+    },
+    {
+      "id": "sukkaw:non-ip-download",
+      "sourceId": "sukkaw-surge",
+      "sourceName": "SukkaW · Surge Rulesets",
+      "license": "CC-BY-NC-SA-4.0",
+      "name": "下载服务（域名）",
+      "category": "direct",
+      "format": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/non_ip/download.conf",
+      "status": 200,
+      "lines": 10,
+      "types": {
+        "DOMAIN-WILDCARD": 9,
+        "URL-REGEX": 1
+      },
+      "checkedAt": "2026-12-23T13:04:08Z"
+    },
+    {
+      "id": "sukkaw:non-ip-lan",
+      "sourceId": "sukkaw-surge",
+      "sourceName": "SukkaW · Surge Rulesets",
+      "license": "CC-BY-NC-SA-4.0",
+      "name": "局域网（域名）",
+      "category": "direct",
+      "format": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/non_ip/lan.conf",
+      "status": 200,
+      "lines": 49,
+      "types": {
+        "DOMAIN": 11,
+        "DOMAIN-SUFFIX": 38
+      },
+      "checkedAt": "2026-12-23T13:04:08Z"
     },
     {
       "id": "sukkaw:non-ip-domestic",
@@ -135,7 +223,7 @@
         "DOMAIN-WILDCARD": 1,
         "USER-AGENT": 3
       },
-      "checkedAt": "2026-12-23T12:24:58Z"
+      "checkedAt": "2026-12-23T13:04:08Z"
     },
     {
       "id": "sukkaw:non-ip-global",
@@ -154,7 +242,7 @@
         "DOMAIN-SUFFIX": 1261,
         "USER-AGENT": 1
       },
-      "checkedAt": "2026-12-23T12:24:58Z"
+      "checkedAt": "2026-12-23T13:04:08Z"
     },
     {
       "id": "sukkaw:ip-china",
@@ -170,7 +258,7 @@
       "types": {
         "IP-CIDR": 3866
       },
-      "checkedAt": "2026-12-23T12:24:58Z"
+      "checkedAt": "2026-12-23T13:04:08Z"
     },
     {
       "id": "sukkaw:ip-telegram",
@@ -187,7 +275,7 @@
         "IP-CIDR": 9,
         "IP-CIDR6": 4
       },
-      "checkedAt": "2026-12-23T12:24:58Z"
+      "checkedAt": "2026-12-23T13:04:08Z"
     },
     {
       "id": "loyalsoldier:reject",
@@ -203,7 +291,7 @@
       "types": {
         "DOMAIN-SET": 217932
       },
-      "checkedAt": "2026-12-23T12:24:58Z"
+      "checkedAt": "2026-12-23T13:04:08Z"
     },
     {
       "id": "loyalsoldier:proxy",
@@ -219,7 +307,7 @@
       "types": {
         "DOMAIN-SET": 26902
       },
-      "checkedAt": "2026-12-23T12:24:58Z"
+      "checkedAt": "2026-12-23T13:04:08Z"
     },
     {
       "id": "loyalsoldier:direct",
@@ -235,7 +323,7 @@
       "types": {
         "DOMAIN-SET": 108156
       },
-      "checkedAt": "2026-12-23T12:24:58Z"
+      "checkedAt": "2026-12-23T13:04:08Z"
     },
     {
       "id": "loyalsoldier:private",
@@ -251,7 +339,7 @@
       "types": {
         "DOMAIN-SET": 132
       },
-      "checkedAt": "2026-12-23T12:24:58Z"
+      "checkedAt": "2026-12-23T13:04:08Z"
     },
     {
       "id": "loyalsoldier:apple",
@@ -267,7 +355,7 @@
       "types": {
         "DOMAIN-SET": 165
       },
-      "checkedAt": "2026-12-23T12:24:58Z"
+      "checkedAt": "2026-12-23T13:04:08Z"
     },
     {
       "id": "loyalsoldier:icloud",
@@ -283,7 +371,7 @@
       "types": {
         "DOMAIN-SET": 53
       },
-      "checkedAt": "2026-12-23T12:24:58Z"
+      "checkedAt": "2026-12-23T13:04:08Z"
     },
     {
       "id": "loyalsoldier:gfw",
@@ -299,7 +387,7 @@
       "types": {
         "DOMAIN-SET": 4493
       },
-      "checkedAt": "2026-12-23T12:24:58Z"
+      "checkedAt": "2026-12-23T13:04:08Z"
     },
     {
       "id": "loyalsoldier:telegramcidr",
@@ -316,7 +404,7 @@
         "IP-CIDR": 8,
         "IP-CIDR6": 4
       },
-      "checkedAt": "2026-12-23T12:24:58Z"
+      "checkedAt": "2026-12-23T13:04:08Z"
     },
     {
       "id": "loyalsoldier:cncidr",
@@ -333,20 +421,426 @@
         "IP-CIDR": 4134,
         "IP-CIDR6": 1293
       },
-      "checkedAt": "2026-12-23T12:24:58Z"
+      "checkedAt": "2026-12-23T13:04:08Z"
     },
     {
-      "id": "loyalsoldier:lancidr",
-      "sourceId": "loyalsoldier-surge-rules",
-      "sourceName": "Loyalsoldier · Surge Rules",
-      "license": "GPL-3.0",
-      "name": "局域网 CIDR",
-      "category": "ip",
+      "id": "bm7:advertising",
+      "sourceId": "blackmatrix7-ios-rule-script",
+      "sourceName": "blackmatrix7 · ios_rule_script",
+      "license": "MIT",
+      "name": "广告拦截",
+      "category": "adblock",
       "format": "RULE-SET",
-      "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/lancidr.txt",
-      "status": 404,
-      "lines": 0,
-      "checkedAt": "2026-12-23T12:24:58Z"
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Advertising/Advertising.list",
+      "status": 200,
+      "lines": 782,
+      "types": {
+        "AND": 1,
+        "DOMAIN-KEYWORD": 278,
+        "IP-CIDR": 486,
+        "IP-CIDR6": 3,
+        "URL-REGEX": 14
+      },
+      "checkedAt": "2026-12-23T13:04:08Z"
+    },
+    {
+      "id": "bm7:privacy",
+      "sourceId": "blackmatrix7-ios-rule-script",
+      "sourceName": "blackmatrix7 · ios_rule_script",
+      "license": "MIT",
+      "name": "隐私保护",
+      "category": "adblock",
+      "format": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Privacy/Privacy.list",
+      "status": 200,
+      "lines": 20,
+      "types": {
+        "DOMAIN-KEYWORD": 9,
+        "IP-CIDR": 11
+      },
+      "checkedAt": "2026-12-23T13:04:08Z"
+    },
+    {
+      "id": "bm7:hijacking",
+      "sourceId": "blackmatrix7-ios-rule-script",
+      "sourceName": "blackmatrix7 · ios_rule_script",
+      "license": "MIT",
+      "name": "反运营商劫持",
+      "category": "adblock",
+      "format": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Hijacking/Hijacking.list",
+      "status": 200,
+      "lines": 228,
+      "types": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 185,
+        "IP-CIDR": 42
+      },
+      "checkedAt": "2026-12-23T13:04:08Z"
+    },
+    {
+      "id": "bm7:openai",
+      "sourceId": "blackmatrix7-ios-rule-script",
+      "sourceName": "blackmatrix7 · ios_rule_script",
+      "license": "MIT",
+      "name": "OpenAI",
+      "category": "proxy",
+      "format": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/OpenAI/OpenAI.list",
+      "status": 200,
+      "lines": 35,
+      "types": {
+        "DOMAIN": 7,
+        "DOMAIN-KEYWORD": 1,
+        "DOMAIN-SUFFIX": 24,
+        "IP-ASN": 1,
+        "IP-CIDR": 2
+      },
+      "checkedAt": "2026-12-23T13:04:08Z"
+    },
+    {
+      "id": "bm7:claude",
+      "sourceId": "blackmatrix7-ios-rule-script",
+      "sourceName": "blackmatrix7 · ios_rule_script",
+      "license": "MIT",
+      "name": "Claude",
+      "category": "proxy",
+      "format": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Claude/Claude.list",
+      "status": 200,
+      "lines": 3,
+      "types": {
+        "DOMAIN": 1,
+        "DOMAIN-SUFFIX": 2
+      },
+      "checkedAt": "2026-12-23T13:04:08Z"
+    },
+    {
+      "id": "bm7:gemini",
+      "sourceId": "blackmatrix7-ios-rule-script",
+      "sourceName": "blackmatrix7 · ios_rule_script",
+      "license": "MIT",
+      "name": "Gemini",
+      "category": "proxy",
+      "format": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Gemini/Gemini.list",
+      "status": 200,
+      "lines": 13,
+      "types": {
+        "DOMAIN": 3,
+        "DOMAIN-KEYWORD": 3,
+        "DOMAIN-SUFFIX": 7
+      },
+      "checkedAt": "2026-12-23T13:04:08Z"
+    },
+    {
+      "id": "bm7:youtube",
+      "sourceId": "blackmatrix7-ios-rule-script",
+      "sourceName": "blackmatrix7 · ios_rule_script",
+      "license": "MIT",
+      "name": "YouTube",
+      "category": "proxy",
+      "format": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/YouTube/YouTube.list",
+      "status": 200,
+      "lines": 190,
+      "types": {
+        "DOMAIN-KEYWORD": 1,
+        "DOMAIN-SUFFIX": 179,
+        "IP-CIDR": 2,
+        "IP-CIDR6": 1,
+        "USER-AGENT": 7
+      },
+      "checkedAt": "2026-12-23T13:04:08Z"
+    },
+    {
+      "id": "bm7:netflix",
+      "sourceId": "blackmatrix7-ios-rule-script",
+      "sourceName": "blackmatrix7 · ios_rule_script",
+      "license": "MIT",
+      "name": "Netflix",
+      "category": "proxy",
+      "format": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Netflix/Netflix.list",
+      "status": 200,
+      "lines": 1158,
+      "types": {
+        "DOMAIN": 3,
+        "DOMAIN-KEYWORD": 4,
+        "DOMAIN-SUFFIX": 30,
+        "IP-CIDR": 1115,
+        "IP-CIDR6": 4,
+        "PROCESS-NAME": 1,
+        "USER-AGENT": 1
+      },
+      "checkedAt": "2026-12-23T13:04:08Z"
+    },
+    {
+      "id": "bm7:disney",
+      "sourceId": "blackmatrix7-ios-rule-script",
+      "sourceName": "blackmatrix7 · ios_rule_script",
+      "license": "MIT",
+      "name": "Disney+",
+      "category": "proxy",
+      "format": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Disney/Disney.list",
+      "status": 200,
+      "lines": 175,
+      "types": {
+        "DOMAIN-SUFFIX": 172,
+        "PROCESS-NAME": 2,
+        "USER-AGENT": 1
+      },
+      "checkedAt": "2026-12-23T13:04:08Z"
+    },
+    {
+      "id": "bm7:spotify",
+      "sourceId": "blackmatrix7-ios-rule-script",
+      "sourceName": "blackmatrix7 · ios_rule_script",
+      "license": "MIT",
+      "name": "Spotify",
+      "category": "proxy",
+      "format": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Spotify/Spotify.list",
+      "status": 200,
+      "lines": 31,
+      "types": {
+        "DOMAIN": 6,
+        "DOMAIN-KEYWORD": 1,
+        "DOMAIN-SUFFIX": 20,
+        "IP-CIDR": 2,
+        "PROCESS-NAME": 1,
+        "USER-AGENT": 1
+      },
+      "checkedAt": "2026-12-23T13:04:08Z"
+    },
+    {
+      "id": "bm7:telegram",
+      "sourceId": "blackmatrix7-ios-rule-script",
+      "sourceName": "blackmatrix7 · ios_rule_script",
+      "license": "MIT",
+      "name": "Telegram",
+      "category": "proxy",
+      "format": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Telegram/Telegram.list",
+      "status": 200,
+      "lines": 46,
+      "types": {
+        "DOMAIN": 2,
+        "DOMAIN-KEYWORD": 1,
+        "DOMAIN-SUFFIX": 22,
+        "IP-ASN": 5,
+        "IP-CIDR": 6,
+        "IP-CIDR6": 4,
+        "OR": 1,
+        "PROCESS-NAME": 5
+      },
+      "checkedAt": "2026-12-23T13:04:08Z"
+    },
+    {
+      "id": "bm7:github",
+      "sourceId": "blackmatrix7-ios-rule-script",
+      "sourceName": "blackmatrix7 · ios_rule_script",
+      "license": "MIT",
+      "name": "GitHub",
+      "category": "proxy",
+      "format": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/GitHub/GitHub.list",
+      "status": 200,
+      "lines": 31,
+      "types": {
+        "DOMAIN-KEYWORD": 1,
+        "DOMAIN-SUFFIX": 30
+      },
+      "checkedAt": "2026-12-23T13:04:08Z"
+    },
+    {
+      "id": "bm7:apple",
+      "sourceId": "blackmatrix7-ios-rule-script",
+      "sourceName": "blackmatrix7 · ios_rule_script",
+      "license": "MIT",
+      "name": "Apple 服务",
+      "category": "direct",
+      "format": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Apple/Apple.list",
+      "status": 200,
+      "lines": 56,
+      "types": {
+        "DOMAIN-KEYWORD": 7,
+        "IP-CIDR": 10,
+        "IP-CIDR6": 3,
+        "PROCESS-NAME": 13,
+        "USER-AGENT": 23
+      },
+      "checkedAt": "2026-12-23T13:04:08Z"
+    },
+    {
+      "id": "bm7:microsoft",
+      "sourceId": "blackmatrix7-ios-rule-script",
+      "sourceName": "blackmatrix7 · ios_rule_script",
+      "license": "MIT",
+      "name": "Microsoft 服务",
+      "category": "direct",
+      "format": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Microsoft/Microsoft.list",
+      "status": 200,
+      "lines": 673,
+      "types": {
+        "DOMAIN": 1,
+        "DOMAIN-KEYWORD": 4,
+        "DOMAIN-SUFFIX": 663,
+        "PROCESS-NAME": 2,
+        "USER-AGENT": 3
+      },
+      "checkedAt": "2026-12-23T13:04:08Z"
+    },
+    {
+      "id": "bm7:chinamax",
+      "sourceId": "blackmatrix7-ios-rule-script",
+      "sourceName": "blackmatrix7 · ios_rule_script",
+      "license": "MIT",
+      "name": "ChinaMax 大陆直连",
+      "category": "direct",
+      "format": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/ChinaMax/ChinaMax.list",
+      "status": 200,
+      "lines": 12698,
+      "types": {
+        "DOMAIN-KEYWORD": 13,
+        "DOMAIN-SUFFIX": 51,
+        "IP-ASN": 1,
+        "IP-CIDR": 8244,
+        "IP-CIDR6": 4312,
+        "PROCESS-NAME": 12,
+        "USER-AGENT": 65
+      },
+      "checkedAt": "2026-12-23T13:04:08Z"
+    },
+    {
+      "id": "dler:ai",
+      "sourceId": "dler-io-rules",
+      "sourceName": "dler-io · Surge Rules",
+      "license": "MIT",
+      "name": "AI Suite",
+      "category": "proxy",
+      "format": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/dler-io/Rules/main/Surge/Surge%203/Provider/AI%20Suite.list",
+      "status": 200,
+      "lines": 193,
+      "types": {
+        "DOMAIN": 71,
+        "DOMAIN-SUFFIX": 99,
+        "IP-CIDR": 23
+      },
+      "checkedAt": "2026-12-23T13:04:08Z"
+    },
+    {
+      "id": "dler:proxy",
+      "sourceId": "dler-io-rules",
+      "sourceName": "dler-io · Surge Rules",
+      "license": "MIT",
+      "name": "Proxy 代理",
+      "category": "proxy",
+      "format": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/dler-io/Rules/main/Surge/Surge%203/Provider/Proxy.list",
+      "status": 200,
+      "lines": 1044,
+      "types": {
+        "DOMAIN": 10,
+        "DOMAIN-SUFFIX": 971,
+        "IP-CIDR": 60,
+        "USER-AGENT": 3
+      },
+      "checkedAt": "2026-12-23T13:04:08Z"
+    },
+    {
+      "id": "dler:domestic",
+      "sourceId": "dler-io-rules",
+      "sourceName": "dler-io · Surge Rules",
+      "license": "MIT",
+      "name": "Domestic 国内直连",
+      "category": "direct",
+      "format": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/dler-io/Rules/main/Surge/Surge%203/Provider/Domestic.list",
+      "status": 200,
+      "lines": 343,
+      "types": {
+        "DOMAIN": 4,
+        "DOMAIN-SUFFIX": 326,
+        "IP-CIDR": 6,
+        "IP-CIDR6": 4,
+        "USER-AGENT": 3
+      },
+      "checkedAt": "2026-12-23T13:04:08Z"
+    },
+    {
+      "id": "dler:apple",
+      "sourceId": "dler-io-rules",
+      "sourceName": "dler-io · Surge Rules",
+      "license": "MIT",
+      "name": "Apple 服务",
+      "category": "direct",
+      "format": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/dler-io/Rules/main/Surge/Surge%203/Provider/Apple.list",
+      "status": 200,
+      "lines": 30,
+      "types": {
+        "DOMAIN-SUFFIX": 19,
+        "IP-CIDR": 10,
+        "PROCESS-NAME": 1
+      },
+      "checkedAt": "2026-12-23T13:04:08Z"
+    },
+    {
+      "id": "dler:telegram",
+      "sourceId": "dler-io-rules",
+      "sourceName": "dler-io · Surge Rules",
+      "license": "MIT",
+      "name": "Telegram",
+      "category": "proxy",
+      "format": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/dler-io/Rules/main/Surge/Surge%203/Provider/Telegram.list",
+      "status": 200,
+      "lines": 44,
+      "types": {
+        "DOMAIN-SUFFIX": 25,
+        "IP-CIDR": 14,
+        "IP-CIDR6": 5
+      },
+      "checkedAt": "2026-12-23T13:04:08Z"
+    },
+    {
+      "id": "dler:netflix",
+      "sourceId": "dler-io-rules",
+      "sourceName": "dler-io · Surge Rules",
+      "license": "MIT",
+      "name": "Netflix",
+      "category": "proxy",
+      "format": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/dler-io/Rules/main/Surge/Surge%203/Provider/Media/Netflix.list",
+      "status": 200,
+      "lines": 7,
+      "types": {
+        "DOMAIN-SUFFIX": 7
+      },
+      "checkedAt": "2026-12-23T13:04:08Z"
+    },
+    {
+      "id": "dler:youtube",
+      "sourceId": "dler-io-rules",
+      "sourceName": "dler-io · Surge Rules",
+      "license": "MIT",
+      "name": "YouTube",
+      "category": "proxy",
+      "format": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/dler-io/Rules/main/Surge/Surge%203/Provider/Media/YouTube.list",
+      "status": 200,
+      "lines": 167,
+      "types": {
+        "DOMAIN-SUFFIX": 165,
+        "USER-AGENT": 2
+      },
+      "checkedAt": "2026-12-23T13:04:08Z"
     }
   ]
 }

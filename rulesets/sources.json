@@ -10,10 +10,15 @@
       "rulesets": [
         { "id": "sukkaw:non-ip-reject", "name": "广告拦截（域名）", "category": "adblock", "format": "RULE-SET", "url": "https://ruleset.skk.moe/List/non_ip/reject.conf" },
         { "id": "sukkaw:non-ip-reject-drop", "name": "广告丢弃（域名）", "category": "adblock", "format": "RULE-SET", "url": "https://ruleset.skk.moe/List/non_ip/reject-drop.conf" },
+        { "id": "sukkaw:non-ip-reject-no-drop", "name": "广告拒绝无丢包（域名）", "category": "adblock", "format": "RULE-SET", "url": "https://ruleset.skk.moe/List/non_ip/reject-no-drop.conf" },
         { "id": "sukkaw:non-ip-ai", "name": "AI 服务（域名）", "category": "proxy", "format": "RULE-SET", "url": "https://ruleset.skk.moe/List/non_ip/ai.conf" },
         { "id": "sukkaw:non-ip-stream", "name": "流媒体（域名）", "category": "proxy", "format": "RULE-SET", "url": "https://ruleset.skk.moe/List/non_ip/stream.conf" },
         { "id": "sukkaw:non-ip-telegram", "name": "Telegram（域名）", "category": "proxy", "format": "RULE-SET", "url": "https://ruleset.skk.moe/List/non_ip/telegram.conf" },
         { "id": "sukkaw:non-ip-cdn", "name": "CDN 分流（域名）", "category": "proxy", "format": "RULE-SET", "url": "https://ruleset.skk.moe/List/non_ip/cdn.conf" },
+        { "id": "sukkaw:non-ip-apple-cn", "name": "Apple 国内直连（域名）", "category": "direct", "format": "RULE-SET", "url": "https://ruleset.skk.moe/List/non_ip/apple_cn.conf" },
+        { "id": "sukkaw:non-ip-microsoft", "name": "Microsoft（域名）", "category": "direct", "format": "RULE-SET", "url": "https://ruleset.skk.moe/List/non_ip/microsoft.conf" },
+        { "id": "sukkaw:non-ip-download", "name": "下载服务（域名）", "category": "direct", "format": "RULE-SET", "url": "https://ruleset.skk.moe/List/non_ip/download.conf" },
+        { "id": "sukkaw:non-ip-lan", "name": "局域网（域名）", "category": "direct", "format": "RULE-SET", "url": "https://ruleset.skk.moe/List/non_ip/lan.conf" },
         { "id": "sukkaw:non-ip-domestic", "name": "国内直连（域名）", "category": "direct", "format": "RULE-SET", "url": "https://ruleset.skk.moe/List/non_ip/domestic.conf" },
         { "id": "sukkaw:non-ip-global", "name": "海外代理（域名）", "category": "proxy", "format": "RULE-SET", "url": "https://ruleset.skk.moe/List/non_ip/global.conf" },
         { "id": "sukkaw:ip-china", "name": "中国大陆 IP", "category": "ip", "format": "RULE-SET", "url": "https://ruleset.skk.moe/List/ip/china_ip.conf" },
@@ -35,8 +40,47 @@
         { "id": "loyalsoldier:icloud", "name": "iCloud 域名", "category": "direct", "format": "DOMAIN-SET", "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/icloud.txt" },
         { "id": "loyalsoldier:gfw", "name": "GFWList 域名", "category": "proxy", "format": "DOMAIN-SET", "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/gfw.txt" },
         { "id": "loyalsoldier:telegramcidr", "name": "Telegram CIDR", "category": "ip", "format": "RULE-SET", "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/telegramcidr.txt" },
-        { "id": "loyalsoldier:cncidr", "name": "中国大陆 CIDR", "category": "ip", "format": "RULE-SET", "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/cncidr.txt" },
-        { "id": "loyalsoldier:lancidr", "name": "局域网 CIDR", "category": "ip", "format": "RULE-SET", "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/lancidr.txt" }
+        { "id": "loyalsoldier:cncidr", "name": "中国大陆 CIDR", "category": "ip", "format": "RULE-SET", "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/cncidr.txt" }
+      ]
+    },
+    {
+      "sourceId": "blackmatrix7-ios-rule-script",
+      "name": "blackmatrix7 · ios_rule_script",
+      "license": "MIT",
+      "homepage": "https://github.com/blackmatrix7/ios_rule_script",
+      "enabled": true,
+      "rulesets": [
+        { "id": "bm7:advertising", "name": "广告拦截", "category": "adblock", "format": "RULE-SET", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Advertising/Advertising.list" },
+        { "id": "bm7:privacy", "name": "隐私保护", "category": "adblock", "format": "RULE-SET", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Privacy/Privacy.list" },
+        { "id": "bm7:hijacking", "name": "反运营商劫持", "category": "adblock", "format": "RULE-SET", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Hijacking/Hijacking.list" },
+        { "id": "bm7:openai", "name": "OpenAI", "category": "proxy", "format": "RULE-SET", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/OpenAI/OpenAI.list" },
+        { "id": "bm7:claude", "name": "Claude", "category": "proxy", "format": "RULE-SET", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Claude/Claude.list" },
+        { "id": "bm7:gemini", "name": "Gemini", "category": "proxy", "format": "RULE-SET", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Gemini/Gemini.list" },
+        { "id": "bm7:youtube", "name": "YouTube", "category": "proxy", "format": "RULE-SET", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/YouTube/YouTube.list" },
+        { "id": "bm7:netflix", "name": "Netflix", "category": "proxy", "format": "RULE-SET", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Netflix/Netflix.list" },
+        { "id": "bm7:disney", "name": "Disney+", "category": "proxy", "format": "RULE-SET", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Disney/Disney.list" },
+        { "id": "bm7:spotify", "name": "Spotify", "category": "proxy", "format": "RULE-SET", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Spotify/Spotify.list" },
+        { "id": "bm7:telegram", "name": "Telegram", "category": "proxy", "format": "RULE-SET", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Telegram/Telegram.list" },
+        { "id": "bm7:github", "name": "GitHub", "category": "proxy", "format": "RULE-SET", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/GitHub/GitHub.list" },
+        { "id": "bm7:apple", "name": "Apple 服务", "category": "direct", "format": "RULE-SET", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Apple/Apple.list" },
+        { "id": "bm7:microsoft", "name": "Microsoft 服务", "category": "direct", "format": "RULE-SET", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Microsoft/Microsoft.list" },
+        { "id": "bm7:chinamax", "name": "ChinaMax 大陆直连", "category": "direct", "format": "RULE-SET", "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/ChinaMax/ChinaMax.list" }
+      ]
+    },
+    {
+      "sourceId": "dler-io-rules",
+      "name": "dler-io · Surge Rules",
+      "license": "MIT",
+      "homepage": "https://github.com/dler-io/Rules",
+      "enabled": true,
+      "rulesets": [
+        { "id": "dler:ai", "name": "AI Suite", "category": "proxy", "format": "RULE-SET", "url": "https://raw.githubusercontent.com/dler-io/Rules/main/Surge/Surge%203/Provider/AI%20Suite.list" },
+        { "id": "dler:proxy", "name": "Proxy 代理", "category": "proxy", "format": "RULE-SET", "url": "https://raw.githubusercontent.com/dler-io/Rules/main/Surge/Surge%203/Provider/Proxy.list" },
+        { "id": "dler:domestic", "name": "Domestic 国内直连", "category": "direct", "format": "RULE-SET", "url": "https://raw.githubusercontent.com/dler-io/Rules/main/Surge/Surge%203/Provider/Domestic.list" },
+        { "id": "dler:apple", "name": "Apple 服务", "category": "direct", "format": "RULE-SET", "url": "https://raw.githubusercontent.com/dler-io/Rules/main/Surge/Surge%203/Provider/Apple.list" },
+        { "id": "dler:telegram", "name": "Telegram", "category": "proxy", "format": "RULE-SET", "url": "https://raw.githubusercontent.com/dler-io/Rules/main/Surge/Surge%203/Provider/Telegram.list" },
+        { "id": "dler:netflix", "name": "Netflix", "category": "proxy", "format": "RULE-SET", "url": "https://raw.githubusercontent.com/dler-io/Rules/main/Surge/Surge%203/Provider/Media/Netflix.list" },
+        { "id": "dler:youtube", "name": "YouTube", "category": "proxy", "format": "RULE-SET", "url": "https://raw.githubusercontent.com/dler-io/Rules/main/Surge/Surge%203/Provider/Media/YouTube.list" }
       ]
     }
   ]

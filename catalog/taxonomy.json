@@ -164,7 +164,22 @@
       "zhiaon-modules": "utility",
       "nsringo-mapkit": "enhance",
       "biliverse-global": "enhance",
-      "aoang": "network"
+      "aoang": "network",
+      "gsons": "utility",
+      "gys619": "utility",
+      "mickeu": "utility",
+      "nekosayax-simplelive": "enhance",
+      "nekosayax-tiebalite": "enhance",
+      "nobyda": "enhance",
+      "nuvora-f44c84": "network",
+      "ppproxy": "adblock",
+      "yxjxx": "enhance",
+      "anyehttp": "adblock",
+      "black-magic-lab": "utility",
+      "blankmagic": "enhance",
+      "deezertidal": "enhance",
+      "funnyzak": "enhance",
+      "vfelix7": "utility"
     },
     "tagRules": [
       {
@@ -195,7 +210,13 @@
           "advertising",
           "video ad",
           "过滤推广",
-          "黑料"
+          "黑料",
+          "rmad",
+          "remove_ads",
+          "remove some ads",
+          "private ad",
+          "pop ads",
+          "startupads"
         ],
         "targetCategoryId": "adblock"
       },
@@ -266,7 +287,10 @@
           "账户管理",
           "itunes",
           "备份",
-          "入金"
+          "入金",
+          "电池",
+          "节假日",
+          "脚本性能"
         ],
         "targetCategoryId": "utility"
       },
@@ -310,7 +334,11 @@
           "net speed",
           "netspeed",
           "sub-store",
-          "vpn icon"
+          "vpn icon",
+          "一键优选",
+          "人机验证",
+          "location verification",
+          "googlecn2com"
         ],
         "targetCategoryId": "network"
       },
@@ -374,7 +402,12 @@
           "quantumult",
           "迁移",
           "okx",
-          "emoji"
+          "emoji",
+          "check-in",
+          "subscription trial",
+          "nicegram premium",
+          "github private",
+          "聚合搜索"
         ],
         "targetCategoryId": "enhance"
       }
