@@ -7,7 +7,7 @@ name: 定时任务 · 多源目录索引同步
 on:
   workflow_dispatch:
   schedule:
-    - cron: '23 */6 * * *' # 每 6 小时执行一次，避开整点高峰
+    - cron: '23 */3 * * *' # 每 3 小时执行一次，避开整点高峰
 
 permissions:
   contents: write

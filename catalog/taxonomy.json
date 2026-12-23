@@ -62,8 +62,17 @@
       "badge": "作者提交"
     }
   ],
-  "reviewStatuses": ["pending", "approved", "rejected", "delisted"],
-  "lifecycleStatuses": ["active", "deprecated", "removed"],
+  "reviewStatuses": [
+    "pending",
+    "approved",
+    "rejected",
+    "delisted"
+  ],
+  "lifecycleStatuses": [
+    "active",
+    "deprecated",
+    "removed"
+  ],
   "legacyMappings": {
     "categories": {
       "去广告": "adblock",
@@ -95,7 +104,24 @@
       "Ad Blocking Module": "adblock",
       "🍟 Fries": "enhance",
       "🍿️ DualSubs": "enhance",
-      " iRingo": "enhance"
+      " iRingo": "enhance",
+      "Ad": "adblock",
+      "🚫 AD Block": "adblock",
+      "🛠️ 工具模块": "utility",
+      "实用工具": "utility",
+      "Bookmarks": "utility",
+      "Basic": "utility",
+      "BoxJs": "utility",
+      "网络检测": "network",
+      "Google": "enhance",
+      "Tweaks": "enhance",
+      "URL": "enhance",
+      "📺 Biliverse": "enhance",
+      "Apple": "enhance",
+      "Bing": "enhance",
+      "Imgur": "enhance",
+      "Taobao": "enhance",
+      "微信": "enhance"
     },
     "moduleOverrides": {
       "kolaflow:adalliance": "adblock",
@@ -137,18 +163,142 @@
     "tagRules": [
       {
         "whenRawCategory": "网络工具",
-        "hasAnyTag": ["面板"],
+        "hasAnyTag": [
+          "面板"
+        ],
         "targetCategoryId": "utility",
         "note": "M1 审计发现旧「网络工具」174 条中 141 条含「面板」标签，拆入工具辅助"
       }
     ],
     "keywordRules": [
-      { "keywords": ["去广告", "广告拦截", "adblock", "开屏"], "targetCategoryId": "adblock" },
-      { "keywords": ["界面净化", "应用净化", "净化"], "targetCategoryId": "purify" },
-      { "keywords": ["httpdns", "反追踪", "隐私", "privacy"], "targetCategoryId": "privacy" },
-      { "keywords": ["面板", "panel", "余额", "流量监控", "签到面板"], "targetCategoryId": "utility" },
-      { "keywords": ["代理", "分流", "dns", "ipv6", "路由", "proxy", "router"], "targetCategoryId": "network" },
-      { "keywords": ["字幕", "翻译", "dualsubs", "iringo", "enhance", "增强", "流媒体"], "targetCategoryId": "enhance" }
+      {
+        "keywords": [
+          "去广告",
+          "广告拦截",
+          "adblock",
+          "开屏",
+          "去廣告",
+          "广告",
+          "廣告",
+          "ad removal",
+          "block ad",
+          "屏蔽",
+          "阻擋"
+        ],
+        "targetCategoryId": "adblock"
+      },
+      {
+        "keywords": [
+          "界面净化",
+          "应用净化",
+          "净化",
+          "精简",
+          "精簡",
+          "cleanup",
+          "feed cleanup"
+        ],
+        "targetCategoryId": "purify"
+      },
+      {
+        "keywords": [
+          "httpdns",
+          "反追踪",
+          "隐私",
+          "privacy",
+          "追踪",
+          "追蹤",
+          "tracking",
+          "tracker"
+        ],
+        "targetCategoryId": "privacy"
+      },
+      {
+        "keywords": [
+          "面板",
+          "panel",
+          "余额",
+          "流量监控",
+          "签到面板",
+          "监控",
+          "監控",
+          "价格",
+          "價格",
+          "库存",
+          "庫存",
+          "查询",
+          "查詢",
+          "检查",
+          "檢查",
+          "switcher",
+          "capture",
+          "抓取流量",
+          "boxjs",
+          "box.js",
+          "cookie"
+        ],
+        "targetCategoryId": "utility"
+      },
+      {
+        "keywords": [
+          "代理",
+          "分流",
+          "dns",
+          "ipv6",
+          "路由",
+          "proxy",
+          "router",
+          "quic",
+          "routing",
+          "override",
+          "redirect",
+          "302",
+          "直链",
+          "直鏈",
+          "github 429",
+          "http2",
+          "user-agent"
+        ],
+        "targetCategoryId": "network"
+      },
+      {
+        "keywords": [
+          "字幕",
+          "翻译",
+          "dualsubs",
+          "iringo",
+          "enhance",
+          "增强",
+          "流媒体",
+          "签到",
+          "簽到",
+          "解锁",
+          "解鎖",
+          "unlock",
+          "破解",
+          "会员",
+          "會員",
+          "svip",
+          "vip",
+          "emby",
+          "bing",
+          "倍速",
+          "加速",
+          "评分",
+          "評分",
+          "播放",
+          "unblock",
+          "search",
+          "history",
+          "historical",
+          "token",
+          "积分",
+          "積分",
+          "抢购",
+          "搶購",
+          "答题"
+        ],
+        "targetCategoryId": "enhance"
+      }
     ]
   }
 }
