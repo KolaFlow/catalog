@@ -1,6 +1,816 @@
 {
   "events": [
     {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "blackspacee:module--adblock--adrive",
+      "kind": "updated",
+      "name": "阿里云盘",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/BlackSpacee/Surge/main/Module/AdBlock/aDrive.sgmodule",
+      "sourceId": "blackspacee",
+      "sourceName": "BlackSpacee",
+      "sourceUrl": "https://github.com/BlackSpacee/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "blackspacee:module--adblock--ximalaya",
+      "kind": "updated",
+      "name": "喜马拉雅净化",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/BlackSpacee/Surge/main/Module/AdBlock/Ximalaya.sgmodule",
+      "sourceId": "blackspacee",
+      "sourceName": "BlackSpacee",
+      "sourceUrl": "https://github.com/BlackSpacee/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "blackspacee:module--function--wechat110",
+      "kind": "updated",
+      "name": "微信外部链接解锁",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/BlackSpacee/Surge/main/Module/Function/WeChat110.sgmodule",
+      "sourceId": "blackspacee",
+      "sourceName": "BlackSpacee",
+      "sourceUrl": "https://github.com/BlackSpacee/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "blackspacee:module--unlockvip--appraven",
+      "kind": "updated",
+      "name": "AppRaven",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/BlackSpacee/Surge/main/Module/UnlockVip/AppRaven.sgmodule",
+      "sourceId": "blackspacee",
+      "sourceName": "BlackSpacee",
+      "sourceUrl": "https://github.com/BlackSpacee/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "blackspacee:module--unlockvip--bodianmusic",
+      "kind": "updated",
+      "name": "波点音乐",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/BlackSpacee/Surge/main/Module/UnlockVip/BodianMusic.sgmodule",
+      "sourceId": "blackspacee",
+      "sourceName": "BlackSpacee",
+      "sourceUrl": "https://github.com/BlackSpacee/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "blackspacee:module--unlockvip--camscanner",
+      "kind": "updated",
+      "name": "扫描全能王",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/BlackSpacee/Surge/main/Module/UnlockVip/CamScanner.sgmodule",
+      "sourceId": "blackspacee",
+      "sourceName": "BlackSpacee",
+      "sourceUrl": "https://github.com/BlackSpacee/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "blackspacee:module--unlockvip--ilovepdf",
+      "kind": "updated",
+      "name": "i Love PDF",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/BlackSpacee/Surge/main/Module/UnlockVip/ILovePDF.sgmodule",
+      "sourceId": "blackspacee",
+      "sourceName": "BlackSpacee",
+      "sourceUrl": "https://github.com/BlackSpacee/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "blackspacee:module--unlockvip--jijianhuilv",
+      "kind": "updated",
+      "name": "极简汇率解锁",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/BlackSpacee/Surge/main/Module/UnlockVip/Jijianhuilv.sgmodule",
+      "sourceId": "blackspacee",
+      "sourceName": "BlackSpacee",
+      "sourceUrl": "https://github.com/BlackSpacee/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "blackspacee:module--unlockvip--keep",
+      "kind": "updated",
+      "name": "Keep",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/BlackSpacee/Surge/main/Module/UnlockVip/Keep.sgmodule",
+      "sourceId": "blackspacee",
+      "sourceName": "BlackSpacee",
+      "sourceUrl": "https://github.com/BlackSpacee/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "blackspacee:module--unlockvip--musixmatch",
+      "kind": "updated",
+      "name": "Musixmatch",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/BlackSpacee/Surge/main/Module/UnlockVip/Musixmatch.sgmodule",
+      "sourceId": "blackspacee",
+      "sourceName": "BlackSpacee",
+      "sourceUrl": "https://github.com/BlackSpacee/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "blackspacee:module--unlockvip--picesw",
+      "kind": "updated",
+      "name": "Picsew",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/BlackSpacee/Surge/main/Module/UnlockVip/Picesw.sgmodule",
+      "sourceId": "blackspacee",
+      "sourceName": "BlackSpacee",
+      "sourceUrl": "https://github.com/BlackSpacee/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "blackspacee:module--unlockvip--pixelanceai",
+      "kind": "updated",
+      "name": "Pixelance",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/BlackSpacee/Surge/main/Module/UnlockVip/PixelanceAI.sgmodule",
+      "sourceId": "blackspacee",
+      "sourceName": "BlackSpacee",
+      "sourceUrl": "https://github.com/BlackSpacee/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "blackspacee:module--unlockvip--renrenshipin",
+      "kind": "updated",
+      "name": "人人视频",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/BlackSpacee/Surge/main/Module/UnlockVip/RenRenshipin.sgmodule",
+      "sourceId": "blackspacee",
+      "sourceName": "BlackSpacee",
+      "sourceUrl": "https://github.com/BlackSpacee/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "blackspacee:module--unlockvip--soutushenqi",
+      "kind": "updated",
+      "name": "搜图神器",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/BlackSpacee/Surge/main/Module/UnlockVip/Soutushenqi.sgmodule",
+      "sourceId": "blackspacee",
+      "sourceName": "BlackSpacee",
+      "sourceUrl": "https://github.com/BlackSpacee/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "blackspacee:module--unlockvip--spotify",
+      "kind": "updated",
+      "name": "Spotify解锁",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/BlackSpacee/Surge/main/Module/UnlockVip/Spotify.sgmodule",
+      "sourceId": "blackspacee",
+      "sourceName": "BlackSpacee",
+      "sourceUrl": "https://github.com/BlackSpacee/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "blackspacee:module--unlockvip--vscopro",
+      "kind": "updated",
+      "name": "VSCO",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/BlackSpacee/Surge/main/Module/UnlockVip/VSCOPro.sgmodule",
+      "sourceId": "blackspacee",
+      "sourceName": "BlackSpacee",
+      "sourceUrl": "https://github.com/BlackSpacee/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "blackspacee:module--unlockvip--xunlei",
+      "kind": "updated",
+      "name": "迅雷",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/BlackSpacee/Surge/main/Module/UnlockVip/Xunlei.sgmodule",
+      "sourceId": "blackspacee",
+      "sourceName": "BlackSpacee",
+      "sourceUrl": "https://github.com/BlackSpacee/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "blackspacee:module--unlockvip--zuotangall",
+      "kind": "updated",
+      "name": "佐糖",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/BlackSpacee/Surge/main/Module/UnlockVip/ZuotangAll.sgmodule",
+      "sourceId": "blackspacee",
+      "sourceName": "BlackSpacee",
+      "sourceUrl": "https://github.com/BlackSpacee/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "chavyleung-scripts:emby--emby",
+      "kind": "updated",
+      "name": "Emby Unlock",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/chavyleung/scripts/master/emby/emby.sgmodule",
+      "sourceId": "chavyleung-scripts",
+      "sourceName": "chavyleung · BoxJs",
+      "sourceUrl": "https://github.com/chavyleung/scripts",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "githubdulong-script:surge--ali",
+      "kind": "updated",
+      "name": "阿里云盘",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/githubdulong/Script/master/Surge/Ali.sgmodule",
+      "sourceId": "githubdulong-script",
+      "sourceName": "githubdulong",
+      "sourceUrl": "https://github.com/githubdulong/Script",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "githubdulong-script:surge--panel",
+      "kind": "updated",
+      "name": "策略面板",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/githubdulong/Script/master/Surge/Panel.sgmodule",
+      "sourceId": "githubdulong-script",
+      "sourceName": "githubdulong",
+      "sourceUrl": "https://github.com/githubdulong/Script",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "githubdulong-script:surge--reddit",
+      "kind": "updated",
+      "name": "应用调试",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/githubdulong/Script/master/Surge/Reddit.sgmodule",
+      "sourceId": "githubdulong-script",
+      "sourceName": "githubdulong",
+      "sourceUrl": "https://github.com/githubdulong/Script",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "githubdulong-script:surge--revenuecat",
+      "kind": "updated",
+      "name": "通用解锁",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/githubdulong/Script/master/Surge/Revenuecat.sgmodule",
+      "sourceId": "githubdulong-script",
+      "sourceName": "githubdulong",
+      "sourceUrl": "https://github.com/githubdulong/Script",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "githubdulong-script:surge--streaming_media_unlock",
+      "kind": "updated",
+      "name": "解锁检测",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/githubdulong/Script/master/Surge/Streaming_Media_Unlock.sgmodule",
+      "sourceId": "githubdulong-script",
+      "sourceName": "githubdulong",
+      "sourceUrl": "https://github.com/githubdulong/Script",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "githubdulong-script:surge--tiktok",
+      "kind": "updated",
+      "name": "抖音国际",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/githubdulong/Script/master/Surge/TikTok.sgmodule",
+      "sourceId": "githubdulong-script",
+      "sourceName": "githubdulong",
+      "sourceUrl": "https://github.com/githubdulong/Script",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "githubdulong-script:surge--tiktok_surge",
+      "kind": "updated",
+      "name": "抖音国际",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/githubdulong/Script/master/Surge/TikTok_Surge.sgmodule",
+      "sourceId": "githubdulong-script",
+      "sourceName": "githubdulong",
+      "sourceUrl": "https://github.com/githubdulong/Script",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "上游链接变更",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "rawUrl"
+      ],
+      "id": "githubdulong-script:surge--warp-f01c0cac",
+      "kind": "updated",
+      "name": "Warp++",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/githubdulong/Script/master/Surge/Warp++.sgmodule",
+      "sourceId": "githubdulong-script",
+      "sourceName": "githubdulong",
+      "sourceUrl": "https://github.com/githubdulong/Script",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "limbopro-adblock:nobyda",
+      "kind": "updated",
+      "name": "NobyDa",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/limbopro/Adblock4limbo/main/NobyDa.sgmodule",
+      "sourceId": "limbopro-adblock",
+      "sourceName": "limbopro · Adblock4limbo",
+      "sourceUrl": "https://github.com/limbopro/Adblock4limbo",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "limbopro-adblock:surge--rewrite--nobyda",
+      "kind": "updated",
+      "name": "NobyDa",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/limbopro/Adblock4limbo/main/Surge/rewrite/NobyDa.sgmodule",
+      "sourceId": "limbopro-adblock",
+      "sourceName": "limbopro · Adblock4limbo",
+      "sourceUrl": "https://github.com/limbopro/Adblock4limbo",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "nsringo-tvkit:archive--modules--apple_tv",
+      "kind": "updated",
+      "name": " Enable Apple TV app",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/NSRingo/TVKit/main/archive/modules/Apple_TV.sgmodule",
+      "sourceId": "nsringo-tvkit",
+      "sourceName": "NSRingo · TVKit",
+      "sourceUrl": "https://github.com/NSRingo/TVKit",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "nsringo-tvkit:archive--modules--apple_tv.beta",
+      "kind": "updated",
+      "name": " Enable Apple TV app",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/NSRingo/TVKit/main/archive/modules/Apple_TV.beta.sgmodule",
+      "sourceId": "nsringo-tvkit",
+      "sourceName": "NSRingo · TVKit",
+      "sourceUrl": "https://github.com/NSRingo/TVKit",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "nsringo-tvkit:archive--modules--apple_tv_en",
+      "kind": "updated",
+      "name": " Enable Apple TV app",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/NSRingo/TVKit/main/archive/modules/Apple_TV_EN.sgmodule",
+      "sourceId": "nsringo-tvkit",
+      "sourceName": "NSRingo · TVKit",
+      "sourceUrl": "https://github.com/NSRingo/TVKit",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "nsringo-weatherkit:modules--iringo.weatherkit.rewrite",
+      "kind": "updated",
+      "name": " iRingo: 🌤 WeatherKit (Rewrite)",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/NSRingo/WeatherKit/main/modules/iRingo.WeatherKit.Rewrite.sgmodule",
+      "sourceId": "nsringo-weatherkit",
+      "sourceName": "NSRingo · WeatherKit",
+      "sourceUrl": "https://github.com/NSRingo/WeatherKit",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "rabbit-spec:module--panel--stream-all--moore--stream-all",
+      "kind": "updated",
+      "name": "流媒体解锁检测",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Module/Panel/Stream-All/Moore/Stream-All.sgmodule",
+      "sourceId": "rabbit-spec",
+      "sourceName": "Rabbit-Spec",
+      "sourceUrl": "https://github.com/Rabbit-Spec/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "rabbit-spec:module--panel--stream-all--moore--stream-all-mini",
+      "kind": "updated",
+      "name": "流媒体解锁检测",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Module/Panel/Stream-All/Moore/Stream-All-Mini.sgmodule",
+      "sourceId": "rabbit-spec",
+      "sourceName": "Rabbit-Spec",
+      "sourceUrl": "https://github.com/Rabbit-Spec/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "rabbit-spec:module--panel--stream-all-lite--moore--stream-al-lite",
+      "kind": "updated",
+      "name": "流媒体解锁检测Lite",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Module/Panel/Stream-All-Lite/Moore/Stream-Al-Lite.sgmodule",
+      "sourceId": "rabbit-spec",
+      "sourceName": "Rabbit-Spec",
+      "sourceUrl": "https://github.com/Rabbit-Spec/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "rabbit-spec:module--panel--stream-all-lite--moore--stream-all-lite",
+      "kind": "updated",
+      "name": "流媒体解锁检测Lite",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Module/Panel/Stream-All-Lite/Moore/Stream-All-Lite.sgmodule",
+      "sourceId": "rabbit-spec",
+      "sourceName": "Rabbit-Spec",
+      "sourceUrl": "https://github.com/Rabbit-Spec/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "virgilclyne:modules--fries.tiktok",
+      "kind": "updated",
+      "name": "🍟 Fries: ♪ TikTok",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/main/modules/Fries.TikTok.sgmodule",
+      "sourceId": "virgilclyne",
+      "sourceName": "VirgilClyne",
+      "sourceUrl": "https://github.com/VirgilClyne/GetSomeFries",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "virgilclyne:modules--fries.tiktok.beta",
+      "kind": "updated",
+      "name": "🍟 Fries: ♪ TikTok β",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/main/modules/Fries.TikTok.beta.sgmodule",
+      "sourceId": "virgilclyne",
+      "sourceName": "VirgilClyne",
+      "sourceUrl": "https://github.com/VirgilClyne/GetSomeFries",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "上游链接变更",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "rawUrl"
+      ],
+      "id": "virgilclyne:sgmodule--disney-.beta-12c4106f",
+      "kind": "updated",
+      "name": "🍟 Fries: Disney+ β",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/main/sgmodule/Disney+.beta.sgmodule",
+      "sourceId": "virgilclyne",
+      "sourceName": "VirgilClyne",
+      "sourceUrl": "https://github.com/VirgilClyne/GetSomeFries",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "上游链接变更",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "rawUrl"
+      ],
+      "id": "virgilclyne:sgmodule--disney-4cd105a7",
+      "kind": "updated",
+      "name": "🍟 Fries: Disney+",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/main/sgmodule/Disney+.sgmodule",
+      "sourceId": "virgilclyne",
+      "sourceName": "VirgilClyne",
+      "sourceUrl": "https://github.com/VirgilClyne/GetSomeFries",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "zhiaon-modules:adguard-safari-unlock",
+      "kind": "updated",
+      "name": "AdGuard Safari 扩展解锁",
+      "prevVersion": "v1.0.0",
+      "rawUrl": "https://raw.githubusercontent.com/zhiaon/Modules/main/adguard-safari-unlock.sgmodule",
+      "sourceId": "zhiaon-modules",
+      "sourceName": "zhiaon · Modules",
+      "sourceUrl": "https://github.com/zhiaon/Modules",
+      "updatedAt": "",
+      "version": "v1.0.0"
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "zhiaon-modules:caiyun-weather",
+      "kind": "updated",
+      "name": "彩云天气VIP解锁",
+      "prevVersion": "v1.0.1",
+      "rawUrl": "https://raw.githubusercontent.com/zhiaon/Modules/main/caiyun-weather.sgmodule",
+      "sourceId": "zhiaon-modules",
+      "sourceName": "zhiaon · Modules",
+      "sourceUrl": "https://github.com/zhiaon/Modules",
+      "updatedAt": "",
+      "version": "v1.0.1"
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "zhiaon-modules:streaming",
+      "kind": "updated",
+      "name": "流媒体解锁",
+      "prevVersion": "v1.3.1",
+      "rawUrl": "https://raw.githubusercontent.com/zhiaon/Modules/main/streaming.sgmodule",
+      "sourceId": "zhiaon-modules",
+      "sourceName": "zhiaon · Modules",
+      "sourceUrl": "https://github.com/zhiaon/Modules",
+      "updatedAt": "",
+      "version": "v1.3.1"
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T10:41:07Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "zqzess:surge--module--kuwo",
+      "kind": "updated",
+      "name": "酷我增强模组",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/zqzess/rule_for_quantumultX/master/Surge/Module/kuwo.sgmodule",
+      "sourceId": "zqzess",
+      "sourceName": "zqzess",
+      "sourceUrl": "https://github.com/zqzess/rule_for_quantumultX",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
       "categoryId": "utility",
       "changeSummary": "新增收录",
       "detectedAt": "2026-12-23T10:25:28Z",
@@ -249,6 +1059,6 @@
       "version": ""
     }
   ],
-  "generatedAt": "2026-12-23T10:25:28Z",
+  "generatedAt": "2026-12-23T10:41:07Z",
   "schemaVersion": 1
 }
