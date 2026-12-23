@@ -1,0 +1,352 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-23T12:24:58Z",
+  "totalSources": 2,
+  "totalRulesets": 20,
+  "okCount": 19,
+  "rulesets": [
+    {
+      "id": "sukkaw:non-ip-reject",
+      "sourceId": "sukkaw-surge",
+      "sourceName": "SukkaW · Surge Rulesets",
+      "license": "CC-BY-NC-SA-4.0",
+      "name": "广告拦截（域名）",
+      "category": "adblock",
+      "format": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/non_ip/reject.conf",
+      "status": 200,
+      "lines": 377,
+      "types": {
+        "DOMAIN": 69,
+        "DOMAIN-KEYWORD": 151,
+        "DOMAIN-SUFFIX": 88,
+        "DOMAIN-WILDCARD": 15,
+        "IP-CIDR": 47,
+        "IP-CIDR6": 4,
+        "URL-REGEX": 3
+      },
+      "checkedAt": "2026-12-23T12:24:58Z"
+    },
+    {
+      "id": "sukkaw:non-ip-reject-drop",
+      "sourceId": "sukkaw-surge",
+      "sourceName": "SukkaW · Surge Rulesets",
+      "license": "CC-BY-NC-SA-4.0",
+      "name": "广告丢弃（域名）",
+      "category": "adblock",
+      "format": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/non_ip/reject-drop.conf",
+      "status": 200,
+      "lines": 31,
+      "types": {
+        "DOMAIN": 7,
+        "DOMAIN-SUFFIX": 23,
+        "DOMAIN-WILDCARD": 1
+      },
+      "checkedAt": "2026-12-23T12:24:58Z"
+    },
+    {
+      "id": "sukkaw:non-ip-ai",
+      "sourceId": "sukkaw-surge",
+      "sourceName": "SukkaW · Surge Rulesets",
+      "license": "CC-BY-NC-SA-4.0",
+      "name": "AI 服务（域名）",
+      "category": "proxy",
+      "format": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/non_ip/ai.conf",
+      "status": 200,
+      "lines": 61,
+      "types": {
+        "DOMAIN": 21,
+        "DOMAIN-KEYWORD": 2,
+        "DOMAIN-SUFFIX": 37,
+        "URL-REGEX": 1
+      },
+      "checkedAt": "2026-12-23T12:24:58Z"
+    },
+    {
+      "id": "sukkaw:non-ip-stream",
+      "sourceId": "sukkaw-surge",
+      "sourceName": "SukkaW · Surge Rulesets",
+      "license": "CC-BY-NC-SA-4.0",
+      "name": "流媒体（域名）",
+      "category": "proxy",
+      "format": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/non_ip/stream.conf",
+      "status": 200,
+      "lines": 338,
+      "types": {
+        "DOMAIN": 59,
+        "DOMAIN-KEYWORD": 14,
+        "DOMAIN-SUFFIX": 202,
+        "PROCESS-NAME": 14,
+        "USER-AGENT": 49
+      },
+      "checkedAt": "2026-12-23T12:24:58Z"
+    },
+    {
+      "id": "sukkaw:non-ip-telegram",
+      "sourceId": "sukkaw-surge",
+      "sourceName": "SukkaW · Surge Rulesets",
+      "license": "CC-BY-NC-SA-4.0",
+      "name": "Telegram（域名）",
+      "category": "proxy",
+      "format": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/non_ip/telegram.conf",
+      "status": 200,
+      "lines": 14,
+      "types": {
+        "DOMAIN-SUFFIX": 14
+      },
+      "checkedAt": "2026-12-23T12:24:58Z"
+    },
+    {
+      "id": "sukkaw:non-ip-cdn",
+      "sourceId": "sukkaw-surge",
+      "sourceName": "SukkaW · Surge Rulesets",
+      "license": "CC-BY-NC-SA-4.0",
+      "name": "CDN 分流（域名）",
+      "category": "proxy",
+      "format": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/non_ip/cdn.conf",
+      "status": 200,
+      "lines": 85,
+      "types": {
+        "DOMAIN": 4,
+        "DOMAIN-KEYWORD": 20,
+        "DOMAIN-WILDCARD": 61
+      },
+      "checkedAt": "2026-12-23T12:24:58Z"
+    },
+    {
+      "id": "sukkaw:non-ip-domestic",
+      "sourceId": "sukkaw-surge",
+      "sourceName": "SukkaW · Surge Rulesets",
+      "license": "CC-BY-NC-SA-4.0",
+      "name": "国内直连（域名）",
+      "category": "direct",
+      "format": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/non_ip/domestic.conf",
+      "status": 200,
+      "lines": 881,
+      "types": {
+        "DOMAIN": 29,
+        "DOMAIN-SUFFIX": 848,
+        "DOMAIN-WILDCARD": 1,
+        "USER-AGENT": 3
+      },
+      "checkedAt": "2026-12-23T12:24:58Z"
+    },
+    {
+      "id": "sukkaw:non-ip-global",
+      "sourceId": "sukkaw-surge",
+      "sourceName": "SukkaW · Surge Rulesets",
+      "license": "CC-BY-NC-SA-4.0",
+      "name": "海外代理（域名）",
+      "category": "proxy",
+      "format": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/non_ip/global.conf",
+      "status": 200,
+      "lines": 1278,
+      "types": {
+        "DOMAIN": 7,
+        "DOMAIN-KEYWORD": 9,
+        "DOMAIN-SUFFIX": 1261,
+        "USER-AGENT": 1
+      },
+      "checkedAt": "2026-12-23T12:24:58Z"
+    },
+    {
+      "id": "sukkaw:ip-china",
+      "sourceId": "sukkaw-surge",
+      "sourceName": "SukkaW · Surge Rulesets",
+      "license": "CC-BY-NC-SA-4.0",
+      "name": "中国大陆 IP",
+      "category": "ip",
+      "format": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/ip/china_ip.conf",
+      "status": 200,
+      "lines": 3866,
+      "types": {
+        "IP-CIDR": 3866
+      },
+      "checkedAt": "2026-12-23T12:24:58Z"
+    },
+    {
+      "id": "sukkaw:ip-telegram",
+      "sourceId": "sukkaw-surge",
+      "sourceName": "SukkaW · Surge Rulesets",
+      "license": "CC-BY-NC-SA-4.0",
+      "name": "Telegram IP",
+      "category": "ip",
+      "format": "RULE-SET",
+      "url": "https://ruleset.skk.moe/List/ip/telegram.conf",
+      "status": 200,
+      "lines": 13,
+      "types": {
+        "IP-CIDR": 9,
+        "IP-CIDR6": 4
+      },
+      "checkedAt": "2026-12-23T12:24:58Z"
+    },
+    {
+      "id": "loyalsoldier:reject",
+      "sourceId": "loyalsoldier-surge-rules",
+      "sourceName": "Loyalsoldier · Surge Rules",
+      "license": "GPL-3.0",
+      "name": "广告域名（DOMAIN-SET）",
+      "category": "adblock",
+      "format": "DOMAIN-SET",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/reject.txt",
+      "status": 200,
+      "lines": 217932,
+      "types": {
+        "DOMAIN-SET": 217932
+      },
+      "checkedAt": "2026-12-23T12:24:58Z"
+    },
+    {
+      "id": "loyalsoldier:proxy",
+      "sourceId": "loyalsoldier-surge-rules",
+      "sourceName": "Loyalsoldier · Surge Rules",
+      "license": "GPL-3.0",
+      "name": "代理域名（DOMAIN-SET）",
+      "category": "proxy",
+      "format": "DOMAIN-SET",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/proxy.txt",
+      "status": 200,
+      "lines": 26902,
+      "types": {
+        "DOMAIN-SET": 26902
+      },
+      "checkedAt": "2026-12-23T12:24:58Z"
+    },
+    {
+      "id": "loyalsoldier:direct",
+      "sourceId": "loyalsoldier-surge-rules",
+      "sourceName": "Loyalsoldier · Surge Rules",
+      "license": "GPL-3.0",
+      "name": "直连域名（DOMAIN-SET）",
+      "category": "direct",
+      "format": "DOMAIN-SET",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/direct.txt",
+      "status": 200,
+      "lines": 108156,
+      "types": {
+        "DOMAIN-SET": 108156
+      },
+      "checkedAt": "2026-12-23T12:24:58Z"
+    },
+    {
+      "id": "loyalsoldier:private",
+      "sourceId": "loyalsoldier-surge-rules",
+      "sourceName": "Loyalsoldier · Surge Rules",
+      "license": "GPL-3.0",
+      "name": "局域网域名",
+      "category": "direct",
+      "format": "DOMAIN-SET",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/private.txt",
+      "status": 200,
+      "lines": 132,
+      "types": {
+        "DOMAIN-SET": 132
+      },
+      "checkedAt": "2026-12-23T12:24:58Z"
+    },
+    {
+      "id": "loyalsoldier:apple",
+      "sourceId": "loyalsoldier-surge-rules",
+      "sourceName": "Loyalsoldier · Surge Rules",
+      "license": "GPL-3.0",
+      "name": "Apple 直连域名",
+      "category": "direct",
+      "format": "DOMAIN-SET",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/apple.txt",
+      "status": 200,
+      "lines": 165,
+      "types": {
+        "DOMAIN-SET": 165
+      },
+      "checkedAt": "2026-12-23T12:24:58Z"
+    },
+    {
+      "id": "loyalsoldier:icloud",
+      "sourceId": "loyalsoldier-surge-rules",
+      "sourceName": "Loyalsoldier · Surge Rules",
+      "license": "GPL-3.0",
+      "name": "iCloud 域名",
+      "category": "direct",
+      "format": "DOMAIN-SET",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/icloud.txt",
+      "status": 200,
+      "lines": 53,
+      "types": {
+        "DOMAIN-SET": 53
+      },
+      "checkedAt": "2026-12-23T12:24:58Z"
+    },
+    {
+      "id": "loyalsoldier:gfw",
+      "sourceId": "loyalsoldier-surge-rules",
+      "sourceName": "Loyalsoldier · Surge Rules",
+      "license": "GPL-3.0",
+      "name": "GFWList 域名",
+      "category": "proxy",
+      "format": "DOMAIN-SET",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/gfw.txt",
+      "status": 200,
+      "lines": 4493,
+      "types": {
+        "DOMAIN-SET": 4493
+      },
+      "checkedAt": "2026-12-23T12:24:58Z"
+    },
+    {
+      "id": "loyalsoldier:telegramcidr",
+      "sourceId": "loyalsoldier-surge-rules",
+      "sourceName": "Loyalsoldier · Surge Rules",
+      "license": "GPL-3.0",
+      "name": "Telegram CIDR",
+      "category": "ip",
+      "format": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/telegramcidr.txt",
+      "status": 200,
+      "lines": 12,
+      "types": {
+        "IP-CIDR": 8,
+        "IP-CIDR6": 4
+      },
+      "checkedAt": "2026-12-23T12:24:58Z"
+    },
+    {
+      "id": "loyalsoldier:cncidr",
+      "sourceId": "loyalsoldier-surge-rules",
+      "sourceName": "Loyalsoldier · Surge Rules",
+      "license": "GPL-3.0",
+      "name": "中国大陆 CIDR",
+      "category": "ip",
+      "format": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/cncidr.txt",
+      "status": 200,
+      "lines": 5427,
+      "types": {
+        "IP-CIDR": 4134,
+        "IP-CIDR6": 1293
+      },
+      "checkedAt": "2026-12-23T12:24:58Z"
+    },
+    {
+      "id": "loyalsoldier:lancidr",
+      "sourceId": "loyalsoldier-surge-rules",
+      "sourceName": "Loyalsoldier · Surge Rules",
+      "license": "GPL-3.0",
+      "name": "局域网 CIDR",
+      "category": "ip",
+      "format": "RULE-SET",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/lancidr.txt",
+      "status": 404,
+      "lines": 0,
+      "checkedAt": "2026-12-23T12:24:58Z"
+    }
+  ]
+}

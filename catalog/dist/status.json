@@ -18,5 +18,11 @@
     "probed": 1394,
     "unknown": 44
   },
+  "ruleset": {
+    "lastSuccessAt": "2026-12-23T12:24:58Z",
+    "okCount": 19,
+    "totalRulesets": 20,
+    "totalSources": 2
+  },
   "schemaVersion": 1
 }
