@@ -1,0 +1,88 @@
+name: 定时任务 · 规则集 / DC 源体检
+
+# 检查 rulesets/baseline.json 中记录的外部规则集与三个公开 DC 表来源。
+# 无需任何外部 secret；失败时标红并写入 step summary。
+
+on:
+  schedule:
+    - cron: "30 1 1,15 * *" # UTC 01:30 = 北京时间（UTC+8）09:30，每月 1 日与 15 日
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ruleset:
+    name: 规则集体检
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    concurrency:
+      group: ruleset-health
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: ./.github/actions/setup-cached-go
+
+      - name: 检查规则集
+        run: |
+          set +e
+          go run ./cmd/feeds ruleset-health --baseline rulesets/baseline.json --out /tmp/ruleset-health.txt > /tmp/ruleset-health.log 2>&1
+          code=$?
+          set -e
+          cat /tmp/ruleset-health.log
+          {
+            echo '## 规则集体检'
+            echo '```'
+            cat /tmp/ruleset-health.log
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit "$code"
+
+  dc-source:
+    name: DC 源可用性检查
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    concurrency:
+      group: dc-source-health
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+      - uses: ./.github/actions/setup-cached-go
+
+      - name: 取 7 天前基线
+        id: baseline
+        run: |
+          set -euo pipefail
+          sha=$(git log -1 --before='7 days ago' --format=%H -- dc/mtproto-dc-config.json)
+          if [ -z "$sha" ]; then
+            echo "没有 7 天前的提交，跳过端点漂移检查"
+            echo "path=" >> "$GITHUB_OUTPUT"
+            echo "基线：无（仓库历史不足 7 天）" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git show "$sha":dc/mtproto-dc-config.json > /tmp/dc-baseline.json
+          echo "path=/tmp/dc-baseline.json" >> "$GITHUB_OUTPUT"
+          echo "基线：\`${sha:0:12}\`（7 天前）" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: 检查三个 DC 源
+        env:
+          BASELINE: ${{ steps.baseline.outputs.path }}
+        run: |
+          set +e
+          args=(--out /tmp/dc-source-health.txt)
+          if [ -n "$BASELINE" ]; then
+            args+=(--baseline "$BASELINE")
+          fi
+          go run ./cmd/feeds dc-source-health "${args[@]}" > /tmp/dc-source-health.log 2>&1
+          code=$?
+          set -e
+          cat /tmp/dc-source-health.log
+          {
+            echo '## DC 源可用性'
+            echo '```'
+            cat /tmp/dc-source-health.log
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit "$code"

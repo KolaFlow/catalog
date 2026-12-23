@@ -1,0 +1,4 @@
+# 模块 → 上游（自动检查公开聚合源；私有/归档仓库按需人工参考）
+# 格式：模块名<TAB>owner/repo
+全部模块	zhiaon/Modules
+# 人工参考（非自动上游）：anti-AD、Cats-Team/AdRules、fmz200/wool_scripts、VirgilClyne/GetSomeFries 等

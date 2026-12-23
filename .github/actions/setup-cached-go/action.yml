@@ -1,0 +1,26 @@
+name: setup-cached-go
+description: |
+  安装 go.mod 指定的 Go，并缓存 ~/.cache/go-build。
+
+  本仓 go.mod 没有第三方依赖、也没有 go.sum，所以 setup-go 的依赖缓存（cache: true）
+  每次都会 restore 失败并报警告，这里固定关掉；构建产物另用 actions/cache 缓存，
+  空 GOCACHE 时 vet/编译要 30s，命中后只要几秒。
+
+inputs:
+  go-version-file:
+    description: 指定 Go 版本的 go.mod 路径
+    required: false
+    default: go.mod
+
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+      with:
+        go-version-file: ${{ inputs.go-version-file }}
+        cache: false
+    - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      with:
+        path: ~/.cache/go-build
+        key: gocache-${{ runner.os }}-${{ hashFiles('go.mod', '**/*.go') }}
+        restore-keys: gocache-${{ runner.os }}-

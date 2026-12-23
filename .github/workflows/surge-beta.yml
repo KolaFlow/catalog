@@ -1,0 +1,79 @@
+name: 定时任务 · Surge Beta 留档同步
+
+# 每天同步 Surge 官方 Beta 频道（@SurgeTestFlightFeed）增量到 surge-logs/beta.md。
+# 无需任何外部 secret；有变化时提交仓库，无更新完全静默。
+
+on:
+  schedule:
+    - cron: "10 1 * * *" # UTC 01:10 = 北京时间 09:10
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: surge-beta-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    name: 同步 Surge Beta 留档
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: ./.github/actions/setup-cached-go
+
+      - name: 抓取增量并更新留档
+        id: watch
+        run: |
+          set +e
+          go build -o /tmp/feeds ./cmd/feeds
+          /tmp/feeds surge-beta-watch \
+            --archive surge-logs/beta.md \
+            --out /tmp/surge-beta-watch.txt
+          code=$?
+          set -e
+
+          if [ "$code" -ne 0 ]; then
+            {
+              echo "Surge Beta 频道抓取或留档更新失败。"
+              echo "退出码：$code"
+            } > /tmp/surge-beta-watch.txt
+          fi
+
+          {
+            echo '## Surge Beta 日志哨兵'
+            echo '```'
+            cat /tmp/surge-beta-watch.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit "$code"
+
+      - name: 提交 Beta 留档
+        run: |
+          set -euo pipefail
+          git add surge-logs/beta.md
+          if git diff --cached --quiet; then
+            echo "无新消息，跳过提交"
+            exit 0
+          fi
+
+          day="$(date -u +%F)"
+          count="$(git diff --cached --unified=0 -- surge-logs/beta.md |
+            grep -c '^+## SurgeTestFlightFeed/' || true)"
+
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit --quiet -m "chore(surge-logs): 追加 Surge Beta 留档（${day}，+${count} 条）"
+
+          for attempt in 1 2 3; do
+            if git push; then
+              exit 0
+            fi
+            echo "推送失败，拉取最新 main 后重试（${attempt}/3）"
+            git pull --rebase --autostash origin main
+          done
+          echo "::error::连续三次推送失败，本次 Beta 留档未落库"
+          exit 1

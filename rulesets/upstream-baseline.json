@@ -1,0 +1,286 @@
+{
+  "modules": {
+    "DomainCollector.sgmodule": {
+      "sha": "27862eeb9e02979e3884d0024bd9f6b53ab4fef1",
+      "desc": "本地采集命中域名并生成分流规则候选：按 60 秒合并同一域名的命中次数，提供管理页面查看与导出。无需 MITM；无法覆盖 IP 直连、预匹配或更早终结的规则，采集规则需放在普通规则最前，不会自动写入配置。",
+      "domains": 1,
+      "content": "570a800fb8b9f65f5311138b7c99362455e805dcc1e300ae485f6fe6a2f2b9a0"
+    },
+    "adguard-safari-unlock.sgmodule": {
+      "sha": "8a17e342fe135a68e89841b8391f87b634073d74",
+      "desc": "修改 AdGuard Safari 扩展收据校验响应，将产品状态设为 ACTIVE 以解锁高级功能",
+      "domains": 0,
+      "content": "29f9ad368d2dba8e4a5dc9ebc0aee3b828d1e4958afe0617b4502555fed7c375"
+    },
+    "api-balance-overview.sgmodule": {
+      "sha": "e7e679ebfb04670fee4691ddeb268383438c2c0f",
+      "desc": "汇总 OpenAI / One API / New API 风格账户的余额，面板显示各账户余额与更新时间，余额跌破阈值时通知。",
+      "domains": 0,
+      "content": "0900dce6dc83d84f4fe3980b70facd09b7d903c280031082b7eb5ffe1d963347"
+    },
+    "apple-push-proxy.sgmodule": {
+      "sha": "c99d6df5a9511f4e1c6a2d73eebf447312bc5fee",
+      "desc": "将 Apple Push 与相关 CDN 域名及 IP 网段流量分流至 Proxy 策略组。",
+      "domains": 3,
+      "content": "68484d230f67ad590d982566e6380a51c02aadc474ec22fbfeee135d71a67989"
+    },
+    "appstore-price-alert.sgmodule": {
+      "sha": "bff8c7dbfe02777d7f3bc3265bf407b0df55c768",
+      "desc": "监测指定应用在指定地区的 App Store 本体价格：首次静默建立基线，之后降价才通知，面板显示当前价格与更新时间。",
+      "domains": 0,
+      "content": "8be5356321d44edfcd81c5a64a7d42a6c143239e92c58a90d0b7853cebc283e7"
+    },
+    "baidu-tieba-checkin.sgmodule": {
+      "sha": "1547950c96e1091141b48b03d29069bc88f52515",
+      "desc": "百度贴吧每日签到：自动捕获登录 Cookie，按设定时间调度签到，关闭自动签到后仍可手动运行；账号信息仅保存在本机。",
+      "domains": 0,
+      "content": "24d80d147067e27ccc1c0e163832544aeb3e699ad7ba3cd1d8cb6a9878af770c"
+    },
+    "bili-checkin.sgmodule": {
+      "sha": "8489a9c0f514143b1a852272a6bdaf5a1a767ca0",
+      "desc": "打开哔哩哔哩时自动弹出带二维码的通知，扫码即可保存登录态（仅存本机）；支持直播每日签到、每日任务状态，可选分享与投币，按设定时间自动执行并通知。",
+      "domains": 0,
+      "content": "b099a5ec3fc04965f775d44265e69eac219ff63ad967ac509b146e4987290ef6"
+    },
+    "caiyun-weather.sgmodule": {
+      "sha": "4d058a99b041b3adbf7cded652a9e282fd3e0092",
+      "desc": "彩云天气净化与会员解锁：拦截广告请求，清空首页活动与推荐位，改写会员接口返回长期 SVIP，为卫星云图与 48 小时预报请求补充鉴权头。",
+      "domains": 1,
+      "content": "f280567515712d2ce677a1050632d17edce9f40efb79cf451dc83072716af63e"
+    },
+    "cf-ip-optimizer.sgmodule": {
+      "sha": "a5621aef7e8886601eaf7412b8e833b89943bed6",
+      "desc": "Cloudflare 官方 IP 段优选：以 DIRECT 直连测速，扫描期间仅 speed.cloudflare.com 走固定地址并直连，结束后恢复；结果在网页工作台查看与调整。",
+      "domains": 1,
+      "content": "dd0952b4b64e63e624dc2abef3ae15afe9d94eab401f3b1c71f56f8e7f765ad0"
+    },
+    "chatgpt-status-panel.sgmodule": {
+      "sha": "fb9d7b09859e9834a72577ab127c7b91e1d9154b",
+      "desc": "面板实时显示当前出口节点的 ChatGPT 可用性：地区、节点、IP、延迟，以及网页/会话/接口三项探测结果，并给出可直接照做的建议。图标随状态变色。",
+      "domains": 0,
+      "content": "f9838a3dea5aa51960cf4dbd28ad9052568e9eabf6da1486f797888ff7d86e2c"
+    },
+    "coolapk.sgmodule": {
+      "sha": "d18c8e588be969d2dbea467cb151f4aaaba53d68",
+      "desc": "清理酷安三个列表接口中明确标记为 sponsorCard 的推广卡片；普通推荐、热帖与未知结构原样放行，全广告页为避免分页异常保留原响应。",
+      "domains": 0,
+      "content": "9735eab791f8b7ea80a76ff35fc1867cdeb3bd262daeb2d322798106d8d183f5"
+    },
+    "dnsrefresh.sgmodule": {
+      "sha": "8157b59762a0961673273701521b925db80cf68a",
+      "desc": "一键刷新 Surge DNS 缓存：卡片显示缓存条目数与上次刷新时间，点击后执行刷新并回读条目数核对，成功、未生效或失败都如实显示。",
+      "domains": 0,
+      "content": "c57b91e43dcd2c397ee8fedca95739a6b6c5b23fe682c853252518454b558322"
+    },
+    "dual-ip.sgmodule": {
+      "sha": "de1bce1f0aac84cdc761f2a51a9d667858d6b196",
+      "desc": "双出口面板：分别显示两路出口的 IP、IPv4/IPv6、国家省市、运营商、ASN、时区与每路查询耗时，右上角可立即刷新。",
+      "domains": 0,
+      "content": "b938cb803a117e6ceac96c7e450f2be5f6785a0a41c498d1d4b933a0a2feedac"
+    },
+    "earthquake-alert.sgmodule": {
+      "sha": "20d810145ebd67c3026a8cbc32f416168892dc5b",
+      "desc": "中国地震台网速报提醒：按手动填写的位置与半径筛选地震事件，为新事件发送带系统声音的通知。这是震后速报，不是震前预警；脚本不能读取手机 GPS。",
+      "domains": 0,
+      "content": "12e28e910291dc30e022c6ddc31b8a2fe51a97789ceb3d356c48bbca17c09289"
+    },
+    "episode-watch.sgmodule": {
+      "sha": "5f65c3982ce627a0dad4028821408299688437dc",
+      "desc": "追更提醒：从 360 影视、优酷、腾讯视频搜索中文剧，Bangumi 与 TVmaze 补充信息，仅匹配精确的正片更新标记，首次静默、跨源去重后通知。",
+      "domains": 0,
+      "content": "2ced88bbe0c8e7c98332f7718668ea35621d583ee3daa72be34f5902426a5117"
+    },
+    "exchange-rates.sgmodule": {
+      "sha": "a53a4730e600f322d696b43dab26d0ddde019311",
+      "desc": "汇率面板：显示 1 单位外币等于多少基准货币，小面值币种自动按 100 或 1000 单位显示，并标注数据更新时间。",
+      "domains": 0,
+      "content": "5cadec67fbb868fc32fc154a0de5b8d6cfe1a4e3450ba04881aa00b2d0bfe647"
+    },
+    "fanqie.sgmodule": {
+      "sha": "84bd06ac5c17f3dec3de49332f9d27a235eef0b4",
+      "desc": "番茄小说去广告：拦截广告素材、广告 SDK 与统计回传域名，保留正文、书架与抖音商城等共享电商链路。番茄存在证书固定，模块以域名与规则集为主，不依赖脚本改写接口。",
+      "domains": 77,
+      "content": "65cdfa7f26283c2962cefa27a890adb5ed0b7c29d0ea50cf23dbbaa685cff345"
+    },
+    "github-429-zh-hant.sgmodule": {
+      "sha": "f44d0c6cd4af01c06c529bc41322e3d633172b78",
+      "desc": "将 GitHubusercontent 请求的 Accept-Language 覆盖为 zh-Hant。",
+      "domains": 0,
+      "content": "5d46fbda67ef012b5ecd6252594df4755433b78bbfe2b86613eaae9de341505b"
+    },
+    "going-out-weather.sgmodule": {
+      "sha": "84347b2b202b228659bb54d5581d6126a455e527",
+      "desc": "出门天气卡：显示当前天气与体感、今日高低温、降水概率与雨量、湿度风力、紫外线、空气质量、日出日落、气压能见度阵风及未来 6 小时逐时预报，并给出雨伞、穿衣、运动、体感四项出门指数；每天 07:30 推送摘要。",
+      "domains": 0,
+      "content": "f09c350dc2314dc53d3434d7cf11a0be221e426a142392860f0ae04b9f1d9349"
+    },
+    "heiliao-adblock.sgmodule": {
+      "sha": "a957fe0cb71fd17db88f440a9eb44d1f8246bc76",
+      "desc": "拦截黑料网各线路的统计与广告域名请求，并覆盖网页请求的 Accept-Encoding 头，避免响应被压缩后无法处理。",
+      "domains": 0,
+      "content": "ee675fc372c9d13c00fa11e5c9c69835f15bfeaa06da22d91407175ca0ac161d"
+    },
+    "hongguo.sgmodule": {
+      "sha": "b266ae2ad459847c2f0e1381468d39accebec982",
+      "desc": "红果短剧去广告：域名与广告 SDK 规则，并对正常业务域内的 /api/ad/ 请求返回空 JSON。接口内下发的广告需该响应改写才能拦截，需开启 MITM；若遇证书固定导致异常可停用本模块。",
+      "domains": 75,
+      "content": "e9d9163c45b021acb3406f66a68e63b73fc727e9c7ca700650573e5b03c9e8a7"
+    },
+    "ikuuu.sgmodule": {
+      "sha": "1a98212ed662df889ac8dcecf9f7eb7f8409c879",
+      "desc": "iKuuu 每日签到：按设定时间签到，另有每 10 分钟本地补签检查；Cookie 失效时等待重新登录，当天成功后不重复提交，可选通知服务器回执与剩余流量。",
+      "domains": 0,
+      "content": "0d013deb4ff68137470b26869ead3cd99f07742d48eb0ca1d77c3afa5608dadb"
+    },
+    "ipinfo.sgmodule": {
+      "sha": "3ace4d604791c07134419e8387a7ecc72d441756",
+      "desc": "网络 IP 信息面板：显示本机公网 IP，以及各策略组的真实入口 IP 与节点落地 IP、位置与运营商；兜底组常驻不受参数影响，首行显示 Wi-Fi 名。",
+      "domains": 0,
+      "content": "fac6855f9a129f3a32d9c9a4dbaeb09f0bff6b005a000fc93d6fbc39d6bc8e80"
+    },
+    "ippurity.sgmodule": {
+      "sha": "dda710eb9329aa9bffe14f2204f6097cd9cf7113",
+      "desc": "出口风险面板：显示 IP、位置、ASN、风险分与 VPN/代理/Tor/机房标签，可点击刷新，每 30 分钟自动刷新。风险分不是纯净度百分比，未匹配不代表安全。",
+      "domains": 0,
+      "content": "01a2a33efff511b2888ef486da310362f9f118a5f049957c0327de37d56b40fc"
+    },
+    "jichang.sgmodule": {
+      "sha": "0dd5fecb8947ac9e94af4efbea064e36b8db5143",
+      "desc": "机场流量面板：填写机场名、订阅链接与每月重置日，显示各机场已用与剩余流量；不用的组留空即可。",
+      "domains": 0,
+      "content": "df578bbfd9dd2b338c0ba5076b9425720a218261e819ff9a0a6e1d32ee15b232"
+    },
+    "maoyan.sgmodule": {
+      "sha": "f4c21df592fe2dc21b48fdf0f4ca77d3bcb83873",
+      "desc": "查看实时票房、热映和待映影片；可填写活动名称、开售时间及猫眼购票链接，开启开售前提醒，并从通知直达官方页面。自动下单未接入；auto_ticket仅作默认关闭的状态标记，不会提交订单或支付。",
+      "domains": 0,
+      "content": "dfa35f7b56d5d55ed6f1783f013c86863c4b41e3cbf48395dc5f51d66a496a0b"
+    },
+    "memory-traffic.sgmodule": {
+      "sha": "1f572b2933c8e2a292b33844e671090aa5486158",
+      "desc": "分区显示 Surge 内存与50 MiB参考条、精确运行时长及估算启动时间、非回环接口速率与计数明细；自动识别 Tailscale 策略，展示 IPv4/IPv6、DERP连接统计、出口、TCP/UDP、设备在线/离线/未知及路由/延迟/有单位的最近活动。内置 MCP 只读，无需端口或密钥；进入面板时检查刷新（间隔10秒）。",
+      "domains": 0,
+      "content": "20950a5093223a3f4bfae1c2cc69b93775a63f53e6de86ff255f66e251b7b786"
+    },
+    "network-info.sgmodule": {
+      "sha": "0389a1b1c1417216161d3bdd9cbe229415bf7933",
+      "desc": "查询并展示当前网络信息：直连与落地 IP、运营商与位置、代理策略、SSID 与局域网地址；支持通知推送与 Surge 面板定时刷新显示。",
+      "domains": 3,
+      "content": "89e0c8c8b15f5d6179525d97f081927df4301b4b1a0f1ccdb569a0ce5f9217e7"
+    },
+    "nodeseek-checkin.sgmodule": {
+      "sha": "9b4762a5ed5b1c63ade44b55ab9770e00f7572aa",
+      "desc": "自动抓取或手动填写 Cookie，每日定时领取 NodeSeek 鸡腿；无面板，支持自动签到、Cookie 抓取、失败通知开关及 Telegram Bot 推送。",
+      "domains": 0,
+      "content": "b0e7b10f86c966ebb02ec31ffea60279331fb3d8fff9874dd6741628d89a9d76"
+    },
+    "pako-adblock.sgmodule": {
+      "sha": "9791d572e045b3ad9bdf2a91a5f07afbad98d863",
+      "desc": "拦截插件中列出的开屏广告、广告接口及相关广告资源请求。",
+      "domains": 0,
+      "content": "dfc30953edb6b1bc7376c57edbe485be9e00838902ea6182a9e713357439f785"
+    },
+    "pinduoduo.sgmodule": {
+      "sha": "570988f386f54ed60815712cb08502a3153992fe",
+      "desc": "拼多多去广告：过滤首页接口中明确标记的推广商品，开屏接口返回已观察到的空结果；未知结构与全广告页原样放行。",
+      "domains": 0,
+      "content": "4ed8d83823c29ccced453eecbb9516bd884eedc76e3dc7bab2d0497348575056"
+    },
+    "pingme-auto.sgmodule": {
+      "sha": "7b347ee5a71707adb4601388f1d6653fba38b84c",
+      "desc": "自动抓取多个账号凭据并按定时执行签到与视频奖励；运行后输出每个账号的余额、签到与视频结果，到结算时间推送当日汇总。",
+      "domains": 1,
+      "content": "9cae43bb261e7be7740ddb13760ab77f4f36cdad8364adb542973205e1093337"
+    },
+    "qimao.sgmodule": {
+      "sha": "1613409d19dafb18dc2a75e4a016304f7e1424ae",
+      "desc": "七猫小说去广告：拦截广告 SDK、广告素材与统计回传域名，保留正文与书籍数据。",
+      "domains": 65,
+      "content": "6993836501d5cf2099bf0ac37cf49c27606e6fb5ac2937ed10a30723fcbbc7a0"
+    },
+    "release-radar.sgmodule": {
+      "sha": "f986c2145ad5ff416bf7363fa4502256cc6d0b55",
+      "desc": "版本更新雷达：监测指定 GitHub 仓库的 Release，首次静默建立基线，之后出现新版本才通知并在面板列出。",
+      "domains": 0,
+      "content": "7c2ebe36651c2fd9093f12a959e4bba6396a12b93b4bb5d4c00c87249bd777f8"
+    },
+    "rss-reader.sgmodule": {
+      "sha": "bb4c5146421c55492193d076463051007fab2490",
+      "desc": "RSS 订阅面板：订阅 RSS 与 Atom 源并列出最新条目，首次只建立基线，之后出现新内容才通知。",
+      "domains": 0,
+      "content": "ecd288ea40e65b6e048830d55d3e2e3d0584ec60c3f7370883c0ec9138e90f13"
+    },
+    "salary-widget.sgmodule": {
+      "sha": "07e34874368d49ba79ed013d9755357b74b8e713",
+      "desc": "今日入账面板：显示今日收入、预计总额、计薪工时、工作进度、两段用餐休息与下班倒计时，以及本月累计与含本班合计；纯本地计算，每 60 秒刷新。",
+      "domains": 0,
+      "content": "0075f5da5fd1639869b64f1e0befec78c00ad9745b16c323c309b086c4ad6745"
+    },
+    "spotify-enhance.sgmodule": {
+      "sha": "cf965cb6f62b65a8e5bc00490dcbef28ea5f888e",
+      "desc": "移除音频广告并恢复歌手列表正常展示，可选移除底栏创建按钮、关闭 Apple 设备接力；通过百度翻译 API 将非中文歌词汉化。",
+      "domains": 0,
+      "content": "b44c3ec27f0571d895d1ff47118ea2d4161c8b3813e73c0e3426e877d33c4e26"
+    },
+    "streaming.sgmodule": {
+      "sha": "b8d094fa9b371857e47a82e67b345a56148585d2",
+      "desc": "流媒体解锁检测：对每个策略组发真实请求，逐平台显示 Netflix、Disney+、YouTube、Prime Video、Spotify、HBO Max、Hulu、Paramount+、Peacock、Viu、Abema、巴哈动画疯、B站港澳台与 ChatGPT、Claude、Gemini 的实际可见地区。",
+      "domains": 0,
+      "content": "380989ab832b4938af1d3ef3e9b08cbd64cce07acf84e5fba0f969f2629f04be"
+    },
+    "surge-runtime.sgmodule": {
+      "sha": "b24dc50f5fcb4d3abdf7013f9ec30725b28c0d4e",
+      "desc": "Surge 运行监控卡片：显示运行时长、启动时间、配置重载、物理内存、采样峰值与活动连接；20 秒内连点两次刷新才会重启引擎。需 Surge iOS 6 以上并开启 http-api-mcp。",
+      "domains": 0,
+      "content": "7d9e83508a5c63a92036b771dca5a5946ef1e3556ef15c7acbd7e14147c9268b"
+    },
+    "taobao.sgmodule": {
+      "sha": "c7949387b5c179fbf7c65f506ca2d398eeca68e4",
+      "desc": "淘宝开屏净化：仅处理开屏接口中明确标记的广告容器，关闭开屏控制字段并清空广告素材地址；商品、搜索、购物车、订单与支付数据原样保留。需开启脚本与 MITM 并信任 Surge CA。",
+      "domains": 0,
+      "content": "151ae7a134a15cb80f76604a9bfc8211d0abc592b1a668047083da899cddff36"
+    },
+    "tf-monitor.sgmodule": {
+      "sha": "12c33411145d1455f3181aad55de1cf80a5fbe09",
+      "desc": "TestFlight 名额监控：按分钟步进检查多个公开 TF 链接，名额重新开放或状态变化时通知；多链接独立去重，不强制唤醒，不自动报名。",
+      "domains": 0,
+      "content": "2cc156a4f5025720724a1237abd38f6b541ad511c62e619bb6a37e2d7e661195"
+    },
+    "tg-client-jump.sgmodule": {
+      "sha": "4d58c6866b4c1b6ac0ef989252e34f8c31f99079",
+      "desc": "打开 t.me 链接时交给指定的第三方 Telegram 客户端。参数里填客户端名字即可自动识别对应 scheme，支持 Nicegram、Swiftgram、Turrit、iMe、Plus、Telegram X 等；留空则不拦截，原样放行。",
+      "domains": 0,
+      "content": "fa49fe1d8efb670298844650bbda48730c969250dc00915e336ee45aefd97fb8"
+    },
+    "trakt-zh-redirect.sgmodule": {
+      "sha": "b5fa9a595bc0ee81c43dbb2f45e4fc46990a0db0",
+      "desc": "为 Trakt 电影、剧集与单集详情补全简体中文标题和简介，并在简介中添加 Infuse、Forward 与 Rex 搜索跳转链接。",
+      "domains": 0,
+      "content": "d2d716c205b59f59d7a44cd681002d368201a71a7707d3eb56bd29860d491d12"
+    },
+    "wetalk-auto.sgmodule": {
+      "sha": "739c37f86fa3409e1c0b4de17ae1010a840bb8fc",
+      "desc": "自动抓取账号凭据并按定时执行签到与刷视频奖励；运行后输出每个账号的余额、签到与视频结果，到结算时间推送当日汇总。",
+      "domains": 0,
+      "content": "ae2926ab6b2af7e0e7924296ad60c1426800314c38e3d5521fccbc7373cd7784"
+    },
+    "xiaoheihe-checkin.sgmodule": {
+      "sha": "4ab6bf6f0262fa0e055449ecf8b9f6a73a84b884",
+      "desc": "打开小黑盒App自动获取Cookie与签名参数，按设定时间每日定时发起签到；凭据仅保存在本机，通知内容脱敏。",
+      "domains": 1,
+      "content": "16e1c4c2dcc87ddb24419f8f4ffd32ebe1329708be00d1284fd92f9de4a4afba"
+    },
+    "xiaohongshu-adblock.sgmodule": {
+      "sha": "536eb18109a036b1dabf311693e7e0fadb40d6c3",
+      "desc": "拦截小红书 QUIC 流量，替换惊喜弹窗与信息流推广接口为空响应，清除评论区图片水印，并对搜索、开屏、详情、信息流与水印接口应用净化脚本。",
+      "domains": 0,
+      "content": "ad660109b67ef80730dc551fe3517440ccb2c49134c84ac4fe455c1a5a08d7d0"
+    },
+    "youtube-adblock.sgmodule": {
+      "sha": "a8301a06957f6d301393c6ca894a45cd27ddd207",
+      "desc": "拦截 YouTube 播放与信息流接口的广告配置，提供后台播放、字幕目标语言与日志记录开关；依赖当前 YouTube 接口协议与 MITM。",
+      "domains": 0,
+      "content": "62b31d807d9bc4f9ba5fba385ce9119900342d51b8859a9600ed454a1622a0e5"
+    }
+  }
+}
