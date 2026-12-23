@@ -11,12 +11,12 @@
     "updated": 108
   },
   "linkCheck": {
-    "dead": 56,
-    "lastSuccessAt": "2026-12-23T10:44:48Z",
+    "dead": 286,
+    "lastSuccessAt": "2026-12-23T11:16:04Z",
     "note": "链接可达不代表脚本或模块功能有效。",
-    "ok": 539,
-    "probed": 619,
-    "unknown": 24
+    "ok": 1064,
+    "probed": 1394,
+    "unknown": 44
   },
   "schemaVersion": 1
 }
