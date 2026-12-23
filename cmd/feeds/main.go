@@ -53,6 +53,10 @@ func main() {
 		err = checkScriptLinksRun(args)
 	case "catalog-sync":
 		err = catalogSyncRun(args)
+	case "build-authors":
+		err = buildAuthorsRun(args)
+	case "build-notes":
+		err = buildNotesRun(args)
 	case "-h", "--help", "help":
 		usage()
 		return
@@ -83,7 +87,9 @@ func usage() {
   ruleset-sync        生成公开规则集纯元数据索引（S4 试点）并更新 status.json
   track-updates       对比目录快照与分节指纹，更新 status.json 和 changelog.json
   check-script-links  并发只读探测外链脚本可用性，更新 status.json 的 linkCheck
-  catalog-sync        纯 Go 构建或校验多源分片目录快照（build / verify）`)
+  catalog-sync        纯 Go 构建或校验多源分片目录快照（build / verify）
+  build-authors       从 sources.json 汇总生成公开作者档案表 catalog/authors.json
+  build-notes         从 #!desc 原文提取逐页说明与要点，生成 module-notes.json`)
 }
 
 func repoRoot() string {
@@ -425,4 +431,34 @@ func catalogSyncRun(args []string) error {
 	default:
 		return fmt.Errorf("未知 catalog-sync 子命令：%s（支持 build / verify）", sub)
 	}
+}
+
+func buildAuthorsRun(args []string) error {
+	flags := flag.NewFlagSet("build-authors", flag.ExitOnError)
+	sources := flags.String("sources", "catalog/sources.json", "来源清单路径")
+	out := flags.String("out", "catalog/authors.json", "作者档案输出路径")
+	if err := flags.Parse(args); err != nil {
+		return err
+	}
+	n, err := catalogmeta.BuildAuthors(*sources, *out)
+	if err != nil {
+		return err
+	}
+	fmt.Printf("Generated %s (%d authors)\n", *out, n)
+	return nil
+}
+
+func buildNotesRun(args []string) error {
+	flags := flag.NewFlagSet("build-notes", flag.ExitOnError)
+	snapshotDir := flags.String("snapshot-dir", "catalog/dist", "快照目录")
+	out := flags.String("out", "", "输出路径（默认 <snapshot-dir>/module-notes.json）")
+	if err := flags.Parse(args); err != nil {
+		return err
+	}
+	n, err := catalogmeta.BuildModuleNotes(*snapshotDir, *out)
+	if err != nil {
+		return err
+	}
+	fmt.Printf("Generated module-notes.json (%d structured modules)\n", n)
+	return nil
 }

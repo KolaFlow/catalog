@@ -82,6 +82,7 @@ jobs:
             TRACK_ARGS+=(--prev-meta-file "$PREV_META")
           fi
           /tmp/feeds "${TRACK_ARGS[@]}"
+          /tmp/feeds build-notes --snapshot-dir "$OUT"
 
           if [ -f "$META" ]; then
             jq -c '{scriptUrls: (.scriptUrls // [])}' "$META" > "${OUT}/script-urls.json"

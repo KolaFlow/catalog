@@ -1,0 +1,2690 @@
+{
+  "schemaVersion": 1,
+  "count": 310,
+  "notes": {
+    "aioneas-surge:module--adguard.mobile-ads": {
+      "bullets": [
+        "将 AdGuard/uBO – Mobile Ads 中可稳定映射到 Surge 的移动广告网络域名规则独立拆分为模块",
+        "说明：Surge 为网络层拦截，不包含浏览器元素隐藏 / 脚本替换等扩展专属能力"
+      ]
+    },
+    "aioneas-surge:module--easylist": {
+      "bullets": [
+        "将 EasyList 中可稳定映射到 Surge 的域名级广告规则独立拆分为模块",
+        "说明：Surge 为网络层拦截，不包含浏览器元素隐藏 / 脚本替换等扩展专属能力"
+      ]
+    },
+    "aioneas-surge:module--easyprivacy": {
+      "bullets": [
+        "将 EasyPrivacy 中可稳定映射到 Surge 的追踪 / 统计域名规则独立拆分为模块",
+        "说明：Surge 为网络层拦截，不包含浏览器元素隐藏 / 脚本替换 / 参数移除等扩展专属能力"
+      ]
+    },
+    "aioneas-surge:module--kanlixiang.app": {
+      "bullets": [
+        "看理想 App：去广告与推广、VIP 与目录处理、音频及下载链路修正",
+        "原生视频直接播放、选集切换与进度拖动",
+        "会员页与资料页净化",
+        "需开启 MITM、重写与脚本",
+        "兼容记录及安装说明见仓库 README"
+      ]
+    },
+    "aioneas-surge:module--news.redirect.aioneas": {
+      "bullets": [
+        "财新 / FT中文 / FT / WSJ / Bloomberg / Economist / NYT / 端传媒 自动 302 跳转镜像阅读页",
+        "⚠️ 注意：镜像站（best.viatl.de）为私域付费站，内容非免费",
+        "一般情况不建议使用",
+        "如确有需求请自行安装，镜像站页面底部有 TG 联系方式",
+        "作者仅做 Surge 适配，非镜像站运营方"
+      ]
+    },
+    "aioneas-surge:module--news.redirect.caixin": {
+      "bullets": [
+        "财新 / FT中文 / FT / WSJ / Bloomberg / Economist / NYT / 端传媒 / 南方周末 自动 302 跳转镜像阅读页",
+        "⚠️ 注意：镜像站（best.998888.best）为私域付费站，内容非免费",
+        "一般情况不建议使用",
+        "如确有需求请自行安装，镜像站页面底部有 TG 联系方式",
+        "作者仅做 Surge 适配，非镜像站运营方"
+      ]
+    },
+    "aioneas-surge:module--qqzone.adblock.aioneas": {
+      "scopes": [
+        "开屏"
+      ],
+      "bullets": [
+        "屏蔽 QQ 空间开屏广告及相关广告请求",
+        "基于实际抓包分析,拦截广告素材下载、曝光上报、SDK 数据上报等"
+      ]
+    },
+    "aioneas-surge:module--ublock.filters": {
+      "bullets": [
+        "将 uBlock filters – Ads, trackers, and more 中可稳定映射到 Surge 的网络层域名规则独立拆分为模块",
+        "说明：Surge 为网络层拦截，不包含浏览器元素隐藏 / 脚本替换 / 参数移除等扩展专属能力"
+      ]
+    },
+    "aioneas-surge:module--youtube.aioneas.hide-shorts": {
+      "bullets": [
+        "基于稳定版，仅额外尝试隐藏 Shorts 相关 UI",
+        "不满意可切回稳定版"
+      ]
+    },
+    "androidcn:goofish": {
+      "scopes": [
+        "首页",
+        "搜索"
+      ],
+      "bullets": [
+        "去除咸鱼首页与搜索页广告"
+      ]
+    },
+    "androidcn:jdsearch": {
+      "scopes": [
+        "搜索"
+      ],
+      "bullets": [
+        "去除JD搜索广告"
+      ]
+    },
+    "androidcn:tbsearch": {
+      "scopes": [
+        "搜索"
+      ],
+      "bullets": [
+        "去除TB搜索广告"
+      ]
+    },
+    "anyehttp:headers--wyy-surge": {
+      "scopes": [
+        "频道"
+      ],
+      "bullets": [
+        "共享网易云svip会员 完全免费不要到处分享 失效群内反馈频道"
+      ]
+    },
+    "anyehttp:task--appstore": {
+      "scopes": [
+        "频道"
+      ],
+      "bullets": [
+        "在boxjs中添加数据 boxjs：https://raw.githubusercontent.com/anyehttp/quantumult-x/main/boxjs/anye_boxjs.json 群组：https://t.me/+A1cOYwvOdeI4MWNl 频道：https://t.me/IPAs_share"
+      ]
+    },
+    "anyehttp:task--asai-surge": {
+      "scopes": [
+        "频道"
+      ],
+      "bullets": [
+        "适用于阿水ai 签到 https://ai.ashuiai.com 群组：https://t.me/IPAs_Dd频道：https://t.me/IPAs_share"
+      ]
+    },
+    "anyehttp:task--hlyl-surge": {
+      "scopes": [
+        "搜索",
+        "频道"
+      ],
+      "bullets": [
+        "微信公众号搜索活力伊利小程序 自动完成签到任务 群组：https://t.me/IPAs_Dd频道：https://t.me/IPAs_share"
+      ]
+    },
+    "anyehttp:task--lccd-surge": {
+      "scopes": [
+        "搜索"
+      ],
+      "bullets": [
+        "微信公众号搜索莱充充电小程序 自动完成签到任务"
+      ]
+    },
+    "anyehttp:task--oly-surge": {
+      "scopes": [
+        "搜索"
+      ],
+      "bullets": [
+        "微信公众号搜索欧莱雅会员俱乐部小程序 自动完成签到任务"
+      ]
+    },
+    "anyehttp:task--steampy-surge": {
+      "scopes": [
+        "频道"
+      ],
+      "bullets": [
+        "在boxjs中添加数据 boxjs：https://raw.githubusercontent.com/anyehttp/quantumult-x/main/boxjs/anye_boxjs.json 群组：https://t.me/+A1cOYwvOdeI4MWNl 频道：https://t.me/IPAs_share"
+      ]
+    },
+    "anyehttp:task--v2ex-surge": {
+      "scopes": [
+        "频道"
+      ],
+      "bullets": [
+        "脚本更新时间:2024.2.18 失效群内反馈 群组：https://t.me/IPAs_Dd频道：https://t.me/IPAs_share"
+      ]
+    },
+    "anyehttp:task--wgttd-surge": {
+      "scopes": [
+        "搜索",
+        "频道"
+      ],
+      "bullets": [
+        "微信公众号搜索卫岗天天订小程序 自动完成签到任务 群组：https://t.me/IPAs_Dd频道：https://t.me/IPAs_share"
+      ]
+    },
+    "anyehttp:task--xpnc-surge": {
+      "scopes": [
+        "搜索",
+        "频道"
+      ],
+      "bullets": [
+        "微信公众号搜索兴攀农场订小程序 自动完成签到任务 群组：https://t.me/IPAs_Dd频道：https://t.me/IPAs_share"
+      ]
+    },
+    "anyehttp:task--ziwi-surge": {
+      "scopes": [
+        "搜索"
+      ],
+      "bullets": [
+        "微信公众号搜索ZIWI+小程序 自动完成签到任务"
+      ]
+    },
+    "app2smile:module--baidu-no-redirect": {
+      "scopes": [
+        "搜索"
+      ],
+      "bullets": [
+        "使用网页版百度搜索,在搜索结果中点击关键词时防跳转AppStore"
+      ]
+    },
+    "app2smile:module--baidumap": {
+      "scopes": [
+        "开屏"
+      ],
+      "bullets": [
+        "测试中,贴吧模块的afd也适用于百度地图的开屏广告?"
+      ]
+    },
+    "app2smile:module--bilibili": {
+      "scopes": [
+        "开屏",
+        "播放页"
+      ],
+      "bullets": [
+        "开屏页广告,推荐页广告,动态(最常访问/推荐话题/列表广告),视频播放页面(up主推荐广告)"
+      ]
+    },
+    "app2smile:module--qqnews": {
+      "scopes": [
+        "开屏"
+      ],
+      "bullets": [
+        "开屏页广告有缓存,需要全新应用"
+      ]
+    },
+    "app2smile:module--tieba": {
+      "scopes": [
+        "开屏",
+        "首页"
+      ],
+      "bullets": [
+        "260106",
+        "开屏广告",
+        "推荐和吧内帖子列表的直播及广告",
+        "详情页直播/关联商品/广告",
+        "看图模式广告",
+        "首页和帖子详情页右下角悬浮广告",
+        "部分吧内的置顶/最新中间的广告/head图片广告/head直播"
+      ]
+    },
+    "app2smile:module--tieba-mini": {
+      "scopes": [
+        "开屏",
+        "首页"
+      ],
+      "bullets": [
+        "1.开屏页广告 2.帖子看图模式广告去除 3.首页/帖子详情页右下角悬浮广告去除"
+      ]
+    },
+    "app2smile:module--vgtime": {
+      "scopes": [
+        "开屏"
+      ],
+      "bullets": [
+        "去开屏广告(需全新应用). 若要去新闻列表广告需要搭配广告联盟模块"
+      ]
+    },
+    "app2smile:module--youtube": {
+      "scopes": [
+        "首页",
+        "播放页"
+      ],
+      "bullets": [
+        "去首页瀑布流广告/播放页推荐列表广告(非贴片广告)"
+      ]
+    },
+    "app2smile:module--zhihu": {
+      "scopes": [
+        "开屏",
+        "首页"
+      ],
+      "bullets": [
+        "开屏页广告,首页右下角悬浮框,推荐列表广告,问题回答列表广告,具体回答下广告"
+      ]
+    },
+    "biliverse-global:unreleased--biliintl.global.beta": {
+      "scopes": [
+        "搜索"
+      ],
+      "bullets": [
+        "(BETA) 哔哩国际：全球模式（国际站自动线路及全区搜索）"
+      ]
+    },
+    "bit-kitchen:library--application-support--surge--profiles--modules-65deaac3": {
+      "scopes": [
+        "搜索"
+      ],
+      "bullets": [
+        "简化 Google 搜索结果链接，方便分享"
+      ]
+    },
+    "black-magic-lab:modules--binance_price": {
+      "bullets": [
+        "顯示最新幣安報價，請先去「[幣安價格]設定幣種」設定要顯示的幣種",
+        "v20230203"
+      ]
+    },
+    "black-magic-lab:modules--facebook_block_sdk": {
+      "bullets": [
+        "不影響 Facebook App 本身，但會禁止第三方 App 使用 Facebook 登入",
+        "iOS 15 由於系統預設行為變動，目前無法將 Facebook 自家 App 設為白名單",
+        "v20210927"
+      ]
+    },
+    "black-magic-lab:modules--fet_checkin": {
+      "bullets": [
+        "請先確定關閉取得 token 功能",
+        "v20220114"
+      ]
+    },
+    "black-magic-lab:modules--fet_get_token": {
+      "bullets": [
+        "操作步驟：1. 啟用本模組",
+        "2. 登出「遠傳心生活」，再重新登入",
+        "3. 登入後會跳出「成功取得 token 」通知",
+        "4. 關閉本模組",
+        "5. 刪除遠傳心生活 App",
+        "6. 重新安裝 App 並登入",
+        "未按照步驟操作會造成登入衝突導致失效",
+        "v20230114"
+      ]
+    },
+    "black-magic-lab:modules--iphone_check_store": {
+      "bullets": [
+        "每分鐘檢查一次直營店庫存",
+        "v20250916"
+      ]
+    },
+    "black-magic-lab:modules--iphone_get_model": {
+      "bullets": [
+        "請用非 Safari 瀏覽器開啟 Apple 官網，出現安全警告時按進階選項繞過警告，再將您要的機型加入購物車，獲得機型代號後即可關閉此模組",
+        "若無法繞過警告，請多換幾個瀏覽器試試，部分用戶需試 3~4 種瀏覽器才成功",
+        "v20230921"
+      ]
+    },
+    "black-magic-lab:modules--kagi": {
+      "bullets": [
+        "替換搜尋 Ecosia 引擎為 Kagi",
+        "v20261104"
+      ]
+    },
+    "black-magic-lab:modules--line_ad": {
+      "bullets": [
+        "本地有快取，需一兩天才會消失，或者直接調時間",
+        "v20200627"
+      ]
+    },
+    "black-magic-lab:modules--mcdonalds": {
+      "bullets": [
+        "每天早上自動簽到 + 參加活動",
+        "v20220722"
+      ]
+    },
+    "black-magic-lab:modules--mcdonalds_token": {
+      "bullets": [
+        "此模組優先度必須比「麥當勞繞過版本檢查」高，才會生效",
+        "v3.1.0 以下：登入後先去個人資料那邊按修改，但什麼都不要改，直接儲存就可以獲得 token",
+        "v3.1.0 以上：根據網站教學文搭配「[麥當勞]手動設定token」腳本以設定 token",
+        "v20220722"
+      ]
+    },
+    "black-magic-lab:modules--mcdonalds_use_point": {
+      "bullets": [
+        "每天早上自動簽到 + 參加活動",
+        "此版本會自動參加花費積分的活動",
+        "v20220722"
+      ]
+    },
+    "black-magic-lab:modules--mcdonalds_version_bypass": {
+      "bullets": [
+        "僅限 3.1.0 以下使用",
+        "v20220728"
+      ]
+    },
+    "black-magic-lab:modules--momo_checkin": {
+      "bullets": [
+        "每天早上自動簽到",
+        "第一次使用前先到「首頁」→「滑動 Icon」→「天天簽到」→「活動紀錄」取得 Cookie v20220309"
+      ]
+    },
+    "black-magic-lab:modules--netflix_rating": {
+      "bullets": [
+        "在 Netflix App 顯示評分",
+        "v20200627"
+      ]
+    },
+    "black-magic-lab:modules--okx_freekick": {
+      "bullets": [
+        "自動完美進球，隨便踢球即可",
+        "踢完球後要關掉不然 App 可能會運作不正常",
+        "v20260630"
+      ]
+    },
+    "black-magic-lab:modules--opencat_custom_model": {
+      "bullets": [
+        "輸入自訂模型後在 OpenCat 選擇指定的 Deprecated 模型即可",
+        "v20240809"
+      ]
+    },
+    "black-magic-lab:modules--ozan_fake_uuid": {
+      "bullets": [
+        "在原本不能登入 Ozan 的裝置安裝此模組",
+        "複製原本裝置的 OzanUUID 後，修改「[Ozan]設定新裝置UUID」的內容，並執行腳本即可使用",
+        "v20221129"
+      ]
+    },
+    "black-magic-lab:modules--ozan_get_uuid": {
+      "bullets": [
+        "在可以登入 Ozan 的裝置安裝此模組",
+        "開啟 Ozan 看到跳 Surge 通知後，到 Surge 腳本編輯器，選擇左下角齒輪 → $persistentStore → OzanUUID，然後複製所有內容",
+        "v20221125"
+      ]
+    },
+    "black-magic-lab:modules--ptt": {
+      "bullets": [
+        "需開啟 Rewrite 跟 MITM",
+        "v20250324"
+      ]
+    },
+    "black-magic-lab:modules--shein_checkin": {
+      "bullets": [
+        "每天自動簽到，第一次使用請先手動簽到一次以取得token",
+        "v20221126"
+      ]
+    },
+    "black-magic-lab:modules--shopee_auto_crop": {
+      "bullets": [
+        "使用前先手動載入「[蝦蝦果園]設定搶種子名稱」，按照提示設定作物名稱並執行後，再去隨便種一個作物以取得 token",
+        "往後當果園沒有作物時就會自動搶設定的種子",
+        "v20230210"
+      ]
+    },
+    "black-magic-lab:modules--shopee_auto_water": {
+      "bullets": [
+        "每天自動做水滴任務，接近隔天午夜會自動把今天任務的獎勵全部用掉",
+        "每小時自動澆水，每次換作物後需先手動澆水一次，讓 Surge 紀錄目前的作物",
+        "道具商店水滴需先手動領一次，往後會自動領",
+        "需要同時開啟每日自動簽到以獲得 token",
+        "v20230502"
+      ]
+    },
+    "black-magic-lab:modules--shopee_checkin": {
+      "bullets": [
+        "每天早上自動簽到 + 開蝦幣寶箱 + 開免運寶箱",
+        "必須先手動簽到一次",
+        "v20231013.1"
+      ]
+    },
+    "black-magic-lab:modules--shopee_checkin2": {
+      "bullets": [
+        "每天早上自動簽到2",
+        "v20230519"
+      ]
+    },
+    "black-magic-lab:modules--shopee_delivery_bot": {
+      "bullets": [
+        "模組與腳本內建您的 API key，請勿直接分享給其他人使用",
+        "需搭配「蝦皮每日自動簽到」模組以取得蝦皮 token",
+        "v20230808"
+      ]
+    },
+    "black-magic-lab:modules--shopee_token": {
+      "scopes": [
+        "我的"
+      ],
+      "bullets": [
+        "取得所有蝦皮系列模組的共通 token",
+        "開啟後到「我的」→「蝦皮實名認證」取得 token",
+        "v20231011.1"
+      ]
+    },
+    "black-magic-lab:modules--threads_image_fix": {
+      "bullets": [
+        "只對電腦網頁版有效",
+        "v20250324"
+      ]
+    },
+    "blackspacee:module--adblock--10010": {
+      "scopes": [
+        "开屏"
+      ]
+    },
+    "blackspacee:module--adblock--10086": {
+      "scopes": [
+        "开屏"
+      ]
+    },
+    "blackspacee:module--adblock--aiqicha": {
+      "scopes": [
+        "开屏",
+        "弹窗",
+        "首页",
+        "信息流",
+        "搜索"
+      ],
+      "bullets": [
+        "移除开屏广告、应用内弹窗、首页轮播图、悬浮部件、信息流和搜索填充词"
+      ]
+    },
+    "blackspacee:module--adblock--jd": {
+      "scopes": [
+        "开屏",
+        "我的"
+      ],
+      "bullets": [
+        "移除京东开屏广告，精简我的页面产品推广"
+      ]
+    },
+    "blackspacee:module--adblock--tb": {
+      "scopes": [
+        "开屏"
+      ],
+      "bullets": [
+        "过滤淘宝开屏等广告"
+      ]
+    },
+    "blackspacee:module--adblock--tieba": {
+      "scopes": [
+        "消息"
+      ],
+      "bullets": [
+        "过滤贴吧广告，需注意此插件会导致新回复等通知功能不可用，需手动进入消息页点击查看",
+        "仅限iOS 15及以上版本系统使用"
+      ]
+    },
+    "blackspacee:module--adblock--wechatadblock": {
+      "scopes": [
+        "信息流"
+      ],
+      "bullets": [
+        "不包含公众号信息流AD、朋友圈AD , 推荐开启青少年模式可去除朋友圈AD或换区"
+      ]
+    },
+    "blackspacee:module--adblock--xianyu": {
+      "scopes": [
+        "开屏",
+        "信息流",
+        "搜索",
+        "我的"
+      ],
+      "bullets": [
+        "移除开屏广告、商品信息流广告、搜索栏填充词、我的页面推广横幅"
+      ]
+    },
+    "blackspacee:module--function--endlessgoogle": {
+      "scopes": [
+        "搜索"
+      ],
+      "bullets": [
+        "Google 搜索自动翻页"
+      ]
+    },
+    "blackspacee:module--function--googlecaptcha": {
+      "scopes": [
+        "搜索"
+      ],
+      "bullets": [
+        "Google搜索内容时并发使用多个策略/策略组，以避免可能出现的人机验证",
+        "注意：需要在模块参数填写策略/策略组名的正则表达式"
+      ]
+    },
+    "blackspacee:module--function--wechat110": {
+      "scopes": [
+        "弹窗"
+      ],
+      "bullets": [
+        "解锁微信外部链接访问限制，跳过中间界面",
+        "支付宝链接、被封禁链接进行通知弹窗跳转，在微信中用快照显示被封禁的链接（可选），在微信中进行强制重定向（可选），群聊及扫码均可使用，可选项可在脚本的2~3行更改，也可在BoxJs中更改"
+      ]
+    },
+    "blackspacee:module--unlockvip--spotify": {
+      "scopes": [
+        "设置"
+      ],
+      "bullets": [
+        "iOS必须\u003e=iOS15系统,音质不能设置为超高(建议登录后再打开脚本,重启app等待脚本生效)"
+      ]
+    },
+    "blackspacee:panel--billboard": {
+      "bullets": [
+        "美国公告牌面板",
+        "将想要显示的条目数量填入songCount=，想要的榜单类型（有四种类型：billboard-200，billboard-artist-100，billboard-global-200，billboard-hot-100）填入sort=",
+        "例：songCount=10\u0026sort=billboard-artist-100",
+        "不填默认展示前5条billboard-hot-100"
+      ]
+    },
+    "blackspacee:panel--gofans": {
+      "bullets": [
+        "限免App面板",
+        "在appCount=后面填上想要显示的条数 不填默认8条"
+      ]
+    },
+    "blackspacee:panel--network-x": {
+      "scopes": [
+        "设置"
+      ],
+      "bullets": [
+        "国内外 IP, 运营商, ASN, ORG, 位置, 策略",
+        "IPv6",
+        "入口落地",
+        "SSID. 自己设置对应域名的分流.",
+        "支持网络变化时进行查询通知. 提供 https://net-lsp-x.com 数据接口, 参数与模块参数相同. https://t.me/zhetengsha"
+      ]
+    },
+    "blankmagic:module--gamemode": {
+      "scopes": [
+        "设置"
+      ],
+      "bullets": [
+        "让 Surge 为 PlayStation、Xbox 和 Nintendo Switch 正确处理 SNAT 对话",
+        "只有当 Surge Mac 作为这些设备的路由器（Surge Mac 开启「增强模式」，修改游戏机的网络配置：1.IP 地址及子网掩码保持不变",
+        "2.网关设置成 Mac 的 IP 地址.3.DNS 设置为「198.18.0.2」）时才会有用（https://nssurge.zendesk.com/hc/zh-cn/articles/900000208886-Surge-Mac-路由模式特殊设备兼容说明）"
+      ]
+    },
+    "bunizao:surge--module--all-in-one-2.x": {
+      "bullets": [
+        "Most Optimized Ad-free Experience presented with automated updates. | 提供最优化无广告体验，自动同步更新",
+        "\\nRepo: https://tuu.cat/repo・Update: 10/25/2026・Support: @bunizao・ Channel: @hututu00"
+      ]
+    },
+    "bunizao:surge--module--gitproxy": {
+      "scopes": [
+        "频道"
+      ],
+      "bullets": [
+        "由 https://raw.tuu.cat 提供的公益Github反向代理，频道@hututu00"
+      ]
+    },
+    "cyberenchanter:youtube_shorts_cleanup_mobile": {
+      "bullets": [
+        "Intended for the YouTube iOS app only",
+        "the desktop web version is a separate module. Removes the Shorts shelf from the home feed and search results. The app asks InnerTube for protobuf rather than JSON, so the filter edits the wire format directly: it locates the section list, drops the sections that are Shorts, and copies every other byte through unchanged. The watch page is not filtered."
+      ]
+    },
+    "deezertidal:modules--qsearch": {
+      "scopes": [
+        "搜索",
+        "设置"
+      ],
+      "bullets": [
+        "Safari全能搜索百度版(需要把Safari的搜索引擎设置为：百度)，搜索示例:gg 充电宝,已适配chrome，bd+搜索词可切换百度"
+      ]
+    },
+    "elnfnoosm:surge--module--adblock4limbo": {
+      "scopes": [
+        "弹窗",
+        "搜索"
+      ],
+      "bullets": [
+        "毒奶去网页广告计划用户脚本 For Quantumult X \u0026 Surge \u0026 Shadowrocket \u0026 Loon \u0026 Stash \u0026 油猴",
+        "1.新增页面右下角导航",
+        "2.通过 JavaScript",
+        "移除特定网站网页广告 —— 搜索引擎（Bing/Google）广告及内容农场结果清除/低端影视/欧乐影院/iyf爱壹帆/哔滴影视/Pornhub/Javbus/Supjav/Jable(支持抓取M3U8链接)/MissAv/91porn(支持视频下载)/hitomi/紳士漫畫/禁漫天堂/等视频\u0026ACG\u0026小说\u0026漫画网站上的弹窗广告\u0026视频广告\u0026Gif图片广告等，保持网页清爽干净无打扰！ P.S. 欢迎提交issue"
+      ]
+    },
+    "elnfnoosm:surge--module--google": {
+      "scopes": [
+        "搜索"
+      ],
+      "bullets": [
+        "Safari 谷歌搜索重定向"
+      ]
+    },
+    "elnfnoosm:surge--module--nobyda": {
+      "bullets": [
+        "改写自 NobyDa Script（Quantumult X）",
+        "扫描全能王 pro / 去微博应用内广告 / Netflix评分 / VSCO会员解锁等"
+      ]
+    },
+    "fmz200:surge--module--split--partl--liantongmenhu": {
+      "scopes": [
+        "开屏",
+        "弹窗",
+        "首页",
+        "发现"
+      ],
+      "bullets": [
+        "移除开屏广告、弹窗，以及首页、服务和发现页的无用内容"
+      ]
+    },
+    "fokit:rewrite--get_jd_wskey": {
+      "bullets": [
+        "自动抓取京东WSKEY, 仅支持 Surge, 未经允许请勿使用",
+        "（自动上车）"
+      ]
+    },
+    "funnyzak:surge--modules--bobtranslate": {
+      "bullets": [
+        "解决「未能完成该操作",
+        "操作不被允许」或者「The operation couldn’t be completed. Operation not permitted」"
+      ]
+    },
+    "funnyzak:surge--modules--doh": {
+      "scopes": [
+        "设置"
+      ],
+      "bullets": [
+        "DOH设置"
+      ]
+    },
+    "funnyzak:surge--modules--jd-price": {
+      "scopes": [
+        "弹窗"
+      ],
+      "bullets": [
+        "通知版：点击商品页面详情 看弹窗通知"
+      ]
+    },
+    "githubdulong-script:babybackup--siri-llm--siri.llm": {
+      "scopes": [
+        "设置"
+      ],
+      "bullets": [
+        "把 Siri 的通用问答和画图改成用你自己的大模型，写作工具和视觉智能也一并接管，每一项都能单独开关",
+        "\\n支持 Grok / Claude / ChatGPT / Gemini / DeepSeek 和 OpenAI 兼容中转，设置面板里还能添加自己的服务商",
+        "\\n密钥和模型名可以在模块参数里填，也可以在设置面板里改：iOS 设置 \u003e 千问 \u003e 反馈与申诉",
+        "\\n状态看 Surge 的面板"
+      ]
+    },
+    "githubdulong-script:jfconvert": {
+      "scopes": [
+        "弹窗"
+      ],
+      "bullets": [
+        "京东、京喜、极速版转链弹窗版"
+      ]
+    },
+    "githubdulong-script:surge--chinamobile": {
+      "scopes": [
+        "设置"
+      ],
+      "bullets": [
+        "Scriptable小组件重写脚本,需配合设置参数"
+      ]
+    },
+    "githubdulong-script:surge--q-search_all_in_one": {
+      "scopes": [
+        "搜索"
+      ],
+      "bullets": [
+        "命令+空格+关键词=快速指定搜索引擎搜索"
+      ]
+    },
+    "githubdulong-script:surge--tiktok": {
+      "bullets": [
+        "TikTok 解锁区域限制+下载去水印",
+        "App需抓包旧版本或在线安装 https://itiktok.best"
+      ]
+    },
+    "gys619:modules--bilibili_remove_ads": {
+      "scopes": [
+        "弹窗"
+      ],
+      "bullets": [
+        "🔗 [2026/8/12 14:59:54] 过滤哔哩哔哩广告、移除青少年模式弹窗和交互式弹幕、移除无用功能和链接跟踪参数，增加空降助手以便跳过视频中插入的广告",
+        "此插件仅建议iOS 15以上设备使用，且必须启用MitM-over-HTTP/2功能",
+        "\\n\\n空降助手是第三方提供的功能，依赖于Android版空降助手的服务器数据运作，可能会存在不准确或者失效的问题，此功能与哔哩哔哩官方无关"
+      ]
+    },
+    "gys619:modules--generalsettings": {
+      "scopes": [
+        "设置"
+      ],
+      "bullets": [
+        "通用设置模块"
+      ]
+    },
+    "gys619:modules--xiaomispeaker_remove_ads": {
+      "scopes": [
+        "开屏",
+        "弹窗"
+      ],
+      "bullets": [
+        "🔗 [2026/8/12 14:59:52]",
+        "移除开屏广告、应用内横幅广告及弹窗广告"
+      ]
+    },
+    "gys619:modules--xiaomispeaker_remove_ads.sgmodule": {
+      "scopes": [
+        "开屏",
+        "弹窗"
+      ],
+      "bullets": [
+        "🔗 [2026/1/30 16:31:14]",
+        "移除开屏广告、应用内横幅广告及弹窗广告"
+      ]
+    },
+    "hey-sayiwanna:amap--amappure": {
+      "scopes": [
+        "开屏",
+        "弹窗",
+        "首页",
+        "我的"
+      ],
+      "bullets": [
+        "v5：支持高德地图 17.06.0",
+        "主要功能：去除开屏广告及各类弹窗广告，精简首页、打车页和我的页面",
+        "探索页和导航、打车等正常功能不动"
+      ]
+    },
+    "hey-sayiwanna:appledirect": {
+      "bullets": [
+        "v9：支持 iPadOS 17.4（只给 iPad 用）",
+        "主要功能：App Store、Apple Music、图书和云上贵州 iCloud 纯白名单直连提速"
+      ]
+    },
+    "hey-sayiwanna:applenews--applenewsbilingual": {
+      "scopes": [
+        "设置"
+      ],
+      "bullets": [
+        "v4：支持 Apple News（iOS / iPadOS / macOS，含普通新闻稿与 News+ 杂志）",
+        "修复：补传 Loon 插件脚本参数，使繁体中文、翻译引擎、出口策略与译文样式设置正常生效",
+        "自定义：模块参数（可切换繁体中文）"
+      ]
+    },
+    "hey-sayiwanna:gongkaoleida--gongkaoleidapure": {
+      "scopes": [
+        "开屏",
+        "弹窗",
+        "首页",
+        "消息",
+        "我的"
+      ],
+      "bullets": [
+        "v5：支持公考雷达 6.8.0",
+        "主要功能：去除开屏、弹窗、右下角浮窗、我的页省考横条广告及底栏中间活动入口，去掉首页、国央企和我的页面图标角标，去除消息页底部推荐公告及新考试提醒红点",
+        "精选考试、首页推荐公告和我的页板块布局不动"
+      ]
+    },
+    "hey-sayiwanna:jdpure": {
+      "scopes": [
+        "开屏",
+        "弹窗",
+        "首页",
+        "我的",
+        "订单",
+        "设置"
+      ],
+      "bullets": [
+        "v22：支持京东 16.2.0、京东外卖 16.1.83",
+        "主要功能：去除开屏广告及各类弹窗广告，精简首页、商品页、订单页、外卖页和我的页面",
+        "自定义：京东「我的 → 设置 →",
+        "去广告设置」（秒送页按钮和超级补贴的开关只在这里），或模块参数"
+      ]
+    },
+    "hey-sayiwanna:pddpure": {
+      "scopes": [
+        "开屏",
+        "弹窗",
+        "首页",
+        "设置"
+      ],
+      "bullets": [
+        "v19：支持拼多多 8.36.0",
+        "主要功能：去除开屏广告及各类弹窗广告，精简首页、商品页和个人中心",
+        "自定义：拼多多「个人中心 → 服务区最后一个 →",
+        "去广告设置」"
+      ]
+    },
+    "hey-sayiwanna:taobaoflash--taobaoflashpure": {
+      "scopes": [
+        "开屏",
+        "弹窗",
+        "首页",
+        "搜索",
+        "我的",
+        "订单",
+        "频道",
+        "设置"
+      ],
+      "bullets": [
+        "v29：支持淘宝闪购（饿了么）12.11.68",
+        "主要功能：去除开屏广告及各类弹窗广告，精简首页、搜索页、订单页、爆品团和我的页面",
+        "淘宝里的「闪购」频道同样生效，并在顶部加「搜索」入口",
+        "自定义：淘宝闪购「我的 → 更多功能 / 全部功能 →",
+        "去广告设置」",
+        "淘宝里是「闪购 → 我的闪购 → 全部功能 →"
+      ]
+    },
+    "hey-sayiwanna:taobaoglobal--taobaoglobal": {
+      "scopes": [
+        "我的",
+        "订单",
+        "设置"
+      ],
+      "bullets": [
+        "v14：支持淘宝 10.69.16，使用前必须在淘宝「我的淘宝 → 设置 → 国家与地区/语言/货币」把地区改成「全球」",
+        "优化：撤除国内大网段拦截，并将全球版图片裸 IP CDN（155.102/163.181）与 tao.co 直连防绕行代理慢节点，仅精准拦截关键单点裸 IP 与 AMDC 调度",
+        "自定义：「我的淘宝」订单下方「去广告设置」或「设置」最上方"
+      ]
+    },
+    "hey-sayiwanna:tencentvideoadblock": {
+      "scopes": [
+        "开屏"
+      ],
+      "bullets": [
+        "v1.35：支持腾讯视频 9.05.06（兼容 9.04.66），基于 TG@ZenMoFiShi 的腾讯视频去广告修改",
+        "修复：接管 GetTabToggle 关闭开屏裸 IP QUIC 旁路与 Mosaic 互动引擎，封堵 pbaccess 与单点裸 IP QUIC 漏出互动广告",
+        "自定义：模块参数 tabbar"
+      ]
+    },
+    "hey-sayiwanna:tencentvideohd-ipad": {
+      "scopes": [
+        "开屏"
+      ],
+      "bullets": [
+        "v1.25：支持腾讯视频 HD（iPad）9.04.90，基于 TG@ZenMoFiShi 的腾讯视频去广告修改",
+        "修复：接管 GetTabToggle 关闭开屏裸 IP QUIC 旁路与 Mosaic 互动引擎，封堵 pbaccess 与单点裸 IP QUIC 漏出互动广告",
+        "自定义：模块参数里可隐藏个人中心「更多功能」、切换脚本引擎"
+      ]
+    },
+    "hey-sayiwanna:weibopure": {
+      "scopes": [
+        "开屏",
+        "弹窗",
+        "首页",
+        "信息流",
+        "我的",
+        "评论",
+        "设置"
+      ],
+      "bullets": [
+        "v28：支持微博 16.12.0、微博轻享版 7.2.9",
+        "主要功能：去除开屏广告及点赞领钱等各类弹窗广告，去信息流、评论区广告，封掉任务中心，精简首页和我的页面",
+        "自定义：模块参数（隐藏顶栏推荐、屏蔽投票微博、精简评论区等）",
+        "轻享版另在「我 → 设置 → 极简模式」"
+      ]
+    },
+    "hey-sayiwanna:xianyu--xianyupure": {
+      "scopes": [
+        "我的",
+        "设置",
+        "启动"
+      ],
+      "bullets": [
+        "v7：支持闲鱼 7.29.60",
+        "优化：撤除全部大网段拦截以恢复全机图片刷新与启动速度，仅精准拦截抓包实锤的单点裸 IP 与 AMDC 调度",
+        "自定义：我的 →",
+        "去广告设置"
+      ]
+    },
+    "hey-sayiwanna:xiaocan--xiaocanpure": {
+      "scopes": [
+        "开屏",
+        "首页"
+      ],
+      "bullets": [
+        "v12：支持小蚕霸王餐 3.23.8",
+        "修复：放行开屏聚合初始化消除广告拦截器引发的早撤幕布掉登录与 0.2 秒切游客，修正日志空串导致倍孜闪退并切回 jsc 引擎",
+        "自定义：模块参数「去掉首页金刚区」「金刚区保留」"
+      ]
+    },
+    "justyura-surge-modules:adblock": {
+      "scopes": [
+        "开屏"
+      ],
+      "bullets": [
+        "哔哩哔哩、YouTube、抖音、小红书、Twitter、微博、知乎、微信、淘宝、闲鱼、京东、拼多多、美团和美团外卖、饿了么、高德地图",
+        "开屏和 App 内的广告、推广一起去"
+      ]
+    },
+    "justyura-surge-modules:adguard-home": {
+      "scopes": [
+        "首页"
+      ],
+      "bullets": [
+        "在 Surge 首页显示自建 AdGuard Home 的防护状态、24 小时查询和拦截数、拦截最多的域名",
+        "可以设成点一下暂停 / 恢复防护"
+      ]
+    },
+    "justyura-surge-modules:ads--amap": {
+      "scopes": [
+        "开屏",
+        "启动"
+      ],
+      "bullets": [
+        "开屏、启动广告、增值推广，广告和统计域名"
+      ]
+    },
+    "justyura-surge-modules:ads--bilibili": {
+      "scopes": [
+        "开屏",
+        "首页",
+        "搜索",
+        "评论"
+      ],
+      "bullets": [
+        "开屏、首页推荐、动态、视频页、评论区、直播、搜索里的广告和推广"
+      ]
+    },
+    "justyura-surge-modules:ads--douyin": {
+      "scopes": [
+        "信息流"
+      ],
+      "bullets": [
+        "拦截广告投放和素材域名",
+        "抖音信息流里的广告走自己的协议，MITM 去不掉"
+      ]
+    },
+    "justyura-surge-modules:ads--eleme": {
+      "scopes": [
+        "开屏"
+      ],
+      "bullets": [
+        "开屏图片和视频，广告和统计域名"
+      ]
+    },
+    "justyura-surge-modules:ads--jd": {
+      "scopes": [
+        "开屏",
+        "首页",
+        "我的",
+        "订单"
+      ],
+      "bullets": [
+        "开屏、首页悬浮和通栏推广、我的页面、订单页里的广告，关掉直播小窗"
+      ]
+    },
+    "justyura-surge-modules:ads--meituan": {
+      "scopes": [
+        "开屏"
+      ],
+      "bullets": [
+        "美团外卖开屏和广告素材",
+        "美团主 App 只能拦广告和统计域名，App 里的广告目前没有可用规则"
+      ]
+    },
+    "justyura-surge-modules:ads--pinduoduo": {
+      "scopes": [
+        "开屏",
+        "弹窗",
+        "首页"
+      ],
+      "bullets": [
+        "开屏、首页弹窗，快递页红包商品推广"
+      ]
+    },
+    "justyura-surge-modules:ads--taobao": {
+      "scopes": [
+        "开屏",
+        "弹窗",
+        "首页"
+      ],
+      "bullets": [
+        "开屏、首页二楼、弹窗和各类广告接口"
+      ]
+    },
+    "justyura-surge-modules:ads--twitter": {
+      "bullets": [
+        "拦截 Twitter / X 的广告和统计域名",
+        "时间线里的推广帖用「X",
+        "去广告、屏蔽中文和翻译」模块"
+      ]
+    },
+    "justyura-surge-modules:ads--wechat": {
+      "bullets": [
+        "公众号文章底部广告和商品推广",
+        "朋友圈、小程序广告走微信自己的加密协议，MITM 去不掉"
+      ]
+    },
+    "justyura-surge-modules:ads--weibo": {
+      "scopes": [
+        "开屏",
+        "首页",
+        "信息流",
+        "评论",
+        "发现"
+      ],
+      "bullets": [
+        "开屏、首页信息流、热搜、发现页、超话、详情页、评论区里的广告和推广，也支持微博轻享版"
+      ]
+    },
+    "justyura-surge-modules:ads--xianyu": {
+      "scopes": [
+        "开屏",
+        "首页",
+        "信息流",
+        "搜索",
+        "消息",
+        "我的"
+      ],
+      "bullets": [
+        "开屏、首页信息流、同城页、搜索页、消息页、我的页面里的广告和推荐"
+      ]
+    },
+    "justyura-surge-modules:ads--xiaohongshu": {
+      "scopes": [
+        "开屏",
+        "首页",
+        "信息流",
+        "搜索"
+      ],
+      "bullets": [
+        "开屏、首页和关注页信息流、搜索页、详情页里的广告和推广"
+      ]
+    },
+    "justyura-surge-modules:ads--youtube": {
+      "scopes": [
+        "首页",
+        "搜索",
+        "播放页"
+      ],
+      "bullets": [
+        "首页、搜索、播放页、Shorts 里的广告，片头和中途插播广告，适用于 YouTube 和 YouTube Music",
+        "还能隐藏 Shorts、小游戏，自动打开字幕"
+      ]
+    },
+    "justyura-surge-modules:ads--zhihu": {
+      "scopes": [
+        "开屏",
+        "首页",
+        "搜索",
+        "评论"
+      ],
+      "bullets": [
+        "开屏、首页推荐、热榜、回答页、评论区、搜索页、会员页里的广告和推广"
+      ]
+    },
+    "justyura-surge-modules:search-redirect": {
+      "scopes": [
+        "搜索"
+      ],
+      "bullets": [
+        "把 Google、Kagi、DuckDuckGo、Bing 等搜索引擎的搜索请求 302 跳转到自建搜索引擎",
+        "只动搜索结果页，搜索建议和其他页面不受影响"
+      ]
+    },
+    "justyura-surge-modules:splash-ads": {
+      "bullets": [
+        "这个模块已经合并进「App",
+        "去广告合集」",
+        "请在 Surge 里删掉它，改装 https://raw.githubusercontent.com/justyura/surge-modules/main/adblock.sgmodule"
+      ]
+    },
+    "justyura-surge-modules:translate": {
+      "scopes": [
+        "评论"
+      ],
+      "bullets": [
+        "YouTube 字幕和评论、Reddit、X、GitHub、Stack Overflow 的翻译都在这一个模块里，只用填一个 OpenAI key：大模型结合上下文翻，DeepL / Google 兜底",
+        "每个站点可以单独关"
+      ]
+    },
+    "justyura-surge-modules:web-popups": {
+      "scopes": [
+        "弹窗"
+      ],
+      "bullets": [
+        "用 Safari 浏览网页时拦截弹窗、跳转广告、网页广告和跟踪",
+        "常用网站上再用脚本隐藏「打开 App」横幅和弹窗"
+      ]
+    },
+    "justyura-surge-modules:youtube-tv": {
+      "bullets": [
+        "电视版 YouTube 对 www.youtube.com 和 googlevideo.com 做了证书锁定，MITM",
+        "去广告在 Apple TV 上用不了",
+        "请在 Surge 里删掉这个模块"
+      ]
+    },
+    "limbopro-adblock:adblock4limbo": {
+      "scopes": [
+        "弹窗",
+        "搜索"
+      ],
+      "bullets": [
+        "毒奶去网页广告计划用户脚本 For Quantumult X \u0026 Surge \u0026 Shadowrocket \u0026 Loon \u0026 Stash \u0026 油猴",
+        "1.新增页面右下角导航",
+        "2.通过 JavaScript",
+        "移除特定网站网页广告 —— 搜索引擎（Bing/Google）广告及内容农场结果清除/低端影视/欧乐影院/iyf爱壹帆/哔滴影视/Pornhub/Javbus/Supjav/Jable(支持抓取M3U8链接)/MissAv/91porn(支持视频下载)/hitomi/紳士漫畫/禁漫天堂/等视频\u0026ACG\u0026小说\u0026漫画网站上的弹窗广告\u0026视频广告\u0026Gif图片广告等，保持网页清爽干净无打扰！ P.S. 欢迎提交issue"
+      ]
+    },
+    "limbopro-adblock:nobyda": {
+      "bullets": [
+        "改写自 NobyDa Script（Quantumult X）",
+        "扫描全能王 pro / 去微博应用内广告 / Netflix评分 / VSCO会员解锁等"
+      ]
+    },
+    "limbopro-adblock:surge--rewrite--adblock4limbo": {
+      "scopes": [
+        "弹窗",
+        "搜索"
+      ],
+      "bullets": [
+        "毒奶去网页广告计划用户脚本 For Quantumult X \u0026 Surge \u0026 Shadowrocket \u0026 Loon \u0026 Stash \u0026 油猴",
+        "1.新增页面右下角导航",
+        "2.通过 JavaScript",
+        "移除特定网站网页广告 —— 搜索引擎（Bing/Google）广告及内容农场结果清除/低端影视/欧乐影院/iyf爱壹帆/哔滴影视/Pornhub/Javbus/Supjav/Jable(支持抓取M3U8链接)/MissAv/91porn(支持视频下载)/hitomi/紳士漫畫/禁漫天堂/等视频\u0026ACG\u0026小说\u0026漫画网站上的弹窗广告\u0026视频广告\u0026Gif图片广告等，保持网页清爽干净无打扰！ P.S. 欢迎提交issue"
+      ]
+    },
+    "limbopro-adblock:surge--rewrite--google": {
+      "scopes": [
+        "搜索"
+      ],
+      "bullets": [
+        "Safari 谷歌搜索重定向"
+      ]
+    },
+    "limbopro-adblock:surge--rewrite--sample": {
+      "scopes": [
+        "播放页"
+      ],
+      "bullets": [
+        "移除 Pornhub 上gif/播放页视频广告"
+      ]
+    },
+    "lucalin233-proxy:surge--modules--get_wskey": {
+      "bullets": [
+        "抓取wskey的模块",
+        "使用方法：先杀京东APP后台，再打开京东APP"
+      ]
+    },
+    "maasea:bilibili.helper": {
+      "bullets": [
+        "去除扰人内容 \u0026",
+        "禁用 P2P 连接"
+      ]
+    },
+    "mechencc:bilibili-99b77fb9": {
+      "scopes": [
+        "我的"
+      ],
+      "bullets": [
+        "对我的页面进行处理"
+      ]
+    },
+    "mechencc:m-2e26953fd0": {
+      "scopes": [
+        "开屏",
+        "弹窗",
+        "首页",
+        "我的"
+      ],
+      "bullets": [
+        "移除开屏广告、应用内悬浮窗、各类横幅广告、你可能喜欢、小说推荐、首页弹窗，精简首页标签、底栏活动按钮和我的页面"
+      ]
+    },
+    "mechencc:m-3c41239ece": {
+      "scopes": [
+        "开屏",
+        "弹窗",
+        "首页"
+      ],
+      "bullets": [
+        "移除开屏广告，弹窗广告和首页热门活动"
+      ]
+    },
+    "mechencc:m-4fe87b9a1b": {
+      "scopes": [
+        "开屏",
+        "首页",
+        "我的"
+      ],
+      "bullets": [
+        "移除开屏广告、精简首页、底栏和我的页面"
+      ]
+    },
+    "mechencc:m-52e92a6735": {
+      "scopes": [
+        "信息流",
+        "搜索"
+      ],
+      "bullets": [
+        "贴吧净化、推荐页面去信息流广告(app2smile)、帖子详情页广告(app2smile)、推荐页悬浮图标、帖子详情页悬浮图标、去除搜索热词、直播页顶部推广图、个人页面精简"
+      ]
+    },
+    "mechencc:m-5b211a1fd6": {
+      "scopes": [
+        "开屏"
+      ],
+      "bullets": [
+        "去广告，丝滑去广告仅支持8.1.10及之前版本，后续版本会有等待时常，只能修改开屏广告的展示时长"
+      ]
+    },
+    "mechencc:m-630e3b292d": {
+      "bullets": [
+        "Fork on Kelee",
+        "打断常用 APP 的广告"
+      ]
+    },
+    "mechencc:m-820ca53f3f": {
+      "scopes": [
+        "开屏",
+        "弹窗",
+        "首页"
+      ],
+      "bullets": [
+        "肯德基去开屏推荐广告和首页弹窗"
+      ]
+    },
+    "mechencc:m-8428c7dbf0": {
+      "scopes": [
+        "开屏"
+      ],
+      "bullets": [
+        "移除开屏广告、视频开头广告"
+      ]
+    },
+    "mechencc:m-b1e5b4a56c": {
+      "scopes": [
+        "开屏"
+      ],
+      "bullets": [
+        "过滤淘宝开屏广告"
+      ]
+    },
+    "mechencc:m-b59f9b51f8": {
+      "scopes": [
+        "开屏",
+        "我的",
+        "频道"
+      ],
+      "bullets": [
+        "移除开屏广告、播放器广告、各类推荐内容，精简频道和我的页面"
+      ]
+    },
+    "mechencc:m-b5c8c04478": {
+      "scopes": [
+        "开屏",
+        "我的"
+      ],
+      "bullets": [
+        "去除开屏广告、视频播放前广告、底部的多余 tap 栏、我的页面美化、我的界面顶部广告"
+      ]
+    },
+    "mickeu:ip-quality": {
+      "bullets": [
+        "检测指定策略组节点的出口 IP 纯净度（Scamalytics 真实评分+黑名单/代理检测，无 key 降级 ip-api 估算），并检测流媒体与 AI 服务该节点是否能解锁",
+        "规则法：模块 RULE-SET 把全部检测域名导向所选策略组"
+      ]
+    },
+    "mickeu:kill-active-mcp-v10": {
+      "bullets": [
+        "通过 Surge 内置 MCP 管理连接：定时/面板/请求/网络变化四种打断，外加链路卡住自动重连",
+        "支持 RULE、EXCLUDE、POLICY 三层筛选，DRY 试跑，MAX 上限，分场景通知"
+      ]
+    },
+    "mickeu:localdeviceloopback": {
+      "bullets": [
+        "Reflect 10.7.0.1 back to this device for on-device developer tools. Surge 5.102.0+ [IP Rewrite] 官方示例：让 Surge 充当 LocalDevVPN",
+        "支持 coredevice-toolkit (cdtk) 免电脑 CoreDevice RSD 极客工具链"
+      ]
+    },
+    "mickeu:m-0720a52bcf": {
+      "bullets": [
+        "国内外 IP, 运营商, ASN, ORG, 位置, 策略",
+        "IPv6",
+        "入口落地",
+        "SSID. 全字段默认开启(1), TF版长按模块可随时编辑参数. 提供 https://net-lsp-x.com 数据接口, 参数与模块参数相同. https://t.me/zhetengsha"
+      ]
+    },
+    "mickeu:m-a7ed3961b3": {
+      "bullets": [
+        "🛒 自动捕获拼多多登录凭证（CK），每日定时为「百亿补贴会员」页自动打卡签到并推送结果",
+        "首次使用：打开拼多多 → 百亿补贴会员打卡页一次，自动抓 CK",
+        "之后每天到点自动打卡",
+        "参数在模块详情页点开即可编辑"
+      ]
+    },
+    "mickeu:m-d4567996fc": {
+      "scopes": [
+        "我的"
+      ],
+      "bullets": [
+        "首次使用需安装慢慢买应用，之后点击进入[我的]页面以捕获Cookie，捕获成功后方可在商品详情页面查看比价内容"
+      ]
+    },
+    "mickeu:memorytraffic": {
+      "bullets": [
+        "内存 + 流量 + Tailscale 状态卡：会话状态、本机、DERP、出口、流量（TCP/UDP 连接数）、设备在线数与直连中继分布、设备列表",
+        "入站设备自动识别，参数页无需填写任何设备"
+      ]
+    },
+    "mickeu:memorytraffic-nx": {
+      "bullets": [
+        "内存 + 流量 + Tailscale 状态卡：会话状态、本机、DERP、出口、流量（TCP/UDP 连接数）、设备在线数与直连中继分布、设备列表",
+        "入站设备自动识别，参数页无需填写任何设备"
+      ]
+    },
+    "mickeu:miniwatts-realbattery": {
+      "bullets": [
+        "通过 CDTK 读取真实电芯电压 / 电池健康数据（需在 Minis 中运行 battery_server.py",
+        "WiFi 下可用）"
+      ]
+    },
+    "mickeu:mtproto_proxy": {
+      "bullets": [
+        "MTProto 代理模块，支持 Telegram 加速",
+        "ipv6 参数可编辑（true 启用 IPv6，false"
+      ]
+    },
+    "mickeu:scripts--autoreconnect--auto-reconnect": {
+      "bullets": [
+        "断线自动重连 + 定时巡检（同一脚本 v9 双触发）：自动检测所有\"叶子 select 组\"（不写死组名/数量，适配任意策略组配置）",
+        "v6 约束智能判定：MTProto 未开 ipv6 时自动不锁 v6 节点",
+        "需要锁定时自动实测候选节点的 v6 能力（无需手写 V6_NODES）",
+        "仅在真正切换节点时推送通知",
+        "可选 $argument 覆盖：V6_ONLY_GROUPS=需要锁 v6 的组(逗号分隔)、V6_NODES=手动指定 v6 节点(逗号分隔，不传则自动检测)"
+      ]
+    },
+    "mickeu:spotify": {
+      "scopes": [
+        "首页",
+        "播放页"
+      ],
+      "bullets": [
+        "会员配置、首页与播放页去广告，集成歌词补全和双语翻译（移植自 Reukix/ukix，本地脚本自托管）"
+      ]
+    },
+    "mickeu:tg-306fe0b9": {
+      "bullets": [
+        "打开 t.me 链接直接跳转至你选择的 Telegram 客户端",
+        "模块参数里填客户端名即可切换"
+      ]
+    },
+    "mickeu:unicom_panel": {
+      "bullets": [
+        "话费/语音/通用流量信息面板（含自动抓取 Cookie）",
+        "参数页可开关「抓取Cookie」与「显示已用通用流量」"
+      ]
+    },
+    "nobyda:surge--module--bahamutdailybonus": {
+      "bullets": [
+        "每日定时签到，包含主站签到、公会签到、动画疯答题等",
+        "模块参数可调整签到时间",
+        "\\n使用前需要进入BoxJs填写账号密码，BoxJs订阅链接可查看脚本注释"
+      ]
+    },
+    "nobyda:surge--module--bilicomicsdailybonus": {
+      "scopes": [
+        "我的"
+      ],
+      "bullets": [
+        "每日定时签到，模块参数可调整签到时间",
+        "\\n打开哔哩哔哩漫画APP点击\"我的\"即可获取cookie."
+      ]
+    },
+    "nobyda:surge--module--bilicomicsexchangepoints": {
+      "scopes": [
+        "设置"
+      ],
+      "bullets": [
+        "定时抢购积分商城物品，模块参数可调整抢购设置，该模块需使用\"哔哩哔哩漫画签到模块\"获取Cookie"
+      ]
+    },
+    "nobyda:surge--module--ctripdailybonus": {
+      "bullets": [
+        "每日定时签到，支持多账号",
+        "\\n登陆\"携程旅行\"微信小程序或\"携程网页版\"(https://m.ctrip.com/)可获取账号授权，填写模块参数可禁用脚本"
+      ]
+    },
+    "nobyda:surge--module--googlecaptcha": {
+      "scopes": [
+        "搜索"
+      ],
+      "bullets": [
+        "Google搜索内容时并发使用多个策略/策略组，以避免可能出现的人机验证",
+        "注意：需要在模块参数填写策略/策略组名的正则表达式"
+      ]
+    },
+    "nobyda:surge--module--ipa_install": {
+      "scopes": [
+        "频道"
+      ],
+      "bullets": [
+        "该模块可在iOS端辅助安装商店版或已签名IPA(需使用快捷指令 + Shu/Jsbox/pythonista), 查看脚本注释以了解具体方法",
+        "安装演示可查看TG频道 @NobyDa"
+      ]
+    },
+    "nobyda:surge--module--iqiyidailybonus": {
+      "bullets": [
+        "每日定时签到，模块参数可调整签到时间",
+        "\\n登陆爱奇艺网页版 https://m.ctrip.com/ 使用密码登录可获取签到Cookie."
+      ]
+    },
+    "nobyda:surge--module--kuaikancomicsdailybonus": {
+      "scopes": [
+        "我的"
+      ],
+      "bullets": [
+        "每日定时签到，模块参数可调整签到时间",
+        "\\n打开快看漫画APP点击\"我的\"即可获取cookie."
+      ]
+    },
+    "nobyda:surge--module--tiebadailybonus": {
+      "scopes": [
+        "我的"
+      ],
+      "bullets": [
+        "每日定时签到，模块参数可调整签到时间",
+        "\\n打开百度贴吧APP点击\"我的\"即可获取cookie."
+      ]
+    },
+    "nsringo-mapkit:archive--modules--iringo.location": {
+      "scopes": [
+        "设置"
+      ],
+      "bullets": [
+        "自定义「定位服务」\\n通过「基于网络的地区检测」结果始终为用户设置的地区"
+      ]
+    },
+    "nsringo-siri:archive--modules--siri_suggestions": {
+      "scopes": [
+        "搜索"
+      ],
+      "bullets": [
+        "(V1.5) 在聚焦搜索(Spotlight)和查询(Look Up)中启用Siri建议(Siri Suggestions)功能"
+      ]
+    },
+    "nsringo-siri:archive--modules--siri_suggestions.beta": {
+      "scopes": [
+        "搜索"
+      ],
+      "bullets": [
+        "(BETA) 在聚焦搜索(Spotlight)和查询(Look Up)中启用Siri建议(Siri Suggestions)功能"
+      ]
+    },
+    "nsringo-siri:archive--modules--siri_suggestions_for_acl4ssr": {
+      "scopes": [
+        "搜索"
+      ],
+      "bullets": [
+        "(V1.5) 在聚焦搜索(Spotlight)和查询(Look Up)中启用Siri建议(Siri Suggestions)功能"
+      ]
+    },
+    "nsringo-siri:archive--modules--siri_suggestions_for_apple": {
+      "scopes": [
+        "搜索"
+      ],
+      "bullets": [
+        "(V1.5) 在聚焦搜索(Spotlight)和查询(Look Up)中启用Siri建议(Siri Suggestions)功能"
+      ]
+    },
+    "nsringo-siri:archive--modules--siri_suggestions_for_apple_icon": {
+      "scopes": [
+        "搜索"
+      ],
+      "bullets": [
+        "(V1.5) 在聚焦搜索(Spotlight)和查询(Look Up)中启用Siri建议(Siri Suggestions)功能"
+      ]
+    },
+    "nsringo-siri:archive--modules--siri_suggestions_for_divineengine": {
+      "scopes": [
+        "搜索"
+      ],
+      "bullets": [
+        "(V1.5) 在聚焦搜索(Spotlight)和查询(Look Up)中启用Siri建议(Siri Suggestions)功能"
+      ]
+    },
+    "nsringo-siri:archive--modules--siri_suggestions_for_proxy": {
+      "scopes": [
+        "搜索"
+      ],
+      "bullets": [
+        "(V1.5) 在聚焦搜索(Spotlight)和查询(Look Up)中启用Siri建议(Siri Suggestions)功能"
+      ]
+    },
+    "nsringo-siri:archive--modules--siri_suggestions_for_surgio": {
+      "scopes": [
+        "搜索"
+      ],
+      "bullets": [
+        "(V1.5) 在聚焦搜索(Spotlight)和查询(Look Up)中启用Siri建议(Siri Suggestions)功能"
+      ]
+    },
+    "nsringo-siri:archive--modules--siri_suggestions_for_uppercase_proxy": {
+      "scopes": [
+        "搜索"
+      ],
+      "bullets": [
+        "(V1.5) 在聚焦搜索(Spotlight)和查询(Look Up)中启用Siri建议(Siri Suggestions)功能"
+      ]
+    },
+    "nsringo-siri:archive--modules--siri_suggestions_jp": {
+      "scopes": [
+        "搜索"
+      ],
+      "bullets": [
+        "(V1) 在聚焦搜索(Spotlight)和查询(Look Up)中启用Siri建议(Siri Suggestions)功能"
+      ]
+    },
+    "nsringo-siri:archive--modules--siri_suggestions_tw": {
+      "scopes": [
+        "搜索"
+      ],
+      "bullets": [
+        "(V1) 在聚焦搜索(Spotlight)和查询(Look Up)中启用Siri建议(Siri Suggestions)功能"
+      ]
+    },
+    "nsringo-siri:archive--modules--siri_suggestions_us": {
+      "scopes": [
+        "搜索"
+      ],
+      "bullets": [
+        "(V1) 在聚焦搜索(Spotlight)和查询(Look Up)中启用Siri建议(Siri Suggestions)功能"
+      ]
+    },
+    "nsringo-siri:debug--siri.beta": {
+      "scopes": [
+        "搜索"
+      ],
+      "bullets": [
+        "BETA: V1️⃣ \u0026 iOS 17.6⬇️\\n全面自定义「Siri与搜索」中的「Siri 建议」功能",
+        "\\n⚠️本模块不含自定义「Siri与搜索」中的「询问 Siri」功能"
+      ]
+    },
+    "nsringo-siri:debug--siri.macos.beta": {
+      "bullets": [
+        "BETA: V1️⃣ \u0026 macOS 14.5⬇️\\n全面自定义「Siri与聚焦」中的「Siri 建议」功能",
+        "\\n⚠️本模块不含自定义「Siri与聚焦」中的「询问 Siri」功能"
+      ]
+    },
+    "nuvora-f44c84:modules--12306-adblock-lite": {
+      "bullets": [
+        "0.1.0 测试版",
+        "直连放行 ad.12306.cn 并移除 getAdList 响应中的广告素材与倒计时参数",
+        "无外部脚本，不解密购票网关 mobile.12306.cn",
+        "需 Surge iOS 5.14+、重写、MITM 及已信任证书"
+      ]
+    },
+    "nuvora-f44c84:modules--amap-adblock": {
+      "scopes": [
+        "我的",
+        "订单"
+      ],
+      "bullets": [
+        "0.2.0 测试版",
+        "按接口结构清理我的任务、活动、推荐流、借钱及卡片内推广",
+        "保留订单收藏钱包足迹等功能",
+        "取消旧卡片白名单",
+        "需 Surge iOS 5.14+、重写、MITM 及已信任证书",
+        "先停用其他高德模块"
+      ]
+    },
+    "nuvora-f44c84:modules--bilibili-pcdn-block": {
+      "bullets": [
+        "0.1.0 测试版",
+        "使用 REJECT-NO-DROP 立即拒绝 B 站自营 MCDN、302 第三方调度及派欧云（PPIO）、白山云、臻选云、猫耳 FM 等 77 个 PCDN 域名与关键字，促使播放器毫秒级切换至阿里云/腾讯云等商业主干网备用 CDN（backup_url），缓解千兆宽带下播放卡顿与拖动转圈",
+        "纯规则，无需 MITM 或脚本"
+      ]
+    },
+    "nuvora-f44c84:modules--cf-autorank-0.1.10": {
+      "bullets": [
+        "每轮更新官方候选范围，省流默认1280个入口低流量初筛，再选最多320个下载测速、复测前十并加出口国旗",
+        "完整档初筛2560个",
+        "两个面板",
+        "省流下载样本预算约138MB，另计握手等开销"
+      ]
+    },
+    "nuvora-f44c84:modules--cf-autorank-0.1.11": {
+      "bullets": [
+        "每轮更新官方候选范围，省流默认1280个入口低流量初筛，再选最多160个下载测速、复测前十并加出口国旗",
+        "完整档初筛2560个",
+        "两个面板",
+        "省流下载样本预算约117MB，另计握手等开销"
+      ]
+    },
+    "nuvora-f44c84:modules--cf-autorank-0.1.12": {
+      "bullets": [
+        "每轮更新候选池",
+        "省流1280个轻量初筛、最多160个下载、前24个复测",
+        "仅发布10个通过YouTube Premium检测的入口，不足保留原列表",
+        "两个面板",
+        "下载样本约117MB，另计Premium页面及握手开销"
+      ]
+    },
+    "nuvora-f44c84:modules--cf-autorank-0.1.13": {
+      "bullets": [
+        "每轮更新候选池",
+        "省流1280个轻量初筛、最多160个下载、前24个复测",
+        "仅发布10个通过YouTube Premium检测的入口，不足保留原列表",
+        "后台读取失败有限重试",
+        "两个面板",
+        "下载样本约117MB，另计Premium页面及握手开销"
+      ]
+    },
+    "nuvora-f44c84:modules--cf-autorank-0.1.14": {
+      "bullets": [
+        "每轮更新候选池",
+        "省流1280个轻量初筛、最多160个下载、前24个复测",
+        "Premium不足10个时按需补选后备，最多额外复测24个",
+        "仅发布10个全部通过的入口，否则保留原列表",
+        "两个面板",
+        "省流下载样本约117MB，补选最多另加96MB，另计Premium页面及握手开销"
+      ]
+    },
+    "nuvora-f44c84:modules--cf-autorank-0.1.15": {
+      "bullets": [
+        "每轮更新候选池",
+        "省流1280个轻量初筛、最多160个下载、前24个复测",
+        "Premium不足10个时按需补选后备，最多额外复测24个",
+        "仅发布10个全部通过的入口，否则保留原列表",
+        "后台直连连接失败时按现有规则重试",
+        "测速始终指定被测CF入口",
+        "两个面板",
+        "省流下载样本约117MB，补选最多另加96MB，另计Premium页面及握手开销"
+      ]
+    },
+    "nuvora-f44c84:modules--cf-autorank-0.1.16": {
+      "bullets": [
+        "每轮更新候选池",
+        "省流1280个轻量初筛、最多160个下载、前24个先做Premium预检再复测",
+        "轻量初筛8–16并发自适应、检查最多4并发、下载复测独占时段",
+        "不足10个时按需补选后备，最多额外复测24个",
+        "仅发布10个全部通过的入口，否则保留原列表",
+        "后台直连连接失败时按现有规则重试",
+        "测速始终指定被测CF入口",
+        "两个面板"
+      ]
+    },
+    "nuvora-f44c84:modules--cf-autorank-0.1.17": {
+      "bullets": [
+        "每轮更新候选池",
+        "省流1280个轻量初筛、最多160个下载、前24个先做Premium与稳定性检查，再按首轮速度上界安排第二轮下载",
+        "入选仍须两次有效下载、三次Premium检测",
+        "轻量初筛8–16并发自适应、检查最多4并发、下载复测独占时段",
+        "不足10个时按需补选后备，最多额外复测24个",
+        "仅发布10个全部通过的入口，否则保留原列表",
+        "后台直连连接失败时按现有规则重试",
+        "测速始终指定被测CF入口"
+      ]
+    },
+    "nuvora-f44c84:modules--cf-autorank-0.1.18": {
+      "bullets": [
+        "每轮更新候选池",
+        "省流1280个轻量初筛、最多160个下载、前24个先做Premium与稳定性检查，再按首轮速度上界安排第二轮下载",
+        "入选仍须两次有效下载、三次Premium检测",
+        "轻量初筛8–16并发自适应、检查最多4并发、下载复测独占时段",
+        "不足10个时按需补选后备，最多额外复测24个",
+        "仅发布10个全部通过的入口，否则保留原列表",
+        "最终第三次Premium检测的明确连接错误最多尝试一次全新三检恢复，仍要求与原地区一致",
+        "失败通知可复制完整诊断"
+      ]
+    },
+    "nuvora-f44c84:modules--cf-autorank-0.1.19": {
+      "bullets": [
+        "每轮更新候选池",
+        "省流1280个IP全部首检，保留当前节点与随机探索，仅省去确定不需要的第二次轻筛",
+        "下载候选仍须双检合格，最多160个下载、前24个先做Premium与稳定性检查，再按首轮速度上界安排第二轮下载",
+        "入选仍须两次有效下载、三次Premium检测",
+        "首检8–16并发自适应，二检沿用已验证档位、检查最多4并发、下载复测独占时段",
+        "不足10个时按需补选后备，最多额外复测24个",
+        "仅发布10个全部通过的入口，否则保留原列表",
+        "最终第三次Premium检测的明确连接错误最多尝试一次全新三检恢复，仍要求与原地区一致"
+      ]
+    },
+    "nuvora-f44c84:modules--cf-autorank-0.1.20": {
+      "bullets": [
+        "每轮更新候选池",
+        "省流1280个IP全部首检，保留当前节点与随机探索，仅省去确定不需要的第二次轻筛",
+        "下载候选仍须双检合格，最多160个下载候选先做Premium首检，合格才下载初筛",
+        "前24个补足Premium双检与稳定性检查，再按首轮速度上界安排第二轮下载",
+        "入选仍须两次有效下载、三次Premium检测",
+        "首检8–16并发自适应，二检沿用已验证档位、检查最多4并发、下载复测独占时段",
+        "不足10个时按需补选后备，最多额外复测24个",
+        "仅发布10个全部通过的入口，否则保留原列表"
+      ]
+    },
+    "nuvora-f44c84:modules--cf-autorank-0.1.21": {
+      "bullets": [
+        "一键优选 10 个通过 YouTube Premium 检测的节点，自动同步后台",
+        "默认省流，完成后刷新订阅即可"
+      ]
+    },
+    "nuvora-f44c84:modules--cf-autorank-0.1.22": {
+      "bullets": [
+        "一键优选 10 个通过 YouTube Premium 检测的节点，自动同步后台",
+        "默认省流，完成后刷新订阅即可"
+      ]
+    },
+    "nuvora-f44c84:modules--cf-autorank-0.1.23": {
+      "bullets": [
+        "一键优选 10 个通过 YouTube Premium 检测的节点，自动同步后台",
+        "默认省流，完成后刷新订阅即可"
+      ]
+    },
+    "nuvora-f44c84:modules--cf-autorank-0.1.6": {
+      "bullets": [
+        "两个面板，带静态占位与独立脚本版本",
+        "支持完整优选和仅改名",
+        "保存后核对 IP、端口及名称",
+        "省流约100–200MB，完整约300–600MB"
+      ]
+    },
+    "nuvora-f44c84:modules--cf-autorank-0.1.7": {
+      "bullets": [
+        "两个面板，带静态占位与独立脚本版本",
+        "按实测出口国家加国旗，未知用🌐",
+        "支持完整优选和检测出口后改名",
+        "省流约100–200MB，完整约300–600MB"
+      ]
+    },
+    "nuvora-f44c84:modules--cf-autorank-0.1.8": {
+      "bullets": [
+        "两个面板，带静态占位与独立脚本版本",
+        "每次完整优选自动检测出口并以【国旗】 CF编号-IP命名，兼容订阅转换",
+        "未知用【🌐】",
+        "省流约100–200MB，完整约300–600MB"
+      ]
+    },
+    "nuvora-f44c84:modules--cf-autorank-0.1.9": {
+      "bullets": [
+        "每轮更新官方 IPv4 网段并抽样320个入口，含当前节点",
+        "自动选前十并加实测出口国旗",
+        "在线失败用缓存或内置备份",
+        "两个面板",
+        "默认省流约100–200MB，完整约300–600MB"
+      ]
+    },
+    "nuvora-f44c84:modules--didi-adblock-lite": {
+      "scopes": [
+        "弹窗",
+        "首页"
+      ],
+      "bullets": [
+        "0.1.0 测试版",
+        "拦截广告追踪域名，使用内置 JQ 与 Map Local 清理首页横幅、顺风车/代驾弹窗及推荐目的地",
+        "取消上游对导航栏与钱包的死板白名单，保留正常入口",
+        "无外部脚本，需 Surge iOS 5.14+、重写、MITM 及已信任证书"
+      ]
+    },
+    "nuvora-f44c84:modules--direct-link": {
+      "bullets": [
+        "0.1.0 测试版",
+        "在请求阶段自动解码并跳过知乎、CSDN、掘金、简书、QQ/QQ邮箱、微博的外链安全确认中转页，直接 302 跳转目标网址",
+        "无明文 URL 参数时自动放行",
+        "需脚本与 MITM"
+      ]
+    },
+    "nuvora-f44c84:modules--douban-splash-adblock": {
+      "scopes": [
+        "开屏",
+        "启动"
+      ],
+      "bullets": [
+        "清空豆瓣开屏预加载与展示接口的广告",
+        "需 Surge iOS 5.14.0+，开启重写与 MITM 并信任证书",
+        "只解密 api.douban.com",
+        "已缓存广告可能需要后续启动才消失"
+      ]
+    },
+    "nuvora-f44c84:modules--freshippo-adblock-lite": {
+      "scopes": [
+        "首页",
+        "搜索",
+        "我的"
+      ],
+      "bullets": [
+        "0.1.0 测试版",
+        "使用内置 JQ 与 Map Local",
+        "精简盒马首页、底栏、我的页面及推荐流",
+        "无外部脚本",
+        "采用场景白名单策略，若部分活动或搜索卡片未显示请停用",
+        "需 Surge iOS 5.14+、重写、MITM 及已信任证书"
+      ]
+    },
+    "nuvora-f44c84:modules--iringo-locationservice-us": {
+      "bullets": [
+        "0.1.0 测试版",
+        "仅改写 Apple 网络地区检测，默认 US",
+        "引用官方 LocationServices v1.0.1 远程脚本",
+        "需脚本和 MITM",
+        "支持，安装时停用其他同类定位模块"
+      ]
+    },
+    "nuvora-f44c84:modules--iringo-siri-spotlight": {
+      "scopes": [
+        "搜索"
+      ],
+      "bullets": [
+        "0.1.1 测试版",
+        "基于官方 NSRingo/Siri v4.2.7 脚本（由本仓库 raw 地址直供，规避 GitHub Releases 504 超时），解锁聚焦搜索（Spotlight）、长按“查询（Look Up）”、视觉智能与维基百科知识卡片，同时默认保持中文 Siri 交互（CountryCode=US, SiriLocale=zh_CN）",
+        "移除上游残留的 debug=1 调试开关",
+        "需脚本与 MITM"
+      ]
+    },
+    "nuvora-f44c84:modules--iringo-testflight": {
+      "bullets": [
+        "0.1.1 测试版",
+        "基于官方 NSRingo/TestFlight v3.4.0 脚本（由本仓库 raw 地址直供，规避 GitHub Releases 504 超时），解除 TestFlight 测试版 App 的国家或地区限制（默认 US），并开启 iOS / iPadOS / macOS 通用应用支持（Universal=true）",
+        "安装包域名 iosapps.itunes.apple.com 自动跳过代理直连下载",
+        "需脚本与 MITM"
+      ]
+    },
+    "nuvora-f44c84:modules--iringo-weatherkit-us": {
+      "scopes": [
+        "设置"
+      ],
+      "bullets": [
+        "0.1.1 测试版",
+        "使用官方 WeatherKit v3.3.2 脚本（由本仓库 raw 地址直供并每日自动巡检上游更新），默认美标 InstantCast AQI",
+        "保留上游天气、降水与预警设置",
+        "安装后停用其他 WeatherKit 模块及本地天气修复模块，避免重复匹配"
+      ]
+    },
+    "nuvora-f44c84:modules--miguvideo-adblock-lite": {
+      "bullets": [
+        "0.1.0 测试版",
+        "精确拦截 6 个域名",
+        "无需 MITM 或脚本",
+        "不保证移除品牌画面、倒计时及所有广告，异常时停用"
+      ]
+    },
+    "nuvora-f44c84:modules--umetrip-adblock-lite": {
+      "scopes": [
+        "开屏",
+        "首页",
+        "我的"
+      ],
+      "bullets": [
+        "0.2.1 测试版",
+        "拦截统计域名与开屏接口，精简首页及我的页面推广",
+        "响应脚本锁定上游固定提交（webview 引擎）",
+        "需重写、脚本、MITM 和已信任证书",
+        "先停用其他航旅过滤模块"
+      ]
+    },
+    "nuvora-f44c84:modules--wechat-miniprograms-adblock-lite": {
+      "bullets": [
+        "0.1.0 测试版",
+        "收录常用生活服务小程序（丰巢、顺丰、中通、EMS、美团点餐、收钱吧、星巴克、麦当劳、猫眼、微信充值等）广告过滤规则",
+        "剔除全部外部 JS 脚本与整域清空规则，不解密 12306",
+        "需 Surge iOS 5.14+、重写、MITM 及已信任证书"
+      ]
+    },
+    "nuvora-f44c84:modules--wechat-official-accounts-adblock-lite": {
+      "scopes": [
+        "搜索"
+      ],
+      "bullets": [
+        "0.1.0 测试版",
+        "拦截 wxs.qq.com 广告域名，并对公众号文章内广告、带货商品卡、正文搜索热词及底部推荐接口返回空对象",
+        "无外部脚本",
+        "需重写、MITM 及已信任证书"
+      ]
+    },
+    "nuvora-f44c84:modules--xiaoyuzhou-splash-adblock": {
+      "scopes": [
+        "开屏",
+        "首页",
+        "启动"
+      ],
+      "bullets": [
+        "过滤开屏，以及首页明确标记为运营推广或广告的横幅",
+        "保留普通推荐、编辑精选、榜单和顶部功能入口",
+        "需 Surge iOS 5.14+、重写、MITM 及已信任证书",
+        "更新后彻底退出并重开，缓存内容可能需后续启动才消失"
+      ]
+    },
+    "nuvora-f44c84:modules--youtube-llm-captions": {
+      "bullets": [
+        "0.1.0 测试版",
+        "连接自备字幕翻译后端",
+        "中文目标下中文字幕直接放行，合并完全重复的两行中文",
+        "脚本自动下载",
+        "需重写、脚本、MITM 与已信任证书",
+        "先停用旧字幕模块"
+      ]
+    },
+    "nuvora-f44c84:modules--youtube-premium-panel": {
+      "bullets": [
+        "0.1.1 测试版",
+        "检测当前分流或指定策略下的 YouTube Premium 地区可用性与个人月费参考价，自动显示实际落地的节点名称",
+        "校验完整 SPunlimited 购买入口，区分仅限 Lite、国家未验证与风控拦截",
+        "无需 MITM 或重写，远程脚本自动加载"
+      ]
+    },
+    "nuvora-f44c84:modules--zhibo8-adblock-lite": {
+      "bullets": [
+        "0.2.0 测试版",
+        "拦截 6 个域名（含 SNI/Host 匹配）及 7 个关联 IP，无需 MITM 或脚本",
+        "含 bifen3.qiumibao.com 与通用 SDK 域名，若比分刷新或其他 App 异常请停用"
+      ]
+    },
+    "nuvora-f44c84:src--cf-autorank--module": {
+      "bullets": [
+        "一键优选 10 个出口地区与 YouTube Premium 检测地区一致的节点，自动同步后台",
+        "默认省流，完成后刷新订阅即可"
+      ]
+    },
+    "rabbit-spec:module--panel--net-lsp-x--moore--net-lsp-x": {
+      "scopes": [
+        "设置"
+      ],
+      "bullets": [
+        "国内外 IP, 运营商, ASN, ORG, 位置, 策略",
+        "IPv6",
+        "入口落地",
+        "SSID. 自己设置对应域名的分流.",
+        "支持网络变化时进行查询通知. 提供 https://net-lsp-x.com 数据接口, 参数与模块参数相同. https://t.me/zhetengsha"
+      ]
+    },
+    "rabbit-spec:module--panel--surge-pro--moore--surgepro": {
+      "scopes": [
+        "启动"
+      ],
+      "bullets": [
+        "显示Surge的启动时间"
+      ]
+    },
+    "rabbit-spec:module--spec--baidu_index--moore--baidu_index": {
+      "scopes": [
+        "搜索"
+      ],
+      "bullets": [
+        "纯净搜索 @key"
+      ]
+    },
+    "rabbit-spec:module--spec--googlerewrite--moore--googlerewrite": {
+      "scopes": [
+        "搜索"
+      ],
+      "bullets": [
+        "Safari 谷歌搜索重定向（Surge）"
+      ]
+    },
+    "rabbit-spec:module--spec--siri-llm--siri.llm": {
+      "scopes": [
+        "设置"
+      ],
+      "bullets": [
+        "把 Siri 的通用问答和画图改成用你自己的大模型，写作工具和视觉智能也一并接管，每一项都能单独开关",
+        "\\n支持 Grok / Claude / GPT / Gemini / DeepSeek 和 OpenAI 兼容中转，设置面板里还能添加自己的服务商",
+        "\\n密钥和模型名可以在模块参数里填，也可以在设置面板里改：iOS 设置 \u003e 千问 \u003e 反馈与申诉",
+        "\\n状态看 Surge 的面板"
+      ]
+    },
+    "sirillm-siri-llm:siri.llm": {
+      "scopes": [
+        "设置"
+      ],
+      "bullets": [
+        "把 Siri 的通用问答和画图改成用你自己的大模型，写作工具和视觉智能也一并接管，每一项都能单独开关",
+        "\\n支持 Grok / Claude / ChatGPT / Gemini / DeepSeek 和 OpenAI 兼容中转，设置面板里还能添加自己的服务商",
+        "\\n密钥和模型名可以在模块参数里填，也可以在设置面板里改：iOS 设置 \u003e 千问 \u003e 反馈与申诉",
+        "\\n状态看 Surge 的面板"
+      ]
+    },
+    "sirillm-siri-llm:siri.llm.shadowrocket": {
+      "scopes": [
+        "设置"
+      ],
+      "bullets": [
+        "把 Siri 的通用问答和画图改成用你自己的大模型，写作工具和视觉智能也一并接管，每一项都能单独开关",
+        "支持 Grok / Claude / ChatGPT / Gemini / DeepSeek 和 OpenAI 兼容中转，设置面板里还能添加自己的服务商",
+        "密钥和模型名在设置面板里填写：iOS 设置 \u003e 千问 \u003e 反馈与申诉"
+      ]
+    },
+    "sub-store:config--surge": {
+      "scopes": [
+        "设置"
+      ],
+      "bullets": [
+        "支持 Surge 正式版的参数设置功能. 测落地功能 ability: http-client-policy, 同步配置的定时 cronexp: 55 23 * * *"
+      ]
+    },
+    "sub-store:config--surge-beta": {
+      "scopes": [
+        "设置"
+      ],
+      "bullets": [
+        "支持 Surge 正式版的参数设置功能. 测落地功能 ability: http-client-policy, 同步配置的定时 cronexp: 55 23 * * *"
+      ]
+    },
+    "sukkaw-surge:modules--sukka_surge_network_test_domain": {
+      "scopes": [
+        "设置"
+      ],
+      "bullets": [
+        "设置 Surge 网络检测地址为 Vivo 和 Cloudflare"
+      ]
+    },
+    "tickmao:surge--module--substore": {
+      "scopes": [
+        "设置"
+      ],
+      "bullets": [
+        "支持 Surge 正式版的参数设置功能. 测落地功能 ability: http-client-policy, 同步配置的定时 cronexp: 55 23 * * *"
+      ]
+    },
+    "ty7817:app-_-d00d8102": {
+      "scopes": [
+        "开屏"
+      ],
+      "bullets": [
+        "整合GitHub主流开源规则：广告平台拦截+开屏广告+局内广告+防检测，覆盖微博/抖音/小红书/知乎/微信/B站/高德/优酷等"
+      ]
+    },
+    "ty7817:jkbd-noads": {
+      "scopes": [
+        "开屏"
+      ],
+      "bullets": [
+        "按驾考宝典官方《第三方SDK目录》里登记的广告 SDK 做域名拦截：穿山甲（头条广告）、百度联盟、优量汇（腾讯广告）、移动安全联盟监测，以及开屏广告域名 scs.kakamobi.cn",
+        "仅拦截广告素材与广告请求，不动题库、视频课、登录等业务域名"
+      ]
+    },
+    "ty7817:m-ae755edf9e": {
+      "bullets": [
+        "只保留能正常渲染的面板：流量统计 / 订阅流量",
+        "自动化脚本不占用面板位"
+      ]
+    },
+    "vaerios-nyora:module--google-rewrite-4358a84a": {
+      "scopes": [
+        "搜索"
+      ],
+      "bullets": [
+        "谷歌搜索重定向"
+      ]
+    },
+    "vaerios-nyora:module--youtube-for-safari-025811b4": {
+      "bullets": [
+        "Safari YouTube 2.0.0：播放请求参数规避视频广告，并清理独立展示广告卡片",
+        "不改写播放器广告字段、不阻断媒体、不自动点击跳过",
+        "网站参数未公开，失效时关闭此模块"
+      ]
+    },
+    "vfelix7:surge--module--ippure_surge": {
+      "bullets": [
+        "用 IPPure 检测出口 IP 的纯净度，分档、名称和颜色跟官网一致",
+        "同时显示住宅/机房、原生/广播、ASN 和运营商"
+      ]
+    },
+    "vfelix7:surge--module--media_ai_unlock_surge": {
+      "bullets": [
+        "检测 YouTube Premium、Netflix、Disney+、ChatGPT、Claude、Gemini 在当前分流或指定策略下是否解锁",
+        "每次检测约下载 2–3 MB"
+      ]
+    },
+    "vfelix7:surge--module--po0-firewall-offset": {
+      "bullets": [
+        "调用 po0 防火墙 API 将本机当前出口 IP 加入白名单",
+        "支持多 token（英文逗号分割，对应多台机器），network-changed 事件与每 10 分钟 cron 自动触发，附带手动刷新面板"
+      ]
+    },
+    "vfelix7:surge--module--script_bench_surge": {
+      "bullets": [
+        "和 Egern 对比脚本引擎：用快捷指令请求 http://example.com/bench/light 测每次调用的固定开销，/bench/heavy 测计算速度",
+        "测完关掉本模块"
+      ]
+    },
+    "vfelix7:surge--module--surge_memory_panel": {
+      "scopes": [
+        "首页"
+      ],
+      "bullets": [
+        "在 Surge 首页显示引擎内存占用、活跃请求数和运行时长，数据来自本机 HTTP API 的 /v1/metrics，只连 127.0.0.1 不出网",
+        "需先在 [General] 开启 http-api"
+      ]
+    },
+    "xingjiu29-atour:atour": {
+      "scopes": [
+        "首页",
+        "搜索",
+        "我的"
+      ],
+      "bullets": [
+        "精简首页",
+        "精简搜索页",
+        "精简我的页",
+        "支持自定义首页/搜索页/我的页"
+      ]
+    },
+    "xingjiu29-freshippo:freshippo": {
+      "scopes": [
+        "开屏",
+        "弹窗",
+        "首页",
+        "购物车",
+        "我的"
+      ],
+      "bullets": [
+        "移除开屏广告、移除弹窗广告、精简首页、精简购物车页、精简我的页",
+        "支持自定义我的页"
+      ]
+    },
+    "xingjiu29-h-would-group:h-would-group-6e9bdfe2": {
+      "scopes": [
+        "弹窗",
+        "首页",
+        "搜索",
+        "我的"
+      ],
+      "bullets": [
+        "移除华住会弹窗广告、搜索推荐词、酒店详情页附近推荐",
+        "精简首页/我的页/会员页",
+        "支持自定义部分底栏",
+        "支持自定义首页/我的页"
+      ]
+    },
+    "xingjiu29-hilton:hilton": {
+      "scopes": [
+        "开屏",
+        "弹窗",
+        "首页",
+        "搜索",
+        "我的"
+      ],
+      "bullets": [
+        "移除开屏广告、弹窗广告、悬浮广告",
+        "精简首页/我的页/搜索页",
+        "支持自定义首页/我的页/搜索页"
+      ]
+    },
+    "xingjiu29-jin-jiang-hotels:jin-jiang-hotels-e5a2f765": {
+      "scopes": [
+        "开屏",
+        "弹窗",
+        "首页",
+        "我的"
+      ],
+      "bullets": [
+        "移除锦江荟开屏广告、弹窗广告、精简首页",
+        "精简我的页",
+        "支持自定义隐藏底部「问AI或按住说话」、首页活动模块、我的页Plus卡与详情页附近酒店"
+      ]
+    },
+    "xingjiu29-kfc:kfc": {
+      "scopes": [
+        "弹窗",
+        "首页",
+        "启动"
+      ],
+      "bullets": [
+        "移除启动广告",
+        "移除弹窗广告",
+        "精简首页",
+        "精简会员中心页",
+        "精简外送到家/到店自取页",
+        "支持自定义首页/会员中心页/外送到家/到店自取页"
+      ]
+    },
+    "xingjiu29-luckincoffee:luckincoffee": {
+      "scopes": [
+        "开屏",
+        "弹窗",
+        "首页",
+        "我的"
+      ],
+      "bullets": [
+        "移除开屏广告、首页/菜单页弹窗、我的页促销双卡与横幅广告、菜单页分类间横幅广告、新人/AR营销弹窗、任务推送条、跑马灯及底栏「特惠」角标",
+        "支持自定义隐藏首页中部促销三卡片、AI Lucky 悬浮球、首页底部即享商品瀑布流、我的页小幸运、礼品卡及咖啡日历"
+      ]
+    },
+    "xingjiu29-maoyan:maoyan": {
+      "scopes": [
+        "首页",
+        "搜索",
+        "我的"
+      ],
+      "bullets": [
+        "精简首页及各分页/演出页及各分页/搜索页/我的页",
+        "支持自定义首页/搜索页/演出页/我的页"
+      ]
+    },
+    "xingjiu29-taobao:taobao": {
+      "scopes": [
+        "开屏",
+        "弹窗",
+        "首页",
+        "信息流",
+        "搜索",
+        "消息",
+        "购物车",
+        "商详",
+        "下单",
+        "我的",
+        "订单",
+        "发现",
+        "频道"
+      ],
+      "bullets": [
+        "移除开屏广告与弹窗广告",
+        "移除「首页」金刚区图标栏、信息流广告与营销卡片、支持自定义顶栏频道",
+        "移除「消息页」AI购物助手、移除购物车底部瀑布流",
+        "精简「我的」页面",
+        "移除「搜索页」搜索发现、热搜榜与搜索框滚动热词",
+        "移除商详页底部促销词条、SKU顶部保障等浮条、顶部搜索框滚动词及底部看了又看瀑布流",
+        "移除下单确认页顶部轮播与顺手买",
+        "精简闪购页"
+      ]
+    },
+    "xingjiu29-youku:youku": {
+      "scopes": [
+        "开屏",
+        "弹窗",
+        "搜索",
+        "我的",
+        "播放页",
+        "启动"
+      ],
+      "bullets": [
+        "移除优酷全场景广告（开屏、前贴片、暂停、悬浮弹窗、搜索、我的页、播放页与讨论区广告） 内置 46 项精细独立开关 并在 App「我的 → 资产 · 服务 → Youku」内置开关面板 卸载重装后冷启动至少2次后生效"
+      ]
+    },
+    "xingjiu29-zhihu:zhihu": {
+      "scopes": [
+        "开屏",
+        "首页",
+        "信息流",
+        "搜索",
+        "我的"
+      ],
+      "bullets": [
+        "移除开屏/首页Banner/信息流/搜索/回答等全场景广告",
+        "支持插件开关及App内「首页/我的页-侧边栏-Zhihu」控制隐藏/恢复60项细分开关"
+      ]
+    },
+    "xream-scripts:surge--modules--auto-network--network-disabled-5ca8a644": {
+      "scopes": [
+        "设置"
+      ],
+      "bullets": [
+        "设置 包含所有网络请求"
+      ]
+    },
+    "xream-scripts:surge--modules--auto-network--network-enabled-d600d6fc": {
+      "scopes": [
+        "设置"
+      ],
+      "bullets": [
+        "设置 包含所有网络请求"
+      ]
+    },
+    "xream-scripts:surge--modules--baidu_input_enhanced--baidu_input_enhanced": {
+      "scopes": [
+        "搜索"
+      ],
+      "bullets": [
+        "搜索第一项插入 ChatGPT/Gemini, 链接 改为 Google"
+      ]
+    },
+    "xream-scripts:surge--modules--dns--dns": {
+      "bullets": [
+        "纯脚本实现 DNS 查询,",
+        "支持 EDNS Client Subnet (ECS)"
+      ]
+    },
+    "xream-scripts:surge--modules--network-info--net-lsp-beta": {
+      "scopes": [
+        "设置"
+      ],
+      "bullets": [
+        "国内外 IP, 运营商, ASN, ORG, 位置, 策略",
+        "IPv6",
+        "入口落地",
+        "SSID. 自己设置对应域名的分流.",
+        "支持网络变化时进行查询通知. 提供 https://net-lsp-x.com 数据接口, 参数与模块参数相同. https://t.me/zhetengsha"
+      ]
+    },
+    "xream-scripts:surge--modules--network-info--net-lsp-x": {
+      "scopes": [
+        "设置"
+      ],
+      "bullets": [
+        "国内外 IP, 运营商, ASN, ORG, 位置, 策略",
+        "IPv6",
+        "入口落地",
+        "SSID. 自己设置对应域名的分流.",
+        "支持网络变化时进行查询通知. 提供 https://net-lsp-x.com 数据接口, 参数与模块参数相同. https://t.me/zhetengsha"
+      ]
+    },
+    "xream-scripts:surge--modules--network-info--network-info": {
+      "scopes": [
+        "设置"
+      ],
+      "bullets": [
+        "包含国内和国外. 自己设置对应域名的分流"
+      ]
+    },
+    "yxjxx:backup--bilibili": {
+      "scopes": [
+        "开屏",
+        "播放页"
+      ],
+      "bullets": [
+        "开屏页广告,推荐页广告,动态(推荐话题和列表广告),视频播放页面(up主推荐广告,相关推荐广告)"
+      ]
+    },
+    "yxjxx:googlecn2com": {
+      "scopes": [
+        "搜索"
+      ],
+      "bullets": [
+        "Google 搜索从 google.cn 自动跳转到 google.com"
+      ]
+    },
+    "zhiaon-modules:baidu-tieba-checkin": {
+      "bullets": [
+        "百度贴吧每日签到：自动捕获登录 Cookie，按设定时间调度签到，关闭自动签到后仍可手动运行",
+        "账号信息仅保存在本机"
+      ]
+    },
+    "zhiaon-modules:bili-checkin": {
+      "bullets": [
+        "打开哔哩哔哩时自动弹出带二维码的通知，扫码即可保存登录态（仅存本机）",
+        "支持直播每日签到、每日任务状态，可选分享与投币，按设定时间自动执行并通知"
+      ]
+    },
+    "zhiaon-modules:caiyun-weather": {
+      "scopes": [
+        "首页"
+      ],
+      "bullets": [
+        "彩云天气净化与会员解锁：拦截广告请求，清空首页活动与推荐位，改写会员接口返回长期 SVIP，为卫星云图与 48 小时预报请求补充鉴权头"
+      ]
+    },
+    "zhiaon-modules:cf-ip-optimizer": {
+      "bullets": [
+        "Cloudflare 官方 IP 段优选：以 DIRECT 直连测速，扫描期间仅 speed.cloudflare.com 走固定地址并直连，结束后恢复",
+        "结果在网页工作台查看与调整"
+      ]
+    },
+    "zhiaon-modules:chatgpt-status-panel": {
+      "bullets": [
+        "面板实时显示当前出口节点的 ChatGPT 可用性：地区、节点、IP、延迟，以及网页/会话/接口三项探测结果，并给出可直接照做的建议",
+        "图标随状态变色"
+      ]
+    },
+    "zhiaon-modules:coolapk": {
+      "bullets": [
+        "清理酷安三个列表接口中明确标记为 sponsorCard 的推广卡片",
+        "普通推荐、热帖与未知结构原样放行，全广告页为避免分页异常保留原响应"
+      ]
+    },
+    "zhiaon-modules:domaincollector": {
+      "bullets": [
+        "本地采集命中域名并生成分流规则候选：按 60 秒合并同一域名的命中次数，提供管理页面查看与导出",
+        "无需 MITM",
+        "无法覆盖 IP 直连、预匹配或更早终结的规则，采集规则需放在普通规则最前，不会自动写入配置"
+      ]
+    },
+    "zhiaon-modules:earthquake-alert": {
+      "bullets": [
+        "中国地震台网速报提醒：按手动填写的位置与半径筛选地震事件，为新事件发送带系统声音的通知",
+        "这是震后速报，不是震前预警",
+        "脚本不能读取手机 GPS"
+      ]
+    },
+    "zhiaon-modules:episode-watch": {
+      "scopes": [
+        "搜索"
+      ],
+      "bullets": [
+        "追更提醒：从 360 影视、优酷、腾讯视频搜索中文剧，Bangumi 与 TVmaze 补充信息，仅匹配精确的正片更新标记，首次静默、跨源去重后通知"
+      ]
+    },
+    "zhiaon-modules:fanqie": {
+      "bullets": [
+        "番茄小说去广告：拦截广告素材、广告 SDK 与统计回传域名，保留正文、书架与抖音商城等共享电商链路",
+        "番茄存在证书固定，模块以域名与规则集为主，不依赖脚本改写接口"
+      ]
+    },
+    "zhiaon-modules:going-out-weather": {
+      "bullets": [
+        "出门天气卡：显示当前天气与体感、今日高低温、降水概率与雨量、湿度风力、紫外线、空气质量、日出日落、气压能见度阵风及未来 6 小时逐时预报，并给出雨伞、穿衣、运动、体感四项出门指数",
+        "每天 07:30 推送摘要"
+      ]
+    },
+    "zhiaon-modules:hongguo": {
+      "bullets": [
+        "红果短剧去广告：域名与广告 SDK 规则，并对正常业务域内的 /api/ad/ 请求返回空 JSON",
+        "接口内下发的广告需该响应改写才能拦截，需开启 MITM",
+        "若遇证书固定导致异常可停用本模块"
+      ]
+    },
+    "zhiaon-modules:ikuuu": {
+      "bullets": [
+        "iKuuu 每日签到：按设定时间签到，另有每 10 分钟本地补签检查",
+        "Cookie 失效时等待重新登录，当天成功后不重复提交，可选通知服务器回执与剩余流量"
+      ]
+    },
+    "zhiaon-modules:ipinfo": {
+      "bullets": [
+        "网络 IP 信息面板：显示本机公网 IP，以及各策略组的真实入口 IP 与节点落地 IP、位置与运营商",
+        "兜底组常驻不受参数影响，首行显示 Wi-Fi 名"
+      ]
+    },
+    "zhiaon-modules:ippurity": {
+      "bullets": [
+        "出口风险面板：显示 IP、位置、ASN、风险分与 VPN/代理/Tor/机房标签，可点击刷新，每 30 分钟自动刷新",
+        "风险分不是纯净度百分比，未匹配不代表安全"
+      ]
+    },
+    "zhiaon-modules:jichang": {
+      "bullets": [
+        "机场流量面板：填写机场名、订阅链接与每月重置日，显示各机场已用与剩余流量",
+        "不用的组留空即可"
+      ]
+    },
+    "zhiaon-modules:maoyan": {
+      "scopes": [
+        "下单",
+        "订单"
+      ],
+      "bullets": [
+        "查看实时票房、热映和待映影片",
+        "可填写活动名称、开售时间及猫眼购票链接，开启开售前提醒，并从通知直达官方页面",
+        "自动下单未接入",
+        "auto_ticket仅作默认关闭的状态标记，不会提交订单或支付"
+      ]
+    },
+    "zhiaon-modules:memory-traffic": {
+      "scopes": [
+        "启动"
+      ],
+      "bullets": [
+        "分区显示 Surge 内存与50 MiB参考条、精确运行时长及估算启动时间、非回环接口速率与计数明细",
+        "自动识别 Tailscale 策略，展示 IPv4/IPv6、DERP连接统计、出口、TCP/UDP、设备在线/离线/未知及路由/延迟/有单位的最近活动",
+        "内置 MCP 只读，无需端口或密钥",
+        "进入面板时检查刷新（间隔10秒）"
+      ]
+    },
+    "zhiaon-modules:network-info": {
+      "bullets": [
+        "查询并展示当前网络信息：直连与落地 IP、运营商与位置、代理策略、SSID 与局域网地址",
+        "支持通知推送与 Surge 面板定时刷新显示"
+      ]
+    },
+    "zhiaon-modules:nodeseek-checkin": {
+      "bullets": [
+        "自动抓取或手动填写 Cookie，每日定时随机领取 NodeSeek 鸡腿",
+        "无面板，支持自动签到、Cookie 抓取、失败通知及 Telegram Bot 详细推送与 Cookie 到期提醒"
+      ]
+    },
+    "zhiaon-modules:pako-adblock": {
+      "scopes": [
+        "开屏"
+      ],
+      "bullets": [
+        "拦截插件中列出的开屏广告、广告接口及相关广告资源请求"
+      ]
+    },
+    "zhiaon-modules:pdd-checkin-points": {
+      "bullets": [
+        "百亿补贴会员页每日自动打卡：在拼多多 App 打开一次会员打卡页即可自动抓取并保存本机 AccessToken 与 Cookie 等登录凭证，按设定时间先查状态再提交打卡并复查积分与连续天数",
+        "支持修改执行时间、手动填写 Token、关闭自动打卡或失败通知"
+      ]
+    },
+    "zhiaon-modules:pinduoduo": {
+      "scopes": [
+        "开屏",
+        "首页"
+      ],
+      "bullets": [
+        "拼多多去广告：过滤首页接口中明确标记的推广商品，开屏接口返回已观察到的空结果",
+        "未知结构与全广告页原样放行"
+      ]
+    },
+    "zhiaon-modules:pingme-auto": {
+      "bullets": [
+        "自动抓取多个账号凭据并按定时执行签到与视频奖励",
+        "运行后输出每个账号的余额、签到与视频结果，到结算时间推送当日汇总"
+      ]
+    },
+    "zhiaon-modules:salary-widget": {
+      "bullets": [
+        "今日入账面板：显示今日收入、预计总额、计薪工时、工作进度、两段用餐休息与下班倒计时，以及本月累计与含本班合计",
+        "纯本地计算，每 60 秒刷新"
+      ]
+    },
+    "zhiaon-modules:spotify-enhance": {
+      "bullets": [
+        "移除音频广告并恢复歌手列表正常展示，可选移除底栏创建按钮、关闭 Apple 设备接力",
+        "通过百度翻译 API 将非中文歌词汉化"
+      ]
+    },
+    "zhiaon-modules:surge-runtime": {
+      "scopes": [
+        "启动"
+      ],
+      "bullets": [
+        "Surge 运行监控卡片：显示运行时长、启动时间、配置重载、物理内存、采样峰值与活动连接",
+        "20 秒内连点两次刷新才会重启引擎",
+        "需 Surge iOS 6 以上并开启 http-api-mcp"
+      ]
+    },
+    "zhiaon-modules:taobao": {
+      "scopes": [
+        "开屏",
+        "搜索",
+        "购物车",
+        "订单"
+      ],
+      "bullets": [
+        "淘宝开屏净化：仅处理开屏接口中明确标记的广告容器，关闭开屏控制字段并清空广告素材地址",
+        "商品、搜索、购物车、订单与支付数据原样保留",
+        "需开启脚本与 MITM 并信任 Surge CA"
+      ]
+    },
+    "zhiaon-modules:tf-monitor": {
+      "bullets": [
+        "TestFlight 名额监控：按分钟步进检查多个公开 TF 链接，名额重新开放或状态变化时通知",
+        "多链接独立去重，不强制唤醒，不自动报名"
+      ]
+    },
+    "zhiaon-modules:tg-client-jump": {
+      "bullets": [
+        "打开 t.me 链接时交给指定的第三方 Telegram 客户端",
+        "参数里填客户端名字即可自动识别对应 scheme，支持 Nicegram、Swiftgram、Turrit、iMe、Plus、Telegram X 等",
+        "留空则不拦截，原样放行"
+      ]
+    },
+    "zhiaon-modules:trakt-zh-redirect": {
+      "scopes": [
+        "搜索"
+      ],
+      "bullets": [
+        "为 Trakt 电影、剧集与单集详情补全简体中文标题和简介，并在简介中添加 Infuse、Forward 与 Rex 搜索跳转链接"
+      ]
+    },
+    "zhiaon-modules:wetalk-auto": {
+      "bullets": [
+        "自动抓取账号凭据并按定时执行签到与刷视频奖励",
+        "运行后输出每个账号的余额、签到与视频结果，到结算时间推送当日汇总"
+      ]
+    },
+    "zhiaon-modules:xiaoheihe-checkin": {
+      "bullets": [
+        "打开小黑盒App自动获取Cookie与签名参数，按设定时间每日定时发起签到",
+        "凭据仅保存在本机，通知内容脱敏"
+      ]
+    },
+    "zhiaon-modules:xiaohongshu-adblock": {
+      "scopes": [
+        "开屏",
+        "弹窗",
+        "信息流",
+        "搜索",
+        "评论"
+      ],
+      "bullets": [
+        "拦截小红书 QUIC 流量，替换惊喜弹窗与信息流推广接口为空响应，清除评论区图片水印，并对搜索、开屏、详情、信息流与水印接口应用净化脚本"
+      ]
+    },
+    "zhiaon-modules:youtube-adblock": {
+      "scopes": [
+        "信息流"
+      ],
+      "bullets": [
+        "拦截 YouTube 播放与信息流接口的广告配置，提供后台播放、字幕目标语言与日志记录开关",
+        "依赖当前 YouTube 接口协议与 MITM"
+      ]
+    },
+    "zqzess:surge--module--qmusicad": {
+      "scopes": [
+        "开屏"
+      ],
+      "bullets": [
+        "屏蔽qq音乐开屏广告"
+      ]
+    },
+    "zqzess:surge--module--qsearch": {
+      "scopes": [
+        "搜索",
+        "设置"
+      ],
+      "bullets": [
+        "Safari全能搜索百度版(需要把Safari的搜索引擎设置为：百度)，搜索示例:gg 充电宝,已适配chrome，bd+搜索词可切换百度"
+      ]
+    },
+    "zqzess:surge--module--qsearchddg": {
+      "scopes": [
+        "搜索",
+        "设置"
+      ],
+      "bullets": [
+        "改版Safari全能搜索(需要把Safari的搜索引擎设置为：DuckDuckGo)"
+      ]
+    },
+    "zqzess:surge--module--qsearchmac": {
+      "scopes": [
+        "搜索",
+        "设置"
+      ],
+      "bullets": [
+        "全能搜索，适配多浏览器(需要把的搜索引擎设置为：百度)，搜索示例:gg 充电宝"
+      ]
+    },
+    "zqzess:surge--module--rewrite": {
+      "scopes": [
+        "搜索"
+      ],
+      "bullets": [
+        "谷歌搜索重定向"
+      ]
+    },
+    "zqzess:surge--module--timecard": {
+      "bullets": [
+        "通过panel显示节假日倒计时，节日当天早上有提醒",
+        "by @smartmimi"
+      ]
+    }
+  }
+}
