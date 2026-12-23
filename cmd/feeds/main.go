@@ -12,6 +12,7 @@ import (
 	"time"
 
 	"github.com/KolaFlow/catalog/internal/catalogmeta"
+	"github.com/KolaFlow/catalog/internal/catalogsync"
 	"github.com/KolaFlow/catalog/internal/dcsource"
 	"github.com/KolaFlow/catalog/internal/mtprotodc"
 	"github.com/KolaFlow/catalog/internal/ruleset"
@@ -50,6 +51,8 @@ func main() {
 		err = trackUpdatesRun(args)
 	case "check-script-links":
 		err = checkScriptLinksRun(args)
+	case "catalog-sync":
+		err = catalogSyncRun(args)
 	case "-h", "--help", "help":
 		usage()
 		return
@@ -79,7 +82,8 @@ func usage() {
   ruleset-health      基于基线文件检查外部规则集可用性与条目数漂移
   upstream-watch      采集上游模块内容指纹并比对基线
   track-updates       对比目录快照与分节指纹，更新 status.json 和 changelog.json
-  check-script-links  并发只读探测外链脚本可用性，更新 status.json 的 linkCheck`)
+  check-script-links  并发只读探测外链脚本可用性，更新 status.json 的 linkCheck
+  catalog-sync        纯 Go 构建或校验多源分片目录快照（build / verify）`)
 }
 
 func repoRoot() string {
@@ -354,4 +358,68 @@ func checkScriptLinksRun(args []string) error {
 	fmt.Printf("Probed %d script URLs: ok=%d dead=%d unknown=%d\n",
 		res.Probed, res.OK, res.Dead, res.Unknown)
 	return nil
+}
+
+func catalogSyncRun(args []string) error {
+	if len(args) == 0 {
+		return errors.New("用法：feeds catalog-sync <build|verify> [参数]")
+	}
+	sub, rest := args[0], args[1:]
+	switch sub {
+	case "verify":
+		if len(rest) != 1 {
+			return errors.New("用法：feeds catalog-sync verify <snapshot-dir>")
+		}
+		idx, err := catalogsync.VerifySnapshot(rest[0])
+		if err != nil {
+			return err
+		}
+		fmt.Printf("verified %s (%d modules across %d sources)\n",
+			idx.SnapshotVersion, idx.Summary.TotalModules, idx.Summary.TotalSources)
+		return nil
+	case "build":
+		flags := flag.NewFlagSet("catalog-sync build", flag.ExitOnError)
+		taxonomy := flags.String("taxonomy", "catalog/taxonomy.json", "分类配置")
+		sources := flags.String("sources", "catalog/sources.json", "来源清单")
+		outDir := flags.String("out", "", "输出目录（必填）")
+		prevDir := flags.String("previous-dir", "", "上一版快照目录（用于单源失败回退）")
+		cacheFile := flags.String("cache-file", "", "增量 blob 缓存 JSON")
+		metaOut := flags.String("meta-out", "", "输出分节指纹与外链脚本 URL JSON")
+		tokenEnv := flags.String("token-env", "GITHUB_TOKEN", "读取 GitHub Token 的环境变量名")
+		workers := flags.Int("workers", 12, "并发拉取数")
+		verbose := flags.Bool("verbose", false, "输出每个源的进度")
+		if err := flags.Parse(rest); err != nil {
+			return err
+		}
+		if *outDir == "" {
+			return errors.New("缺少 --out")
+		}
+		token := ""
+		if *tokenEnv != "" {
+			token = os.Getenv(*tokenEnv)
+		}
+		idx, err := catalogsync.BuildSnapshot(catalogsync.BuildOptions{
+			TaxonomyPath: *taxonomy,
+			SourcesPath:  *sources,
+			OutDir:       *outDir,
+			PreviousDir:  *prevDir,
+			CacheFile:    *cacheFile,
+			MetaOut:      *metaOut,
+			Token:        token,
+			Workers:      *workers,
+			Verbose:      *verbose,
+		})
+		if err != nil {
+			return err
+		}
+		if _, err := catalogsync.VerifySnapshot(*outDir); err != nil {
+			return err
+		}
+		fmt.Printf("built %s (%d modules, %d sources, %d unmapped, %d fallbacks)\n",
+			idx.SnapshotVersion, idx.Summary.TotalModules, idx.Summary.TotalSources,
+			idx.Summary.UnmappedCount, len(idx.Summary.FallbackSources))
+		return nil
+	default:
+		return fmt.Errorf("未知 catalog-sync 子命令：%s（支持 build / verify）", sub)
+	}
 }

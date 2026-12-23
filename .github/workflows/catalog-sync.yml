@@ -1,7 +1,7 @@
 name: 定时任务 · 多源目录索引同步
 
 # 每 6 小时抓取 catalog/sources.json 中登记的第三方公开仓库元数据，
-# 生成分片索引 catalog/dist/（仅元数据与原始链接，不镜像任何第三方模块原文）。
+# 使用纯 Go 1.27.5 单二进制生成分片索引 catalog/dist/（零 Python 依赖，不镜像原文）。
 # 无需任何外部 secret，仅使用默认 GITHUB_TOKEN。
 
 on:
@@ -25,19 +25,18 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: ./.github/actions/setup-cached-go
 
-      - name: 恢复 blob 增量缓存
+      - name: 恢复增量缓存
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: ${{ runner.temp }}/catalog-cache
-          key: catalog-blob-cache-${{ hashFiles('catalog/sources.json', 'catalog/taxonomy.json') }}-${{ github.run_id }}
+          key: catalog-go-cache-${{ hashFiles('catalog/sources.json', 'catalog/taxonomy.json') }}-${{ github.run_id }}
           restore-keys: |
-            catalog-blob-cache-${{ hashFiles('catalog/sources.json', 'catalog/taxonomy.json') }}-
-            catalog-blob-cache-
+            catalog-go-cache-${{ hashFiles('catalog/sources.json', 'catalog/taxonomy.json') }}-
+            catalog-go-cache-
 
-      - name: 构建并校验版本化分片索引
+      - name: 纯 Go 构建、校验并更新状态与变动日志
         env:
           GITHUB_TOKEN: ${{ github.token }}
-          PYTHONPATH: scripts/catalog
         run: |
           set -euo pipefail
           mkdir -p "${RUNNER_TEMP}/catalog-cache"
@@ -45,8 +44,11 @@ jobs:
           PREV="${RUNNER_TEMP}/catalog-cache/prev-snapshot"
           META="${RUNNER_TEMP}/catalog-cache/module-meta.json"
           PREV_META="${RUNNER_TEMP}/catalog-cache/prev-module-meta.json"
+
+          go build -o /tmp/feeds ./cmd/feeds
+
           ARGS=(
-            build
+            catalog-sync build
             --taxonomy catalog/taxonomy.json
             --sources catalog/sources.json
             --cache-file "${RUNNER_TEMP}/catalog-cache/blob-cache.json"
@@ -60,8 +62,9 @@ jobs:
           elif [ -f "catalog/dist/catalog-index.json" ]; then
             ARGS+=(--previous-dir "catalog/dist")
           fi
-          python3 scripts/catalog/catalog_sync.py "${ARGS[@]}"
-          python3 scripts/catalog/catalog_sync.py verify "$OUT"
+          /tmp/feeds "${ARGS[@]}"
+          /tmp/feeds catalog-sync verify "$OUT"
+
           PREV_TRACK=""
           if [ -f "catalog/dist/catalog-index.json" ]; then
             PREV_TRACK="catalog/dist"
@@ -78,18 +81,22 @@ jobs:
           if [ -f "$PREV_META" ]; then
             TRACK_ARGS+=(--prev-meta-file "$PREV_META")
           fi
-          go build -o /tmp/feeds ./cmd/feeds
           /tmp/feeds "${TRACK_ARGS[@]}"
+
           if [ -f "$META" ]; then
             /tmp/feeds check-script-links --urls-file "$META" --status-file "${OUT}/status.json" --workers 16 --timeout 10
             cp "$META" "$PREV_META"
           fi
+
           rm -rf "$PREV"
           cp -r "$OUT" "$PREV"
           {
-            echo "## 多源目录索引同步"
+            echo "## 多源目录索引同步（Go 1.27.5）"
             echo
             jq -r '"- 快照版本：\(.snapshotVersion)\n- 总模块数：\(.summary.totalModules)\n- 总来源数：\(.summary.totalSources)\n- 未映射数：\(.summary.unmappedCount)\n- 回退来源：\(.summary.fallbackSources | if length == 0 then "无" else join(", ") end)"' "${OUT}/catalog-index.json"
+            if [ -f "${OUT}/status.json" ]; then
+              jq -r 'if .linkCheck then "- 脚本链接体检：已探测 \(.linkCheck.probed) · 可达 \(.linkCheck.ok) · 失联 \(.linkCheck.dead) · 未定 \(.linkCheck.unknown)" else empty end' "${OUT}/status.json"
+            fi
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: 同步分片索引到 catalog/dist/（有变化才提交）
