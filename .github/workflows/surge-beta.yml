@@ -5,7 +5,7 @@ name: 定时任务 · Surge Beta 留档同步
 
 on:
   schedule:
-    - cron: "10 1 * * *" # UTC 01:10 = 北京时间 09:10
+    - cron: "30 16 * * *" # UTC 16:30 = 北京时间（UTC+8）次日 00:30
   workflow_dispatch:
 
 permissions:

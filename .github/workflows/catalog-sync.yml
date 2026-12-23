@@ -84,7 +84,7 @@ jobs:
           /tmp/feeds "${TRACK_ARGS[@]}"
 
           if [ -f "$META" ]; then
-            /tmp/feeds check-script-links --urls-file "$META" --status-file "${OUT}/status.json" --workers 16 --timeout 10
+            jq -c '{scriptUrls: (.scriptUrls // [])}' "$META" > "${OUT}/script-urls.json"
             cp "$META" "$PREV_META"
           fi
 
@@ -94,9 +94,6 @@ jobs:
             echo "## 多源目录索引同步（Go 1.27.5）"
             echo
             jq -r '"- 快照版本：\(.snapshotVersion)\n- 总模块数：\(.summary.totalModules)\n- 总来源数：\(.summary.totalSources)\n- 未映射数：\(.summary.unmappedCount)\n- 回退来源：\(.summary.fallbackSources | if length == 0 then "无" else join(", ") end)"' "${OUT}/catalog-index.json"
-            if [ -f "${OUT}/status.json" ]; then
-              jq -r 'if .linkCheck then "- 脚本链接体检：已探测 \(.linkCheck.probed) · 可达 \(.linkCheck.ok) · 失联 \(.linkCheck.dead) · 未定 \(.linkCheck.unknown)" else empty end' "${OUT}/status.json"
-            fi
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: 同步分片索引到 catalog/dist/（有变化才提交）

@@ -1,0 +1,62 @@
+name: 定时任务 · 外链脚本健康探测
+
+# 每天独立探测 catalog/dist/script-urls.json 中的外部 script-path URL 可达性，
+# 仅更新 catalog/dist/status.json 的 linkCheck 字段。
+# 与 catalog-sync.yml 解耦，避免每 6 小时重复发起 ~1,400 次探测请求。
+
+on:
+  schedule:
+    - cron: "30 20 * * *" # UTC 20:30 = 北京时间（UTC+8）次日 04:30
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: link-check
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    name: 探测外链脚本可达性
+    runs-on: ubuntu-26.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: ./.github/actions/setup-cached-go
+
+      - name: 并发探测外链脚本并更新 status.json
+        run: |
+          set -euo pipefail
+          if [ ! -f catalog/dist/script-urls.json ]; then
+            echo "尚未生成 catalog/dist/script-urls.json，先跳过（等待下一次 catalog-sync 生成）"
+            exit 0
+          fi
+          go run ./cmd/feeds check-script-links \
+            --urls-file catalog/dist/script-urls.json \
+            --status-file catalog/dist/status.json \
+            --workers 16 \
+            --timeout 10 | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: 提交 linkCheck 状态
+        run: |
+          set -euo pipefail
+          git add catalog/dist/status.json
+          if git diff --cached --quiet; then
+            echo "status.json 无变化，跳过提交"
+            exit 0
+          fi
+          day="$(date -u +%F)"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit --quiet -m "chore(status): 更新外链脚本健康探测（${day}）"
+
+          for attempt in 1 2 3; do
+            if git push; then
+              exit 0
+            fi
+            echo "推送失败，拉取最新 main 后重试（${attempt}/3）"
+            git pull --rebase --autostash origin main
+          done
+          echo "::error::连续三次推送失败，放弃本次提交"
+          exit 1
