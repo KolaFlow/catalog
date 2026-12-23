@@ -286,6 +286,15 @@ func strVal(m map[string]any, key string) string {
 	return s
 }
 
+func sourceNameKey(m map[string]any) string {
+	sid := strings.TrimSpace(strVal(m, "sourceId"))
+	name := strings.ToLower(strings.TrimSpace(strVal(m, "name")))
+	if sid == "" || name == "" {
+		return ""
+	}
+	return sid + "\x00" + name
+}
+
 func summarizeChange(prev, curr map[string]any, changed []string) string {
 	if slices.Contains(changed, "version") {
 		pv := strVal(prev, "version")
@@ -395,10 +404,21 @@ func TrackUpdates(opts TrackOptions) (TrackResult, error) {
 
 	if len(prevMods) > 0 {
 		ids := make([]string, 0, len(currMods))
-		for id := range currMods {
+		currSourceNames := make(map[string]struct{}, len(currMods))
+		for id, m := range currMods {
 			ids = append(ids, id)
+			if k := sourceNameKey(m); k != "" {
+				currSourceNames[k] = struct{}{}
+			}
 		}
 		sort.Strings(ids)
+
+		prevSourceNames := make(map[string]struct{}, len(prevMods))
+		for _, m := range prevMods {
+			if k := sourceNameKey(m); k != "" {
+				prevSourceNames[k] = struct{}{}
+			}
+		}
 
 		// Added
 		for _, id := range ids {
@@ -406,6 +426,11 @@ func TrackUpdates(opts TrackOptions) (TrackResult, error) {
 				continue
 			}
 			m := currMods[id]
+			if k := sourceNameKey(m); k != "" {
+				if _, renamed := prevSourceNames[k]; renamed {
+					continue
+				}
+			}
 			res.Added++
 			newEvents = append(newEvents, map[string]any{
 				"id":            id,
@@ -435,6 +460,11 @@ func TrackUpdates(opts TrackOptions) (TrackResult, error) {
 				continue
 			}
 			m := prevMods[id]
+			if k := sourceNameKey(m); k != "" {
+				if _, renamed := currSourceNames[k]; renamed {
+					continue
+				}
+			}
 			res.Removed++
 			newEvents = append(newEvents, map[string]any{
 				"id":            id,
