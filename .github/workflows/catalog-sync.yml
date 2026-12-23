@@ -58,6 +58,17 @@ jobs:
           fi
           python3 scripts/catalog/catalog_sync.py "${ARGS[@]}"
           python3 scripts/catalog/catalog_sync.py verify "$OUT"
+          PREV_TRACK=""
+          if [ -f "catalog/dist/catalog-index.json" ]; then
+            PREV_TRACK="catalog/dist"
+          elif [ -f "${PREV}/catalog-index.json" ]; then
+            PREV_TRACK="$PREV"
+          fi
+          if [ -n "$PREV_TRACK" ]; then
+            python3 scripts/catalog/track_updates.py catalog --out-dir "$OUT" --prev-dir "$PREV_TRACK"
+          else
+            python3 scripts/catalog/track_updates.py catalog --out-dir "$OUT"
+          fi
           rm -rf "$PREV"
           cp -r "$OUT" "$PREV"
           {

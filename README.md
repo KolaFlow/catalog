@@ -20,6 +20,9 @@ KolaFlow 开源上游同步仓库：集中维护需要定期拉取上游更新�
 │   ├── sources.json
 │   ├── taxonomy.json
 │   └── dist/
+│       ├── catalog-index.json    # 分片总索引
+│       ├── status.json           # 最近一次同步/检查状态汇总（类似更新日志顶部状态卡）
+│       └── changelog.json        # 模块新增/更新/移除元数据变动时间线（不含原文）
 ├── scripts/catalog/              # catalog_sync.py（剥离私有适配器）
 ├── dc/                           # MTProto DC 表（每日更新）
 ├── surge-logs/                   # Surge 官方 Beta 频道留档（每日更新）

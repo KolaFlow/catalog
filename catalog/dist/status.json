@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "catalog": {
+    "lastSuccessAt": "2026-12-23T10:08:38Z",
+    "snapshotVersion": "snap-388726c3b115",
+    "totalSources": 62,
+    "totalModules": 1752,
+    "fallbackSources": 0,
+    "unmappedCount": 362,
+    "added": 0,
+    "updated": 0,
+    "removed": 0
+  }
+}
