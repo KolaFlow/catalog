@@ -119,8 +119,18 @@ jobs:
             if git push; then
               exit 0
             fi
-            echo "推送失败，拉取最新 main 后重试（${attempt}/3）"
-            git pull --rebase --autostash origin main
+            echo "推送失败，拉取最新 main 并用本次已校验产物覆盖 catalog/dist/ 后重试（${attempt}/3）"
+            git fetch origin main
+            git reset --hard origin/main
+            rm -rf catalog/dist
+            mkdir -p catalog/dist
+            cp -r "${RUNNER_TEMP}/catalog-snapshot/." catalog/dist/
+            git add -A catalog/dist
+            if git diff --cached --quiet; then
+              echo "与远端最新索引一致，跳过提交"
+              exit 0
+            fi
+            git commit --quiet -m "chore(catalog): 更新多源目录索引（${SNAP}，${SOURCES} 源 / ${TOTAL} 条）"
           done
           echo "::error::连续三次推送失败，放弃本次提交"
           exit 1
