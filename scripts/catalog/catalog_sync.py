@@ -34,6 +34,10 @@ try:
     import content_snapshot
 except ImportError:
     content_snapshot = None
+try:
+    import module_meta
+except ImportError:
+    module_meta = None
 import strict_json
 
 MAX_SHARD_BYTES = 512 * 1024  # 512 KiB single-file budget
@@ -568,7 +572,15 @@ def _adapt_github_repo(source_cfg, github_client, fetched_at, blob_cache, max_wo
     def _fetch_one(pair):
         rel_path, sha = pair
         text = github_client.get_blob_text(repo, sha)
-        return sha, parse_sgmodule(text, rel_path, source_cfg, fetched_at=fetched_at, blob_sha=sha)
+        parsed = parse_sgmodule(text, rel_path, source_cfg, fetched_at=fetched_at, blob_sha=sha)
+        if module_meta is not None and blob_cache is not None:
+            meta_bucket = blob_cache.setdefault('__meta__', {}).setdefault(source_cfg['sourceId'], {})
+            meta_bucket[sha] = {
+                'id': parsed['id'],
+                'sections': module_meta.parse_section_hashes(text),
+                'scriptUrls': module_meta.extract_script_urls(text),
+            }
+        return sha, parsed
 
     if len(to_fetch) == 1 or max_workers <= 1:
         for pair in to_fetch:
@@ -978,6 +990,8 @@ def main(argv=None):
     p_build.add_argument('--previous-dir', default=None)
     p_build.add_argument('--out', required=True)
     p_build.add_argument('--cache-file', default=None)
+    p_build.add_argument('--meta-out', default=None,
+                         help='Optional JSON output for pure-metadata section hashes and script URLs')
     p_build.add_argument('--workers', type=int, default=12)
     p_build.add_argument('--verbose', action='store_true')
     p_build.add_argument('--token-env', default='GITHUB_TOKEN')
@@ -1024,6 +1038,28 @@ def main(argv=None):
             cache_path = Path(args.cache_file)
             cache_path.parent.mkdir(parents=True, exist_ok=True)
             cache_path.write_bytes(_canonical_json_bytes(blob_cache, compact=True))
+        if args.meta_out and isinstance(blob_cache.get('__meta__'), dict):
+            meta_by_id = {}
+            all_urls = set()
+            for src_bucket in blob_cache['__meta__'].values():
+                if not isinstance(src_bucket, dict):
+                    continue
+                for entry in src_bucket.values():
+                    if not isinstance(entry, dict):
+                        continue
+                    mid = entry.get('id')
+                    if mid:
+                        meta_by_id[mid] = entry.get('sections') or {}
+                    for u in entry.get('scriptUrls') or []:
+                        all_urls.add(u)
+            meta_path = Path(args.meta_out)
+            meta_path.parent.mkdir(parents=True, exist_ok=True)
+            meta_path.write_bytes(_canonical_json_bytes({
+                'schemaVersion': 1,
+                'generatedAt': idx['generatedAt'],
+                'sectionsById': meta_by_id,
+                'scriptUrls': sorted(all_urls),
+            }, compact=True))
         verify_snapshot(args.out)
         print('built %s (%d modules, %d sources, %d unmapped, %d fallbacks)' % (
             idx['snapshotVersion'],

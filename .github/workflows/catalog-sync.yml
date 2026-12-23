@@ -42,11 +42,14 @@ jobs:
           mkdir -p "${RUNNER_TEMP}/catalog-cache"
           OUT="${RUNNER_TEMP}/catalog-snapshot"
           PREV="${RUNNER_TEMP}/catalog-cache/prev-snapshot"
+          META="${RUNNER_TEMP}/catalog-cache/module-meta.json"
+          PREV_META="${RUNNER_TEMP}/catalog-cache/prev-module-meta.json"
           ARGS=(
             build
             --taxonomy catalog/taxonomy.json
             --sources catalog/sources.json
             --cache-file "${RUNNER_TEMP}/catalog-cache/blob-cache.json"
+            --meta-out "$META"
             --workers 12
             --verbose
             --out "$OUT"
@@ -64,10 +67,20 @@ jobs:
           elif [ -f "${PREV}/catalog-index.json" ]; then
             PREV_TRACK="$PREV"
           fi
+          TRACK_ARGS=(catalog --out-dir "$OUT")
           if [ -n "$PREV_TRACK" ]; then
-            python3 scripts/catalog/track_updates.py catalog --out-dir "$OUT" --prev-dir "$PREV_TRACK"
-          else
-            python3 scripts/catalog/track_updates.py catalog --out-dir "$OUT"
+            TRACK_ARGS+=(--prev-dir "$PREV_TRACK")
+          fi
+          if [ -f "$META" ]; then
+            TRACK_ARGS+=(--meta-file "$META")
+          fi
+          if [ -f "$PREV_META" ]; then
+            TRACK_ARGS+=(--prev-meta-file "$PREV_META")
+          fi
+          python3 scripts/catalog/track_updates.py "${TRACK_ARGS[@]}"
+          if [ -f "$META" ]; then
+            python3 scripts/catalog/check_script_links.py --urls-file "$META" --status-file "${OUT}/status.json" --workers 16 --timeout 10
+            cp "$META" "$PREV_META"
           fi
           rm -rf "$PREV"
           cp -r "$OUT" "$PREV"

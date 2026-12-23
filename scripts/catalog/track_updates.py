@@ -17,6 +17,11 @@ from pathlib import Path
 import sys
 from typing import Any
 
+try:
+    import module_meta
+except ImportError:
+    module_meta = None
+
 MAX_CHANGELOG_EVENTS = 500
 TRACKED_FIELDS = (
     'name',
@@ -95,6 +100,10 @@ def cmd_catalog(args: argparse.Namespace) -> None:
     prev_mods: dict[str, dict[str, Any]] = {}
     prev_status: dict[str, Any] = {}
     prev_changelog: dict[str, Any] = {'schemaVersion': 1, 'events': []}
+    curr_meta = _read_json(Path(args.meta_file)) if args.meta_file else None
+    prev_meta = _read_json(Path(args.prev_meta_file)) if args.prev_meta_file else None
+    curr_sections = curr_meta.get('sectionsById', {}) if isinstance(curr_meta, dict) else {}
+    prev_sections = prev_meta.get('sectionsById', {}) if isinstance(prev_meta, dict) else {}
 
     if prev_dir and (prev_dir / 'catalog-index.json').is_file():
         _, prev_mods = _load_modules(prev_dir)
@@ -156,10 +165,17 @@ def cmd_catalog(args: argparse.Namespace) -> None:
             pm = prev_mods[mod_id]
             cm = curr_mods[mod_id]
             changed = [f for f in TRACKED_FIELDS if pm.get(f) != cm.get(f)]
-            if not changed:
+            sec_diff: dict[str, dict[str, int]] = {}
+            if module_meta is not None and mod_id in curr_sections and mod_id in prev_sections:
+                sec_diff = module_meta.diff_section_hashes(prev_sections[mod_id], curr_sections[mod_id])
+            if not changed and not sec_diff:
                 continue
             updated_count += 1
-            new_events.append({
+            summary_text = _summarize_change(pm, cm, changed)
+            if sec_diff and module_meta is not None:
+                diff_text = module_meta.format_section_diff(sec_diff)
+                summary_text = diff_text if not changed or summary_text == '元数据更新' else f'{summary_text}（{diff_text}）'
+            event: dict[str, Any] = {
                 'id': mod_id,
                 'kind': 'updated',
                 'detectedAt': now,
@@ -172,9 +188,12 @@ def cmd_catalog(args: argparse.Namespace) -> None:
                 'prevVersion': pm.get('version', ''),
                 'version': cm.get('version', ''),
                 'updatedAt': cm.get('updatedAt', ''),
-                'changeSummary': _summarize_change(pm, cm, changed),
+                'changeSummary': summary_text,
                 'fieldsChanged': changed,
-            })
+            }
+            if sec_diff:
+                event['sectionDiff'] = sec_diff
+            new_events.append(event)
 
     merged_events = (new_events + list(prev_changelog.get('events', [])))[:MAX_CHANGELOG_EVENTS]
     changelog = {
@@ -228,6 +247,8 @@ def main(argv: list[str] | None = None) -> int:
     p_cat = sub.add_parser('catalog', help='Update catalog status and module changelog from snapshot')
     p_cat.add_argument('--out-dir', required=True)
     p_cat.add_argument('--prev-dir', default='')
+    p_cat.add_argument('--meta-file', default='')
+    p_cat.add_argument('--prev-meta-file', default='')
     p_cat.set_defaults(func=cmd_catalog)
 
     p_rs = sub.add_parser('ruleset', help='Update ruleset check slice in status.json')
