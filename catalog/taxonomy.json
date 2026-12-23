@@ -128,7 +128,9 @@
     },
     "moduleOverrides": {
       "kolaflow:adalliance": "adblock",
-      "kolaflow:httpdns": "privacy"
+      "kolaflow:httpdns": "privacy",
+      "ouyubaixibao-surge:faw-toyota-checkin": "enhance",
+      "ouyubaixibao-surge:genshin-checkin": "enhance"
     },
     "sourceDefaults": {
       "fmz200": "adblock",
