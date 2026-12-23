@@ -2,6 +2,42 @@
   "events": [
     {
       "categoryId": "uncategorized",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-23T08:25:15Z",
+      "commitMessage": "updates",
+      "commitUrl": "https://github.com/nekosayax/simple_live_web/commit/11458f5fa02aa505a38a3ea98e606d4ec06b66dd",
+      "detectedAt": "2026-12-23T12:15:24Z",
+      "fieldsChanged": [],
+      "id": "nekosayax-simplelive:simplelive",
+      "kind": "added",
+      "name": "simpleLive",
+      "rawUrl": "https://raw.githubusercontent.com/nekosayax/simple_live_web/main/simplelive.sgmodule",
+      "sourceId": "nekosayax-simplelive",
+      "sourceName": "nekosayax · SimpleLive",
+      "sourceUrl": "https://github.com/nekosayax/simple_live_web",
+      "updatedAt": "2026-12-23T08:25:15Z",
+      "version": ""
+    },
+    {
+      "categoryId": "uncategorized",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-23T04:24:08Z",
+      "commitMessage": "updates",
+      "commitUrl": "https://github.com/nekosayax/TiebaLite/commit/c36e6b16ac3605b0bc0235379d99c56a7b2dd5fc",
+      "detectedAt": "2026-12-23T12:15:24Z",
+      "fieldsChanged": [],
+      "id": "nekosayax-tiebalite:tieba.lite",
+      "kind": "added",
+      "name": "贴吧 Lite",
+      "rawUrl": "https://raw.githubusercontent.com/nekosayax/TiebaLite/main/Tieba.Lite.sgmodule",
+      "sourceId": "nekosayax-tiebalite",
+      "sourceName": "nekosayax · TiebaLite",
+      "sourceUrl": "https://github.com/nekosayax/TiebaLite",
+      "updatedAt": "2026-12-23T04:24:08Z",
+      "version": ""
+    },
+    {
+      "categoryId": "uncategorized",
       "changeSummary": "上游已移除",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [],
@@ -875,6 +911,9 @@
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-07-29T14:32:36Z",
+      "commitMessage": "Update modules",
+      "commitUrl": "https://github.com/Cyberenchanter/surge-scripts/commit/07d66ea26614d0b7a4b74118fc3a91d1f96839a5",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -887,12 +926,15 @@
       "sourceId": "cyberenchanter",
       "sourceName": "Cyberenchanter",
       "sourceUrl": "https://github.com/Cyberenchanter/surge-scripts",
-      "updatedAt": "",
+      "updatedAt": "2026-07-29T14:32:36Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-07-29T14:32:36Z",
+      "commitMessage": "Update modules",
+      "commitUrl": "https://github.com/Cyberenchanter/surge-scripts/commit/07d66ea26614d0b7a4b74118fc3a91d1f96839a5",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -905,12 +947,15 @@
       "sourceId": "cyberenchanter",
       "sourceName": "Cyberenchanter",
       "sourceUrl": "https://github.com/Cyberenchanter/surge-scripts",
-      "updatedAt": "",
+      "updatedAt": "2026-07-29T14:32:36Z",
       "version": ""
     },
     {
       "categoryId": "network",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2021-06-08T12:40:21Z",
+      "commitMessage": "Create ssh.sgmodule",
+      "commitUrl": "https://github.com/Cyberenchanter/surge-scripts/commit/bd9abc8125cfffe669b2b97817a5204a55bf7f39",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -923,12 +968,15 @@
       "sourceId": "cyberenchanter",
       "sourceName": "Cyberenchanter",
       "sourceUrl": "https://github.com/Cyberenchanter/surge-scripts",
-      "updatedAt": "",
+      "updatedAt": "2021-06-08T12:40:21Z",
       "version": ""
     },
     {
       "categoryId": "purify",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2021-07-12T07:46:25Z",
+      "commitMessage": "Create zhihu.sgmodule",
+      "commitUrl": "https://github.com/Cyberenchanter/surge-scripts/commit/622787d45e24ccace0605029c11573752544acd5",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -941,12 +989,15 @@
       "sourceId": "cyberenchanter",
       "sourceName": "Cyberenchanter",
       "sourceUrl": "https://github.com/Cyberenchanter/surge-scripts",
-      "updatedAt": "",
+      "updatedAt": "2021-07-12T07:46:25Z",
       "version": ""
     },
     {
       "categoryId": "network",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2022-06-18T02:50:01Z",
+      "commitMessage": "Add files via upload",
+      "commitUrl": "https://github.com/deezertidal/shadowrocket-rules/commit/b27608942a1e9593959508385440044231791c4c",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -959,12 +1010,15 @@
       "sourceId": "deezertidal",
       "sourceName": "deezertidal",
       "sourceUrl": "https://github.com/deezertidal/shadowrocket-rules",
-      "updatedAt": "",
+      "updatedAt": "2022-06-18T02:50:01Z",
       "version": ""
     },
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2022-07-17T02:45:09Z",
+      "commitMessage": "Add files via upload",
+      "commitUrl": "https://github.com/deezertidal/shadowrocket-rules/commit/ae14ca2e58935c57251b12228c67453b0baab5a5",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -977,12 +1031,15 @@
       "sourceId": "deezertidal",
       "sourceName": "deezertidal",
       "sourceUrl": "https://github.com/deezertidal/shadowrocket-rules",
-      "updatedAt": "",
+      "updatedAt": "2022-07-17T02:45:09Z",
       "version": ""
     },
     {
       "categoryId": "purify",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2022-07-17T02:45:09Z",
+      "commitMessage": "Add files via upload",
+      "commitUrl": "https://github.com/deezertidal/shadowrocket-rules/commit/ae14ca2e58935c57251b12228c67453b0baab5a5",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -995,12 +1052,15 @@
       "sourceId": "deezertidal",
       "sourceName": "deezertidal",
       "sourceUrl": "https://github.com/deezertidal/shadowrocket-rules",
-      "updatedAt": "",
+      "updatedAt": "2022-07-17T02:45:09Z",
       "version": ""
     },
     {
       "categoryId": "network",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-11-12T10:04:02Z",
+      "commitMessage": "Source sync: 2026-11-12 10:04 UTC",
+      "commitUrl": "https://github.com/elnfnoosm/iOS_network/commit/310f63b88d2ea9c9aed59618a2c73f6d75412fb3",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1013,12 +1073,15 @@
       "sourceId": "elnfnoosm",
       "sourceName": "elnfnoosm",
       "sourceUrl": "https://github.com/elnfnoosm/iOS_network",
-      "updatedAt": "",
+      "updatedAt": "2026-11-12T10:04:02Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-07-27T15:49:39Z",
+      "commitMessage": "fix (get_jd_wskey.js) 新版京东 App 获取 wskey",
+      "commitUrl": "https://github.com/FoKit/Scripts/commit/fb51738dfbe9ae6641fa01fee1273fcc8710b529",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1031,12 +1094,15 @@
       "sourceId": "fokit",
       "sourceName": "FoKit",
       "sourceUrl": "https://github.com/FoKit/Scripts",
-      "updatedAt": "",
+      "updatedAt": "2024-07-27T15:49:39Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-05-17T18:42:06Z",
+      "commitMessage": "updata",
+      "commitUrl": "https://github.com/FoKit/Scripts/commit/7e91e613a616212123c91368bbf39598a63f1047",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1049,12 +1115,15 @@
       "sourceId": "fokit",
       "sourceName": "FoKit",
       "sourceUrl": "https://github.com/FoKit/Scripts",
-      "updatedAt": "",
+      "updatedAt": "2024-05-17T18:42:06Z",
       "version": ""
     },
     {
       "categoryId": "network",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-02-25T08:24:51Z",
+      "commitMessage": "Update All-MITM.sgmodule to exclude all hostnames for MitM",
+      "commitUrl": "https://github.com/funnyzak/network-rules/commit/c841d8870e589db39b2f0375e6cc94235ec9b11e",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1067,12 +1136,15 @@
       "sourceId": "funnyzak",
       "sourceName": "funnyzak",
       "sourceUrl": "https://github.com/funnyzak/network-rules",
-      "updatedAt": "",
+      "updatedAt": "2024-02-25T08:24:51Z",
       "version": ""
     },
     {
       "categoryId": "network",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2020-09-28T10:08:43Z",
+      "commitMessage": "module",
+      "commitUrl": "https://github.com/funnyzak/network-rules/commit/05f3d35e1735413fd7eae9d58e69a47f824b7d6e",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1085,12 +1157,15 @@
       "sourceId": "funnyzak",
       "sourceName": "funnyzak",
       "sourceUrl": "https://github.com/funnyzak/network-rules",
-      "updatedAt": "",
+      "updatedAt": "2020-09-28T10:08:43Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-12-29T17:07:54Z",
+      "commitMessage": "jd",
+      "commitUrl": "https://github.com/funnyzak/network-rules/commit/7b0806df63973eb55edef6acd7f0c2d533c900f0",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1103,12 +1178,15 @@
       "sourceId": "funnyzak",
       "sourceName": "funnyzak",
       "sourceUrl": "https://github.com/funnyzak/network-rules",
-      "updatedAt": "",
+      "updatedAt": "2024-12-29T17:07:54Z",
       "version": ""
     },
     {
       "categoryId": "network",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2020-09-28T10:00:28Z",
+      "commitMessage": "add surge module",
+      "commitUrl": "https://github.com/funnyzak/network-rules/commit/9d40c092f48b2fb1afdba42360204c3f8102ab4b",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1121,12 +1199,15 @@
       "sourceId": "funnyzak",
       "sourceName": "funnyzak",
       "sourceUrl": "https://github.com/funnyzak/network-rules",
-      "updatedAt": "",
+      "updatedAt": "2020-09-28T10:00:28Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2020-09-28T10:00:28Z",
+      "commitMessage": "add surge module",
+      "commitUrl": "https://github.com/funnyzak/network-rules/commit/9d40c092f48b2fb1afdba42360204c3f8102ab4b",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1139,12 +1220,15 @@
       "sourceId": "funnyzak",
       "sourceName": "funnyzak",
       "sourceUrl": "https://github.com/funnyzak/network-rules",
-      "updatedAt": "",
+      "updatedAt": "2020-09-28T10:00:28Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-10-09T05:47:12Z",
+      "commitMessage": "TestFlight.sgmodule",
+      "commitUrl": "https://github.com/githubdulong/Script/commit/e738a3043485080d5a02fade4d893ca8762f898d",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1157,12 +1241,15 @@
       "sourceId": "githubdulong-script",
       "sourceName": "githubdulong",
       "sourceUrl": "https://github.com/githubdulong/Script",
-      "updatedAt": "",
+      "updatedAt": "2024-10-09T05:47:12Z",
       "version": ""
     },
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2025-02-08T09:47:51Z",
+      "commitMessage": "新增检测内容是否变化",
+      "commitUrl": "https://github.com/gys619/surge-tools/commit/90ed4d6a198b69abe95be351e05ac94e219dab0b",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1175,12 +1262,15 @@
       "sourceId": "gys619",
       "sourceName": "gys619",
       "sourceUrl": "https://github.com/gys619/surge-tools",
-      "updatedAt": "",
+      "updatedAt": "2025-02-08T09:47:51Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-03-12T08:37:50Z",
+      "commitMessage": "更新 airport_widget.sgmodule",
+      "commitUrl": "https://github.com/IBL3ND/module/commit/3f2c5a293b90197d93e563c32bbb940fc89dc556",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1193,12 +1283,15 @@
       "sourceId": "ibl3nd",
       "sourceName": "IBL3ND",
       "sourceUrl": "https://github.com/IBL3ND/module",
-      "updatedAt": "",
+      "updatedAt": "2026-03-12T08:37:50Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-03-12T05:59:11Z",
+      "commitMessage": "更新 Holiday_Countdown.sgmodule",
+      "commitUrl": "https://github.com/IBL3ND/module/commit/8391b17d20b8b12974ddc9dcbbe52e1f911cbda1",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1211,12 +1304,15 @@
       "sourceId": "ibl3nd",
       "sourceName": "IBL3ND",
       "sourceUrl": "https://github.com/IBL3ND/module",
-      "updatedAt": "",
+      "updatedAt": "2026-03-12T05:59:11Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-04-24T08:18:45Z",
+      "commitMessage": "更新 iTunes.sgmodule",
+      "commitUrl": "https://github.com/IBL3ND/module/commit/f64c02467f6bdab2a7682ba9f1bb559c418658c0",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1229,12 +1325,15 @@
       "sourceId": "ibl3nd",
       "sourceName": "IBL3ND",
       "sourceUrl": "https://github.com/IBL3ND/module",
-      "updatedAt": "",
+      "updatedAt": "2026-04-24T08:18:45Z",
       "version": ""
     },
     {
       "categoryId": "network",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2025-11-26T23:39:37Z",
+      "commitMessage": "Create NetSpeed module for network speed testing",
+      "commitUrl": "https://github.com/IBL3ND/module/commit/59cc37aef3f777d73f9e753437549e65ec24887a",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1247,12 +1346,15 @@
       "sourceId": "ibl3nd",
       "sourceName": "IBL3ND",
       "sourceUrl": "https://github.com/IBL3ND/module",
-      "updatedAt": "",
+      "updatedAt": "2025-11-26T23:39:37Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-04-30T02:31:17Z",
+      "commitMessage": "更新 subscription-info.sgmodule",
+      "commitUrl": "https://github.com/IBL3ND/module/commit/191a2ddb5410751f84e3f675861c84a1d1b28bfc",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1265,12 +1367,15 @@
       "sourceId": "ibl3nd",
       "sourceName": "IBL3ND",
       "sourceUrl": "https://github.com/IBL3ND/module",
-      "updatedAt": "",
+      "updatedAt": "2026-04-30T02:31:17Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-01-02T06:43:30Z",
+      "commitMessage": "Update weather module for new city code and links",
+      "commitUrl": "https://github.com/IBL3ND/module/commit/95a34107567b72447fc1b3125df2ddf662501e41",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1283,12 +1388,15 @@
       "sourceId": "ibl3nd",
       "sourceName": "IBL3ND",
       "sourceUrl": "https://github.com/IBL3ND/module",
-      "updatedAt": "",
+      "updatedAt": "2026-01-02T06:43:30Z",
       "version": ""
     },
     {
       "categoryId": "purify",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2025-05-23T13:34:12Z",
+      "commitMessage": "fix #80",
+      "commitUrl": "https://github.com/Maasea/sgmodule/commit/00b7bdf866d317cdef934a2ac266e3265533c1e1",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1301,12 +1409,15 @@
       "sourceId": "maasea",
       "sourceName": "Maasea",
       "sourceUrl": "https://github.com/Maasea/sgmodule",
-      "updatedAt": "",
+      "updatedAt": "2025-05-23T13:34:12Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-11-10T07:57:49Z",
+      "commitMessage": "SRSS:init project",
+      "commitUrl": "https://github.com/Maasea/sgmodule/commit/c383a93185e637f7f05848b688255afdfea51134",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1319,12 +1430,15 @@
       "sourceId": "maasea",
       "sourceName": "Maasea",
       "sourceUrl": "https://github.com/Maasea/sgmodule",
-      "updatedAt": "",
+      "updatedAt": "2024-11-10T07:57:49Z",
       "version": ""
     },
     {
       "categoryId": "network",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2023-11-13T23:32:10Z",
+      "commitMessage": "update: Google redirect",
+      "commitUrl": "https://github.com/Maasea/sgmodule/commit/a72287e3267218adb44eff2348aa1683a47acc71",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1337,12 +1451,15 @@
       "sourceId": "maasea",
       "sourceName": "Maasea",
       "sourceUrl": "https://github.com/Maasea/sgmodule",
-      "updatedAt": "",
+      "updatedAt": "2023-11-13T23:32:10Z",
       "version": ""
     },
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2025-01-13T03:02:21Z",
+      "commitMessage": "Create Ad block 合集.sgmodule",
+      "commitUrl": "https://github.com/MeChenCC/Surge-sgmodule/commit/c06070a66c9d7618aa5aec643c48cb1618cbcf50",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1355,12 +1472,15 @@
       "sourceId": "mechencc",
       "sourceName": "MeChenCC",
       "sourceUrl": "https://github.com/MeChenCC/Surge-sgmodule",
-      "updatedAt": "",
+      "updatedAt": "2025-01-13T03:02:21Z",
       "version": ""
     },
     {
       "categoryId": "purify",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-12T10:54:33Z",
+      "commitMessage": "初始提交：Surge 规则集、脚本与模块",
+      "commitUrl": "https://github.com/mickeu/surge/commit/64936224d84c79429088aef51c2bd17c4bc94f24",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1373,12 +1493,15 @@
       "sourceId": "mickeu",
       "sourceName": "mickeu",
       "sourceUrl": "https://github.com/mickeu/surge",
-      "updatedAt": "",
+      "updatedAt": "2026-12-12T10:54:33Z",
       "version": ""
     },
     {
       "categoryId": "network",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-20T01:08:59Z",
+      "commitMessage": "模块图标：补全远程模块 #!icon（Reloc/YouTube/机场面板/MCP打断/蛋蛋/回环/Tailscale/Sub-Store 镜像）",
+      "commitUrl": "https://github.com/mickeu/surge/commit/624adbec7d3aa8030b63aa59fb66255b53720332",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1391,12 +1514,15 @@
       "sourceId": "mickeu",
       "sourceName": "mickeu",
       "sourceUrl": "https://github.com/mickeu/surge",
-      "updatedAt": "",
+      "updatedAt": "2026-12-20T01:08:59Z",
       "version": ""
     },
     {
       "categoryId": "network",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-12T10:54:33Z",
+      "commitMessage": "初始提交：Surge 规则集、脚本与模块",
+      "commitUrl": "https://github.com/mickeu/surge/commit/64936224d84c79429088aef51c2bd17c4bc94f24",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1409,12 +1535,15 @@
       "sourceId": "mickeu",
       "sourceName": "mickeu",
       "sourceUrl": "https://github.com/mickeu/surge",
-      "updatedAt": "",
+      "updatedAt": "2026-12-12T10:54:33Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2023-08-16T11:47:08Z",
+      "commitMessage": "Update ipa installer script.",
+      "commitUrl": "https://github.com/NobyDa/Script/commit/592c63af4dec5cbca548d3370f78d60a4c3308c5",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1427,12 +1556,15 @@
       "sourceId": "nobyda",
       "sourceName": "NobyDa",
       "sourceUrl": "https://github.com/NobyDa/Script",
-      "updatedAt": "",
+      "updatedAt": "2023-08-16T11:47:08Z",
       "version": ""
     },
     {
       "categoryId": "network",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2022-01-25T17:13:34Z",
+      "commitMessage": "fix possible script conflicts.",
+      "commitUrl": "https://github.com/NobyDa/Script/commit/6225185977c5b17fe91259d01c2c0e5e586914de",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1445,12 +1577,15 @@
       "sourceId": "nobyda",
       "sourceName": "NobyDa",
       "sourceUrl": "https://github.com/NobyDa/Script",
-      "updatedAt": "",
+      "updatedAt": "2022-01-25T17:13:34Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-04-07T13:11:59Z",
+      "commitMessage": "Minor improvements.",
+      "commitUrl": "https://github.com/NobyDa/Script/commit/6137b5add444292eb688930a8bf42e0d46bd3cf0",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1463,12 +1598,15 @@
       "sourceId": "nobyda",
       "sourceName": "NobyDa",
       "sourceUrl": "https://github.com/NobyDa/Script",
-      "updatedAt": "",
+      "updatedAt": "2024-04-07T13:11:59Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2022-03-03T04:14:48Z",
+      "commitMessage": "self update issue improvements.",
+      "commitUrl": "https://github.com/NobyDa/Script/commit/8c5585b569947485674423cf363447300051bc6f",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1481,12 +1619,15 @@
       "sourceId": "nobyda",
       "sourceName": "NobyDa",
       "sourceUrl": "https://github.com/NobyDa/Script",
-      "updatedAt": "",
+      "updatedAt": "2022-03-03T04:14:48Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-10-06T15:43:11Z",
+      "commitMessage": "Initial commit",
+      "commitUrl": "https://github.com/NSRingo/MapKit/commit/a182c0352d03134ea5e96d6e539996e7a924a35f",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1499,12 +1640,15 @@
       "sourceId": "nsringo-mapkit",
       "sourceName": "NSRingo · MapKit",
       "sourceUrl": "https://github.com/NSRingo/MapKit",
-      "updatedAt": "",
+      "updatedAt": "2024-10-06T15:43:11Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-10-06T15:43:11Z",
+      "commitMessage": "Initial commit",
+      "commitUrl": "https://github.com/NSRingo/MapKit/commit/a182c0352d03134ea5e96d6e539996e7a924a35f",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1517,12 +1661,15 @@
       "sourceId": "nsringo-mapkit",
       "sourceName": "NSRingo · MapKit",
       "sourceUrl": "https://github.com/NSRingo/MapKit",
-      "updatedAt": "",
+      "updatedAt": "2024-10-06T15:43:11Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-10-06T15:43:11Z",
+      "commitMessage": "Initial commit",
+      "commitUrl": "https://github.com/NSRingo/MapKit/commit/a182c0352d03134ea5e96d6e539996e7a924a35f",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1535,12 +1682,15 @@
       "sourceId": "nsringo-mapkit",
       "sourceName": "NSRingo · MapKit",
       "sourceUrl": "https://github.com/NSRingo/MapKit",
-      "updatedAt": "",
+      "updatedAt": "2024-10-06T15:43:11Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-10-06T15:43:11Z",
+      "commitMessage": "Initial commit",
+      "commitUrl": "https://github.com/NSRingo/MapKit/commit/a182c0352d03134ea5e96d6e539996e7a924a35f",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1553,7 +1703,7 @@
       "sourceId": "nsringo-mapkit",
       "sourceName": "NSRingo · MapKit",
       "sourceUrl": "https://github.com/NSRingo/MapKit",
-      "updatedAt": "",
+      "updatedAt": "2024-10-06T15:43:11Z",
       "version": ""
     },
     {
@@ -8245,6 +8395,6 @@
       "version": ""
     }
   ],
-  "generatedAt": "2026-12-23T11:12:20Z",
+  "generatedAt": "2026-12-23T12:15:24Z",
   "schemaVersion": 1
 }

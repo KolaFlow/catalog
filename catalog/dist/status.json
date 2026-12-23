@@ -1,14 +1,14 @@
 {
   "catalog": {
-    "added": 0,
+    "added": 2,
     "fallbackSources": 0,
-    "lastSuccessAt": "2026-12-23T11:12:20Z",
-    "removed": 2,
-    "snapshotVersion": "snap-1573ce5c0c7d",
-    "totalModules": 1744,
-    "totalSources": 62,
-    "unmappedCount": 59,
-    "updated": 108
+    "lastSuccessAt": "2026-12-23T12:15:24Z",
+    "removed": 0,
+    "snapshotVersion": "snap-892fe8ead3e6",
+    "totalModules": 1746,
+    "totalSources": 64,
+    "unmappedCount": 61,
+    "updated": 0
   },
   "linkCheck": {
     "dead": 286,
