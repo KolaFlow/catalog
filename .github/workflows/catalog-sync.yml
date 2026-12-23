@@ -71,7 +71,7 @@ jobs:
           elif [ -f "${PREV}/catalog-index.json" ]; then
             PREV_TRACK="$PREV"
           fi
-          TRACK_ARGS=(track-updates --out-dir "$OUT")
+          TRACK_ARGS=(track-updates --out-dir "$OUT" --enrich-commits --max-commits 40)
           if [ -n "$PREV_TRACK" ]; then
             TRACK_ARGS+=(--prev-dir "$PREV_TRACK")
           fi

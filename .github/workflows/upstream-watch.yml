@@ -7,8 +7,9 @@ name: 定时任务 · 上游模块 / 列表周检
 # 无需任何外部 secret；核定同步后在 PR 中更新对应基线。
 
 on:
-  schedule:
-    - cron: "0 2 * * 1" # UTC 02:00 = 北京时间 10:00，每周一
+  # 已由每 6 小时的 catalog-sync.yml（覆盖全部 62 个源，含 zhiaon/Modules）替代，停用定时任务；保留 workflow_dispatch 备用
+  # schedule:
+  #   - cron: "0 2 * * 1" # UTC 02:00 = 北京时间 10:00，每周一
   workflow_dispatch:
 
 permissions:

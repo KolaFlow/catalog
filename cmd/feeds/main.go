@@ -314,6 +314,8 @@ func trackUpdatesRun(args []string) error {
 	prevDir := flags.String("prev-dir", "", "上一版快照目录（可选）")
 	metaFile := flags.String("meta-file", "", "新分节指纹 JSON（可选）")
 	prevMetaFile := flags.String("prev-meta-file", "", "上一版分节指纹 JSON（可选）")
+	enrichCommits := flags.Bool("enrich-commits", false, "为新增/更新事件补充作者仓库 commit 时间、说明与 Diff 链接")
+	maxCommits := flags.Int("max-commits", 40, "单轮最多查询的 commit 数量（防止耗尽 API 限速）")
 	if err := flags.Parse(args); err != nil {
 		return err
 	}
@@ -331,6 +333,19 @@ func trackUpdatesRun(args []string) error {
 	}
 	fmt.Printf("Updated status.json & changelog.json: +%d ~%d -%d (kept %d events)\n",
 		res.Added, res.Updated, res.Removed, res.Kept)
+	if *enrichCommits {
+		n, err := catalogmeta.EnrichChangelogCommits(
+			filepath.Join(*outDir, "changelog.json"),
+			os.Getenv("GITHUB_TOKEN"),
+			*maxCommits,
+			nil,
+		)
+		if err != nil {
+			fmt.Fprintf(os.Stderr, "警告：补充 commit 信息失败：%v\n", err)
+		} else {
+			fmt.Printf("Enriched %d changelog events with author commit metadata\n", n)
+		}
+	}
 	return nil
 }
 
