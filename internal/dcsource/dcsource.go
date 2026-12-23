@@ -45,8 +45,8 @@ type Source struct {
 // Sources 是每周体检的对象，顺序即报告顺序。
 var Sources = []Source{
 	{
-		Name:      "自建 Gist",
-		URL:       "https://gist.githubusercontent.com/BaiduriYe/1565d5b87627c08ef425f3afc717a774/raw/mtproto-dc-config.json",
+		Name:      "KolaFlow 公开仓",
+		URL:       "https://raw.githubusercontent.com/KolaFlow/catalog/main/dc/mtproto-dc-config.json",
 		MaxAge:    72 * time.Hour,
 		CheckRepo: true,
 	},
