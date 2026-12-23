@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "categories": [
+    {
+      "id": "adblock",
+      "label": "广告拦截",
+      "description": "拦截广告请求、开屏/信息流广告与广告联盟",
+      "order": 1,
+      "icon": "shield-lock"
+    },
+    {
+      "id": "purify",
+      "label": "界面净化",
+      "description": "精简页面元素、弹窗、红点与非广告干扰项",
+      "order": 2,
+      "icon": "sparkles"
+    },
+    {
+      "id": "network",
+      "label": "网络优化",
+      "description": "代理、规则分流、连通性优化与网络诊断",
+      "order": 3,
+      "icon": "wifi"
+    },
+    {
+      "id": "privacy",
+      "label": "隐私保护",
+      "description": "反追踪、HTTPDNS 拦截与隐私防护",
+      "order": 4,
+      "icon": "eye-off"
+    },
+    {
+      "id": "enhance",
+      "label": "功能增强",
+      "description": "流媒体增强、脚本扩展、签到、解锁与字幕翻译",
+      "order": 5,
+      "icon": "bolt"
+    },
+    {
+      "id": "utility",
+      "label": "工具辅助",
+      "description": "流量/余额/状态面板、运维与日常辅助工具",
+      "order": 6,
+      "icon": "chart-bar"
+    }
+  ],
+  "sourceTypes": [
+    {
+      "id": "official",
+      "label": "KolaFlow 自研",
+      "badge": "自研"
+    },
+    {
+      "id": "third_party",
+      "label": "第三方收录",
+      "badge": "社区收录"
+    },
+    {
+      "id": "community",
+      "label": "作者提交",
+      "badge": "作者提交"
+    }
+  ],
+  "reviewStatuses": ["pending", "approved", "rejected", "delisted"],
+  "lifecycleStatuses": ["active", "deprecated", "removed"],
+  "legacyMappings": {
+    "categories": {
+      "去广告": "adblock",
+      "广告拦截": "adblock",
+      "应用净化": "purify",
+      "界面净化": "purify",
+      "代理": "network",
+      "规则分流": "network",
+      "网络工具": "network",
+      "网络优化": "network",
+      "隐私保护": "privacy",
+      "流媒体": "enhance",
+      "Apple 服务": "enhance",
+      "应用解锁": "enhance",
+      "字幕翻译": "enhance",
+      "脚本增强": "enhance",
+      "功能增强": "enhance",
+      "面板": "utility",
+      "工具辅助": "utility",
+      "工具": "utility",
+      "Tool": "utility",
+      "机场流量信息": "utility",
+      "Network": "network",
+      "网络": "network",
+      "Streaming": "enhance",
+      "影视": "enhance",
+      "解锁": "enhance",
+      "签到": "enhance",
+      "Ad Blocking Module": "adblock",
+      "🍟 Fries": "enhance",
+      "🍿️ DualSubs": "enhance",
+      " iRingo": "enhance"
+    },
+    "moduleOverrides": {
+      "kolaflow:adalliance": "adblock",
+      "kolaflow:httpdns": "privacy"
+    },
+    "sourceDefaults": {
+      "fmz200": "adblock",
+      "app2smile": "adblock",
+      "limbopro-adblock": "adblock",
+      "hey-sayiwanna": "adblock",
+      "dualsubs-universal": "enhance",
+      "dualsubs-youtube": "enhance",
+      "dualsubs-spotify": "enhance",
+      "dualsubs-netflix": "enhance",
+      "nsringo-weatherkit": "enhance",
+      "nsringo-tvkit": "enhance",
+      "nsringo-siri": "enhance",
+      "virgilclyne": "enhance",
+      "sirillm-siri-llm": "enhance",
+      "neurogram-r-surge": "enhance",
+      "sub-store": "utility",
+      "script-hub": "utility",
+      "chavyleung-scripts": "utility",
+      "turing1988-groupip": "utility",
+      "xream-scripts": "utility",
+      "kianuni-appleflow": "network",
+      "sukkaw-surge": "network",
+      "blackspacee": "enhance",
+      "zqzess": "adblock",
+      "rabbit-spec": "utility",
+      "ty7817": "utility",
+      "lucalin233-proxy": "network",
+      "vaerios-nyora": "utility",
+      "aioneas-surge": "enhance",
+      "githubdulong-script": "adblock",
+      "justyura-surge-modules": "utility",
+      "zhiaon-modules": "utility"
+    },
+    "tagRules": [
+      {
+        "whenRawCategory": "网络工具",
+        "hasAnyTag": ["面板"],
+        "targetCategoryId": "utility",
+        "note": "M1 审计发现旧「网络工具」174 条中 141 条含「面板」标签，拆入工具辅助"
+      }
+    ],
+    "keywordRules": [
+      { "keywords": ["去广告", "广告拦截", "adblock", "开屏"], "targetCategoryId": "adblock" },
+      { "keywords": ["界面净化", "应用净化", "净化"], "targetCategoryId": "purify" },
+      { "keywords": ["httpdns", "反追踪", "隐私", "privacy"], "targetCategoryId": "privacy" },
+      { "keywords": ["面板", "panel", "余额", "流量监控", "签到面板"], "targetCategoryId": "utility" },
+      { "keywords": ["代理", "分流", "dns", "ipv6", "路由", "proxy", "router"], "targetCategoryId": "network" },
+      { "keywords": ["字幕", "翻译", "dualsubs", "iringo", "enhance", "增强", "流媒体"], "targetCategoryId": "enhance" }
+    ]
+  }
+}

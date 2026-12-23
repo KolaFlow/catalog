@@ -1,0 +1,104 @@
+name: 定时任务 · 多源目录索引同步
+
+# 每 6 小时抓取 catalog/sources.json 中登记的第三方公开仓库元数据，
+# 生成分片索引 catalog/dist/（仅元数据与原始链接，不镜像任何第三方模块原文）。
+# 无需任何外部 secret，仅使用默认 GITHUB_TOKEN。
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 */6 * * *' # 每 6 小时执行一次，避开整点高峰
+
+permissions:
+  contents: write
+
+concurrency:
+  group: catalog-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    name: 生成并校验分片目录索引
+    runs-on: ubuntu-26.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: 恢复 blob 增量缓存
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ${{ runner.temp }}/catalog-cache
+          key: catalog-blob-cache-${{ hashFiles('catalog/sources.json', 'catalog/taxonomy.json') }}-${{ github.run_id }}
+          restore-keys: |
+            catalog-blob-cache-${{ hashFiles('catalog/sources.json', 'catalog/taxonomy.json') }}-
+            catalog-blob-cache-
+
+      - name: 构建并校验版本化分片索引
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PYTHONPATH: scripts/catalog
+        run: |
+          set -euo pipefail
+          mkdir -p "${RUNNER_TEMP}/catalog-cache"
+          OUT="${RUNNER_TEMP}/catalog-snapshot"
+          PREV="${RUNNER_TEMP}/catalog-cache/prev-snapshot"
+          ARGS=(
+            build
+            --taxonomy catalog/taxonomy.json
+            --sources catalog/sources.json
+            --cache-file "${RUNNER_TEMP}/catalog-cache/blob-cache.json"
+            --workers 12
+            --verbose
+            --out "$OUT"
+          )
+          if [ -f "${PREV}/catalog-index.json" ]; then
+            ARGS+=(--previous-dir "$PREV")
+          elif [ -f "catalog/dist/catalog-index.json" ]; then
+            ARGS+=(--previous-dir "catalog/dist")
+          fi
+          python3 scripts/catalog/catalog_sync.py "${ARGS[@]}"
+          python3 scripts/catalog/catalog_sync.py verify "$OUT"
+          rm -rf "$PREV"
+          cp -r "$OUT" "$PREV"
+          {
+            echo "## 多源目录索引同步"
+            echo
+            jq -r '"- 快照版本：\(.snapshotVersion)\n- 总模块数：\(.summary.totalModules)\n- 总来源数：\(.summary.totalSources)\n- 未映射数：\(.summary.unmappedCount)\n- 回退来源：\(.summary.fallbackSources | if length == 0 then "无" else join(", ") end)"' "${OUT}/catalog-index.json"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: 同步分片索引到 catalog/dist/（有变化才提交）
+        run: |
+          set -euo pipefail
+          rm -rf catalog/dist
+          mkdir -p catalog/dist
+          cp -r "${RUNNER_TEMP}/catalog-snapshot/." catalog/dist/
+          git add -A catalog/dist
+          if git diff --cached --quiet; then
+            echo "索引无变化，跳过提交"
+            exit 0
+          fi
+
+          SNAP="$(jq -r '.snapshotVersion' catalog/dist/catalog-index.json)"
+          TOTAL="$(jq -r '.summary.totalModules' catalog/dist/catalog-index.json)"
+          SOURCES="$(jq -r '.summary.totalSources' catalog/dist/catalog-index.json)"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit --quiet -m "chore(catalog): 更新多源目录索引（${SNAP}，${SOURCES} 源 / ${TOTAL} 条）"
+
+          for attempt in 1 2 3; do
+            if git push; then
+              exit 0
+            fi
+            echo "推送失败，拉取最新 main 后重试（${attempt}/3）"
+            git pull --rebase --autostash origin main
+          done
+          echo "::error::连续三次推送失败，放弃本次提交"
+          exit 1
+
+      - name: 上传已校验目录索引 artifact
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: catalog-snapshot-${{ github.run_id }}
+          path: ${{ runner.temp }}/catalog-snapshot
+          if-no-files-found: error
+          retention-days: 7

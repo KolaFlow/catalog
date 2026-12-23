@@ -16,15 +16,21 @@ KolaFlow 开源上游同步仓库：集中维护需要定期拉取上游更新�
 │   └── workflows/                # 定时同步与 CI 工作流
 ├── cmd/feeds/                    # 精简 CLI 工具（零第三方 Go 依赖）
 ├── internal/                     # mtprotodc / dcsource / surgelog / ruleset / upstream
+├── catalog/                      # 多源目录公开源清单、分类与索引产物（仅元数据，不含原文）
+│   ├── sources.json
+│   ├── taxonomy.json
+│   └── dist/
+├── scripts/catalog/              # catalog_sync.py（剥离私有适配器）
 ├── dc/                           # MTProto DC 表（每日更新）
 ├── surge-logs/                   # Surge 官方 Beta 频道留档（每日更新）
 └── rulesets/                     # 外部规则集与上游指纹基线
 ```
 
-## 已迁入任务（P1）
+## 已迁入任务
 
 | 工作流 | 频率 | 产出 / 作用 |
 | --- | --- | --- |
+| `catalog-sync.yml` | 每 6 小时 `23 */6 * * *` (UTC) | 抓取 `catalog/sources.json` 中 62 个第三方公开仓库元数据，生成分片索引至 `catalog/dist/`（不含原文） |
 | `mtproto-dc-publish.yml` | 每日 `17 19 * * *` (UTC) | 抓取并规整 Telegram MTProto DC 表至 `dc/mtproto-dc-config.json` 与 `dc/meta.json` |
 | `surge-beta.yml` | 每日 `10 1 * * *` (UTC) | 同步 `@SurgeTestFlightFeed` 增量至 `surge-logs/beta.md` |
 | `ruleset-health.yml` | 每月 1/15 日 `30 1 1,15 * *` (UTC) | 检查 `rulesets/baseline.json` 中的规则集与 3 个公开 DC 源可用性 |
