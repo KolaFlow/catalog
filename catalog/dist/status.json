@@ -2,13 +2,13 @@
   "catalog": {
     "added": 0,
     "fallbackSources": 0,
-    "lastSuccessAt": "2026-12-23T11:09:57Z",
-    "removed": 6,
-    "snapshotVersion": "snap-bbae33542fc5",
-    "totalModules": 1746,
+    "lastSuccessAt": "2026-12-23T11:12:20Z",
+    "removed": 2,
+    "snapshotVersion": "snap-1573ce5c0c7d",
+    "totalModules": 1744,
     "totalSources": 62,
-    "unmappedCount": 147,
-    "updated": 269
+    "unmappedCount": 59,
+    "updated": 108
   },
   "linkCheck": {
     "dead": 56,
