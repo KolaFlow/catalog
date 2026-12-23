@@ -1,43 +1,19 @@
 {
   "excludedByReview": 0,
   "fallbackSources": [],
-  "generatedAt": "2026-12-23T10:08:38Z",
+  "generatedAt": "2026-12-23T10:19:45Z",
   "schemaVersion": 1,
-  "snapshotVersion": "snap-388726c3b115",
+  "snapshotVersion": "snap-4ede6ec8c294",
   "unmapped": [
     {
-      "id": "aoang:output--modules--net_all_hybrid",
-      "name": "ASurge: All Hybrid",
-      "rawCategory": "ASurge",
-      "sourceId": "aoang"
-    },
-    {
-      "id": "aoang:output--modules--net_wifi_assist",
-      "name": "ASurge: WiFi Assist",
+      "id": "aoang:output--modules--_test_emby",
+      "name": "ASurge: Test Emby",
       "rawCategory": "ASurge",
       "sourceId": "aoang"
     },
     {
       "id": "aoang:output--modules--_test_pixiv",
       "name": "ASurge: Test Pixiv",
-      "rawCategory": "ASurge",
-      "sourceId": "aoang"
-    },
-    {
-      "id": "aoang:output--modules--real_ip",
-      "name": "ASurge: Real IP",
-      "rawCategory": "ASurge",
-      "sourceId": "aoang"
-    },
-    {
-      "id": "aoang:output--modules--hide_vpn_icon",
-      "name": "ASurge: iOS Hide VPN Icon",
-      "rawCategory": "ASurge",
-      "sourceId": "aoang"
-    },
-    {
-      "id": "aoang:output--modules--_test_emby",
-      "name": "ASurge: Test Emby",
       "rawCategory": "ASurge",
       "sourceId": "aoang"
     },
@@ -54,16 +30,34 @@
       "sourceId": "aoang"
     },
     {
+      "id": "aoang:output--modules--hide_vpn_icon",
+      "name": "ASurge: iOS Hide VPN Icon",
+      "rawCategory": "ASurge",
+      "sourceId": "aoang"
+    },
+    {
       "id": "aoang:output--modules--mitm",
       "name": "ASurge: MitM",
       "rawCategory": "ASurge",
       "sourceId": "aoang"
     },
     {
-      "id": "biliverse-global:unreleased--modules--biliintl.global",
-      "name": "📺 BiliIntl: 🌐 Global",
-      "rawCategory": "",
-      "sourceId": "biliverse-global"
+      "id": "aoang:output--modules--net_all_hybrid",
+      "name": "ASurge: All Hybrid",
+      "rawCategory": "ASurge",
+      "sourceId": "aoang"
+    },
+    {
+      "id": "aoang:output--modules--net_wifi_assist",
+      "name": "ASurge: WiFi Assist",
+      "rawCategory": "ASurge",
+      "sourceId": "aoang"
+    },
+    {
+      "id": "aoang:output--modules--real_ip",
+      "name": "ASurge: Real IP",
+      "rawCategory": "ASurge",
+      "sourceId": "aoang"
     },
     {
       "id": "biliverse-global:unreleased--biliintl.global.beta",
@@ -72,22 +66,10 @@
       "sourceId": "biliverse-global"
     },
     {
-      "id": "black-magic-lab:modules--facebook_block_sdk",
-      "name": "Facebook SDK 阻擋",
+      "id": "biliverse-global:unreleased--modules--biliintl.global",
+      "name": "📺 BiliIntl: 🌐 Global",
       "rawCategory": "",
-      "sourceId": "black-magic-lab"
-    },
-    {
-      "id": "black-magic-lab:modules--fet_get_token",
-      "name": "遠傳心生活取得 token",
-      "rawCategory": "",
-      "sourceId": "black-magic-lab"
-    },
-    {
-      "id": "black-magic-lab:modules--iphone_check_store",
-      "name": "iPhone/iPad 直營店庫存檢查",
-      "rawCategory": "",
-      "sourceId": "black-magic-lab"
+      "sourceId": "biliverse-global"
     },
     {
       "id": "black-magic-lab:modules--chipper_usdt",
@@ -96,8 +78,8 @@
       "sourceId": "black-magic-lab"
     },
     {
-      "id": "black-magic-lab:modules--hiraku_info",
-      "name": "皮樂今天翻車了嗎",
+      "id": "black-magic-lab:modules--facebook_block_sdk",
+      "name": "Facebook SDK 阻擋",
       "rawCategory": "",
       "sourceId": "black-magic-lab"
     },
@@ -108,9 +90,21 @@
       "sourceId": "black-magic-lab"
     },
     {
-      "id": "black-magic-lab:modules--kagi",
-      "name": "Safari Kagi 搜尋",
-      "rawCategory": "Tweaks",
+      "id": "black-magic-lab:modules--fet_get_token",
+      "name": "遠傳心生活取得 token",
+      "rawCategory": "",
+      "sourceId": "black-magic-lab"
+    },
+    {
+      "id": "black-magic-lab:modules--hiraku_info",
+      "name": "皮樂今天翻車了嗎",
+      "rawCategory": "",
+      "sourceId": "black-magic-lab"
+    },
+    {
+      "id": "black-magic-lab:modules--iphone_check_store",
+      "name": "iPhone/iPad 直營店庫存檢查",
+      "rawCategory": "",
       "sourceId": "black-magic-lab"
     },
     {
@@ -120,20 +114,14 @@
       "sourceId": "black-magic-lab"
     },
     {
+      "id": "black-magic-lab:modules--kagi",
+      "name": "Safari Kagi 搜尋",
+      "rawCategory": "Tweaks",
+      "sourceId": "black-magic-lab"
+    },
+    {
       "id": "black-magic-lab:modules--line_ad",
       "name": "LINE 廣告阻擋",
-      "rawCategory": "",
-      "sourceId": "black-magic-lab"
-    },
-    {
-      "id": "black-magic-lab:modules--mcdonalds_use_point",
-      "name": "麥當勞自動簽到（花費積分）",
-      "rawCategory": "",
-      "sourceId": "black-magic-lab"
-    },
-    {
-      "id": "black-magic-lab:modules--okx_freekick",
-      "name": "OKX 自由球 2026",
       "rawCategory": "",
       "sourceId": "black-magic-lab"
     },
@@ -150,21 +138,15 @@
       "sourceId": "black-magic-lab"
     },
     {
-      "id": "black-magic-lab:modules--mcdonalds_version_bypass",
-      "name": "麥當勞繞過版本檢查",
+      "id": "black-magic-lab:modules--mcdonalds_use_point",
+      "name": "麥當勞自動簽到（花費積分）",
       "rawCategory": "",
       "sourceId": "black-magic-lab"
     },
     {
-      "id": "black-magic-lab:modules--ozan_get_uuid",
-      "name": "Ozan 取得 UUID",
-      "rawCategory": "Tweaks",
-      "sourceId": "black-magic-lab"
-    },
-    {
-      "id": "black-magic-lab:modules--netflix_rating",
-      "name": "Netflix IMDB 評分",
-      "rawCategory": "Tweaks",
+      "id": "black-magic-lab:modules--mcdonalds_version_bypass",
+      "name": "麥當勞繞過版本檢查",
+      "rawCategory": "",
       "sourceId": "black-magic-lab"
     },
     {
@@ -174,14 +156,32 @@
       "sourceId": "black-magic-lab"
     },
     {
+      "id": "black-magic-lab:modules--netflix_rating",
+      "name": "Netflix IMDB 評分",
+      "rawCategory": "Tweaks",
+      "sourceId": "black-magic-lab"
+    },
+    {
+      "id": "black-magic-lab:modules--okx_freekick",
+      "name": "OKX 自由球 2026",
+      "rawCategory": "",
+      "sourceId": "black-magic-lab"
+    },
+    {
+      "id": "black-magic-lab:modules--opencat_custom_model",
+      "name": "OpenCat 自訂模型",
+      "rawCategory": "Tweaks",
+      "sourceId": "black-magic-lab"
+    },
+    {
       "id": "black-magic-lab:modules--ozan_fake_uuid",
       "name": "Ozan 偽造 UUID",
       "rawCategory": "Tweaks",
       "sourceId": "black-magic-lab"
     },
     {
-      "id": "black-magic-lab:modules--opencat_custom_model",
-      "name": "OpenCat 自訂模型",
+      "id": "black-magic-lab:modules--ozan_get_uuid",
+      "name": "Ozan 取得 UUID",
       "rawCategory": "Tweaks",
       "sourceId": "black-magic-lab"
     },
@@ -198,26 +198,20 @@
       "sourceId": "black-magic-lab"
     },
     {
-      "id": "black-magic-lab:modules--shopee_auto_water",
-      "name": "蝦蝦果園自動化",
-      "rawCategory": "",
-      "sourceId": "black-magic-lab"
-    },
-    {
       "id": "black-magic-lab:modules--shein_checkin",
       "name": "SHEIN 每日自動簽到",
       "rawCategory": "",
       "sourceId": "black-magic-lab"
     },
     {
-      "id": "black-magic-lab:modules--threads_image_fix",
-      "name": "Threads 圖片修復",
-      "rawCategory": "Tweaks",
+      "id": "black-magic-lab:modules--shopee_auto_crop",
+      "name": "蝦蝦果園自動搶種子",
+      "rawCategory": "",
       "sourceId": "black-magic-lab"
     },
     {
-      "id": "black-magic-lab:modules--shopee_auto_crop",
-      "name": "蝦蝦果園自動搶種子",
+      "id": "black-magic-lab:modules--shopee_auto_water",
+      "name": "蝦蝦果園自動化",
       "rawCategory": "",
       "sourceId": "black-magic-lab"
     },
@@ -228,20 +222,14 @@
       "sourceId": "black-magic-lab"
     },
     {
-      "id": "black-magic-lab:modules--shopee_delivery_bot",
-      "name": "蝦皮自動追蹤物流",
-      "rawCategory": "",
-      "sourceId": "black-magic-lab"
-    },
-    {
-      "id": "black-magic-lab:modules--surge_check",
-      "name": "Surge 功能檢查",
-      "rawCategory": "",
-      "sourceId": "black-magic-lab"
-    },
-    {
       "id": "black-magic-lab:modules--shopee_checkin2",
       "name": "蝦皮每日自動簽到2",
+      "rawCategory": "",
+      "sourceId": "black-magic-lab"
+    },
+    {
+      "id": "black-magic-lab:modules--shopee_delivery_bot",
+      "name": "蝦皮自動追蹤物流",
       "rawCategory": "",
       "sourceId": "black-magic-lab"
     },
@@ -252,16 +240,22 @@
       "sourceId": "black-magic-lab"
     },
     {
-      "id": "black-magic-lab:modules--twitter_image",
-      "name": "Twitter Image Fix",
+      "id": "black-magic-lab:modules--surge_check",
+      "name": "Surge 功能檢查",
+      "rawCategory": "",
+      "sourceId": "black-magic-lab"
+    },
+    {
+      "id": "black-magic-lab:modules--threads_image_fix",
+      "name": "Threads 圖片修復",
       "rawCategory": "Tweaks",
       "sourceId": "black-magic-lab"
     },
     {
-      "id": "cyberenchanter:blz",
-      "name": "Blizzard Override",
-      "rawCategory": "",
-      "sourceId": "cyberenchanter"
+      "id": "black-magic-lab:modules--twitter_image",
+      "name": "Twitter Image Fix",
+      "rawCategory": "Tweaks",
+      "sourceId": "black-magic-lab"
     },
     {
       "id": "cyberenchanter:ad",
@@ -276,32 +270,20 @@
       "sourceId": "cyberenchanter"
     },
     {
+      "id": "cyberenchanter:blz",
+      "name": "Blizzard Override",
+      "rawCategory": "",
+      "sourceId": "cyberenchanter"
+    },
+    {
+      "id": "cyberenchanter:disney",
+      "name": "Disney Override",
+      "rawCategory": "",
+      "sourceId": "cyberenchanter"
+    },
+    {
       "id": "cyberenchanter:bilibili_feed_cleanup",
       "name": "Bilibili Feed Cleanup",
-      "rawCategory": "",
-      "sourceId": "cyberenchanter"
-    },
-    {
-      "id": "cyberenchanter:oppo_edl",
-      "name": "Oppo EDL API Mock",
-      "rawCategory": "",
-      "sourceId": "cyberenchanter"
-    },
-    {
-      "id": "cyberenchanter:endel",
-      "name": "Endel Unlock",
-      "rawCategory": "",
-      "sourceId": "cyberenchanter"
-    },
-    {
-      "id": "cyberenchanter:emby",
-      "name": "embyPremiere",
-      "rawCategory": "",
-      "sourceId": "cyberenchanter"
-    },
-    {
-      "id": "cyberenchanter:ios_aqi",
-      "name": "iOSAQI",
       "rawCategory": "",
       "sourceId": "cyberenchanter"
     },
@@ -312,8 +294,14 @@
       "sourceId": "cyberenchanter"
     },
     {
-      "id": "cyberenchanter:disney",
-      "name": "Disney Override",
+      "id": "cyberenchanter:emby",
+      "name": "embyPremiere",
+      "rawCategory": "",
+      "sourceId": "cyberenchanter"
+    },
+    {
+      "id": "cyberenchanter:endel",
+      "name": "Endel Unlock",
       "rawCategory": "",
       "sourceId": "cyberenchanter"
     },
@@ -326,6 +314,24 @@
     {
       "id": "cyberenchanter:grammarly",
       "name": "Grammarly Unlock",
+      "rawCategory": "",
+      "sourceId": "cyberenchanter"
+    },
+    {
+      "id": "cyberenchanter:ios_aqi",
+      "name": "iOSAQI",
+      "rawCategory": "",
+      "sourceId": "cyberenchanter"
+    },
+    {
+      "id": "cyberenchanter:oppo_edl",
+      "name": "Oppo EDL API Mock",
+      "rawCategory": "",
+      "sourceId": "cyberenchanter"
+    },
+    {
+      "id": "cyberenchanter:pillow",
+      "name": "Pillow Unlock",
       "rawCategory": "",
       "sourceId": "cyberenchanter"
     },
@@ -348,16 +354,16 @@
       "sourceId": "cyberenchanter"
     },
     {
-      "id": "cyberenchanter:pillow",
-      "name": "Pillow Unlock",
-      "rawCategory": "",
-      "sourceId": "cyberenchanter"
-    },
-    {
       "id": "cyberenchanter:zhihu",
       "name": "Zhihu Web",
       "rawCategory": "",
       "sourceId": "cyberenchanter"
+    },
+    {
+      "id": "fokit:rewrite--get_10000_cookie",
+      "name": "中国电信 Cookie",
+      "rawCategory": "",
+      "sourceId": "fokit"
     },
     {
       "id": "fokit:rewrite--get_jd_wskey",
@@ -372,10 +378,16 @@
       "sourceId": "fokit"
     },
     {
-      "id": "fokit:rewrite--get_10000_cookie",
-      "name": "中国电信 Cookie",
+      "id": "ibl3nd:holiday_countdown",
+      "name": "Holiday_Countdown",
       "rawCategory": "",
-      "sourceId": "fokit"
+      "sourceId": "ibl3nd"
+    },
+    {
+      "id": "ibl3nd:netspeed",
+      "name": "NetSpeed",
+      "rawCategory": "",
+      "sourceId": "ibl3nd"
     },
     {
       "id": "ibl3nd:airport_widget",
@@ -390,27 +402,15 @@
       "sourceId": "ibl3nd"
     },
     {
-      "id": "ibl3nd:netspeed",
-      "name": "NetSpeed",
-      "rawCategory": "",
-      "sourceId": "ibl3nd"
-    },
-    {
-      "id": "ibl3nd:holiday_countdown",
-      "name": "Holiday_Countdown",
-      "rawCategory": "",
+      "id": "ibl3nd:subscription-info",
+      "name": "机场流量信息",
+      "rawCategory": "iBL3ND",
       "sourceId": "ibl3nd"
     },
     {
       "id": "ibl3nd:weather",
       "name": "今日天气",
       "rawCategory": "",
-      "sourceId": "ibl3nd"
-    },
-    {
-      "id": "ibl3nd:subscription-info",
-      "name": "机场流量信息",
-      "rawCategory": "iBL3ND",
       "sourceId": "ibl3nd"
     },
     {
@@ -426,6 +426,12 @@
       "sourceId": "maasea"
     },
     {
+      "id": "maasea:srss",
+      "name": "SRSS",
+      "rawCategory": "",
+      "sourceId": "maasea"
+    },
+    {
       "id": "maasea:urlrewrite",
       "name": "URL Rewrite",
       "rawCategory": "",
@@ -436,18 +442,6 @@
       "name": "微信阅读精简",
       "rawCategory": "",
       "sourceId": "maasea"
-    },
-    {
-      "id": "maasea:srss",
-      "name": "SRSS",
-      "rawCategory": "",
-      "sourceId": "maasea"
-    },
-    {
-      "id": "mechencc:testflight-a350a0de",
-      "name": "TestFlight 解锁",
-      "rawCategory": "Basic",
-      "sourceId": "mechencc"
     },
     {
       "id": "mechencc:ad-block-8036de46",
@@ -468,6 +462,12 @@
       "sourceId": "mechencc"
     },
     {
+      "id": "mechencc:testflight-a350a0de",
+      "name": "TestFlight 解锁",
+      "rawCategory": "Basic",
+      "sourceId": "mechencc"
+    },
+    {
       "id": "mechencc:m-630e3b292d",
       "name": "广告过滤整理",
       "rawCategory": "",
@@ -480,8 +480,20 @@
       "sourceId": "mechencc"
     },
     {
+      "id": "nsringo-mapkit:archive--modules--apple_maps.beta",
+      "name": " Redirect Apple Maps to 🇺🇳I18N",
+      "rawCategory": "",
+      "sourceId": "nsringo-mapkit"
+    },
+    {
       "id": "nsringo-mapkit:archive--modules--apple_maps",
       "name": " Redirect Apple Maps to 🇺🇸US",
+      "rawCategory": "",
+      "sourceId": "nsringo-mapkit"
+    },
+    {
+      "id": "nsringo-mapkit:archive--modules--apple_maps_cn",
+      "name": " Redirect Apple Maps to 🇨🇳CN",
       "rawCategory": "",
       "sourceId": "nsringo-mapkit"
     },
@@ -498,44 +510,8 @@
       "sourceId": "nsringo-mapkit"
     },
     {
-      "id": "nsringo-mapkit:archive--modules--location_services.beta",
-      "name": " Modify Location Services to 🇺🇳I18N",
-      "rawCategory": "",
-      "sourceId": "nsringo-mapkit"
-    },
-    {
-      "id": "nsringo-mapkit:archive--modules--geo_services_uk",
-      "name": " Response Geo Services to 🇬🇧UK",
-      "rawCategory": "",
-      "sourceId": "nsringo-mapkit"
-    },
-    {
-      "id": "nsringo-mapkit:archive--modules--geo_services_jp",
-      "name": " Response Geo Services to 🇯🇵JP",
-      "rawCategory": "",
-      "sourceId": "nsringo-mapkit"
-    },
-    {
       "id": "nsringo-mapkit:archive--modules--geo_services_cn",
       "name": " Response Geo Services to 🇨🇳CN",
-      "rawCategory": "",
-      "sourceId": "nsringo-mapkit"
-    },
-    {
-      "id": "nsringo-mapkit:archive--modules--geo_services_us",
-      "name": " Redirect Geo Services to 🇺🇸US",
-      "rawCategory": "",
-      "sourceId": "nsringo-mapkit"
-    },
-    {
-      "id": "nsringo-mapkit:archive--modules--apple_maps_cn",
-      "name": " Redirect Apple Maps to 🇨🇳CN",
-      "rawCategory": "",
-      "sourceId": "nsringo-mapkit"
-    },
-    {
-      "id": "nsringo-mapkit:archive--modules--geo_services_tw",
-      "name": " Response Geo Services to 🇹🇼TW",
       "rawCategory": "",
       "sourceId": "nsringo-mapkit"
     },
@@ -546,8 +522,32 @@
       "sourceId": "nsringo-mapkit"
     },
     {
-      "id": "nsringo-mapkit:archive--modules--apple_maps.beta",
-      "name": " Redirect Apple Maps to 🇺🇳I18N",
+      "id": "nsringo-mapkit:archive--modules--geo_services_jp",
+      "name": " Response Geo Services to 🇯🇵JP",
+      "rawCategory": "",
+      "sourceId": "nsringo-mapkit"
+    },
+    {
+      "id": "nsringo-mapkit:archive--modules--geo_services_tw",
+      "name": " Response Geo Services to 🇹🇼TW",
+      "rawCategory": "",
+      "sourceId": "nsringo-mapkit"
+    },
+    {
+      "id": "nsringo-mapkit:archive--modules--geo_services_uk",
+      "name": " Response Geo Services to 🇬🇧UK",
+      "rawCategory": "",
+      "sourceId": "nsringo-mapkit"
+    },
+    {
+      "id": "nsringo-mapkit:archive--modules--geo_services_us",
+      "name": " Redirect Geo Services to 🇺🇸US",
+      "rawCategory": "",
+      "sourceId": "nsringo-mapkit"
+    },
+    {
+      "id": "nsringo-mapkit:archive--modules--location_services.beta",
+      "name": " Modify Location Services to 🇺🇳I18N",
       "rawCategory": "",
       "sourceId": "nsringo-mapkit"
     },
@@ -564,24 +564,6 @@
       "sourceId": "nobyda"
     },
     {
-      "id": "nobyda:surge--module--disneyrating",
-      "name": "Disney+评分",
-      "rawCategory": "🐻 NobyDa",
-      "sourceId": "nobyda"
-    },
-    {
-      "id": "nobyda:surge--module--ipa_install",
-      "name": "IPA应用辅助安装器",
-      "rawCategory": "",
-      "sourceId": "nobyda"
-    },
-    {
-      "id": "nobyda:surge--module--newbing",
-      "name": "New Bing for other browsers",
-      "rawCategory": "",
-      "sourceId": "nobyda"
-    },
-    {
       "id": "nobyda:surge--module--bahamutdailybonus",
       "name": "🐻 巴哈姆特 [签到]",
       "rawCategory": "🐻 NobyDa",
@@ -594,21 +576,27 @@
       "sourceId": "nobyda"
     },
     {
-      "id": "nobyda:surge--module--ctripdailybonus",
-      "name": "🐻 携程旅行 [签到]",
-      "rawCategory": "🐻 NobyDa",
-      "sourceId": "nobyda"
-    },
-    {
       "id": "nobyda:surge--module--bilicomicsexchangepoints",
       "name": "🐻 哔哩哔哩漫画 [积分抢购]",
       "rawCategory": "🐻 NobyDa",
       "sourceId": "nobyda"
     },
     {
-      "id": "nobyda:surge--module--kuaikancomicsdailybonus",
-      "name": "🐻 快看漫画 [签到]",
+      "id": "nobyda:surge--module--ctripdailybonus",
+      "name": "🐻 携程旅行 [签到]",
       "rawCategory": "🐻 NobyDa",
+      "sourceId": "nobyda"
+    },
+    {
+      "id": "nobyda:surge--module--disneyrating",
+      "name": "Disney+评分",
+      "rawCategory": "🐻 NobyDa",
+      "sourceId": "nobyda"
+    },
+    {
+      "id": "nobyda:surge--module--getcookie",
+      "name": "🐻 签到脚本Cookie获取",
+      "rawCategory": "",
       "sourceId": "nobyda"
     },
     {
@@ -624,8 +612,26 @@
       "sourceId": "nobyda"
     },
     {
-      "id": "nobyda:surge--module--getcookie",
-      "name": "🐻 签到脚本Cookie获取",
+      "id": "nobyda:surge--module--ipa_install",
+      "name": "IPA应用辅助安装器",
+      "rawCategory": "",
+      "sourceId": "nobyda"
+    },
+    {
+      "id": "nobyda:surge--module--kuaikancomicsdailybonus",
+      "name": "🐻 快看漫画 [签到]",
+      "rawCategory": "🐻 NobyDa",
+      "sourceId": "nobyda"
+    },
+    {
+      "id": "nobyda:surge--module--newbing",
+      "name": "New Bing for other browsers",
+      "rawCategory": "",
+      "sourceId": "nobyda"
+    },
+    {
+      "id": "nobyda:surge--module--rewriterules",
+      "name": "Ad rewrite rules, By NobyDa",
       "rawCategory": "",
       "sourceId": "nobyda"
     },
@@ -654,10 +660,10 @@
       "sourceId": "nobyda"
     },
     {
-      "id": "nobyda:surge--module--rewriterules",
-      "name": "Ad rewrite rules, By NobyDa",
-      "rawCategory": "",
-      "sourceId": "nobyda"
+      "id": "siriusrry:module--iqiyi--iqiyi",
+      "name": "iQiyi",
+      "rawCategory": "Ad",
+      "sourceId": "siriusrry"
     },
     {
       "id": "siriusrry:module--tiktok--tiktok-us",
@@ -666,16 +672,46 @@
       "sourceId": "siriusrry"
     },
     {
-      "id": "siriusrry:module--iqiyi--iqiyi",
-      "name": "iQiyi",
-      "rawCategory": "Ad",
-      "sourceId": "siriusrry"
-    },
-    {
       "id": "siriusrry:module--wechat--wechat",
       "name": "WeChat",
       "rawCategory": "Ad",
       "sourceId": "siriusrry"
+    },
+    {
+      "id": "tartarus2014:cookie",
+      "name": "Tartarus iOS Cookies Module",
+      "rawCategory": "",
+      "sourceId": "tartarus2014"
+    },
+    {
+      "id": "tartarus2014:fake_vip",
+      "name": "Fake_Vip",
+      "rawCategory": "",
+      "sourceId": "tartarus2014"
+    },
+    {
+      "id": "tartarus2014:historical-price-8ee7f313",
+      "name": "历史价格",
+      "rawCategory": "",
+      "sourceId": "tartarus2014"
+    },
+    {
+      "id": "tartarus2014:jd",
+      "name": "JD iOS Tasks&Cookies Module",
+      "rawCategory": "",
+      "sourceId": "tartarus2014"
+    },
+    {
+      "id": "tartarus2014:script",
+      "name": "Tartarus iOS Script Module",
+      "rawCategory": "",
+      "sourceId": "tartarus2014"
+    },
+    {
+      "id": "tartarus2014:task",
+      "name": "Tartarus iOS Tasks Module",
+      "rawCategory": "",
+      "sourceId": "tartarus2014"
     },
     {
       "id": "tartarus2014:unlock--tiktokjp",
@@ -690,56 +726,14 @@
       "sourceId": "tartarus2014"
     },
     {
-      "id": "tartarus2014:unlock--tiktokuk",
-      "name": "TikTok UK",
-      "rawCategory": "",
-      "sourceId": "tartarus2014"
-    },
-    {
-      "id": "tartarus2014:script",
-      "name": "Tartarus iOS Script Module",
-      "rawCategory": "",
-      "sourceId": "tartarus2014"
-    },
-    {
       "id": "tartarus2014:unlock--tiktoktw",
       "name": "TikTok TW",
       "rawCategory": "",
       "sourceId": "tartarus2014"
     },
     {
-      "id": "tartarus2014:jd",
-      "name": "JD iOS Tasks&Cookies Module",
-      "rawCategory": "",
-      "sourceId": "tartarus2014"
-    },
-    {
-      "id": "tartarus2014:fake_vip",
-      "name": "Fake_Vip",
-      "rawCategory": "",
-      "sourceId": "tartarus2014"
-    },
-    {
-      "id": "tartarus2014:task",
-      "name": "Tartarus iOS Tasks Module",
-      "rawCategory": "",
-      "sourceId": "tartarus2014"
-    },
-    {
-      "id": "tartarus2014:historical-price-8ee7f313",
-      "name": "历史价格",
-      "rawCategory": "",
-      "sourceId": "tartarus2014"
-    },
-    {
-      "id": "tartarus2014:cookie",
-      "name": "Tartarus iOS Cookies Module",
-      "rawCategory": "",
-      "sourceId": "tartarus2014"
-    },
-    {
-      "id": "tartarus2014:weibo",
-      "name": "Weibo",
+      "id": "tartarus2014:unlock--tiktokuk",
+      "name": "TikTok UK",
       "rawCategory": "",
       "sourceId": "tartarus2014"
     },
@@ -750,20 +744,74 @@
       "sourceId": "tartarus2014"
     },
     {
+      "id": "tartarus2014:weibo",
+      "name": "Weibo",
+      "rawCategory": "",
+      "sourceId": "tartarus2014"
+    },
+    {
       "id": "tartarus2014:zhihuwangye",
       "name": "Zhihu",
       "rawCategory": "",
       "sourceId": "tartarus2014"
     },
     {
-      "id": "androidcn:wechatpay",
-      "name": "微付金币",
+      "id": "androidcn:ccblife",
+      "name": "建行生活签到",
       "rawCategory": "能蟹仔",
       "sourceId": "androidcn"
     },
     {
       "id": "androidcn:chatgpt",
       "name": "ChatGPT Desktop",
+      "rawCategory": "能蟹仔",
+      "sourceId": "androidcn"
+    },
+    {
+      "id": "androidcn:cloud189_cookie",
+      "name": "cloud.189.cn Cookie 提取器",
+      "rawCategory": "",
+      "sourceId": "androidcn"
+    },
+    {
+      "id": "androidcn:github429",
+      "name": "Github 429",
+      "rawCategory": "",
+      "sourceId": "androidcn"
+    },
+    {
+      "id": "androidcn:vif",
+      "name": "VIF Excluded Routes",
+      "rawCategory": "能蟹仔",
+      "sourceId": "androidcn"
+    },
+    {
+      "id": "androidcn:vvebo",
+      "name": " VVebo",
+      "rawCategory": "能蟹仔",
+      "sourceId": "androidcn"
+    },
+    {
+      "id": "androidcn:vvebo_gitlab",
+      "name": " VVebo",
+      "rawCategory": "能蟹仔",
+      "sourceId": "androidcn"
+    },
+    {
+      "id": "androidcn:wanda",
+      "name": "万达智慧商业",
+      "rawCategory": "能蟹仔",
+      "sourceId": "androidcn"
+    },
+    {
+      "id": "androidcn:wechatantiad",
+      "name": "WeChat公众号屏蔽小程序广告",
+      "rawCategory": "能蟹仔",
+      "sourceId": "androidcn"
+    },
+    {
+      "id": "androidcn:wechatpay",
+      "name": "微付金币",
       "rawCategory": "能蟹仔",
       "sourceId": "androidcn"
     },
@@ -780,50 +828,8 @@
       "sourceId": "androidcn"
     },
     {
-      "id": "androidcn:github429",
-      "name": "Github 429",
-      "rawCategory": "",
-      "sourceId": "androidcn"
-    },
-    {
-      "id": "androidcn:vvebo",
-      "name": " VVebo",
-      "rawCategory": "能蟹仔",
-      "sourceId": "androidcn"
-    },
-    {
-      "id": "androidcn:cloud189_cookie",
-      "name": "cloud.189.cn Cookie 提取器",
-      "rawCategory": "",
-      "sourceId": "androidcn"
-    },
-    {
-      "id": "androidcn:vif",
-      "name": "VIF Excluded Routes",
-      "rawCategory": "能蟹仔",
-      "sourceId": "androidcn"
-    },
-    {
-      "id": "androidcn:wechatantiad",
-      "name": "WeChat公众号屏蔽小程序广告",
-      "rawCategory": "能蟹仔",
-      "sourceId": "androidcn"
-    },
-    {
-      "id": "androidcn:ccblife",
-      "name": "建行生活签到",
-      "rawCategory": "能蟹仔",
-      "sourceId": "androidcn"
-    },
-    {
-      "id": "androidcn:wanda",
-      "name": "万达智慧商业",
-      "rawCategory": "能蟹仔",
-      "sourceId": "androidcn"
-    },
-    {
-      "id": "androidcn:vvebo_gitlab",
-      "name": " VVebo",
+      "id": "androidcn:hifini",
+      "name": "HiFini签到",
       "rawCategory": "能蟹仔",
       "sourceId": "androidcn"
     },
@@ -834,32 +840,8 @@
       "sourceId": "androidcn"
     },
     {
-      "id": "androidcn:reddit",
-      "name": "Reddit",
-      "rawCategory": "能蟹仔",
-      "sourceId": "androidcn"
-    },
-    {
-      "id": "androidcn:tbsearch",
-      "name": "TB搜索广告再见",
-      "rawCategory": "能蟹仔",
-      "sourceId": "androidcn"
-    },
-    {
-      "id": "androidcn:mxbc",
-      "name": "蜜雪冰城",
-      "rawCategory": "能蟹仔",
-      "sourceId": "androidcn"
-    },
-    {
-      "id": "androidcn:samsclub",
-      "name": "samsclub",
-      "rawCategory": "",
-      "sourceId": "androidcn"
-    },
-    {
-      "id": "androidcn:hifini",
-      "name": "HiFini签到",
+      "id": "androidcn:jdsearch",
+      "name": "JD搜索广告再见",
       "rawCategory": "能蟹仔",
       "sourceId": "androidcn"
     },
@@ -870,14 +852,8 @@
       "sourceId": "androidcn"
     },
     {
-      "id": "androidcn:tuhu",
-      "name": "途虎养车",
-      "rawCategory": "能蟹仔",
-      "sourceId": "androidcn"
-    },
-    {
-      "id": "androidcn:tonghuashun",
-      "name": "同花顺广告再见",
+      "id": "androidcn:mxbc",
+      "name": "蜜雪冰城",
       "rawCategory": "能蟹仔",
       "sourceId": "androidcn"
     },
@@ -888,8 +864,32 @@
       "sourceId": "androidcn"
     },
     {
-      "id": "androidcn:jdsearch",
-      "name": "JD搜索广告再见",
+      "id": "androidcn:reddit",
+      "name": "Reddit",
+      "rawCategory": "能蟹仔",
+      "sourceId": "androidcn"
+    },
+    {
+      "id": "androidcn:samsclub",
+      "name": "samsclub",
+      "rawCategory": "",
+      "sourceId": "androidcn"
+    },
+    {
+      "id": "androidcn:tbsearch",
+      "name": "TB搜索广告再见",
+      "rawCategory": "能蟹仔",
+      "sourceId": "androidcn"
+    },
+    {
+      "id": "androidcn:tonghuashun",
+      "name": "同花顺广告再见",
+      "rawCategory": "能蟹仔",
+      "sourceId": "androidcn"
+    },
+    {
+      "id": "androidcn:tuhu",
+      "name": "途虎养车",
       "rawCategory": "能蟹仔",
       "sourceId": "androidcn"
     },
@@ -900,8 +900,26 @@
       "sourceId": "androidcn"
     },
     {
+      "id": "anyehttp:crack-script--filmix",
+      "name": "Filmix破解",
+      "rawCategory": "",
+      "sourceId": "anyehttp"
+    },
+    {
       "id": "anyehttp:crack-script--vidhub-user-agent",
       "name": "VidHub替换user-agent",
+      "rawCategory": "",
+      "sourceId": "anyehttp"
+    },
+    {
+      "id": "anyehttp:beta--ghs-surge",
+      "name": "av杀手-看脚本内注释",
+      "rawCategory": "",
+      "sourceId": "anyehttp"
+    },
+    {
+      "id": "anyehttp:h5--ipatool",
+      "name": "应用安装",
       "rawCategory": "",
       "sourceId": "anyehttp"
     },
@@ -912,15 +930,9 @@
       "sourceId": "anyehttp"
     },
     {
-      "id": "anyehttp:task--lccd-surge",
-      "name": "莱充充电签到",
+      "id": "anyehttp:task--appstore",
+      "name": "AppStore价格监控",
       "rawCategory": "暗夜",
-      "sourceId": "anyehttp"
-    },
-    {
-      "id": "anyehttp:h5--ipatool",
-      "name": "应用安装",
-      "rawCategory": "",
       "sourceId": "anyehttp"
     },
     {
@@ -942,32 +954,8 @@
       "sourceId": "anyehttp"
     },
     {
-      "id": "anyehttp:task--appstore",
-      "name": "AppStore价格监控",
-      "rawCategory": "暗夜",
-      "sourceId": "anyehttp"
-    },
-    {
-      "id": "anyehttp:crack-script--filmix",
-      "name": "Filmix破解",
-      "rawCategory": "",
-      "sourceId": "anyehttp"
-    },
-    {
-      "id": "anyehttp:beta--ghs-surge",
-      "name": "av杀手-看脚本内注释",
-      "rawCategory": "",
-      "sourceId": "anyehttp"
-    },
-    {
-      "id": "anyehttp:task--xpnc-surge",
-      "name": "兴攀农场签到",
-      "rawCategory": "暗夜",
-      "sourceId": "anyehttp"
-    },
-    {
-      "id": "anyehttp:task--ziwi-surge",
-      "name": "ziwi签到",
+      "id": "anyehttp:task--lccd-surge",
+      "name": "莱充充电签到",
       "rawCategory": "暗夜",
       "sourceId": "anyehttp"
     },
@@ -990,6 +978,24 @@
       "sourceId": "anyehttp"
     },
     {
+      "id": "anyehttp:task--xpnc-surge",
+      "name": "兴攀农场签到",
+      "rawCategory": "暗夜",
+      "sourceId": "anyehttp"
+    },
+    {
+      "id": "anyehttp:task--ziwi-surge",
+      "name": "ziwi签到",
+      "rawCategory": "暗夜",
+      "sourceId": "anyehttp"
+    },
+    {
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-a8508cb8",
+      "name": "Bing CN to Google",
+      "rawCategory": "Bing",
+      "sourceId": "bit-kitchen"
+    },
+    {
       "id": "bit-kitchen:library--application-support--surge--profiles--modules-2948f1af",
       "name": "Bookmarks for E-commerce CN",
       "rawCategory": "Bookmarks",
@@ -1002,20 +1008,8 @@
       "sourceId": "bit-kitchen"
     },
     {
-      "id": "bit-kitchen:library--application-support--surge--profiles--modules-bc33318c",
-      "name": "Google Search for amap: www.amap.com",
-      "rawCategory": "Google",
-      "sourceId": "bit-kitchen"
-    },
-    {
       "id": "bit-kitchen:library--application-support--surge--profiles--modules-21e9a63c",
       "name": "Google Search redirect CN to COM",
-      "rawCategory": "Google",
-      "sourceId": "bit-kitchen"
-    },
-    {
-      "id": "bit-kitchen:library--application-support--surge--profiles--modules-f9b48c22",
-      "name": "Google Search for bing: www.bing.com",
       "rawCategory": "Google",
       "sourceId": "bit-kitchen"
     },
@@ -1026,15 +1020,9 @@
       "sourceId": "bit-kitchen"
     },
     {
-      "id": "bit-kitchen:library--application-support--surge--profiles--modules-c07921d0",
-      "name": "Google Search for bdm: map.baidu.com",
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-bc33318c",
+      "name": "Google Search for amap: www.amap.com",
       "rawCategory": "Google",
-      "sourceId": "bit-kitchen"
-    },
-    {
-      "id": "bit-kitchen:library--application-support--surge--profiles--modules-a8508cb8",
-      "name": "Bing CN to Google",
-      "rawCategory": "Bing",
       "sourceId": "bit-kitchen"
     },
     {
@@ -1044,26 +1032,14 @@
       "sourceId": "bit-kitchen"
     },
     {
-      "id": "bit-kitchen:library--application-support--surge--profiles--modules-462c5f0a",
-      "name": "Google Search for !: DuckDuckGo Bangs",
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-c07921d0",
+      "name": "Google Search for bdm: map.baidu.com",
       "rawCategory": "Google",
       "sourceId": "bit-kitchen"
     },
     {
-      "id": "bit-kitchen:library--application-support--surge--profiles--modules-9e40c247",
-      "name": "Google Search for hilton: www.hilton.com/en/",
-      "rawCategory": "Google",
-      "sourceId": "bit-kitchen"
-    },
-    {
-      "id": "bit-kitchen:library--application-support--surge--profiles--modules-1e4ca8f6",
-      "name": "Google Search for gt: translate.google.com",
-      "rawCategory": "Google",
-      "sourceId": "bit-kitchen"
-    },
-    {
-      "id": "bit-kitchen:library--application-support--surge--profiles--modules-c983849a",
-      "name": "Google Search for gm: www.google.com/maps/",
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-f9b48c22",
+      "name": "Google Search for bing: www.bing.com",
       "rawCategory": "Google",
       "sourceId": "bit-kitchen"
     },
@@ -1074,20 +1050,44 @@
       "sourceId": "bit-kitchen"
     },
     {
-      "id": "bit-kitchen:library--application-support--surge--profiles--modules-c5b062d2",
-      "name": "Google Search for g: www.google.com",
-      "rawCategory": "Google",
-      "sourceId": "bit-kitchen"
-    },
-    {
-      "id": "bit-kitchen:library--application-support--surge--profiles--modules-31beeade",
-      "name": "Google Search for hiltonzh: www.hilton.com/zh-hans/",
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-462c5f0a",
+      "name": "Google Search for !: DuckDuckGo Bangs",
       "rawCategory": "Google",
       "sourceId": "bit-kitchen"
     },
     {
       "id": "bit-kitchen:library--application-support--surge--profiles--modules-9f206454",
       "name": "Google Search for ddg: www.duckduckgo.com",
+      "rawCategory": "Google",
+      "sourceId": "bit-kitchen"
+    },
+    {
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-c983849a",
+      "name": "Google Search for gm: www.google.com/maps/",
+      "rawCategory": "Google",
+      "sourceId": "bit-kitchen"
+    },
+    {
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-c5b062d2",
+      "name": "Google Search for g: www.google.com",
+      "rawCategory": "Google",
+      "sourceId": "bit-kitchen"
+    },
+    {
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-1e4ca8f6",
+      "name": "Google Search for gt: translate.google.com",
+      "rawCategory": "Google",
+      "sourceId": "bit-kitchen"
+    },
+    {
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-9e40c247",
+      "name": "Google Search for hilton: www.hilton.com/en/",
+      "rawCategory": "Google",
+      "sourceId": "bit-kitchen"
+    },
+    {
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-31beeade",
+      "name": "Google Search for hiltonzh: www.hilton.com/zh-hans/",
       "rawCategory": "Google",
       "sourceId": "bit-kitchen"
     },
@@ -1104,20 +1104,14 @@
       "sourceId": "bit-kitchen"
     },
     {
-      "id": "bit-kitchen:library--application-support--surge--profiles--modules-19e5eec5",
-      "name": "Google Search for jd: search.jd.com",
-      "rawCategory": "Google",
-      "sourceId": "bit-kitchen"
-    },
-    {
       "id": "bit-kitchen:library--application-support--surge--profiles--modules-914ae062",
       "name": "Google Search for IP.SB",
       "rawCategory": "Google",
       "sourceId": "bit-kitchen"
     },
     {
-      "id": "bit-kitchen:library--application-support--surge--profiles--modules-c3b48980",
-      "name": "Google Search for marriott: www.marriott.com",
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-19e5eec5",
+      "name": "Google Search for jd: search.jd.com",
       "rawCategory": "Google",
       "sourceId": "bit-kitchen"
     },
@@ -1134,26 +1128,14 @@
       "sourceId": "bit-kitchen"
     },
     {
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-c3b48980",
+      "name": "Google Search for marriott: www.marriott.com",
+      "rawCategory": "Google",
+      "sourceId": "bit-kitchen"
+    },
+    {
       "id": "bit-kitchen:library--application-support--surge--profiles--modules-6f490d38",
       "name": "Google Search for marriottcn: www.marriott.com.cn",
-      "rawCategory": "Google",
-      "sourceId": "bit-kitchen"
-    },
-    {
-      "id": "bit-kitchen:library--application-support--surge--profiles--modules-ae4e8eb5",
-      "name": "Google Search for pkgsdl: pkgs.org/download/",
-      "rawCategory": "Google",
-      "sourceId": "bit-kitchen"
-    },
-    {
-      "id": "bit-kitchen:library--application-support--surge--profiles--modules-65817fa3",
-      "name": "Google Search for pkgs: pkgs.org/search/",
-      "rawCategory": "Google",
-      "sourceId": "bit-kitchen"
-    },
-    {
-      "id": "bit-kitchen:library--application-support--surge--profiles--modules-117deae3",
-      "name": "Google Search for yahoo: search.yahoo.com",
       "rawCategory": "Google",
       "sourceId": "bit-kitchen"
     },
@@ -1164,8 +1146,20 @@
       "sourceId": "bit-kitchen"
     },
     {
-      "id": "bit-kitchen:library--application-support--surge--profiles--modules-37865f7f",
-      "name": "Google Search for xhs: www.xiaohongshu.com",
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-65817fa3",
+      "name": "Google Search for pkgs: pkgs.org/search/",
+      "rawCategory": "Google",
+      "sourceId": "bit-kitchen"
+    },
+    {
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-ae4e8eb5",
+      "name": "Google Search for pkgsdl: pkgs.org/download/",
+      "rawCategory": "Google",
+      "sourceId": "bit-kitchen"
+    },
+    {
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-5b396619",
+      "name": "Google Search for tb: s.taobao.com",
       "rawCategory": "Google",
       "sourceId": "bit-kitchen"
     },
@@ -1176,8 +1170,14 @@
       "sourceId": "bit-kitchen"
     },
     {
-      "id": "bit-kitchen:library--application-support--surge--profiles--modules-5b396619",
-      "name": "Google Search for tb: s.taobao.com",
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-37865f7f",
+      "name": "Google Search for xhs: www.xiaohongshu.com",
+      "rawCategory": "Google",
+      "sourceId": "bit-kitchen"
+    },
+    {
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-117deae3",
+      "name": "Google Search for yahoo: search.yahoo.com",
       "rawCategory": "Google",
       "sourceId": "bit-kitchen"
     },
@@ -1212,26 +1212,26 @@
       "sourceId": "bit-kitchen"
     },
     {
-      "id": "bit-kitchen:library--application-support--surge--profiles--modules-7c803310",
-      "name": "Surge block-quic: per-policy",
-      "rawCategory": "Surge",
-      "sourceId": "bit-kitchen"
-    },
-    {
       "id": "bit-kitchen:library--application-support--surge--profiles--modules-413d8620",
       "name": "Surge block-quic: all",
       "rawCategory": "Surge",
       "sourceId": "bit-kitchen"
     },
     {
-      "id": "bit-kitchen:library--application-support--surge--profiles--modules-b6ebb88c",
-      "name": "Surge Takeover Mode: Non-Default Route",
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-7c803310",
+      "name": "Surge block-quic: per-policy",
       "rawCategory": "Surge",
       "sourceId": "bit-kitchen"
     },
     {
       "id": "bit-kitchen:library--application-support--surge--profiles--modules-b6d34d7e",
       "name": "Surge Takeover Mode: Default",
+      "rawCategory": "Surge",
+      "sourceId": "bit-kitchen"
+    },
+    {
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-b6ebb88c",
+      "name": "Surge Takeover Mode: Non-Default Route",
       "rawCategory": "Surge",
       "sourceId": "bit-kitchen"
     },
@@ -1254,8 +1254,14 @@
       "sourceId": "bit-kitchen"
     },
     {
-      "id": "blankmagic:module--wikiwand",
-      "name": "Wikiwand",
+      "id": "blankmagic:module--githubprivate",
+      "name": "Github Private",
+      "rawCategory": "",
+      "sourceId": "blankmagic"
+    },
+    {
+      "id": "blankmagic:module--hide-vpn-icon",
+      "name": "Hide VPN Icon",
       "rawCategory": "",
       "sourceId": "blankmagic"
     },
@@ -1272,38 +1278,14 @@
       "sourceId": "blankmagic"
     },
     {
-      "id": "blankmagic:module--block--youtube",
-      "name": "Block YouTube Advertising",
-      "rawCategory": "",
-      "sourceId": "blankmagic"
-    },
-    {
-      "id": "blankmagic:module--githubprivate",
-      "name": "Github Private",
-      "rawCategory": "",
-      "sourceId": "blankmagic"
-    },
-    {
       "id": "blankmagic:module--wifi-assist",
       "name": "Wi-Fi Assist",
       "rawCategory": "",
       "sourceId": "blankmagic"
     },
     {
-      "id": "blankmagic:module--hide-vpn-icon",
-      "name": "Hide VPN Icon",
-      "rawCategory": "",
-      "sourceId": "blankmagic"
-    },
-    {
-      "id": "blankmagic:module--compatibility-mode",
-      "name": "TUN Only",
-      "rawCategory": "",
-      "sourceId": "blankmagic"
-    },
-    {
-      "id": "blankmagic:module--block--tiktok",
-      "name": "TikTok",
+      "id": "blankmagic:module--wikiwand",
+      "name": "Wikiwand",
       "rawCategory": "",
       "sourceId": "blankmagic"
     },
@@ -1314,10 +1296,46 @@
       "sourceId": "blankmagic"
     },
     {
+      "id": "blankmagic:module--block--tiktok",
+      "name": "TikTok",
+      "rawCategory": "",
+      "sourceId": "blankmagic"
+    },
+    {
+      "id": "blankmagic:module--block--youtube",
+      "name": "Block YouTube Advertising",
+      "rawCategory": "",
+      "sourceId": "blankmagic"
+    },
+    {
+      "id": "blankmagic:module--compatibility-mode",
+      "name": "TUN Only",
+      "rawCategory": "",
+      "sourceId": "blankmagic"
+    },
+    {
       "id": "blankmagic:module--historical-price-78d5cda2",
       "name": "Historical Price",
       "rawCategory": "",
       "sourceId": "blankmagic"
+    },
+    {
+      "id": "bunizao:surge--module--all-in-one-2.x",
+      "name": "AD ByeBye+ 2.x",
+      "rawCategory": "🚫 AD Block",
+      "sourceId": "bunizao"
+    },
+    {
+      "id": "bunizao:surge--module--all-in-one",
+      "name": "🚫AD ByeBye 1.x",
+      "rawCategory": "🚫 AD Block",
+      "sourceId": "bunizao"
+    },
+    {
+      "id": "bunizao:surge--module--caiyunweather",
+      "name": "彩云天气Notification🥳",
+      "rawCategory": "",
+      "sourceId": "bunizao"
     },
     {
       "id": "bunizao:surge--module--funscript",
@@ -1332,14 +1350,14 @@
       "sourceId": "bunizao"
     },
     {
-      "id": "bunizao:surge--module--spotifyunlock",
-      "name": "Spotify Premium Unlock",
+      "id": "bunizao:surge--module--rewriteplus",
+      "name": "RewritePLUS",
       "rawCategory": "",
       "sourceId": "bunizao"
     },
     {
-      "id": "bunizao:surge--module--caiyunweather",
-      "name": "彩云天气Notification🥳",
+      "id": "bunizao:surge--module--spotifyunlock",
+      "name": "Spotify Premium Unlock",
       "rawCategory": "",
       "sourceId": "bunizao"
     },
@@ -1347,24 +1365,6 @@
       "id": "bunizao:surge--module--tiktok-unlocktw",
       "name": "Tiktok Unlock TW🇨🇳🥳",
       "rawCategory": "",
-      "sourceId": "bunizao"
-    },
-    {
-      "id": "bunizao:surge--module--rewriteplus",
-      "name": "RewritePLUS",
-      "rawCategory": "",
-      "sourceId": "bunizao"
-    },
-    {
-      "id": "bunizao:surge--module--all-in-one",
-      "name": "🚫AD ByeBye 1.x",
-      "rawCategory": "🚫 AD Block",
-      "sourceId": "bunizao"
-    },
-    {
-      "id": "bunizao:surge--module--all-in-one-2.x",
-      "name": "AD ByeBye+ 2.x",
-      "rawCategory": "🚫 AD Block",
       "sourceId": "bunizao"
     },
     {
@@ -1386,32 +1386,8 @@
       "sourceId": "cc63"
     },
     {
-      "id": "deezertidal:modules--boxjs",
-      "name": "BoxJs",
-      "rawCategory": "",
-      "sourceId": "deezertidal"
-    },
-    {
       "id": "deezertidal:modules--historyprice",
       "name": "历史价格",
-      "rawCategory": "",
-      "sourceId": "deezertidal"
-    },
-    {
-      "id": "deezertidal:modules--cubox",
-      "name": "Cubox",
-      "rawCategory": "",
-      "sourceId": "deezertidal"
-    },
-    {
-      "id": "deezertidal:modules--baiducloud",
-      "name": "百度云加速",
-      "rawCategory": "",
-      "sourceId": "deezertidal"
-    },
-    {
-      "id": "deezertidal:modules--weiboblock",
-      "name": "Weibo",
       "rawCategory": "",
       "sourceId": "deezertidal"
     },
@@ -1422,8 +1398,26 @@
       "sourceId": "deezertidal"
     },
     {
-      "id": "deezertidal:modules--emby",
-      "name": "EMBY",
+      "id": "deezertidal:modules--weiboblock",
+      "name": "Weibo",
+      "rawCategory": "",
+      "sourceId": "deezertidal"
+    },
+    {
+      "id": "deezertidal:modules--zhihuopt",
+      "name": "Zhihu",
+      "rawCategory": "",
+      "sourceId": "deezertidal"
+    },
+    {
+      "id": "deezertidal:modules--baiducloud",
+      "name": "百度云加速",
+      "rawCategory": "",
+      "sourceId": "deezertidal"
+    },
+    {
+      "id": "deezertidal:modules--boxjs",
+      "name": "BoxJs",
       "rawCategory": "",
       "sourceId": "deezertidal"
     },
@@ -1434,14 +1428,20 @@
       "sourceId": "deezertidal"
     },
     {
+      "id": "deezertidal:modules--cubox",
+      "name": "Cubox",
+      "rawCategory": "",
+      "sourceId": "deezertidal"
+    },
+    {
       "id": "deezertidal:modules--douban",
       "name": "豆瓣影视",
       "rawCategory": "",
       "sourceId": "deezertidal"
     },
     {
-      "id": "deezertidal:modules--zhihuopt",
-      "name": "Zhihu",
+      "id": "deezertidal:modules--emby",
+      "name": "EMBY",
       "rawCategory": "",
       "sourceId": "deezertidal"
     },
@@ -1464,16 +1464,22 @@
       "sourceId": "deezertidal"
     },
     {
+      "id": "deezertidal:modules--substore",
+      "name": "Sub-Store",
+      "rawCategory": "",
+      "sourceId": "deezertidal"
+    },
+    {
       "id": "deezertidal:modules--wps",
       "name": "WPS会员",
       "rawCategory": "",
       "sourceId": "deezertidal"
     },
     {
-      "id": "deezertidal:modules--substore",
-      "name": "Sub-Store",
+      "id": "elnfnoosm:surge--module--adblock4limbo",
+      "name": "毒奶特供(2026年12月01日更新)",
       "rawCategory": "",
-      "sourceId": "deezertidal"
+      "sourceId": "elnfnoosm"
     },
     {
       "id": "elnfnoosm:surge--module--google",
@@ -1488,10 +1494,28 @@
       "sourceId": "elnfnoosm"
     },
     {
-      "id": "elnfnoosm:surge--module--adblock4limbo",
-      "name": "毒奶特供(2026年12月01日更新)",
+      "id": "funnyzak:surge--modules--all-mitm",
+      "name": "MitM All Hostnames",
       "rawCategory": "",
-      "sourceId": "elnfnoosm"
+      "sourceId": "funnyzak"
+    },
+    {
+      "id": "funnyzak:surge--modules--camscannerpro",
+      "name": "CamScanner Pro",
+      "rawCategory": "",
+      "sourceId": "funnyzak"
+    },
+    {
+      "id": "funnyzak:surge--modules--cookie_all_in_one",
+      "name": "Cookie - All in one",
+      "rawCategory": "",
+      "sourceId": "funnyzak"
+    },
+    {
+      "id": "funnyzak:surge--modules--cron_task",
+      "name": "Crontab Tasks",
+      "rawCategory": "",
+      "sourceId": "funnyzak"
     },
     {
       "id": "funnyzak:surge--modules--doh",
@@ -1506,56 +1530,20 @@
       "sourceId": "funnyzak"
     },
     {
-      "id": "funnyzak:surge--modules--jd_dailybonus",
-      "name": "JD DailyBonus",
-      "rawCategory": "",
-      "sourceId": "funnyzak"
-    },
-    {
-      "id": "funnyzak:surge--modules--cron_task",
-      "name": "Crontab Tasks",
-      "rawCategory": "",
-      "sourceId": "funnyzak"
-    },
-    {
-      "id": "funnyzak:surge--modules--camscannerpro",
-      "name": "CamScanner Pro",
-      "rawCategory": "",
-      "sourceId": "funnyzak"
-    },
-    {
-      "id": "funnyzak:surge--modules--all-mitm",
-      "name": "MitM All Hostnames",
-      "rawCategory": "",
-      "sourceId": "funnyzak"
-    },
-    {
       "id": "funnyzak:surge--modules--jd_baitiao",
       "name": "JD BaiTiao",
       "rawCategory": "",
       "sourceId": "funnyzak"
     },
     {
-      "id": "funnyzak:surge--modules--cookie_all_in_one",
-      "name": "Cookie - All in one",
+      "id": "funnyzak:surge--modules--jd_dailybonus",
+      "name": "JD DailyBonus",
       "rawCategory": "",
       "sourceId": "funnyzak"
     },
     {
       "id": "funnyzak:surge--modules--q-search",
       "name": "Q-Search",
-      "rawCategory": "",
-      "sourceId": "funnyzak"
-    },
-    {
-      "id": "funnyzak:surge--modules--zhihu_desktop",
-      "name": "Zhihu_Desktop",
-      "rawCategory": "",
-      "sourceId": "funnyzak"
-    },
-    {
-      "id": "funnyzak:surge--modules--url_rewrite",
-      "name": "URL Rewrite",
       "rawCategory": "",
       "sourceId": "funnyzak"
     },
@@ -1572,62 +1560,20 @@
       "sourceId": "funnyzak"
     },
     {
+      "id": "funnyzak:surge--modules--url_rewrite",
+      "name": "URL Rewrite",
+      "rawCategory": "",
+      "sourceId": "funnyzak"
+    },
+    {
+      "id": "funnyzak:surge--modules--zhihu_desktop",
+      "name": "Zhihu_Desktop",
+      "rawCategory": "",
+      "sourceId": "funnyzak"
+    },
+    {
       "id": "gsons:dist--10086",
       "name": "青海移动@prod",
-      "rawCategory": "",
-      "sourceId": "gsons"
-    },
-    {
-      "id": "gsons:dist--gsonhub",
-      "name": "gsonhub@prod的脚本v=egfr",
-      "rawCategory": "",
-      "sourceId": "gsons"
-    },
-    {
-      "id": "gsons:dist--pingan",
-      "name": "平安白云@prod",
-      "rawCategory": "",
-      "sourceId": "gsons"
-    },
-    {
-      "id": "gsons:dist--ktv",
-      "name": "KTV@prod",
-      "rawCategory": "",
-      "sourceId": "gsons"
-    },
-    {
-      "id": "gsons:dist--tencent",
-      "name": "腾讯大王卡动态免流@prod",
-      "rawCategory": "",
-      "sourceId": "gsons"
-    },
-    {
-      "id": "gsons:dist--cloud",
-      "name": "筋斗云@prod",
-      "rawCategory": "",
-      "sourceId": "gsons"
-    },
-    {
-      "id": "gsons:dist--bing",
-      "name": "必应@prod",
-      "rawCategory": "",
-      "sourceId": "gsons"
-    },
-    {
-      "id": "gsons:dist--demo",
-      "name": "开发示例@prod",
-      "rawCategory": "",
-      "sourceId": "gsons"
-    },
-    {
-      "id": "gsons:dist--telecom",
-      "name": "中国电信@prod",
-      "rawCategory": "",
-      "sourceId": "gsons"
-    },
-    {
-      "id": "gsons:dist--txdwk",
-      "name": "腾讯大王卡动态免流@prod",
       "rawCategory": "",
       "sourceId": "gsons"
     },
@@ -1638,8 +1584,56 @@
       "sourceId": "gsons"
     },
     {
-      "id": "gsons:src--tpl--ktv.tpl",
-      "name": "KTV@${env}",
+      "id": "gsons:dist--bing",
+      "name": "必应@prod",
+      "rawCategory": "",
+      "sourceId": "gsons"
+    },
+    {
+      "id": "gsons:dist--cloud",
+      "name": "筋斗云@prod",
+      "rawCategory": "",
+      "sourceId": "gsons"
+    },
+    {
+      "id": "gsons:dist--demo",
+      "name": "开发示例@prod",
+      "rawCategory": "",
+      "sourceId": "gsons"
+    },
+    {
+      "id": "gsons:dist--gsonhub",
+      "name": "gsonhub@prod的脚本v=egfr",
+      "rawCategory": "",
+      "sourceId": "gsons"
+    },
+    {
+      "id": "gsons:dist--ktv",
+      "name": "KTV@prod",
+      "rawCategory": "",
+      "sourceId": "gsons"
+    },
+    {
+      "id": "gsons:dist--pingan",
+      "name": "平安白云@prod",
+      "rawCategory": "",
+      "sourceId": "gsons"
+    },
+    {
+      "id": "gsons:dist--telecom",
+      "name": "中国电信@prod",
+      "rawCategory": "",
+      "sourceId": "gsons"
+    },
+    {
+      "id": "gsons:dist--tencent",
+      "name": "腾讯大王卡动态免流@prod",
+      "rawCategory": "",
+      "sourceId": "gsons"
+    },
+    {
+      "id": "gsons:dist--txdwk",
+      "name": "腾讯大王卡动态免流@prod",
       "rawCategory": "",
       "sourceId": "gsons"
     },
@@ -1656,8 +1650,14 @@
       "sourceId": "gsons"
     },
     {
-      "id": "gsons:src--tpl--demo.tpl",
-      "name": "开发示例@${env}",
+      "id": "gsons:src--tpl--10086.tpl",
+      "name": "青海移动@${env}",
+      "rawCategory": "",
+      "sourceId": "gsons"
+    },
+    {
+      "id": "gsons:src--tpl--baiduwp.tpl",
+      "name": "百度网盘直链@${env}",
       "rawCategory": "",
       "sourceId": "gsons"
     },
@@ -1674,20 +1674,14 @@
       "sourceId": "gsons"
     },
     {
-      "id": "gsons:src--tpl--10086.tpl",
-      "name": "青海移动@${env}",
+      "id": "gsons:src--tpl--demo.tpl",
+      "name": "开发示例@${env}",
       "rawCategory": "",
       "sourceId": "gsons"
     },
     {
-      "id": "gsons:src--tpl--baiduwp.tpl",
-      "name": "百度网盘直链@${env}",
-      "rawCategory": "",
-      "sourceId": "gsons"
-    },
-    {
-      "id": "gsons:src--tpl--tencent.tpl",
-      "name": "腾讯大王卡动态免流@${env}",
+      "id": "gsons:src--tpl--ktv.tpl",
+      "name": "KTV@${env}",
       "rawCategory": "",
       "sourceId": "gsons"
     },
@@ -1704,6 +1698,12 @@
       "sourceId": "gsons"
     },
     {
+      "id": "gsons:src--tpl--tencent.tpl",
+      "name": "腾讯大王卡动态免流@${env}",
+      "rawCategory": "",
+      "sourceId": "gsons"
+    },
+    {
       "id": "gsons:src--tpl--unicom.tpl",
       "name": "中国联通@${env}",
       "rawCategory": "",
@@ -1714,12 +1714,6 @@
       "name": "WPS@${env}",
       "rawCategory": "",
       "sourceId": "gsons"
-    },
-    {
-      "id": "gys619:modules--unicom_remove_ads",
-      "name": "Unicom_remove_ads",
-      "rawCategory": "",
-      "sourceId": "gys619"
     },
     {
       "id": "gys619:modules--remove_ads_by_keli",
@@ -1740,14 +1734,8 @@
       "sourceId": "gys619"
     },
     {
-      "id": "gys619:modules--quarkv2",
-      "name": "quarkV2",
-      "rawCategory": "",
-      "sourceId": "gys619"
-    },
-    {
-      "id": "gys619:modules-bd2066ed",
-      "name": "蜜雪冰城签到",
+      "id": "gys619:modules--unicom_remove_ads",
+      "name": "Unicom_remove_ads",
       "rawCategory": "",
       "sourceId": "gys619"
     },
@@ -1764,10 +1752,28 @@
       "sourceId": "gys619"
     },
     {
+      "id": "gys619:modules--quarkv2",
+      "name": "quarkV2",
+      "rawCategory": "",
+      "sourceId": "gys619"
+    },
+    {
       "id": "gys619:modules-46bcca01",
       "name": "奶茶多合一签到",
       "rawCategory": "",
       "sourceId": "gys619"
+    },
+    {
+      "id": "gys619:modules-bd2066ed",
+      "name": "蜜雪冰城签到",
+      "rawCategory": "",
+      "sourceId": "gys619"
+    },
+    {
+      "id": "mickeu:hide-vpn-icon",
+      "name": "Hide VPN Icon",
+      "rawCategory": "mickeu",
+      "sourceId": "mickeu"
     },
     {
       "id": "mickeu:localdeviceloopback",
@@ -1776,14 +1782,8 @@
       "sourceId": "mickeu"
     },
     {
-      "id": "mickeu:miniwatts-realbattery",
-      "name": "MiniWatts 真实电池",
-      "rawCategory": "mickeu",
-      "sourceId": "mickeu"
-    },
-    {
-      "id": "mickeu:hide-vpn-icon",
-      "name": "Hide VPN Icon",
+      "id": "mickeu:memorytraffic-nx",
+      "name": "内存流量Tailscale实时监控",
       "rawCategory": "mickeu",
       "sourceId": "mickeu"
     },
@@ -1794,8 +1794,8 @@
       "sourceId": "mickeu"
     },
     {
-      "id": "mickeu:memorytraffic-nx",
-      "name": "内存流量Tailscale实时监控",
+      "id": "mickeu:miniwatts-realbattery",
+      "name": "MiniWatts 真实电池",
       "rawCategory": "mickeu",
       "sourceId": "mickeu"
     },
@@ -1812,6 +1812,12 @@
       "sourceId": "mickeu"
     },
     {
+      "id": "mickeu:m-d4567996fc",
+      "name": "京东比价",
+      "rawCategory": "mickeu",
+      "sourceId": "mickeu"
+    },
+    {
       "id": "mickeu:m-28f5022737",
       "name": "实时油价",
       "rawCategory": "mickeu",
@@ -1820,12 +1826,6 @@
     {
       "id": "mickeu:m-a7ed3961b3",
       "name": "拼多多打卡（自动获取 CK）",
-      "rawCategory": "mickeu",
-      "sourceId": "mickeu"
-    },
-    {
-      "id": "mickeu:m-d4567996fc",
-      "name": "京东比价",
       "rawCategory": "mickeu",
       "sourceId": "mickeu"
     },
@@ -1842,12 +1842,6 @@
       "sourceId": "mickeu"
     },
     {
-      "id": "nuvora-f44c84:modules--cf-autorank-0.1.18",
-      "name": "Cloudflare 一键优选（预览版）",
-      "rawCategory": "",
-      "sourceId": "nuvora-f44c84"
-    },
-    {
       "id": "nuvora-f44c84:modules--amap-adblock",
       "name": "高德地图推广过滤（测试版）",
       "rawCategory": "",
@@ -1860,13 +1854,13 @@
       "sourceId": "nuvora-f44c84"
     },
     {
-      "id": "nuvora-f44c84:modules--cf-autorank-0.1.19",
+      "id": "nuvora-f44c84:modules--cf-autorank-0.1.18",
       "name": "Cloudflare 一键优选（预览版）",
       "rawCategory": "",
       "sourceId": "nuvora-f44c84"
     },
     {
-      "id": "nuvora-f44c84:modules--cf-autorank-0.1.21",
+      "id": "nuvora-f44c84:modules--cf-autorank-0.1.19",
       "name": "Cloudflare 一键优选（预览版）",
       "rawCategory": "",
       "sourceId": "nuvora-f44c84"
@@ -1878,7 +1872,7 @@
       "sourceId": "nuvora-f44c84"
     },
     {
-      "id": "nuvora-f44c84:modules--cf-autorank-0.1.24",
+      "id": "nuvora-f44c84:modules--cf-autorank-0.1.21",
       "name": "Cloudflare 一键优选（预览版）",
       "rawCategory": "",
       "sourceId": "nuvora-f44c84"
@@ -1896,7 +1890,7 @@
       "sourceId": "nuvora-f44c84"
     },
     {
-      "id": "nuvora-f44c84:modules--cf-autorank",
+      "id": "nuvora-f44c84:src--cf-autorank--module",
       "name": "Cloudflare 一键优选（预览版）",
       "rawCategory": "",
       "sourceId": "nuvora-f44c84"
@@ -1908,26 +1902,14 @@
       "sourceId": "nuvora-f44c84"
     },
     {
-      "id": "nuvora-f44c84:src--cf-autorank--module",
-      "name": "Cloudflare 一键优选（预览版）",
-      "rawCategory": "",
-      "sourceId": "nuvora-f44c84"
-    },
-    {
-      "id": "ppproxy:module--tiktok-kr",
-      "name": "TikTok Unlock for KR",
+      "id": "ppproxy:module--302",
+      "name": "302 Rewrite",
       "rawCategory": "",
       "sourceId": "ppproxy"
     },
     {
-      "id": "ppproxy:module--ua4edge",
-      "name": "User-Agent for Edge",
-      "rawCategory": "",
-      "sourceId": "ppproxy"
-    },
-    {
-      "id": "ppproxy:module--wechat",
-      "name": "WeChat RmAd",
+      "id": "ppproxy:module--allai",
+      "name": "All about AI",
       "rawCategory": "",
       "sourceId": "ppproxy"
     },
@@ -1944,20 +1926,14 @@
       "sourceId": "ppproxy"
     },
     {
-      "id": "ppproxy:module--qinlin",
-      "name": "Block Qinlin AD",
-      "rawCategory": "",
-      "sourceId": "ppproxy"
-    },
-    {
-      "id": "ppproxy:module--allai",
-      "name": "All about AI",
-      "rawCategory": "",
-      "sourceId": "ppproxy"
-    },
-    {
       "id": "ppproxy:module--jdhprice",
       "name": "JD historical price",
+      "rawCategory": "",
+      "sourceId": "ppproxy"
+    },
+    {
+      "id": "ppproxy:module--qinlin",
+      "name": "Block Qinlin AD",
       "rawCategory": "",
       "sourceId": "ppproxy"
     },
@@ -1968,8 +1944,14 @@
       "sourceId": "ppproxy"
     },
     {
-      "id": "ppproxy:module--302",
-      "name": "302 Rewrite",
+      "id": "ppproxy:module--tiktok-kr",
+      "name": "TikTok Unlock for KR",
+      "rawCategory": "",
+      "sourceId": "ppproxy"
+    },
+    {
+      "id": "ppproxy:module--ua4edge",
+      "name": "User-Agent for Edge",
       "rawCategory": "",
       "sourceId": "ppproxy"
     },
@@ -1980,14 +1962,8 @@
       "sourceId": "ppproxy"
     },
     {
-      "id": "ppproxy:module--imcaht",
-      "name": "imChat test",
-      "rawCategory": "",
-      "sourceId": "ppproxy"
-    },
-    {
-      "id": "ppproxy:module--smzdm",
-      "name": "Remove some ADs in SMZDM",
+      "id": "ppproxy:module--wechat",
+      "name": "WeChat RmAd",
       "rawCategory": "",
       "sourceId": "ppproxy"
     },
@@ -1998,20 +1974,14 @@
       "sourceId": "ppproxy"
     },
     {
-      "id": "ppproxy:module--stripe",
-      "name": "stripe",
+      "id": "ppproxy:module--imcaht",
+      "name": "imChat test",
       "rawCategory": "",
       "sourceId": "ppproxy"
     },
     {
       "id": "ppproxy:module--openai",
       "name": "openai",
-      "rawCategory": "",
-      "sourceId": "ppproxy"
-    },
-    {
-      "id": "ppproxy:module--reddit",
-      "name": "All about Reddit",
       "rawCategory": "",
       "sourceId": "ppproxy"
     },
@@ -2024,6 +1994,24 @@
     {
       "id": "ppproxy:module--private",
       "name": "private ads",
+      "rawCategory": "",
+      "sourceId": "ppproxy"
+    },
+    {
+      "id": "ppproxy:module--reddit",
+      "name": "All about Reddit",
+      "rawCategory": "",
+      "sourceId": "ppproxy"
+    },
+    {
+      "id": "ppproxy:module--smzdm",
+      "name": "Remove some ADs in SMZDM",
+      "rawCategory": "",
+      "sourceId": "ppproxy"
+    },
+    {
+      "id": "ppproxy:module--stripe",
+      "name": "stripe",
       "rawCategory": "",
       "sourceId": "ppproxy"
     },
@@ -2058,6 +2046,30 @@
       "sourceId": "vfelix7"
     },
     {
+      "id": "yxjxx:bing",
+      "name": "Bing",
+      "rawCategory": "",
+      "sourceId": "yxjxx"
+    },
+    {
+      "id": "yxjxx:boxswitcher",
+      "name": "Box.js Switcher",
+      "rawCategory": "",
+      "sourceId": "yxjxx"
+    },
+    {
+      "id": "yxjxx:disneyplus",
+      "name": "DisneyPlus",
+      "rawCategory": "",
+      "sourceId": "yxjxx"
+    },
+    {
+      "id": "yxjxx:getcookies",
+      "name": "Get Cookies",
+      "rawCategory": "",
+      "sourceId": "yxjxx"
+    },
+    {
       "id": "yxjxx:googlecn2com",
       "name": "GoogleCN2COM",
       "rawCategory": "",
@@ -2070,14 +2082,8 @@
       "sourceId": "yxjxx"
     },
     {
-      "id": "yxjxx:getcookies",
-      "name": "Get Cookies",
-      "rawCategory": "",
-      "sourceId": "yxjxx"
-    },
-    {
-      "id": "yxjxx:disneyplus",
-      "name": "DisneyPlus",
+      "id": "yxjxx:aliyunpancheckin",
+      "name": "阿里云盘签到",
       "rawCategory": "",
       "sourceId": "yxjxx"
     },
@@ -2088,44 +2094,8 @@
       "sourceId": "yxjxx"
     },
     {
-      "id": "yxjxx:boxswitcher",
-      "name": "Box.js Switcher",
-      "rawCategory": "",
-      "sourceId": "yxjxx"
-    },
-    {
-      "id": "yxjxx:bing",
-      "name": "Bing",
-      "rawCategory": "",
-      "sourceId": "yxjxx"
-    },
-    {
-      "id": "yxjxx:aliyunpancheckin",
-      "name": "阿里云盘签到",
-      "rawCategory": "",
-      "sourceId": "yxjxx"
-    },
-    {
-      "id": "yxjxx:eleme_daily",
-      "name": "饿了么",
-      "rawCategory": "",
-      "sourceId": "yxjxx"
-    },
-    {
-      "id": "yxjxx:flyert",
-      "name": "叮咚买菜",
-      "rawCategory": "",
-      "sourceId": "yxjxx"
-    },
-    {
       "id": "yxjxx:backup--iqiyi",
       "name": "爱奇艺每日签到",
-      "rawCategory": "",
-      "sourceId": "yxjxx"
-    },
-    {
-      "id": "yxjxx:fantastical",
-      "name": "Fantastical",
       "rawCategory": "",
       "sourceId": "yxjxx"
     },
@@ -2136,32 +2106,32 @@
       "sourceId": "yxjxx"
     },
     {
-      "id": "yxjxx:mtmaicai",
-      "name": "美团买菜",
-      "rawCategory": "",
-      "sourceId": "yxjxx"
-    },
-    {
-      "id": "yxjxx:invalid--notability",
-      "name": "Notability",
-      "rawCategory": "",
-      "sourceId": "yxjxx"
-    },
-    {
       "id": "yxjxx:dingdong",
       "name": "叮咚买菜",
       "rawCategory": "",
       "sourceId": "yxjxx"
     },
     {
-      "id": "yxjxx:oclean",
-      "name": "oclean",
+      "id": "yxjxx:eleme_daily",
+      "name": "饿了么",
       "rawCategory": "",
       "sourceId": "yxjxx"
     },
     {
-      "id": "yxjxx:mimt-all-hostnames",
-      "name": "MitM All Hostnames",
+      "id": "yxjxx:fantastical",
+      "name": "Fantastical",
+      "rawCategory": "",
+      "sourceId": "yxjxx"
+    },
+    {
+      "id": "yxjxx:flyert",
+      "name": "叮咚买菜",
+      "rawCategory": "",
+      "sourceId": "yxjxx"
+    },
+    {
+      "id": "yxjxx:invalid--notability",
+      "name": "Notability",
       "rawCategory": "",
       "sourceId": "yxjxx"
     },
@@ -2176,7 +2146,34 @@
       "name": "kuaishou Rewrite",
       "rawCategory": "",
       "sourceId": "yxjxx"
+    },
+    {
+      "id": "yxjxx:mimt-all-hostnames",
+      "name": "MitM All Hostnames",
+      "rawCategory": "",
+      "sourceId": "yxjxx"
+    },
+    {
+      "id": "yxjxx:mtmaicai",
+      "name": "美团买菜",
+      "rawCategory": "",
+      "sourceId": "yxjxx"
+    },
+    {
+      "id": "yxjxx:oclean",
+      "name": "oclean",
+      "rawCategory": "",
+      "sourceId": "yxjxx"
     }
   ],
-  "warnings": []
+  "warnings": [
+    "ty7817: duplicate module id dropped: ty7817:v3-2e89eef6",
+    "chavyleung-scripts: duplicate module id dropped: chavyleung-scripts:box--rewrite--boxjs.rewrite.surge",
+    "limbopro-adblock: duplicate module id dropped: limbopro-adblock:google",
+    "limbopro-adblock: duplicate module id dropped: limbopro-adblock:nobyda",
+    "limbopro-adblock: duplicate module id dropped: limbopro-adblock:surge--rewrite--youtubeads",
+    "limbopro-adblock: duplicate module id dropped: limbopro-adblock:sample",
+    "nuvora-f44c84: duplicate module id dropped: nuvora-f44c84:src--cf-autorank--module",
+    "nuvora-f44c84: duplicate module id dropped: nuvora-f44c84:src--cf-autorank--module"
+  ]
 }
