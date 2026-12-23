@@ -1131,6 +1131,21 @@
       "minModules": 1,
       "homepage": "https://github.com/xingjiu29/H-Would-Group",
       "notes": "独立核验公开仓（2026-12-23），含原生 Surge .sgmodule；未声明 SPDX 协议"
+    },
+    {
+      "sourceId": "xingjiu29-pizzahut",
+      "sourceType": "third_party",
+      "adapter": "github-repo",
+      "name": "杏九 · 必胜客",
+      "enabled": true,
+      "owner": "xingjiu29",
+      "repo": "xingjiu29/PizzaHut",
+      "branch": "main",
+      "license": "NONE",
+      "refreshHours": 12,
+      "minModules": 1,
+      "homepage": "https://github.com/xingjiu29/PizzaHut",
+      "notes": "独立核验公开仓（2026-12-23），含原生 Surge .sgmodule；未声明 SPDX 协议；原作者声明请勿在中国大陆境内传播，详见 https://t.me/XinG9102/72；仅收录元数据和上游链接，不镜像模块原文。"
     }
   ]
 }
