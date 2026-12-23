@@ -553,6 +553,7 @@ def _adapt_github_repo(source_cfg, github_client, fetched_at, blob_cache, max_wo
     paths = source_cfg.get('paths') or []
     exclude = source_cfg.get('exclude') or []
     src_cache = blob_cache.setdefault(source_cfg['sourceId'], {}) if blob_cache is not None else None
+    meta_cache = blob_cache.setdefault('__meta__', {}).setdefault(source_cfg['sourceId'], {}) if (blob_cache is not None and module_meta is not None) else None
     records = []
     to_fetch = []
     for item in tree:
@@ -562,7 +563,8 @@ def _adapt_github_repo(source_cfg, github_client, fetched_at, blob_cache, max_wo
         if not _path_allowed(rel_path, paths, exclude):
             continue
         sha = str(item.get('sha') or '')
-        if src_cache is not None and sha and sha in src_cache:
+        has_meta = (meta_cache is None) or (sha in meta_cache)
+        if src_cache is not None and sha and sha in src_cache and has_meta:
             cached = dict(src_cache[sha])
             cached['fetchedAt'] = fetched_at
             records.append(cached)
@@ -573,28 +575,32 @@ def _adapt_github_repo(source_cfg, github_client, fetched_at, blob_cache, max_wo
         rel_path, sha = pair
         text = github_client.get_blob_text(repo, sha)
         parsed = parse_sgmodule(text, rel_path, source_cfg, fetched_at=fetched_at, blob_sha=sha)
-        if module_meta is not None and blob_cache is not None:
-            meta_bucket = blob_cache.setdefault('__meta__', {}).setdefault(source_cfg['sourceId'], {})
-            meta_bucket[sha] = {
+        meta_entry = None
+        if module_meta is not None:
+            meta_entry = {
                 'id': parsed['id'],
                 'sections': module_meta.parse_section_hashes(text),
                 'scriptUrls': module_meta.extract_script_urls(text),
             }
-        return sha, parsed
+        return sha, parsed, meta_entry
 
     if len(to_fetch) == 1 or max_workers <= 1:
         for pair in to_fetch:
-            sha, parsed = _fetch_one(pair)
+            sha, parsed, meta_entry = _fetch_one(pair)
             if src_cache is not None and sha:
                 src_cache[sha] = dict(parsed)
+            if meta_cache is not None and sha and meta_entry is not None:
+                meta_cache[sha] = meta_entry
             records.append(parsed)
     elif to_fetch:
         with ThreadPoolExecutor(max_workers=min(max_workers, len(to_fetch))) as pool:
             futures = [pool.submit(_fetch_one, pair) for pair in to_fetch]
             for fut in as_completed(futures):
-                sha, parsed = fut.result()
+                sha, parsed, meta_entry = fut.result()
                 if src_cache is not None and sha:
                     src_cache[sha] = dict(parsed)
+                if meta_cache is not None and sha and meta_entry is not None:
+                    meta_cache[sha] = meta_entry
                 records.append(parsed)
     return records, str(tree_doc.get('sha') or branch)
 
