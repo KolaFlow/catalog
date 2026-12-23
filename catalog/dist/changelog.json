@@ -1,6 +1,204 @@
 {
   "events": [
     {
+      "categoryId": "adblock",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-18T08:02:46Z",
+      "commitMessage": "Update Atour.sgmodule",
+      "commitUrl": "https://github.com/xingjiu29/Atour/commit/eca1879968c32307bf3553f8ba6ca3253a215f10",
+      "detectedAt": "2026-12-23T12:18:01Z",
+      "fieldsChanged": [],
+      "id": "xingjiu29-atour:atour",
+      "kind": "added",
+      "name": "亚朵去广告",
+      "rawUrl": "https://raw.githubusercontent.com/xingjiu29/Atour/main/Atour.sgmodule",
+      "sourceId": "xingjiu29-atour",
+      "sourceName": "杏九 · 亚朵",
+      "sourceUrl": "https://github.com/xingjiu29/Atour",
+      "updatedAt": "2026-12-18T08:02:46Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-22T12:12:17Z",
+      "commitMessage": "Update Freshippo.sgmodule",
+      "commitUrl": "https://github.com/xingjiu29/Freshippo/commit/b905f971b3963b4b6ed815e1a2d40c0cafc68377",
+      "detectedAt": "2026-12-23T12:18:01Z",
+      "fieldsChanged": [],
+      "id": "xingjiu29-freshippo:freshippo",
+      "kind": "added",
+      "name": "盒马去广告",
+      "rawUrl": "https://raw.githubusercontent.com/xingjiu29/Freshippo/main/Freshippo.sgmodule",
+      "sourceId": "xingjiu29-freshippo",
+      "sourceName": "杏九 · 盒马",
+      "sourceUrl": "https://github.com/xingjiu29/Freshippo",
+      "updatedAt": "2026-12-22T12:12:17Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-18T07:08:03Z",
+      "commitMessage": "Create H Would Group.sgmodule",
+      "commitUrl": "https://github.com/xingjiu29/H-Would-Group/commit/d006e5419e3dd8e7b2bbc356f0d1c9f2962adc54",
+      "detectedAt": "2026-12-23T12:18:01Z",
+      "fieldsChanged": [],
+      "id": "xingjiu29-h-would-group:h-would-group-6e9bdfe2",
+      "kind": "added",
+      "name": "华住会去广告",
+      "rawUrl": "https://raw.githubusercontent.com/xingjiu29/H-Would-Group/main/H%20Would%20Group.sgmodule",
+      "sourceId": "xingjiu29-h-would-group",
+      "sourceName": "杏九 · 华住会",
+      "sourceUrl": "https://github.com/xingjiu29/H-Would-Group",
+      "updatedAt": "2026-12-18T07:08:03Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-18T15:45:19Z",
+      "commitMessage": "Create Hilton.sgmodule",
+      "commitUrl": "https://github.com/xingjiu29/Hilton/commit/57e57d64e722bbc0ee3f6eebe165ef1ee2b5ec93",
+      "detectedAt": "2026-12-23T12:18:01Z",
+      "fieldsChanged": [],
+      "id": "xingjiu29-hilton:hilton",
+      "kind": "added",
+      "name": "希尔顿荣誉客会去广告",
+      "rawUrl": "https://raw.githubusercontent.com/xingjiu29/Hilton/main/Hilton.sgmodule",
+      "sourceId": "xingjiu29-hilton",
+      "sourceName": "杏九 · 希尔顿",
+      "sourceUrl": "https://github.com/xingjiu29/Hilton",
+      "updatedAt": "2026-12-18T15:45:19Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-18T11:36:53Z",
+      "commitMessage": "Update Jin Jiang Hotels.sgmodule",
+      "commitUrl": "https://github.com/xingjiu29/Jin-Jiang-Hotels/commit/d212b516422060d935edf4a79f79b73010423c96",
+      "detectedAt": "2026-12-23T12:18:01Z",
+      "fieldsChanged": [],
+      "id": "xingjiu29-jin-jiang-hotels:jin-jiang-hotels-e5a2f765",
+      "kind": "added",
+      "name": "锦江荟去广告",
+      "rawUrl": "https://raw.githubusercontent.com/xingjiu29/Jin-Jiang-Hotels/main/Jin%20Jiang%20Hotels.sgmodule",
+      "sourceId": "xingjiu29-jin-jiang-hotels",
+      "sourceName": "杏九 · 锦江荟",
+      "sourceUrl": "https://github.com/xingjiu29/Jin-Jiang-Hotels",
+      "updatedAt": "2026-12-18T11:36:53Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-22T14:34:16Z",
+      "commitMessage": "Update KFC.sgmodule",
+      "commitUrl": "https://github.com/xingjiu29/KFC/commit/9f4bf1b8b2b173bd78b22284fdabc67ee24613fe",
+      "detectedAt": "2026-12-23T12:18:01Z",
+      "fieldsChanged": [],
+      "id": "xingjiu29-kfc:kfc",
+      "kind": "added",
+      "name": "肯德基去广告",
+      "rawUrl": "https://raw.githubusercontent.com/xingjiu29/KFC/main/KFC.sgmodule",
+      "sourceId": "xingjiu29-kfc",
+      "sourceName": "杏九 · 肯德基",
+      "sourceUrl": "https://github.com/xingjiu29/KFC",
+      "updatedAt": "2026-12-22T14:34:16Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-22T07:34:22Z",
+      "commitMessage": "Update LuckinCoffee.sgmodule",
+      "commitUrl": "https://github.com/xingjiu29/LuckinCoffee/commit/ee80172b6597bca1c2cbf63eb4c1e32aa6ea337a",
+      "detectedAt": "2026-12-23T12:18:01Z",
+      "fieldsChanged": [],
+      "id": "xingjiu29-luckincoffee:luckincoffee",
+      "kind": "added",
+      "name": "瑞幸咖啡去广告",
+      "rawUrl": "https://raw.githubusercontent.com/xingjiu29/LuckinCoffee/main/LuckinCoffee.sgmodule",
+      "sourceId": "xingjiu29-luckincoffee",
+      "sourceName": "杏九 · 瑞幸咖啡",
+      "sourceUrl": "https://github.com/xingjiu29/LuckinCoffee",
+      "updatedAt": "2026-12-22T07:34:22Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-21T10:19:07Z",
+      "commitMessage": "Update Maoyan.sgmodule",
+      "commitUrl": "https://github.com/xingjiu29/Maoyan/commit/d1cf3877964a58cb4943f46c31675abe8043a21e",
+      "detectedAt": "2026-12-23T12:18:01Z",
+      "fieldsChanged": [],
+      "id": "xingjiu29-maoyan:maoyan",
+      "kind": "added",
+      "name": "猫眼去广告",
+      "rawUrl": "https://raw.githubusercontent.com/xingjiu29/Maoyan/main/Maoyan.sgmodule",
+      "sourceId": "xingjiu29-maoyan",
+      "sourceName": "杏九 · 猫眼",
+      "sourceUrl": "https://github.com/xingjiu29/Maoyan",
+      "updatedAt": "2026-12-21T10:19:07Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-20T04:16:54Z",
+      "commitMessage": "Update Taobao.sgmodule",
+      "commitUrl": "https://github.com/xingjiu29/Taobao/commit/8dd628384cb7e6e9b33ac758e0133b7d6be0b8bc",
+      "detectedAt": "2026-12-23T12:18:01Z",
+      "fieldsChanged": [],
+      "id": "xingjiu29-taobao:taobao",
+      "kind": "added",
+      "name": "淘宝去广告",
+      "rawUrl": "https://raw.githubusercontent.com/xingjiu29/Taobao/main/Taobao.sgmodule",
+      "sourceId": "xingjiu29-taobao",
+      "sourceName": "杏九 · 淘宝",
+      "sourceUrl": "https://github.com/xingjiu29/Taobao",
+      "updatedAt": "2026-12-20T04:16:54Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-21T04:31:42Z",
+      "commitMessage": "Update Youku.sgmodule",
+      "commitUrl": "https://github.com/xingjiu29/Youku/commit/7daf3777f16eb8a115c883f2253ad46eec1f45ed",
+      "detectedAt": "2026-12-23T12:18:01Z",
+      "fieldsChanged": [],
+      "id": "xingjiu29-youku:youku",
+      "kind": "added",
+      "name": "优酷去广告",
+      "rawUrl": "https://raw.githubusercontent.com/xingjiu29/Youku/main/Youku.sgmodule",
+      "sourceId": "xingjiu29-youku",
+      "sourceName": "杏九 · 优酷",
+      "sourceUrl": "https://github.com/xingjiu29/Youku",
+      "updatedAt": "2026-12-21T04:31:42Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-21T04:39:57Z",
+      "commitMessage": "Update Zhihu.sgmodule",
+      "commitUrl": "https://github.com/xingjiu29/Zhihu/commit/f247324a2f64c96e4c4cdcdbcdc29d7eb7ab2273",
+      "detectedAt": "2026-12-23T12:18:01Z",
+      "fieldsChanged": [],
+      "id": "xingjiu29-zhihu:zhihu",
+      "kind": "added",
+      "name": "知乎去广告",
+      "rawUrl": "https://raw.githubusercontent.com/xingjiu29/Zhihu/main/Zhihu.sgmodule",
+      "sourceId": "xingjiu29-zhihu",
+      "sourceName": "杏九 · 知乎",
+      "sourceUrl": "https://github.com/xingjiu29/Zhihu",
+      "updatedAt": "2026-12-21T04:39:57Z",
+      "version": ""
+    },
+    {
       "categoryId": "uncategorized",
       "changeSummary": "新增收录",
       "commitDate": "2026-12-23T08:25:15Z",
@@ -1709,6 +1907,9 @@
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-10-06T15:43:11Z",
+      "commitMessage": "Initial commit",
+      "commitUrl": "https://github.com/NSRingo/MapKit/commit/a182c0352d03134ea5e96d6e539996e7a924a35f",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1721,12 +1922,15 @@
       "sourceId": "nsringo-mapkit",
       "sourceName": "NSRingo · MapKit",
       "sourceUrl": "https://github.com/NSRingo/MapKit",
-      "updatedAt": "",
+      "updatedAt": "2024-10-06T15:43:11Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-10-06T15:43:11Z",
+      "commitMessage": "Initial commit",
+      "commitUrl": "https://github.com/NSRingo/MapKit/commit/a182c0352d03134ea5e96d6e539996e7a924a35f",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1739,12 +1943,15 @@
       "sourceId": "nsringo-mapkit",
       "sourceName": "NSRingo · MapKit",
       "sourceUrl": "https://github.com/NSRingo/MapKit",
-      "updatedAt": "",
+      "updatedAt": "2024-10-06T15:43:11Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-10-06T15:43:11Z",
+      "commitMessage": "Initial commit",
+      "commitUrl": "https://github.com/NSRingo/MapKit/commit/a182c0352d03134ea5e96d6e539996e7a924a35f",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1757,12 +1964,15 @@
       "sourceId": "nsringo-mapkit",
       "sourceName": "NSRingo · MapKit",
       "sourceUrl": "https://github.com/NSRingo/MapKit",
-      "updatedAt": "",
+      "updatedAt": "2024-10-06T15:43:11Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-10-06T15:43:11Z",
+      "commitMessage": "Initial commit",
+      "commitUrl": "https://github.com/NSRingo/MapKit/commit/a182c0352d03134ea5e96d6e539996e7a924a35f",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1775,12 +1985,15 @@
       "sourceId": "nsringo-mapkit",
       "sourceName": "NSRingo · MapKit",
       "sourceUrl": "https://github.com/NSRingo/MapKit",
-      "updatedAt": "",
+      "updatedAt": "2024-10-06T15:43:11Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-10-06T15:43:11Z",
+      "commitMessage": "Initial commit",
+      "commitUrl": "https://github.com/NSRingo/MapKit/commit/a182c0352d03134ea5e96d6e539996e7a924a35f",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1793,12 +2006,15 @@
       "sourceId": "nsringo-mapkit",
       "sourceName": "NSRingo · MapKit",
       "sourceUrl": "https://github.com/NSRingo/MapKit",
-      "updatedAt": "",
+      "updatedAt": "2024-10-06T15:43:11Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-10-06T15:43:11Z",
+      "commitMessage": "Initial commit",
+      "commitUrl": "https://github.com/NSRingo/MapKit/commit/a182c0352d03134ea5e96d6e539996e7a924a35f",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1811,12 +2027,15 @@
       "sourceId": "nsringo-mapkit",
       "sourceName": "NSRingo · MapKit",
       "sourceUrl": "https://github.com/NSRingo/MapKit",
-      "updatedAt": "",
+      "updatedAt": "2024-10-06T15:43:11Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-10-06T15:43:11Z",
+      "commitMessage": "Initial commit",
+      "commitUrl": "https://github.com/NSRingo/MapKit/commit/a182c0352d03134ea5e96d6e539996e7a924a35f",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1829,12 +2048,15 @@
       "sourceId": "nsringo-mapkit",
       "sourceName": "NSRingo · MapKit",
       "sourceUrl": "https://github.com/NSRingo/MapKit",
-      "updatedAt": "",
+      "updatedAt": "2024-10-06T15:43:11Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-10-06T15:43:11Z",
+      "commitMessage": "Initial commit",
+      "commitUrl": "https://github.com/NSRingo/MapKit/commit/a182c0352d03134ea5e96d6e539996e7a924a35f",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1847,12 +2069,15 @@
       "sourceId": "nsringo-mapkit",
       "sourceName": "NSRingo · MapKit",
       "sourceUrl": "https://github.com/NSRingo/MapKit",
-      "updatedAt": "",
+      "updatedAt": "2024-10-06T15:43:11Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-10-06T15:43:11Z",
+      "commitMessage": "Initial commit",
+      "commitUrl": "https://github.com/NSRingo/MapKit/commit/a182c0352d03134ea5e96d6e539996e7a924a35f",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1865,12 +2090,15 @@
       "sourceId": "nsringo-mapkit",
       "sourceName": "NSRingo · MapKit",
       "sourceUrl": "https://github.com/NSRingo/MapKit",
-      "updatedAt": "",
+      "updatedAt": "2024-10-06T15:43:11Z",
       "version": ""
     },
     {
       "categoryId": "network",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-10-16T04:24:38Z",
+      "commitMessage": "Update module resource URLs for the account namespace",
+      "commitUrl": "https://github.com/nuvora-f44c84/surge-modules/commit/115f5a5a6b6d4999ed10c06d6057e45502414221",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1883,12 +2111,15 @@
       "sourceId": "nuvora-f44c84",
       "sourceName": "nuvora-f44c84",
       "sourceUrl": "https://github.com/nuvora-f44c84/surge-modules",
-      "updatedAt": "",
+      "updatedAt": "2026-10-16T04:24:38Z",
       "version": "0.2.0"
     },
     {
       "categoryId": "network",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-10-16T06:51:59Z",
+      "commitMessage": "Publish parameterized YouTube caption translation module",
+      "commitUrl": "https://github.com/nuvora-f44c84/surge-modules/commit/2bba326b9c73a9873f22f01916255be429c86350",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1901,12 +2132,15 @@
       "sourceId": "nuvora-f44c84",
       "sourceName": "nuvora-f44c84",
       "sourceUrl": "https://github.com/nuvora-f44c84/surge-modules",
-      "updatedAt": "",
+      "updatedAt": "2026-10-16T06:51:59Z",
       "version": "0.1.0"
     },
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2023-08-21T09:07:15Z",
+      "commitMessage": "update ISP rules",
+      "commitUrl": "https://github.com/ppproxy/4surge/commit/489d97adeaaf8800b0a247941b5959d5c79e1cfe",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1919,12 +2153,15 @@
       "sourceId": "ppproxy",
       "sourceName": "ppproxy",
       "sourceUrl": "https://github.com/ppproxy/4surge",
-      "updatedAt": "",
+      "updatedAt": "2023-08-21T09:07:15Z",
       "version": ""
     },
     {
       "categoryId": "network",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-02T05:49:32Z",
+      "commitMessage": "更新模块 2026.12.02",
+      "commitUrl": "https://github.com/Rabbit-Spec/Surge/commit/445fcb8b122ccf9d8e316e637788c742d7d1843e",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1937,12 +2174,15 @@
       "sourceId": "rabbit-spec",
       "sourceName": "Rabbit-Spec",
       "sourceUrl": "https://github.com/Rabbit-Spec/Surge",
-      "updatedAt": "",
+      "updatedAt": "2026-12-02T05:49:32Z",
       "version": ""
     },
     {
       "categoryId": "network",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-11-13T03:40:18Z",
+      "commitMessage": "feat: 新增官方前端 sub.xream.eu.org",
+      "commitUrl": "https://github.com/sub-store-org/Sub-Store/commit/2fd94c845b4726876cd0be3542f91dc2faa71eba",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1955,12 +2195,15 @@
       "sourceId": "sub-store",
       "sourceName": "Sub-Store",
       "sourceUrl": "https://github.com/sub-store-org/Sub-Store",
-      "updatedAt": "",
+      "updatedAt": "2026-11-13T03:40:18Z",
       "version": ""
     },
     {
       "categoryId": "network",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-06-22T14:26:54Z",
+      "commitMessage": "feat: 更新模块的默认超时为 900(单位 秒), max-size 为 -1",
+      "commitUrl": "https://github.com/sub-store-org/Sub-Store/commit/0cac63f65f8bc05fd82e4c291b10d21dfd72dc9c",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1973,12 +2216,15 @@
       "sourceId": "sub-store",
       "sourceName": "Sub-Store",
       "sourceUrl": "https://github.com/sub-store-org/Sub-Store",
-      "updatedAt": "",
+      "updatedAt": "2026-06-22T14:26:54Z",
       "version": ""
     },
     {
       "categoryId": "network",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-11-13T03:40:18Z",
+      "commitMessage": "feat: 新增官方前端 sub.xream.eu.org",
+      "commitUrl": "https://github.com/sub-store-org/Sub-Store/commit/2fd94c845b4726876cd0be3542f91dc2faa71eba",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -1991,12 +2237,15 @@
       "sourceId": "sub-store",
       "sourceName": "Sub-Store",
       "sourceUrl": "https://github.com/sub-store-org/Sub-Store",
-      "updatedAt": "",
+      "updatedAt": "2026-11-13T03:40:18Z",
       "version": ""
     },
     {
       "categoryId": "network",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-06-22T14:26:54Z",
+      "commitMessage": "feat: 更新模块的默认超时为 900(单位 秒), max-size 为 -1",
+      "commitUrl": "https://github.com/sub-store-org/Sub-Store/commit/0cac63f65f8bc05fd82e4c291b10d21dfd72dc9c",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -2009,12 +2258,15 @@
       "sourceId": "sub-store",
       "sourceName": "Sub-Store",
       "sourceUrl": "https://github.com/sub-store-org/Sub-Store",
-      "updatedAt": "",
+      "updatedAt": "2026-06-22T14:26:54Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2021-08-22T14:43:14Z",
+      "commitMessage": "Update Script.sgmodule",
+      "commitUrl": "https://github.com/Tartarus2014/Surge-Script/commit/b3339a85a1b9227a7fd921e152d35c5dc0df6955",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -2027,12 +2279,15 @@
       "sourceId": "tartarus2014",
       "sourceName": "Tartarus2014",
       "sourceUrl": "https://github.com/Tartarus2014/Surge-Script",
-      "updatedAt": "",
+      "updatedAt": "2021-08-22T14:43:14Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2021-01-17T09:03:01Z",
+      "commitMessage": "Update Task.sgmodule",
+      "commitUrl": "https://github.com/Tartarus2014/Surge-Script/commit/1af4c9940ce86adebcc7f0ecac184c45ac6fcdc1",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -2045,12 +2300,15 @@
       "sourceId": "tartarus2014",
       "sourceName": "Tartarus2014",
       "sourceUrl": "https://github.com/Tartarus2014/Surge-Script",
-      "updatedAt": "",
+      "updatedAt": "2021-01-17T09:03:01Z",
       "version": ""
     },
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2022-01-09T10:38:29Z",
+      "commitMessage": "Create Weibo.sgmodule",
+      "commitUrl": "https://github.com/Tartarus2014/Surge-Script/commit/b93da9148e49acc953c83d2d8b84005f4e02d097",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -2063,12 +2321,15 @@
       "sourceId": "tartarus2014",
       "sourceName": "Tartarus2014",
       "sourceUrl": "https://github.com/Tartarus2014/Surge-Script",
-      "updatedAt": "",
+      "updatedAt": "2022-01-09T10:38:29Z",
       "version": ""
     },
     {
       "categoryId": "purify",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2021-03-19T06:35:19Z",
+      "commitMessage": "Update ZhiHuWangYe.sgmodule",
+      "commitUrl": "https://github.com/Tartarus2014/Surge-Script/commit/a160d5d8d3dcea79c6faf5735c860fd3e4f05977",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -2081,12 +2342,15 @@
       "sourceId": "tartarus2014",
       "sourceName": "Tartarus2014",
       "sourceUrl": "https://github.com/Tartarus2014/Surge-Script",
-      "updatedAt": "",
+      "updatedAt": "2021-03-19T06:35:19Z",
       "version": ""
     },
     {
       "categoryId": "network",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-05-05T07:25:13Z",
+      "commitMessage": "feat: 统一多客户端规则与注释空行格式",
+      "commitUrl": "https://github.com/tickmao/Rules/commit/5c2b7556b176fa009bbe42f279ce3f376faf8891",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -2099,12 +2363,15 @@
       "sourceId": "tickmao",
       "sourceName": "tickmao",
       "sourceUrl": "https://github.com/tickmao/Rules",
-      "updatedAt": "",
+      "updatedAt": "2026-05-05T07:25:13Z",
       "version": ""
     },
     {
       "categoryId": "network",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-18T07:55:01Z",
+      "commitMessage": "Update Google Rewrite.sgmodule",
+      "commitUrl": "https://github.com/Vaerios/Nyora/commit/ad1e114d1443ece4a578f8433f2f9adff50d6778",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -2117,12 +2384,15 @@
       "sourceId": "vaerios-nyora",
       "sourceName": "Vaerios · Nyora",
       "sourceUrl": "https://github.com/Vaerios/Nyora",
-      "updatedAt": "",
+      "updatedAt": "2026-12-18T07:55:01Z",
       "version": ""
     },
     {
       "categoryId": "network",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-11-10T14:58:09Z",
+      "commitMessage": "更新 IP Loopback.sgmodule",
+      "commitUrl": "https://github.com/Vaerios/Nyora/commit/2be6fd54242b8be60935ceb49c4489967a329a46",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -2135,12 +2405,15 @@
       "sourceId": "vaerios-nyora",
       "sourceName": "Vaerios · Nyora",
       "sourceUrl": "https://github.com/Vaerios/Nyora",
-      "updatedAt": "",
+      "updatedAt": "2026-11-10T14:58:09Z",
       "version": ""
     },
     {
       "categoryId": "network",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-04-03T14:36:34Z",
+      "commitMessage": "feat: 定时自动开启因各种原因被关的 Surge MitM 开关",
+      "commitUrl": "https://github.com/xream/scripts/commit/8feef7f4bb52dbea818eec7a692d51daa93e732f",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -2153,12 +2426,15 @@
       "sourceId": "xream-scripts",
       "sourceName": "xream",
       "sourceUrl": "https://github.com/xream/scripts",
-      "updatedAt": "",
+      "updatedAt": "2026-04-03T14:36:34Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2022-11-08T06:31:02Z",
+      "commitMessage": "Create fantastical.sgmodule",
+      "commitUrl": "https://github.com/yxjxx/Maintaining-Scripts/commit/60aa90c8c528994a198bbb31c68444980cee07ef",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -2171,12 +2447,15 @@
       "sourceId": "yxjxx",
       "sourceName": "yxjxx",
       "sourceUrl": "https://github.com/yxjxx/Maintaining-Scripts",
-      "updatedAt": "",
+      "updatedAt": "2022-11-08T06:31:02Z",
       "version": ""
     },
     {
       "categoryId": "network",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2021-12-31T08:38:22Z",
+      "commitMessage": "Update kuaishou.sgmodule",
+      "commitUrl": "https://github.com/yxjxx/Maintaining-Scripts/commit/505a3f3c1d11a59a2d19d7f7fcad56904038a90a",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -2189,12 +2468,15 @@
       "sourceId": "yxjxx",
       "sourceName": "yxjxx",
       "sourceUrl": "https://github.com/yxjxx/Maintaining-Scripts",
-      "updatedAt": "",
+      "updatedAt": "2021-12-31T08:38:22Z",
       "version": ""
     },
     {
       "categoryId": "network",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2021-12-18T13:35:17Z",
+      "commitMessage": "update",
+      "commitUrl": "https://github.com/yxjxx/Maintaining-Scripts/commit/33aedb96e53451fc8ad614dbb76c79b36578ac04",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -2207,12 +2489,15 @@
       "sourceId": "yxjxx",
       "sourceName": "yxjxx",
       "sourceUrl": "https://github.com/yxjxx/Maintaining-Scripts",
-      "updatedAt": "",
+      "updatedAt": "2021-12-18T13:35:17Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-03-06T05:57:33Z",
+      "commitMessage": "1",
+      "commitUrl": "https://github.com/zqzess/rule_for_quantumultX/commit/ddd1a79a725b7285ed7f50f5181f28279c4f47ec",
       "detectedAt": "2026-12-23T11:12:20Z",
       "fieldsChanged": [
         "categoryId"
@@ -2225,7 +2510,7 @@
       "sourceId": "zqzess",
       "sourceName": "zqzess",
       "sourceUrl": "https://github.com/zqzess/rule_for_quantumultX",
-      "updatedAt": "",
+      "updatedAt": "2024-03-06T05:57:33Z",
       "version": "v0.9"
     },
     {
@@ -8395,6 +8680,6 @@
       "version": ""
     }
   ],
-  "generatedAt": "2026-12-23T12:15:24Z",
+  "generatedAt": "2026-12-23T12:18:01Z",
   "schemaVersion": 1
 }

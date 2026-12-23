@@ -1,12 +1,12 @@
 {
   "catalog": {
-    "added": 2,
+    "added": 11,
     "fallbackSources": 0,
-    "lastSuccessAt": "2026-12-23T12:15:24Z",
+    "lastSuccessAt": "2026-12-23T12:18:01Z",
     "removed": 0,
-    "snapshotVersion": "snap-892fe8ead3e6",
-    "totalModules": 1746,
-    "totalSources": 64,
+    "snapshotVersion": "snap-851e994a7879",
+    "totalModules": 1757,
+    "totalSources": 75,
     "unmappedCount": 61,
     "updated": 0
   },
