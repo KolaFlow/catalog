@@ -1,6 +1,5096 @@
 {
   "events": [
     {
+      "categoryId": "utility",
+      "changeSummary": "上游已移除",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [],
+      "id": "chavyleung-scripts:box--rewrite--boxjs.rewrite.surge.tf",
+      "kind": "removed",
+      "name": "BoxJs",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/chavyleung/scripts/master/box/rewrite/boxjs.rewrite.surge.tf.sgmodule",
+      "sourceId": "chavyleung-scripts",
+      "sourceName": "chavyleung · BoxJs",
+      "sourceUrl": "https://github.com/chavyleung/scripts",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "上游已移除",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [],
+      "id": "limbopro-adblock:google",
+      "kind": "removed",
+      "name": "Google Rewrite",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/limbopro/Adblock4limbo/main/Google.sgmodule",
+      "sourceId": "limbopro-adblock",
+      "sourceName": "limbopro · Adblock4limbo",
+      "sourceUrl": "https://github.com/limbopro/Adblock4limbo",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "上游已移除",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [],
+      "id": "limbopro-adblock:sample",
+      "kind": "removed",
+      "name": "Pornhub Adsblock",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/limbopro/Adblock4limbo/main/sample.sgmodule",
+      "sourceId": "limbopro-adblock",
+      "sourceName": "limbopro · Adblock4limbo",
+      "sourceUrl": "https://github.com/limbopro/Adblock4limbo",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "上游已移除",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [],
+      "id": "limbopro-adblock:surge--rewrite--nobyda",
+      "kind": "removed",
+      "name": "NobyDa",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/limbopro/Adblock4limbo/main/Surge/rewrite/NobyDa.sgmodule",
+      "sourceId": "limbopro-adblock",
+      "sourceName": "limbopro · Adblock4limbo",
+      "sourceUrl": "https://github.com/limbopro/Adblock4limbo",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "上游已移除",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [],
+      "id": "limbopro-adblock:youtubeads",
+      "kind": "removed",
+      "name": "Youtube (Music) Enhance",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/limbopro/Adblock4limbo/main/YouTubeAds.sgmodule",
+      "sourceId": "limbopro-adblock",
+      "sourceName": "limbopro · Adblock4limbo",
+      "sourceUrl": "https://github.com/limbopro/Adblock4limbo",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "上游已移除",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [],
+      "id": "ty7817:panel-v3",
+      "kind": "removed",
+      "name": "面板合集v3",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/ty7817/surge-scripts/main/panel-v3.sgmodule",
+      "sourceId": "ty7817",
+      "sourceName": "ty7817",
+      "sourceUrl": "https://github.com/ty7817/surge-scripts",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-19T09:26:06Z",
+      "commitMessage": "chore: update external ad filter modules",
+      "commitUrl": "https://github.com/Aioneas/Surge/commit/345c1e44f69b311c75c879034accc35b6b6cf5e9",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "aioneas-surge:module--adguard.mobile-ads",
+      "kind": "updated",
+      "name": "AdGuard Mobile Ads（Surge适配）@Aioneas",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Aioneas/Surge/main/Module/adguard.mobile-ads.sgmodule",
+      "sourceId": "aioneas-surge",
+      "sourceName": "Aioneas",
+      "sourceUrl": "https://github.com/Aioneas/Surge",
+      "updatedAt": "2026-12-19T09:26:06Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-23T10:27:35Z",
+      "commitMessage": "chore: update external ad filter modules",
+      "commitUrl": "https://github.com/Aioneas/Surge/commit/c280a7341b26792b0e15921778839599298768f7",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "aioneas-surge:module--easylist",
+      "kind": "updated",
+      "name": "EasyList（Surge适配）@Aioneas",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Aioneas/Surge/main/Module/easylist.sgmodule",
+      "sourceId": "aioneas-surge",
+      "sourceName": "Aioneas",
+      "sourceUrl": "https://github.com/Aioneas/Surge",
+      "updatedAt": "2026-12-23T10:27:35Z",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-11-04T15:14:48Z",
+      "commitMessage": "refactor: focus repository on Surge modules and refresh Chinese docs",
+      "commitUrl": "https://github.com/Aioneas/Surge/commit/ab0792ad8c6f6d186ca4136996097152ecfadb59",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "aioneas-surge:module--news.redirect.aioneas",
+      "kind": "updated",
+      "name": "新闻网站重定向（优选版）@Aioneas",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Aioneas/Surge/main/Module/news.redirect.aioneas.sgmodule",
+      "sourceId": "aioneas-surge",
+      "sourceName": "Aioneas",
+      "sourceUrl": "https://github.com/Aioneas/Surge",
+      "updatedAt": "2026-11-04T15:14:48Z",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-11-04T15:14:48Z",
+      "commitMessage": "refactor: focus repository on Surge modules and refresh Chinese docs",
+      "commitUrl": "https://github.com/Aioneas/Surge/commit/ab0792ad8c6f6d186ca4136996097152ecfadb59",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "aioneas-surge:module--news.redirect.caixin",
+      "kind": "updated",
+      "name": "新闻网站重定向（通用版）@Aioneas",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Aioneas/Surge/main/Module/news.redirect.caixin.sgmodule",
+      "sourceId": "aioneas-surge",
+      "sourceName": "Aioneas",
+      "sourceUrl": "https://github.com/Aioneas/Surge",
+      "updatedAt": "2026-11-04T15:14:48Z",
+      "version": ""
+    },
+    {
+      "categoryId": "privacy",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-23T10:27:35Z",
+      "commitMessage": "chore: update external ad filter modules",
+      "commitUrl": "https://github.com/Aioneas/Surge/commit/c280a7341b26792b0e15921778839599298768f7",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "aioneas-surge:module--ublock.filters",
+      "kind": "updated",
+      "name": "uBlock filters（Surge适配）@Aioneas",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Aioneas/Surge/main/Module/ublock.filters.sgmodule",
+      "sourceId": "aioneas-surge",
+      "sourceName": "Aioneas",
+      "sourceUrl": "https://github.com/Aioneas/Surge",
+      "updatedAt": "2026-12-23T10:27:35Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-04-22T15:16:50Z",
+      "commitMessage": "Create CCBLife.sgmodule",
+      "commitUrl": "https://github.com/androidcn/userscripts/commit/c29724bf5cfa17107640b666ada5e43ab63b65ca",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "androidcn:ccblife",
+      "kind": "updated",
+      "name": "建行生活签到",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/androidcn/userscripts/main/CCBLife.sgmodule",
+      "sourceId": "androidcn",
+      "sourceName": "androidcn",
+      "sourceUrl": "https://github.com/androidcn/userscripts",
+      "updatedAt": "2024-04-22T15:16:50Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "commitDate": "2024-05-15T06:25:34Z",
+      "commitMessage": "Update ChatGPT.sgmodule",
+      "commitUrl": "https://github.com/androidcn/userscripts/commit/94aeb7697e805704d25603141a8e3af4768e35a6",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId",
+        "riskFlags"
+      ],
+      "id": "androidcn:chatgpt",
+      "kind": "updated",
+      "name": "ChatGPT Desktop",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/androidcn/userscripts/main/ChatGPT.sgmodule",
+      "sourceId": "androidcn",
+      "sourceName": "androidcn",
+      "sourceUrl": "https://github.com/androidcn/userscripts",
+      "updatedAt": "2024-05-15T06:25:34Z",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2025-04-05T10:45:58Z",
+      "commitMessage": "Update Cloud189_Cookie.sgmodule",
+      "commitUrl": "https://github.com/androidcn/userscripts/commit/d8f92d02b1a04d4fdfd027918e65c099dce74852",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "androidcn:cloud189_cookie",
+      "kind": "updated",
+      "name": "cloud.189.cn Cookie 提取器",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/androidcn/userscripts/main/Cloud189_Cookie.sgmodule",
+      "sourceId": "androidcn",
+      "sourceName": "androidcn",
+      "sourceUrl": "https://github.com/androidcn/userscripts",
+      "updatedAt": "2025-04-05T10:45:58Z",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2025-04-29T04:25:56Z",
+      "commitMessage": "Create Github429.sgmodule",
+      "commitUrl": "https://github.com/androidcn/userscripts/commit/e68c0c0a782e8b293dea33943c1a27bb7cbde468",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "androidcn:github429",
+      "kind": "updated",
+      "name": "Github 429",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/androidcn/userscripts/main/Github429.sgmodule",
+      "sourceId": "androidcn",
+      "sourceName": "androidcn",
+      "sourceUrl": "https://github.com/androidcn/userscripts",
+      "updatedAt": "2025-04-29T04:25:56Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-01-24T15:53:46Z",
+      "commitMessage": "Update goofish.sgmodule",
+      "commitUrl": "https://github.com/androidcn/userscripts/commit/3107c244a697369062ee2e7327dd07dc227c7b09",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "androidcn:goofish",
+      "kind": "updated",
+      "name": "咸鱼广告再见",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/androidcn/userscripts/main/goofish.sgmodule",
+      "sourceId": "androidcn",
+      "sourceName": "androidcn",
+      "sourceUrl": "https://github.com/androidcn/userscripts",
+      "updatedAt": "2024-01-24T15:53:46Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-03-20T07:55:32Z",
+      "commitMessage": "Create hifini.sgmodule",
+      "commitUrl": "https://github.com/androidcn/userscripts/commit/204c915abdfaeb0abd0df4be4b6062e67bc842d9",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "androidcn:hifini",
+      "kind": "updated",
+      "name": "HiFini签到",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/androidcn/userscripts/main/hifini.sgmodule",
+      "sourceId": "androidcn",
+      "sourceName": "androidcn",
+      "sourceUrl": "https://github.com/androidcn/userscripts",
+      "updatedAt": "2024-03-20T07:55:32Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-01-24T15:54:08Z",
+      "commitMessage": "Update jdSearch.sgmodule",
+      "commitUrl": "https://github.com/androidcn/userscripts/commit/e58c82428fbdb8fcdd04887c0d17def505b4a7dd",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "androidcn:jdsearch",
+      "kind": "updated",
+      "name": "JD搜索广告再见",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/androidcn/userscripts/main/jdSearch.sgmodule",
+      "sourceId": "androidcn",
+      "sourceName": "androidcn",
+      "sourceUrl": "https://github.com/androidcn/userscripts",
+      "updatedAt": "2024-01-24T15:54:08Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-05-24T05:03:42Z",
+      "commitMessage": "Update jparking.sgmodule",
+      "commitUrl": "https://github.com/androidcn/userscripts/commit/a21ca3b9adf945eeb697c2b7654ab2ba53046dc6",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "androidcn:jparking",
+      "kind": "updated",
+      "name": "捷停车签到",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/androidcn/userscripts/main/jparking.sgmodule",
+      "sourceId": "androidcn",
+      "sourceName": "androidcn",
+      "sourceUrl": "https://github.com/androidcn/userscripts",
+      "updatedAt": "2024-05-24T05:03:42Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-04-22T15:30:12Z",
+      "commitMessage": "Create mxbc.sgmodule",
+      "commitUrl": "https://github.com/androidcn/userscripts/commit/e9f3a8ef38dd8ce1435b1ed81a183f1b9130e21c",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "androidcn:mxbc",
+      "kind": "updated",
+      "name": "蜜雪冰城",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/androidcn/userscripts/main/mxbc.sgmodule",
+      "sourceId": "androidcn",
+      "sourceName": "androidcn",
+      "sourceUrl": "https://github.com/androidcn/userscripts",
+      "updatedAt": "2024-04-22T15:30:12Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-01-24T15:55:33Z",
+      "commitMessage": "Update tbSearch.sgmodule",
+      "commitUrl": "https://github.com/androidcn/userscripts/commit/bc3fc0342addd27885e014852f1b7c93c5e8c5b7",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "androidcn:tbsearch",
+      "kind": "updated",
+      "name": "TB搜索广告再见",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/androidcn/userscripts/main/tbSearch.sgmodule",
+      "sourceId": "androidcn",
+      "sourceName": "androidcn",
+      "sourceUrl": "https://github.com/androidcn/userscripts",
+      "updatedAt": "2024-01-24T15:55:33Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-01-24T15:55:57Z",
+      "commitMessage": "Update tonghuashun.sgmodule",
+      "commitUrl": "https://github.com/androidcn/userscripts/commit/b0f1b69d5b6f05436f53eb6ef6099241d2521418",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "androidcn:tonghuashun",
+      "kind": "updated",
+      "name": "同花顺广告再见",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/androidcn/userscripts/main/tonghuashun.sgmodule",
+      "sourceId": "androidcn",
+      "sourceName": "androidcn",
+      "sourceUrl": "https://github.com/androidcn/userscripts",
+      "updatedAt": "2024-01-24T15:55:57Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-04-22T15:27:03Z",
+      "commitMessage": "Update tuhu.sgmodule",
+      "commitUrl": "https://github.com/androidcn/userscripts/commit/a79caf4e6eb2072119c6497636face2596170216",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "androidcn:tuhu",
+      "kind": "updated",
+      "name": "途虎养车",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/androidcn/userscripts/main/tuhu.sgmodule",
+      "sourceId": "androidcn",
+      "sourceName": "androidcn",
+      "sourceUrl": "https://github.com/androidcn/userscripts",
+      "updatedAt": "2024-04-22T15:27:03Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-04-22T15:19:24Z",
+      "commitMessage": "Update Wanda.sgmodule",
+      "commitUrl": "https://github.com/androidcn/userscripts/commit/1a86d7e2a4cbcac45345dc6e312092a2c0fb0a30",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "androidcn:wanda",
+      "kind": "updated",
+      "name": "万达智慧商业",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/androidcn/userscripts/main/Wanda.sgmodule",
+      "sourceId": "androidcn",
+      "sourceName": "androidcn",
+      "sourceUrl": "https://github.com/androidcn/userscripts",
+      "updatedAt": "2024-04-22T15:19:24Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2025-06-04T12:24:04Z",
+      "commitMessage": "Create WeChatAntiAD.sgmodule",
+      "commitUrl": "https://github.com/androidcn/userscripts/commit/e417b8b24e55491911bbeeab3c3d924535a56e46",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "androidcn:wechatantiad",
+      "kind": "updated",
+      "name": "WeChat公众号屏蔽小程序广告",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/androidcn/userscripts/main/WeChatAntiAD.sgmodule",
+      "sourceId": "androidcn",
+      "sourceName": "androidcn",
+      "sourceUrl": "https://github.com/androidcn/userscripts",
+      "updatedAt": "2025-06-04T12:24:04Z",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-07-15T12:54:56Z",
+      "commitMessage": "Update blued.sgmodule",
+      "commitUrl": "https://github.com/anyehttp/quantumult-x/commit/fd7819872e84363ff1c1b0991a7dd397365e1749",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "anyehttp:crack-script--blued",
+      "kind": "updated",
+      "name": "blued增强脚本--Eric，转载请注明出处",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/anyehttp/quantumult-x/main/Crack-Script/blued.sgmodule",
+      "sourceId": "anyehttp",
+      "sourceName": "anyehttp",
+      "sourceUrl": "https://github.com/anyehttp/quantumult-x",
+      "updatedAt": "2024-07-15T12:54:56Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "commitDate": "2024-11-23T08:09:13Z",
+      "commitMessage": "Update Filmix.sgmodule",
+      "commitUrl": "https://github.com/anyehttp/quantumult-x/commit/f28cd8de223cac661709a738d0d3ef5d2aebdb6b",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId",
+        "riskFlags"
+      ],
+      "id": "anyehttp:crack-script--filmix",
+      "kind": "updated",
+      "name": "Filmix破解",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/anyehttp/quantumult-x/main/Crack-Script/Filmix.sgmodule",
+      "sourceId": "anyehttp",
+      "sourceName": "anyehttp",
+      "sourceUrl": "https://github.com/anyehttp/quantumult-x",
+      "updatedAt": "2024-11-23T08:09:13Z",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-07-16T12:19:59Z",
+      "commitMessage": "更新 vidhub-user-agent.sgmodule",
+      "commitUrl": "https://github.com/anyehttp/quantumult-x/commit/db92f04fec4e2116a241f92bdcc22a3f4c20533c",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "anyehttp:crack-script--vidhub-user-agent",
+      "kind": "updated",
+      "name": "VidHub替换user-agent",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/anyehttp/quantumult-x/main/Crack-Script/vidhub-user-agent.sgmodule",
+      "sourceId": "anyehttp",
+      "sourceName": "anyehttp",
+      "sourceUrl": "https://github.com/anyehttp/quantumult-x",
+      "updatedAt": "2024-07-16T12:19:59Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2025-11-10T10:11:06Z",
+      "commitMessage": "更新 wyy-surge.sgmodule",
+      "commitUrl": "https://github.com/anyehttp/quantumult-x/commit/ed105d9069cb3f66bdc658d71a4d5b6bdfe21d46",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "anyehttp:headers--wyy-surge",
+      "kind": "updated",
+      "name": "网易云svip会员（完全免费不要到处分享）",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/anyehttp/quantumult-x/main/headers/wyy-surge.sgmodule",
+      "sourceId": "anyehttp",
+      "sourceName": "anyehttp",
+      "sourceUrl": "https://github.com/anyehttp/quantumult-x",
+      "updatedAt": "2025-11-10T10:11:06Z",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-08-18T18:19:57Z",
+      "commitMessage": "更新 AppStore.sgmodule",
+      "commitUrl": "https://github.com/anyehttp/quantumult-x/commit/b83e49a16bf2ac58dcb8b6c065c582f51910afef",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "anyehttp:task--appstore",
+      "kind": "updated",
+      "name": "AppStore价格监控",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/anyehttp/quantumult-x/main/task/AppStore.sgmodule",
+      "sourceId": "anyehttp",
+      "sourceName": "anyehttp",
+      "sourceUrl": "https://github.com/anyehttp/quantumult-x",
+      "updatedAt": "2024-08-18T18:19:57Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-03-22T02:52:49Z",
+      "commitMessage": "Update asai-surge.sgmodule",
+      "commitUrl": "https://github.com/anyehttp/quantumult-x/commit/9650a2b94b34d107ccc311d159037834bbf77054",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "anyehttp:task--asai-surge",
+      "kind": "updated",
+      "name": "阿水ai签到",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/anyehttp/quantumult-x/main/task/asai-surge.sgmodule",
+      "sourceId": "anyehttp",
+      "sourceName": "anyehttp",
+      "sourceUrl": "https://github.com/anyehttp/quantumult-x",
+      "updatedAt": "2024-03-22T02:52:49Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-02-11T08:29:52Z",
+      "commitMessage": "Create hlyl-surge.sgmodule",
+      "commitUrl": "https://github.com/anyehttp/quantumult-x/commit/46b96718afd7d310585752958c3120a22e108b9d",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "anyehttp:task--hlyl-surge",
+      "kind": "updated",
+      "name": "活力伊利签到",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/anyehttp/quantumult-x/main/task/hlyl-surge.sgmodule",
+      "sourceId": "anyehttp",
+      "sourceName": "anyehttp",
+      "sourceUrl": "https://github.com/anyehttp/quantumult-x",
+      "updatedAt": "2024-02-11T08:29:52Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-02-12T13:34:40Z",
+      "commitMessage": "更新 lccd-surge.sgmodule",
+      "commitUrl": "https://github.com/anyehttp/quantumult-x/commit/43b2a8b024b697febe4bb28b06ea10cd974b3659",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "anyehttp:task--lccd-surge",
+      "kind": "updated",
+      "name": "莱充充电签到",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/anyehttp/quantumult-x/main/task/lccd-surge.sgmodule",
+      "sourceId": "anyehttp",
+      "sourceName": "anyehttp",
+      "sourceUrl": "https://github.com/anyehttp/quantumult-x",
+      "updatedAt": "2024-02-12T13:34:40Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-02-12T13:34:55Z",
+      "commitMessage": "更新 oly-surge.sgmodule",
+      "commitUrl": "https://github.com/anyehttp/quantumult-x/commit/e7c9a0ad58db4a00bc85c77d7a76426570ced514",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "anyehttp:task--oly-surge",
+      "kind": "updated",
+      "name": "欧莱雅会员俱乐部签到",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/anyehttp/quantumult-x/main/task/oly-surge.sgmodule",
+      "sourceId": "anyehttp",
+      "sourceName": "anyehttp",
+      "sourceUrl": "https://github.com/anyehttp/quantumult-x",
+      "updatedAt": "2024-02-12T13:34:55Z",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-08-18T18:20:12Z",
+      "commitMessage": "更新 Steampy-surge.sgmodule",
+      "commitUrl": "https://github.com/anyehttp/quantumult-x/commit/8b166758480b9efa4a08fe930a663c8b6e2606f7",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "anyehttp:task--steampy-surge",
+      "kind": "updated",
+      "name": "Steampy监控-自动下单",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/anyehttp/quantumult-x/main/task/Steampy-surge.sgmodule",
+      "sourceId": "anyehttp",
+      "sourceName": "anyehttp",
+      "sourceUrl": "https://github.com/anyehttp/quantumult-x",
+      "updatedAt": "2024-08-18T18:20:12Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-02-17T20:43:04Z",
+      "commitMessage": "Create v2ex-surge.sgmodule",
+      "commitUrl": "https://github.com/anyehttp/quantumult-x/commit/193df82f762d7da6bf4604fc2dde4ca787d33e0e",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "anyehttp:task--v2ex-surge",
+      "kind": "updated",
+      "name": "v2ex签到",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/anyehttp/quantumult-x/main/task/v2ex-surge.sgmodule",
+      "sourceId": "anyehttp",
+      "sourceName": "anyehttp",
+      "sourceUrl": "https://github.com/anyehttp/quantumult-x",
+      "updatedAt": "2024-02-17T20:43:04Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-02-16T02:12:12Z",
+      "commitMessage": "更新 wgttd-surge.sgmodule",
+      "commitUrl": "https://github.com/anyehttp/quantumult-x/commit/008d34895a915f56c623e3b4df0c9754fe8d6313",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "anyehttp:task--wgttd-surge",
+      "kind": "updated",
+      "name": "卫岗天天订签到",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/anyehttp/quantumult-x/main/task/wgttd-surge.sgmodule",
+      "sourceId": "anyehttp",
+      "sourceName": "anyehttp",
+      "sourceUrl": "https://github.com/anyehttp/quantumult-x",
+      "updatedAt": "2024-02-16T02:12:12Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-07-01T03:41:37Z",
+      "commitMessage": "更新 xpnc-surge.sgmodule",
+      "commitUrl": "https://github.com/anyehttp/quantumult-x/commit/2a725ac8f92ecb0e4c3fc8ba4792b968929eac1f",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "anyehttp:task--xpnc-surge",
+      "kind": "updated",
+      "name": "兴攀农场签到",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/anyehttp/quantumult-x/main/task/xpnc-surge.sgmodule",
+      "sourceId": "anyehttp",
+      "sourceName": "anyehttp",
+      "sourceUrl": "https://github.com/anyehttp/quantumult-x",
+      "updatedAt": "2024-07-01T03:41:37Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-02-12T18:42:47Z",
+      "commitMessage": "更新 ziwi-surge.sgmodule",
+      "commitUrl": "https://github.com/anyehttp/quantumult-x/commit/64a69bb6f697a4eea910d0cc9f78fb32e545b1ec",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "anyehttp:task--ziwi-surge",
+      "kind": "updated",
+      "name": "ziwi签到",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/anyehttp/quantumult-x/main/task/ziwi-surge.sgmodule",
+      "sourceId": "anyehttp",
+      "sourceName": "anyehttp",
+      "sourceUrl": "https://github.com/anyehttp/quantumult-x",
+      "updatedAt": "2024-02-12T18:42:47Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-09-01T09:32:52Z",
+      "commitMessage": "chore(core): massive file reorganization and cleanup",
+      "commitUrl": "https://github.com/Aoang/Surge/commit/5cd1fba9f75f2045fa51bc8c081acd1d77707efd",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "aoang:output--modules--_test_emby",
+      "kind": "updated",
+      "name": "ASurge: Test Emby",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Aoang/Surge/main/output/Modules/_test_emby.sgmodule",
+      "sourceId": "aoang",
+      "sourceName": "Aoang",
+      "sourceUrl": "https://github.com/Aoang/Surge",
+      "updatedAt": "2026-09-01T09:32:52Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-08-29T17:21:36Z",
+      "commitMessage": "chore: 将品牌更名为 Biliverse",
+      "commitUrl": "https://github.com/Biliverse/Global/commit/72953089f584c2fc99b05e75a7da8c4a4cac6f57",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "biliverse-global:unreleased--biliintl.global.beta",
+      "kind": "updated",
+      "name": "📺 BiliIntl: 🌐 Global β",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Biliverse/Global/main/unreleased/BiliIntl.Global.beta.sgmodule",
+      "sourceId": "biliverse-global",
+      "sourceName": "BiliUniverse · Global",
+      "sourceUrl": "https://github.com/Biliverse/Global",
+      "updatedAt": "2026-08-29T17:21:36Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-07-20T13:18:23Z",
+      "commitMessage": "icloud-contacts-drop-nx-domains: initial add",
+      "commitUrl": "https://github.com/bit-kitchen/sgmodule/commit/88d271c1b561d371efa612651ef6c6d577937c14",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-026dd787",
+      "kind": "updated",
+      "name": "iCloud Contacts Drop Non-Existent Domains",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/icloud-contacts-drop-nx-domains.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "2026-07-20T13:18:23Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2025-03-18T00:53:05Z",
+      "commitMessage": "google-search-for-*: add sgmodule",
+      "commitUrl": "https://github.com/bit-kitchen/sgmodule/commit/e0d12f77b4e27c02dc710a131ffd047fc73d2cf3",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-117deae3",
+      "kind": "updated",
+      "name": "Google Search for yahoo: search.yahoo.com",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/google-search-for-yahoo.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "2025-03-18T00:53:05Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2025-04-09T00:33:40Z",
+      "commitMessage": "google-search-for-*: simplify sgmodule names",
+      "commitUrl": "https://github.com/bit-kitchen/sgmodule/commit/c9bbdb02be935574b8bdfad770a186b37bd5f95f",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-19e5eec5",
+      "kind": "updated",
+      "name": "Google Search for jd: search.jd.com",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/google-search-for-jd.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "2025-04-09T00:33:40Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2025-03-18T00:53:05Z",
+      "commitMessage": "google-search-for-*: add sgmodule",
+      "commitUrl": "https://github.com/bit-kitchen/sgmodule/commit/e0d12f77b4e27c02dc710a131ffd047fc73d2cf3",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-1c1eec44",
+      "kind": "updated",
+      "name": "Google Search for abbr: www.abbreviations.com",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/google-search-for-abbr.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "2025-03-18T00:53:05Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2025-04-02T23:18:30Z",
+      "commitMessage": "google-search-for-gt: add language variants",
+      "commitUrl": "https://github.com/bit-kitchen/sgmodule/commit/92926215737a5b124a44130ab2669071a0d076b5",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-1e4ca8f6",
+      "kind": "updated",
+      "name": "Google Search for gt: translate.google.com",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/google-search-for-gt.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "2025-04-02T23:18:30Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-21e9a63c",
+      "kind": "updated",
+      "name": "Google Search redirect CN to COM",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/google-search-cn-to-com.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-2494ed11",
+      "kind": "updated",
+      "name": "Google Search for jdo: order.jd.com",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/google-search-for-jdo.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-2948f1af",
+      "kind": "updated",
+      "name": "Bookmarks for E-commerce CN",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/bookmarks-ecommerce-cn.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-31beeade",
+      "kind": "updated",
+      "name": "Google Search for hiltonzh: www.hilton.com/zh-hans/",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/google-search-for-hiltonzh.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-37865f7f",
+      "kind": "updated",
+      "name": "Google Search for xhs: www.xiaohongshu.com",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/google-search-for-xhs.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-413d8620",
+      "kind": "updated",
+      "name": "Surge block-quic: all",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/surge-block-quic-all.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-462c5f0a",
+      "kind": "updated",
+      "name": "Google Search for !: DuckDuckGo Bangs",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/google-search-for-ddg-bangs.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-52173107",
+      "kind": "updated",
+      "name": "Google Search for tm: s.taobao.com",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/google-search-for-tm.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-5730198d",
+      "kind": "updated",
+      "name": "微信图片外链修复",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/wechat-image-hotlink-fix.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-5b396619",
+      "kind": "updated",
+      "name": "Google Search for tb: s.taobao.com",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/google-search-for-tb.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-656e6530",
+      "kind": "updated",
+      "name": "Google Search for ojad: www.gavo.t.u-tokyo.ac.jp/ojad/",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/google-search-for-ojad.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-65817fa3",
+      "kind": "updated",
+      "name": "Google Search for pkgs: pkgs.org/search/",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/google-search-for-pkgs.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-65deaac3",
+      "kind": "updated",
+      "name": "Google Simplify URL",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/google-simplify-url.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-6695db4e",
+      "kind": "updated",
+      "name": "Google Search for zdic: www.zdic.net",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/google-search-for-zdic.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-6c3fbcdc",
+      "kind": "updated",
+      "name": "Google Search for \\: DuckDuckGo I'm feeling lucky",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/google-search-for-ddg-backslash.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-6f490d38",
+      "kind": "updated",
+      "name": "Google Search for marriottcn: www.marriott.com.cn",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/google-search-for-marriottcn.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-70e7f999",
+      "kind": "updated",
+      "name": "Imgur Direct Link",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/imgur-direct-link.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-7ac8b95e",
+      "kind": "updated",
+      "name": "Google Search for ipinfo: ipinfo.io",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/google-search-for-ipinfo.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-7c803310",
+      "kind": "updated",
+      "name": "Surge block-quic: per-policy",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/surge-block-quic-per-policy.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-86c3e364",
+      "kind": "updated",
+      "name": "Google Search for ikea: www.ikea.cn",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/google-search-for-ikea.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-8d8f9b33",
+      "kind": "updated",
+      "name": "Google Search for jisho: jisho.org",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/google-search-for-jisho.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-914ae062",
+      "kind": "updated",
+      "name": "Google Search for IP.SB",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/google-search-for-ipsb.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-9e40c247",
+      "kind": "updated",
+      "name": "Google Search for hilton: www.hilton.com/en/",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/google-search-for-hilton.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-9f206454",
+      "kind": "updated",
+      "name": "Google Search for ddg: www.duckduckgo.com",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/google-search-for-ddg.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-a08ef6cb",
+      "kind": "updated",
+      "name": "Google Search for yp: www.xiaomiyoupin.com",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/google-search-for-yp.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-a202a4fb",
+      "kind": "updated",
+      "name": "Bookmarks for IP",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/bookmarks-ip.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-a70c0925",
+      "kind": "updated",
+      "name": "Google Search for bd: www.baidu.com",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/google-search-for-bd.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-a8508cb8",
+      "kind": "updated",
+      "name": "Bing CN to Google",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/bing-cn-to-google.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-ac8c318a",
+      "kind": "updated",
+      "name": "URL Locally Redirect to Target",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/url-locally-redirect-to-target.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-ae4e8eb5",
+      "kind": "updated",
+      "name": "Google Search for pkgsdl: pkgs.org/download/",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/google-search-for-pkgsdl.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-bc33318c",
+      "kind": "updated",
+      "name": "Google Search for amap: www.amap.com",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/google-search-for-amap.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-c07921d0",
+      "kind": "updated",
+      "name": "Google Search for bdm: map.baidu.com",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/google-search-for-bdm.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-c3b48980",
+      "kind": "updated",
+      "name": "Google Search for marriott: www.marriott.com",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/google-search-for-marriott.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-c5b062d2",
+      "kind": "updated",
+      "name": "Google Search for g: www.google.com",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/google-search-for-google.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-c983849a",
+      "kind": "updated",
+      "name": "Google Search for gm: www.google.com/maps/",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/google-search-for-gm.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-e1c4d550",
+      "kind": "updated",
+      "name": "Taobao/Tmall Simplify URL",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/taobao-simplify-url.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bit-kitchen:library--application-support--surge--profiles--modules-f9b48c22",
+      "kind": "updated",
+      "name": "Google Search for bing: www.bing.com",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bit-kitchen/sgmodule/main/Library/Application%20Support/Surge/Profiles/modules/google-search-for-bing.sgmodule",
+      "sourceId": "bit-kitchen",
+      "sourceName": "bit-kitchen",
+      "sourceUrl": "https://github.com/bit-kitchen/sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "black-magic-lab:modules--facebook_block_sdk",
+      "kind": "updated",
+      "name": "Facebook SDK 阻擋",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Black-Magic-Lab/Surge/master/modules/facebook_block_sdk.sgmodule",
+      "sourceId": "black-magic-lab",
+      "sourceName": "Black-Magic-Lab",
+      "sourceUrl": "https://github.com/Black-Magic-Lab/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "black-magic-lab:modules--fet_checkin",
+      "kind": "updated",
+      "name": "遠傳心生活自動簽到",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Black-Magic-Lab/Surge/master/modules/fet_checkin.sgmodule",
+      "sourceId": "black-magic-lab",
+      "sourceName": "Black-Magic-Lab",
+      "sourceUrl": "https://github.com/Black-Magic-Lab/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "black-magic-lab:modules--fet_get_token",
+      "kind": "updated",
+      "name": "遠傳心生活取得 token",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Black-Magic-Lab/Surge/master/modules/fet_get_token.sgmodule",
+      "sourceId": "black-magic-lab",
+      "sourceName": "Black-Magic-Lab",
+      "sourceUrl": "https://github.com/Black-Magic-Lab/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "black-magic-lab:modules--iphone_check_store",
+      "kind": "updated",
+      "name": "iPhone/iPad 直營店庫存檢查",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Black-Magic-Lab/Surge/master/modules/iphone_check_store.sgmodule",
+      "sourceId": "black-magic-lab",
+      "sourceName": "Black-Magic-Lab",
+      "sourceUrl": "https://github.com/Black-Magic-Lab/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "black-magic-lab:modules--iphone_get_model",
+      "kind": "updated",
+      "name": "iPhone/iPad 直營店庫存檢查 - 獲得機型代碼",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Black-Magic-Lab/Surge/master/modules/iphone_get_model.sgmodule",
+      "sourceId": "black-magic-lab",
+      "sourceName": "Black-Magic-Lab",
+      "sourceUrl": "https://github.com/Black-Magic-Lab/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "black-magic-lab:modules--kagi",
+      "kind": "updated",
+      "name": "Safari Kagi 搜尋",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Black-Magic-Lab/Surge/master/modules/kagi.sgmodule",
+      "sourceId": "black-magic-lab",
+      "sourceName": "Black-Magic-Lab",
+      "sourceUrl": "https://github.com/Black-Magic-Lab/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "black-magic-lab:modules--line_ad",
+      "kind": "updated",
+      "name": "LINE 廣告阻擋",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Black-Magic-Lab/Surge/master/modules/line_ad.sgmodule",
+      "sourceId": "black-magic-lab",
+      "sourceName": "Black-Magic-Lab",
+      "sourceUrl": "https://github.com/Black-Magic-Lab/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "black-magic-lab:modules--mcdonalds",
+      "kind": "updated",
+      "name": "麥當勞自動簽到",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Black-Magic-Lab/Surge/master/modules/mcdonalds.sgmodule",
+      "sourceId": "black-magic-lab",
+      "sourceName": "Black-Magic-Lab",
+      "sourceUrl": "https://github.com/Black-Magic-Lab/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "black-magic-lab:modules--mcdonalds_token",
+      "kind": "updated",
+      "name": "麥當勞取得 token",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Black-Magic-Lab/Surge/master/modules/mcdonalds_token.sgmodule",
+      "sourceId": "black-magic-lab",
+      "sourceName": "Black-Magic-Lab",
+      "sourceUrl": "https://github.com/Black-Magic-Lab/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "black-magic-lab:modules--mcdonalds_use_point",
+      "kind": "updated",
+      "name": "麥當勞自動簽到（花費積分）",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Black-Magic-Lab/Surge/master/modules/mcdonalds_use_point.sgmodule",
+      "sourceId": "black-magic-lab",
+      "sourceName": "Black-Magic-Lab",
+      "sourceUrl": "https://github.com/Black-Magic-Lab/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "black-magic-lab:modules--mcdonalds_version_bypass",
+      "kind": "updated",
+      "name": "麥當勞繞過版本檢查",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Black-Magic-Lab/Surge/master/modules/mcdonalds_version_bypass.sgmodule",
+      "sourceId": "black-magic-lab",
+      "sourceName": "Black-Magic-Lab",
+      "sourceUrl": "https://github.com/Black-Magic-Lab/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "black-magic-lab:modules--momo_checkin",
+      "kind": "updated",
+      "name": "Momo 每日簽到",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Black-Magic-Lab/Surge/master/modules/momo_checkin.sgmodule",
+      "sourceId": "black-magic-lab",
+      "sourceName": "Black-Magic-Lab",
+      "sourceUrl": "https://github.com/Black-Magic-Lab/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "black-magic-lab:modules--netflix_rating",
+      "kind": "updated",
+      "name": "Netflix IMDB 評分",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Black-Magic-Lab/Surge/master/modules/netflix_rating.sgmodule",
+      "sourceId": "black-magic-lab",
+      "sourceName": "Black-Magic-Lab",
+      "sourceUrl": "https://github.com/Black-Magic-Lab/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "black-magic-lab:modules--opencat_custom_model",
+      "kind": "updated",
+      "name": "OpenCat 自訂模型",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Black-Magic-Lab/Surge/master/modules/opencat_custom_model.sgmodule",
+      "sourceId": "black-magic-lab",
+      "sourceName": "Black-Magic-Lab",
+      "sourceUrl": "https://github.com/Black-Magic-Lab/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "black-magic-lab:modules--ozan_fake_uuid",
+      "kind": "updated",
+      "name": "Ozan 偽造 UUID",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Black-Magic-Lab/Surge/master/modules/ozan_fake_uuid.sgmodule",
+      "sourceId": "black-magic-lab",
+      "sourceName": "Black-Magic-Lab",
+      "sourceUrl": "https://github.com/Black-Magic-Lab/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "black-magic-lab:modules--ozan_get_uuid",
+      "kind": "updated",
+      "name": "Ozan 取得 UUID",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Black-Magic-Lab/Surge/master/modules/ozan_get_uuid.sgmodule",
+      "sourceId": "black-magic-lab",
+      "sourceName": "Black-Magic-Lab",
+      "sourceUrl": "https://github.com/Black-Magic-Lab/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "black-magic-lab:modules--ptt",
+      "kind": "updated",
+      "name": "PTT 跳過年齡驗證",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Black-Magic-Lab/Surge/master/modules/ptt.sgmodule",
+      "sourceId": "black-magic-lab",
+      "sourceName": "Black-Magic-Lab",
+      "sourceUrl": "https://github.com/Black-Magic-Lab/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "black-magic-lab:modules--ptt_imgur_fix",
+      "kind": "updated",
+      "name": "PTT Imgur 修正",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Black-Magic-Lab/Surge/master/modules/ptt_imgur_fix.sgmodule",
+      "sourceId": "black-magic-lab",
+      "sourceName": "Black-Magic-Lab",
+      "sourceUrl": "https://github.com/Black-Magic-Lab/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "black-magic-lab:modules--shein_checkin",
+      "kind": "updated",
+      "name": "SHEIN 每日自動簽到",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Black-Magic-Lab/Surge/master/modules/shein_checkin.sgmodule",
+      "sourceId": "black-magic-lab",
+      "sourceName": "Black-Magic-Lab",
+      "sourceUrl": "https://github.com/Black-Magic-Lab/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "black-magic-lab:modules--shopee_auto_crop",
+      "kind": "updated",
+      "name": "蝦蝦果園自動搶種子",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Black-Magic-Lab/Surge/master/modules/shopee_auto_crop.sgmodule",
+      "sourceId": "black-magic-lab",
+      "sourceName": "Black-Magic-Lab",
+      "sourceUrl": "https://github.com/Black-Magic-Lab/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "black-magic-lab:modules--shopee_auto_water",
+      "kind": "updated",
+      "name": "蝦蝦果園自動化",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Black-Magic-Lab/Surge/master/modules/shopee_auto_water.sgmodule",
+      "sourceId": "black-magic-lab",
+      "sourceName": "Black-Magic-Lab",
+      "sourceUrl": "https://github.com/Black-Magic-Lab/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "black-magic-lab:modules--shopee_checkin",
+      "kind": "updated",
+      "name": "蝦皮每日自動簽到",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Black-Magic-Lab/Surge/master/modules/shopee_checkin.sgmodule",
+      "sourceId": "black-magic-lab",
+      "sourceName": "Black-Magic-Lab",
+      "sourceUrl": "https://github.com/Black-Magic-Lab/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "black-magic-lab:modules--shopee_checkin2",
+      "kind": "updated",
+      "name": "蝦皮每日自動簽到2",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Black-Magic-Lab/Surge/master/modules/shopee_checkin2.sgmodule",
+      "sourceId": "black-magic-lab",
+      "sourceName": "Black-Magic-Lab",
+      "sourceUrl": "https://github.com/Black-Magic-Lab/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "privacy",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "black-magic-lab:modules--shopee_delivery_bot",
+      "kind": "updated",
+      "name": "蝦皮自動追蹤物流",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Black-Magic-Lab/Surge/master/modules/shopee_delivery_bot.sgmodule",
+      "sourceId": "black-magic-lab",
+      "sourceName": "Black-Magic-Lab",
+      "sourceUrl": "https://github.com/Black-Magic-Lab/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "black-magic-lab:modules--shopee_token",
+      "kind": "updated",
+      "name": "蝦皮取得 token",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Black-Magic-Lab/Surge/master/modules/shopee_token.sgmodule",
+      "sourceId": "black-magic-lab",
+      "sourceName": "Black-Magic-Lab",
+      "sourceUrl": "https://github.com/Black-Magic-Lab/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "black-magic-lab:modules--surge_check",
+      "kind": "updated",
+      "name": "Surge 功能檢查",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Black-Magic-Lab/Surge/master/modules/surge_check.sgmodule",
+      "sourceId": "black-magic-lab",
+      "sourceName": "Black-Magic-Lab",
+      "sourceUrl": "https://github.com/Black-Magic-Lab/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "black-magic-lab:modules--threads_image_fix",
+      "kind": "updated",
+      "name": "Threads 圖片修復",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Black-Magic-Lab/Surge/master/modules/threads_image_fix.sgmodule",
+      "sourceId": "black-magic-lab",
+      "sourceName": "Black-Magic-Lab",
+      "sourceUrl": "https://github.com/Black-Magic-Lab/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "black-magic-lab:modules--twitter_image",
+      "kind": "updated",
+      "name": "Twitter Image Fix",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Black-Magic-Lab/Surge/master/modules/twitter_image.sgmodule",
+      "sourceId": "black-magic-lab",
+      "sourceName": "Black-Magic-Lab",
+      "sourceUrl": "https://github.com/Black-Magic-Lab/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "blackspacee:module--function--redirect",
+      "kind": "updated",
+      "name": "Redirect",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/BlackSpacee/Surge/main/Module/Function/Redirect.sgmodule",
+      "sourceId": "blackspacee",
+      "sourceName": "BlackSpacee",
+      "sourceUrl": "https://github.com/BlackSpacee/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "blackspacee:module--function--saferedirect",
+      "kind": "updated",
+      "name": "SafeRedirect",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/BlackSpacee/Surge/main/Module/Function/SafeRedirect.sgmodule",
+      "sourceId": "blackspacee",
+      "sourceName": "BlackSpacee",
+      "sourceUrl": "https://github.com/BlackSpacee/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "blankmagic:module--block--advertisingplus",
+      "kind": "updated",
+      "name": "Block Advertising Plus",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/blankmagic/Surge/main/module/block/AdvertisingPlus.sgmodule",
+      "sourceId": "blankmagic",
+      "sourceName": "blankmagic",
+      "sourceUrl": "https://github.com/blankmagic/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId",
+        "riskFlags"
+      ],
+      "id": "blankmagic:module--block--tiktok",
+      "kind": "updated",
+      "name": "TikTok",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/blankmagic/Surge/main/module/block/TikTok.sgmodule",
+      "sourceId": "blankmagic",
+      "sourceName": "blankmagic",
+      "sourceUrl": "https://github.com/blankmagic/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "blankmagic:module--historical-price-78d5cda2",
+      "kind": "updated",
+      "name": "Historical Price",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/blankmagic/Surge/main/module/historical%20price.sgmodule",
+      "sourceId": "blankmagic",
+      "sourceName": "blankmagic",
+      "sourceUrl": "https://github.com/blankmagic/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bunizao:surge--module--all-in-one",
+      "kind": "updated",
+      "name": "🚫AD ByeBye 1.x",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bunizao/TutuBetterRules/tutu/Surge/module/All-in-One.sgmodule",
+      "sourceId": "bunizao",
+      "sourceName": "bunizao",
+      "sourceUrl": "https://github.com/bunizao/TutuBetterRules",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "bunizao:surge--module--all-in-one-2.x",
+      "kind": "updated",
+      "name": "AD ByeBye+ 2.x",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bunizao/TutuBetterRules/tutu/Surge/module/All-in-One-2.x.sgmodule",
+      "sourceId": "bunizao",
+      "sourceName": "bunizao",
+      "sourceUrl": "https://github.com/bunizao/TutuBetterRules",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId",
+        "riskFlags"
+      ],
+      "id": "bunizao:surge--module--spotifyunlock",
+      "kind": "updated",
+      "name": "Spotify Premium Unlock",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bunizao/TutuBetterRules/tutu/Surge/module/SpotifyUnlock.sgmodule",
+      "sourceId": "bunizao",
+      "sourceName": "bunizao",
+      "sourceUrl": "https://github.com/bunizao/TutuBetterRules",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId",
+        "riskFlags"
+      ],
+      "id": "bunizao:surge--module--tiktok-unlocktw",
+      "kind": "updated",
+      "name": "Tiktok Unlock TW🇨🇳🥳",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bunizao/TutuBetterRules/tutu/Surge/module/Tiktok-UnlockTW.sgmodule",
+      "sourceId": "bunizao",
+      "sourceName": "bunizao",
+      "sourceUrl": "https://github.com/bunizao/TutuBetterRules",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "bunizao:surge--panel--allpanel",
+      "kind": "updated",
+      "name": "TutuPanels",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bunizao/TutuBetterRules/tutu/Surge/panel/AllPanel.sgmodule",
+      "sourceId": "bunizao",
+      "sourceName": "bunizao",
+      "sourceUrl": "https://github.com/bunizao/TutuBetterRules",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "cc63:module--panel--stream--moore--stream-test",
+      "kind": "updated",
+      "name": "面板-流媒体检测",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/cc63/Surge/main/Module/Panel/Stream/Moore/Stream-Test.sgmodule",
+      "sourceId": "cc63",
+      "sourceName": "cc63",
+      "sourceUrl": "https://github.com/cc63/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "cc63:module--spec--429",
+      "kind": "updated",
+      "name": "GitHub 429",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/cc63/Surge/main/Module/Spec/429.sgmodule",
+      "sourceId": "cc63",
+      "sourceName": "cc63",
+      "sourceUrl": "https://github.com/cc63/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "cc63:module--spec--google_rewrite",
+      "kind": "updated",
+      "name": "Google重定向",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/cc63/Surge/main/Module/Spec/Google_Rewrite.sgmodule",
+      "sourceId": "cc63",
+      "sourceName": "cc63",
+      "sourceUrl": "https://github.com/cc63/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "cc63:module--spec--loonredirect",
+      "kind": "updated",
+      "name": "Loon Redirect",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/cc63/Surge/main/Module/Spec/LoonRedirect.sgmodule",
+      "sourceId": "cc63",
+      "sourceName": "cc63",
+      "sourceUrl": "https://github.com/cc63/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "cc63:module--spec--news",
+      "kind": "updated",
+      "name": "News+",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/cc63/Surge/main/Module/Spec/News.sgmodule",
+      "sourceId": "cc63",
+      "sourceName": "cc63",
+      "sourceUrl": "https://github.com/cc63/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "cyberenchanter:ad",
+      "kind": "updated",
+      "name": "Ad",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Cyberenchanter/surge-scripts/main/Ad.sgmodule",
+      "sourceId": "cyberenchanter",
+      "sourceName": "Cyberenchanter",
+      "sourceUrl": "https://github.com/Cyberenchanter/surge-scripts",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "cyberenchanter:apple_news",
+      "kind": "updated",
+      "name": "Apple News",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Cyberenchanter/surge-scripts/main/Apple_news.sgmodule",
+      "sourceId": "cyberenchanter",
+      "sourceName": "Cyberenchanter",
+      "sourceUrl": "https://github.com/Cyberenchanter/surge-scripts",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "purify",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "cyberenchanter:bilibili_feed_cleanup",
+      "kind": "updated",
+      "name": "Bilibili Feed Cleanup",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Cyberenchanter/surge-scripts/main/bilibili_feed_cleanup.sgmodule",
+      "sourceId": "cyberenchanter",
+      "sourceName": "Cyberenchanter",
+      "sourceUrl": "https://github.com/Cyberenchanter/surge-scripts",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "cyberenchanter:blz",
+      "kind": "updated",
+      "name": "Blizzard Override",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Cyberenchanter/surge-scripts/main/Blz.sgmodule",
+      "sourceId": "cyberenchanter",
+      "sourceName": "Cyberenchanter",
+      "sourceUrl": "https://github.com/Cyberenchanter/surge-scripts",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId",
+        "riskFlags"
+      ],
+      "id": "cyberenchanter:camscanner",
+      "kind": "updated",
+      "name": "Camscanner Unlock",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Cyberenchanter/surge-scripts/main/camscanner.sgmodule",
+      "sourceId": "cyberenchanter",
+      "sourceName": "Cyberenchanter",
+      "sourceUrl": "https://github.com/Cyberenchanter/surge-scripts",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "cyberenchanter:disney",
+      "kind": "updated",
+      "name": "Disney Override",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Cyberenchanter/surge-scripts/main/Disney.sgmodule",
+      "sourceId": "cyberenchanter",
+      "sourceName": "Cyberenchanter",
+      "sourceUrl": "https://github.com/Cyberenchanter/surge-scripts",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId",
+        "riskFlags"
+      ],
+      "id": "cyberenchanter:emby",
+      "kind": "updated",
+      "name": "embyPremiere",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Cyberenchanter/surge-scripts/main/emby.sgmodule",
+      "sourceId": "cyberenchanter",
+      "sourceName": "Cyberenchanter",
+      "sourceUrl": "https://github.com/Cyberenchanter/surge-scripts",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId",
+        "riskFlags"
+      ],
+      "id": "cyberenchanter:endel",
+      "kind": "updated",
+      "name": "Endel Unlock",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Cyberenchanter/surge-scripts/main/endel.sgmodule",
+      "sourceId": "cyberenchanter",
+      "sourceName": "Cyberenchanter",
+      "sourceUrl": "https://github.com/Cyberenchanter/surge-scripts",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "purify",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "cyberenchanter:google_search_cleanup",
+      "kind": "updated",
+      "name": "Google Search Cleanup",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Cyberenchanter/surge-scripts/main/google_search_cleanup.sgmodule",
+      "sourceId": "cyberenchanter",
+      "sourceName": "Cyberenchanter",
+      "sourceUrl": "https://github.com/Cyberenchanter/surge-scripts",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId",
+        "riskFlags"
+      ],
+      "id": "cyberenchanter:grammarly",
+      "kind": "updated",
+      "name": "Grammarly Unlock",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Cyberenchanter/surge-scripts/main/grammarly.sgmodule",
+      "sourceId": "cyberenchanter",
+      "sourceName": "Cyberenchanter",
+      "sourceUrl": "https://github.com/Cyberenchanter/surge-scripts",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId",
+        "riskFlags"
+      ],
+      "id": "cyberenchanter:pillow",
+      "kind": "updated",
+      "name": "Pillow Unlock",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Cyberenchanter/surge-scripts/main/pillow.sgmodule",
+      "sourceId": "cyberenchanter",
+      "sourceName": "Cyberenchanter",
+      "sourceUrl": "https://github.com/Cyberenchanter/surge-scripts",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "purify",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "cyberenchanter:youtube_shorts_cleanup",
+      "kind": "updated",
+      "name": "YouTube Shorts Cleanup",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Cyberenchanter/surge-scripts/main/youtube_shorts_cleanup.sgmodule",
+      "sourceId": "cyberenchanter",
+      "sourceName": "Cyberenchanter",
+      "sourceUrl": "https://github.com/Cyberenchanter/surge-scripts",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "purify",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "cyberenchanter:youtube_shorts_cleanup_mobile",
+      "kind": "updated",
+      "name": "YouTube Shorts Cleanup (iOS app)",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Cyberenchanter/surge-scripts/main/youtube_shorts_cleanup_mobile.sgmodule",
+      "sourceId": "cyberenchanter",
+      "sourceName": "Cyberenchanter",
+      "sourceUrl": "https://github.com/Cyberenchanter/surge-scripts",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "deezertidal:modules--baiducloud",
+      "kind": "updated",
+      "name": "百度云加速",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/modules/baiducloud.sgmodule",
+      "sourceId": "deezertidal",
+      "sourceName": "deezertidal",
+      "sourceUrl": "https://github.com/deezertidal/shadowrocket-rules",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "deezertidal:modules--boxjs",
+      "kind": "updated",
+      "name": "BoxJs",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/modules/boxjs.sgmodule",
+      "sourceId": "deezertidal",
+      "sourceName": "deezertidal",
+      "sourceUrl": "https://github.com/deezertidal/shadowrocket-rules",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId",
+        "riskFlags"
+      ],
+      "id": "deezertidal:modules--camscanner",
+      "kind": "updated",
+      "name": "扫描全能王",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/modules/camscanner.sgmodule",
+      "sourceId": "deezertidal",
+      "sourceName": "deezertidal",
+      "sourceUrl": "https://github.com/deezertidal/shadowrocket-rules",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId",
+        "riskFlags"
+      ],
+      "id": "deezertidal:modules--cubox",
+      "kind": "updated",
+      "name": "Cubox",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/modules/cubox.sgmodule",
+      "sourceId": "deezertidal",
+      "sourceName": "deezertidal",
+      "sourceUrl": "https://github.com/deezertidal/shadowrocket-rules",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "deezertidal:modules--douban",
+      "kind": "updated",
+      "name": "豆瓣影视",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/modules/douban.sgmodule",
+      "sourceId": "deezertidal",
+      "sourceName": "deezertidal",
+      "sourceUrl": "https://github.com/deezertidal/shadowrocket-rules",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "deezertidal:modules--emby",
+      "kind": "updated",
+      "name": "EMBY",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/modules/emby.sgmodule",
+      "sourceId": "deezertidal",
+      "sourceName": "deezertidal",
+      "sourceUrl": "https://github.com/deezertidal/shadowrocket-rules",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "deezertidal:modules--historyprice",
+      "kind": "updated",
+      "name": "历史价格",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/modules/HistoryPrice.sgmodule",
+      "sourceId": "deezertidal",
+      "sourceName": "deezertidal",
+      "sourceUrl": "https://github.com/deezertidal/shadowrocket-rules",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId",
+        "riskFlags"
+      ],
+      "id": "deezertidal:modules--kuwo-unlock",
+      "kind": "updated",
+      "name": "酷我音乐会员",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/modules/kuwo-unlock.sgmodule",
+      "sourceId": "deezertidal",
+      "sourceName": "deezertidal",
+      "sourceUrl": "https://github.com/deezertidal/shadowrocket-rules",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId",
+        "riskFlags"
+      ],
+      "id": "deezertidal:modules--kuwovip",
+      "kind": "updated",
+      "name": "酷我会员",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/modules/kuwovip.sgmodule",
+      "sourceId": "deezertidal",
+      "sourceName": "deezertidal",
+      "sourceUrl": "https://github.com/deezertidal/shadowrocket-rules",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "deezertidal:modules--netflix_rating",
+      "kind": "updated",
+      "name": "Display Netflix Ratings",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/modules/netflix_rating.sgmodule",
+      "sourceId": "deezertidal",
+      "sourceName": "deezertidal",
+      "sourceUrl": "https://github.com/deezertidal/shadowrocket-rules",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId",
+        "riskFlags"
+      ],
+      "id": "deezertidal:modules--wps",
+      "kind": "updated",
+      "name": "WPS会员",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/deezertidal/shadowrocket-rules/main/modules/wps.sgmodule",
+      "sourceId": "deezertidal",
+      "sourceName": "deezertidal",
+      "sourceUrl": "https://github.com/deezertidal/shadowrocket-rules",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "elnfnoosm:surge--module--adblock4limbo",
+      "kind": "updated",
+      "name": "毒奶特供(2026年12月01日更新)",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/elnfnoosm/iOS_network/main/Surge/Module/Adblock4limbo.sgmodule",
+      "sourceId": "elnfnoosm",
+      "sourceName": "elnfnoosm",
+      "sourceUrl": "https://github.com/elnfnoosm/iOS_network",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId",
+        "riskFlags"
+      ],
+      "id": "elnfnoosm:surge--module--nobyda",
+      "kind": "updated",
+      "name": "NobyDa",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/elnfnoosm/iOS_network/main/Surge/Module/NobyDa.sgmodule",
+      "sourceId": "elnfnoosm",
+      "sourceName": "elnfnoosm",
+      "sourceUrl": "https://github.com/elnfnoosm/iOS_network",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "fmz200:surge--module--split--partb--baidutranslation",
+      "kind": "updated",
+      "name": "百度翻译",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Surge/module/split/partB/BaiduTranslation.sgmodule",
+      "sourceId": "fmz200",
+      "sourceName": "fmz200",
+      "sourceUrl": "https://github.com/fmz200/wool_scripts",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "fokit:rewrite--get_10000_cookie",
+      "kind": "updated",
+      "name": "中国电信 Cookie",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/FoKit/Scripts/main/rewrite/get_10000_cookie.sgmodule",
+      "sourceId": "fokit",
+      "sourceName": "FoKit",
+      "sourceUrl": "https://github.com/FoKit/Scripts",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "funnyzak:surge--modules--adguard-dns",
+      "kind": "updated",
+      "name": "AdGuard DNS",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/funnyzak/network-rules/main/Surge/Modules/Adguard-DNS.sgmodule",
+      "sourceId": "funnyzak",
+      "sourceName": "funnyzak",
+      "sourceUrl": "https://github.com/funnyzak/network-rules",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId",
+        "riskFlags"
+      ],
+      "id": "funnyzak:surge--modules--camscannerpro",
+      "kind": "updated",
+      "name": "CamScanner Pro",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/funnyzak/network-rules/main/Surge/Modules/CamScannerPro.sgmodule",
+      "sourceId": "funnyzak",
+      "sourceName": "funnyzak",
+      "sourceUrl": "https://github.com/funnyzak/network-rules",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "funnyzak:surge--modules--cookie_all_in_one",
+      "kind": "updated",
+      "name": "Cookie - All in one",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/funnyzak/network-rules/main/Surge/Modules/Cookie_All_in_one.sgmodule",
+      "sourceId": "funnyzak",
+      "sourceName": "funnyzak",
+      "sourceUrl": "https://github.com/funnyzak/network-rules",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "funnyzak:surge--modules--cron_task",
+      "kind": "updated",
+      "name": "Crontab Tasks",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/funnyzak/network-rules/main/Surge/Modules/Cron_Task.sgmodule",
+      "sourceId": "funnyzak",
+      "sourceName": "funnyzak",
+      "sourceUrl": "https://github.com/funnyzak/network-rules",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "funnyzak:surge--modules--patch_scripts",
+      "kind": "updated",
+      "name": "Patch Scripts",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/funnyzak/network-rules/main/Surge/Modules/Patch_Scripts.sgmodule",
+      "sourceId": "funnyzak",
+      "sourceName": "funnyzak",
+      "sourceUrl": "https://github.com/funnyzak/network-rules",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "funnyzak:surge--modules--q-search",
+      "kind": "updated",
+      "name": "Q-Search",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/funnyzak/network-rules/main/Surge/Modules/Q-Search.sgmodule",
+      "sourceId": "funnyzak",
+      "sourceName": "funnyzak",
+      "sourceUrl": "https://github.com/funnyzak/network-rules",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "funnyzak:surge--modules--tb-price",
+      "kind": "updated",
+      "name": "TaoBao Price",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/funnyzak/network-rules/main/Surge/Modules/TB-Price.sgmodule",
+      "sourceId": "funnyzak",
+      "sourceName": "funnyzak",
+      "sourceUrl": "https://github.com/funnyzak/network-rules",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId",
+        "riskFlags"
+      ],
+      "id": "funnyzak:surge--modules--tiktok",
+      "kind": "updated",
+      "name": "TikTok Unlock",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/funnyzak/network-rules/main/Surge/Modules/TikTok.sgmodule",
+      "sourceId": "funnyzak",
+      "sourceName": "funnyzak",
+      "sourceUrl": "https://github.com/funnyzak/network-rules",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "githubdulong-script:surge--autotf",
+      "kind": "updated",
+      "name": "公测监控",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/githubdulong/Script/master/Surge/AUTOTF.sgmodule",
+      "sourceId": "githubdulong-script",
+      "sourceName": "githubdulong",
+      "sourceUrl": "https://github.com/githubdulong/Script",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "githubdulong-script:surge--jd_buy_helper",
+      "kind": "updated",
+      "name": "购物助手",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/githubdulong/Script/master/Surge/jd_buy_helper.sgmodule",
+      "sourceId": "githubdulong-script",
+      "sourceName": "githubdulong",
+      "sourceUrl": "https://github.com/githubdulong/Script",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "githubdulong-script:surge--streaming_media_unlock",
+      "kind": "updated",
+      "name": "解锁检测",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/githubdulong/Script/master/Surge/Streaming_Media_Unlock.sgmodule",
+      "sourceId": "githubdulong-script",
+      "sourceName": "githubdulong",
+      "sourceUrl": "https://github.com/githubdulong/Script",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "githubdulong-script:surge--tiktok_surge",
+      "kind": "updated",
+      "name": "抖音国际",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/githubdulong/Script/master/Surge/TikTok_Surge.sgmodule",
+      "sourceId": "githubdulong-script",
+      "sourceName": "githubdulong",
+      "sourceUrl": "https://github.com/githubdulong/Script",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "gsons:dist--baiduwp",
+      "kind": "updated",
+      "name": "百度网盘直链@prod",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/gsons/boxjs/main/dist/baiduwp.sgmodule",
+      "sourceId": "gsons",
+      "sourceName": "gsons",
+      "sourceUrl": "https://github.com/gsons/boxjs",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "gsons:dist--gsonhub",
+      "kind": "updated",
+      "name": "gsonhub@prod的脚本v=egfr",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/gsons/boxjs/main/dist/gsonhub.sgmodule",
+      "sourceId": "gsons",
+      "sourceName": "gsons",
+      "sourceUrl": "https://github.com/gsons/boxjs",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "gsons:src--tpl--baiduwp.tpl",
+      "kind": "updated",
+      "name": "百度网盘直链@${env}",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/gsons/boxjs/main/src/tpl/baiduwp.tpl.sgmodule",
+      "sourceId": "gsons",
+      "sourceName": "gsons",
+      "sourceUrl": "https://github.com/gsons/boxjs",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "gys619:modules--remove_ads_by_keli",
+      "kind": "updated",
+      "name": "可莉广告过滤器",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/gys619/surge-tools/main/modules/Remove_ads_by_keli.sgmodule",
+      "sourceId": "gys619",
+      "sourceName": "gys619",
+      "sourceUrl": "https://github.com/gys619/surge-tools",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "gys619:modules--remove_ads_by_keli.sgmodule",
+      "kind": "updated",
+      "name": "可莉广告过滤器",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/gys619/surge-tools/main/modules/Remove_ads_by_keli.sgmodule.sgmodule",
+      "sourceId": "gys619",
+      "sourceName": "gys619",
+      "sourceUrl": "https://github.com/gys619/surge-tools",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "gys619:modules-46bcca01",
+      "kind": "updated",
+      "name": "奶茶多合一签到",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/gys619/surge-tools/main/modules/%E5%A5%B6%E8%8C%B6%E5%A4%9A%E5%90%88%E4%B8%80%E7%AD%BE%E5%88%B0.sgmodule",
+      "sourceId": "gys619",
+      "sourceName": "gys619",
+      "sourceUrl": "https://github.com/gys619/surge-tools",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "gys619:modules-bd2066ed",
+      "kind": "updated",
+      "name": "蜜雪冰城签到",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/gys619/surge-tools/main/modules/%E8%9C%9C%E9%9B%AA%E5%86%B0%E5%9F%8E%E7%AD%BE%E5%88%B0.sgmodule",
+      "sourceId": "gys619",
+      "sourceName": "gys619",
+      "sourceUrl": "https://github.com/gys619/surge-tools",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "maasea:keepads",
+      "kind": "updated",
+      "name": "去除 keep 广告",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Maasea/sgmodule/master/KeepAds.sgmodule",
+      "sourceId": "maasea",
+      "sourceName": "Maasea",
+      "sourceUrl": "https://github.com/Maasea/sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "purify",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "maasea:weread",
+      "kind": "updated",
+      "name": "微信阅读精简",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Maasea/sgmodule/master/WeRead.sgmodule",
+      "sourceId": "maasea",
+      "sourceName": "Maasea",
+      "sourceUrl": "https://github.com/Maasea/sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "mechencc:github-429-rewrite-9882aa12",
+      "kind": "updated",
+      "name": "Github 429",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/MeChenCC/Surge-sgmodule/main/GitHub%20429%20Rewrite.sgmodule",
+      "sourceId": "mechencc",
+      "sourceName": "MeChenCC",
+      "sourceUrl": "https://github.com/MeChenCC/Surge-sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "mechencc:google-300d1442",
+      "kind": "updated",
+      "name": "Google重定向",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/MeChenCC/Surge-sgmodule/main/Google%E9%87%8D%E5%AE%9A%E5%90%91.sgmodule",
+      "sourceId": "mechencc",
+      "sourceName": "MeChenCC",
+      "sourceUrl": "https://github.com/MeChenCC/Surge-sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "mechencc:httpdns-.beta-221dec02",
+      "kind": "updated",
+      "name": "HTTPDNS拦截器",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/MeChenCC/Surge-sgmodule/main/HTTPDNS%E6%8B%A6%E6%88%AA%E5%99%A8.beta.sgmodule",
+      "sourceId": "mechencc",
+      "sourceName": "MeChenCC",
+      "sourceUrl": "https://github.com/MeChenCC/Surge-sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "mechencc:httpdns-a0b34b2e",
+      "kind": "updated",
+      "name": "拦截HTTPDNS",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/MeChenCC/Surge-sgmodule/main/%E6%8B%A6%E6%88%AAHTTPDNS.sgmodule",
+      "sourceId": "mechencc",
+      "sourceName": "MeChenCC",
+      "sourceUrl": "https://github.com/MeChenCC/Surge-sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId",
+        "riskFlags"
+      ],
+      "id": "mechencc:m-5157a786a9",
+      "kind": "updated",
+      "name": "WeChat优化",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/MeChenCC/Surge-sgmodule/main/%E5%BE%AE%E4%BF%A1%E4%BC%98%E5%8C%96.sgmodule",
+      "sourceId": "mechencc",
+      "sourceName": "MeChenCC",
+      "sourceUrl": "https://github.com/MeChenCC/Surge-sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "mechencc:m-630e3b292d",
+      "kind": "updated",
+      "name": "广告过滤整理",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/MeChenCC/Surge-sgmodule/main/%E5%B9%BF%E5%91%8A%E8%BF%87%E6%BB%A4%E6%95%B4%E7%90%86.sgmodule",
+      "sourceId": "mechencc",
+      "sourceName": "MeChenCC",
+      "sourceUrl": "https://github.com/MeChenCC/Surge-sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId",
+        "riskFlags"
+      ],
+      "id": "mechencc:testflight-a350a0de",
+      "kind": "updated",
+      "name": "TestFlight 解锁",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/MeChenCC/Surge-sgmodule/main/TestFlight%20%E8%A7%A3%E9%94%81.sgmodule",
+      "sourceId": "mechencc",
+      "sourceName": "MeChenCC",
+      "sourceUrl": "https://github.com/MeChenCC/Surge-sgmodule",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "mickeu:ip-quality",
+      "kind": "updated",
+      "name": "IP纯净度，AI流媒体解锁",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/mickeu/surge/main/IP-Quality.sgmodule",
+      "sourceId": "mickeu",
+      "sourceName": "mickeu",
+      "sourceUrl": "https://github.com/mickeu/surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "mickeu:m-28f5022737",
+      "kind": "updated",
+      "name": "实时油价",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/mickeu/surge/main/%E5%AE%9E%E6%97%B6%E6%B2%B9%E4%BB%B7.sgmodule",
+      "sourceId": "mickeu",
+      "sourceName": "mickeu",
+      "sourceUrl": "https://github.com/mickeu/surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "mickeu:m-8f124472fe",
+      "kind": "updated",
+      "name": "Apple证书屏蔽验证",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/mickeu/surge/main/%E8%AF%81%E4%B9%A6%E5%B1%8F%E8%94%BD.sgmodule",
+      "sourceId": "mickeu",
+      "sourceName": "mickeu",
+      "sourceUrl": "https://github.com/mickeu/surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "mickeu:m-a7ed3961b3",
+      "kind": "updated",
+      "name": "拼多多打卡（自动获取 CK）",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/mickeu/surge/main/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E6%89%93%E5%8D%A1.sgmodule",
+      "sourceId": "mickeu",
+      "sourceName": "mickeu",
+      "sourceUrl": "https://github.com/mickeu/surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "mickeu:m-d4567996fc",
+      "kind": "updated",
+      "name": "京东比价",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/mickeu/surge/main/%E4%BA%AC%E4%B8%9C%E6%AF%94%E4%BB%B7.sgmodule",
+      "sourceId": "mickeu",
+      "sourceName": "mickeu",
+      "sourceUrl": "https://github.com/mickeu/surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "mickeu:memorytraffic",
+      "kind": "updated",
+      "name": "内存流量Tailscale实时监控",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/mickeu/surge/main/MemoryTraffic.sgmodule",
+      "sourceId": "mickeu",
+      "sourceName": "mickeu",
+      "sourceUrl": "https://github.com/mickeu/surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "mickeu:memorytraffic-nx",
+      "kind": "updated",
+      "name": "内存流量Tailscale实时监控",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/mickeu/surge/main/MemoryTraffic-nx.sgmodule",
+      "sourceId": "mickeu",
+      "sourceName": "mickeu",
+      "sourceUrl": "https://github.com/mickeu/surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "nobyda:surge--module--bahamutanimeads",
+      "kind": "updated",
+      "name": "动画疯",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/NobyDa/Script/master/Surge/Module/BahamutAnimeAds.sgmodule",
+      "sourceId": "nobyda",
+      "sourceName": "NobyDa",
+      "sourceUrl": "https://github.com/NobyDa/Script",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "nobyda:surge--module--bahamutdailybonus",
+      "kind": "updated",
+      "name": "🐻 巴哈姆特 [签到]",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/NobyDa/Script/master/Surge/Module/BahamutDailyBonus.sgmodule",
+      "sourceId": "nobyda",
+      "sourceName": "NobyDa",
+      "sourceUrl": "https://github.com/NobyDa/Script",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "nobyda:surge--module--bilicomicsdailybonus",
+      "kind": "updated",
+      "name": "🐻 哔哩哔哩漫画 [签到]",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/NobyDa/Script/master/Surge/Module/BiliComicsDailyBonus.sgmodule",
+      "sourceId": "nobyda",
+      "sourceName": "NobyDa",
+      "sourceUrl": "https://github.com/NobyDa/Script",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "nobyda:surge--module--bilicomicsexchangepoints",
+      "kind": "updated",
+      "name": "🐻 哔哩哔哩漫画 [积分抢购]",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/NobyDa/Script/master/Surge/Module/BiliComicsExchangePoints.sgmodule",
+      "sourceId": "nobyda",
+      "sourceName": "NobyDa",
+      "sourceUrl": "https://github.com/NobyDa/Script",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "nobyda:surge--module--ctripdailybonus",
+      "kind": "updated",
+      "name": "🐻 携程旅行 [签到]",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/NobyDa/Script/master/Surge/Module/CtripDailyBonus.sgmodule",
+      "sourceId": "nobyda",
+      "sourceName": "NobyDa",
+      "sourceUrl": "https://github.com/NobyDa/Script",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "nobyda:surge--module--disneyrating",
+      "kind": "updated",
+      "name": "Disney+评分",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/NobyDa/Script/master/Surge/Module/DisneyRating.sgmodule",
+      "sourceId": "nobyda",
+      "sourceName": "NobyDa",
+      "sourceUrl": "https://github.com/NobyDa/Script",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "nobyda:surge--module--getcookie",
+      "kind": "updated",
+      "name": "🐻 签到脚本Cookie获取",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/NobyDa/Script/master/Surge/Module/GetCookie.sgmodule",
+      "sourceId": "nobyda",
+      "sourceName": "NobyDa",
+      "sourceUrl": "https://github.com/NobyDa/Script",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "nobyda:surge--module--huijudongmanads",
+      "kind": "updated",
+      "name": "荟聚动漫",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/NobyDa/Script/master/Surge/Module/HuiJuDongManAds.sgmodule",
+      "sourceId": "nobyda",
+      "sourceName": "NobyDa",
+      "sourceUrl": "https://github.com/NobyDa/Script",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "nobyda:surge--module--iqiyidailybonus",
+      "kind": "updated",
+      "name": "🐻 爱奇艺 [会员签到]",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/NobyDa/Script/master/Surge/Module/iQIYIDailyBonus.sgmodule",
+      "sourceId": "nobyda",
+      "sourceName": "NobyDa",
+      "sourceUrl": "https://github.com/NobyDa/Script",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "nobyda:surge--module--kuaikancomicsdailybonus",
+      "kind": "updated",
+      "name": "🐻 快看漫画 [签到]",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/NobyDa/Script/master/Surge/Module/KuaiKanComicsDailyBonus.sgmodule",
+      "sourceId": "nobyda",
+      "sourceName": "NobyDa",
+      "sourceUrl": "https://github.com/NobyDa/Script",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId",
+        "riskFlags"
+      ],
+      "id": "nobyda:surge--module--newbing",
+      "kind": "updated",
+      "name": "New Bing for other browsers",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/NobyDa/Script/master/Surge/Module/NewBing.sgmodule",
+      "sourceId": "nobyda",
+      "sourceName": "NobyDa",
+      "sourceUrl": "https://github.com/NobyDa/Script",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "nobyda:surge--module--tiebadailybonus",
+      "kind": "updated",
+      "name": "🐻 百度贴吧 [签到]",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/NobyDa/Script/master/Surge/Module/TieBaDailyBonus.sgmodule",
+      "sourceId": "nobyda",
+      "sourceName": "NobyDa",
+      "sourceUrl": "https://github.com/NobyDa/Script",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "nsringo-mapkit:archive--modules--apple_maps",
+      "kind": "updated",
+      "name": " Redirect Apple Maps to 🇺🇸US",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/NSRingo/MapKit/main/archive/modules/Apple_Maps.sgmodule",
+      "sourceId": "nsringo-mapkit",
+      "sourceName": "NSRingo · MapKit",
+      "sourceUrl": "https://github.com/NSRingo/MapKit",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "nsringo-mapkit:archive--modules--apple_maps.beta",
+      "kind": "updated",
+      "name": " Redirect Apple Maps to 🇺🇳I18N",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/NSRingo/MapKit/main/archive/modules/Apple_Maps.beta.sgmodule",
+      "sourceId": "nsringo-mapkit",
+      "sourceName": "NSRingo · MapKit",
+      "sourceUrl": "https://github.com/NSRingo/MapKit",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "nsringo-mapkit:archive--modules--apple_maps_cn",
+      "kind": "updated",
+      "name": " Redirect Apple Maps to 🇨🇳CN",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/NSRingo/MapKit/main/archive/modules/Apple_Maps_CN.sgmodule",
+      "sourceId": "nsringo-mapkit",
+      "sourceName": "NSRingo · MapKit",
+      "sourceUrl": "https://github.com/NSRingo/MapKit",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "nsringo-mapkit:archive--modules--geo_services_us",
+      "kind": "updated",
+      "name": " Redirect Geo Services to 🇺🇸US",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/NSRingo/MapKit/main/archive/modules/Geo_Services_US.sgmodule",
+      "sourceId": "nsringo-mapkit",
+      "sourceName": "NSRingo · MapKit",
+      "sourceUrl": "https://github.com/NSRingo/MapKit",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "nsringo-news:archive--modules--apple_news",
+      "kind": "updated",
+      "name": " Unlock Apple News 🇺🇸US",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/NSRingo/News/main/archive/modules/Apple_News.sgmodule",
+      "sourceId": "nsringo-news",
+      "sourceName": "NSRingo · News",
+      "sourceUrl": "https://github.com/NSRingo/News",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "nsringo-news:archive--modules--apple_news.beta",
+      "kind": "updated",
+      "name": " Unlock Apple News 🇺🇸US",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/NSRingo/News/main/archive/modules/Apple_News.beta.sgmodule",
+      "sourceId": "nsringo-news",
+      "sourceName": "NSRingo · News",
+      "sourceUrl": "https://github.com/NSRingo/News",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "nsringo-news:archive--modules--apple_news_for_acl4ssr",
+      "kind": "updated",
+      "name": " Unlock Apple News 🇺🇸US",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/NSRingo/News/main/archive/modules/Apple_News_for_ACL4SSR.sgmodule",
+      "sourceId": "nsringo-news",
+      "sourceName": "NSRingo · News",
+      "sourceUrl": "https://github.com/NSRingo/News",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "nsringo-news:archive--modules--apple_news_for_apple",
+      "kind": "updated",
+      "name": " Unlock Apple News 🇺🇸US",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/NSRingo/News/main/archive/modules/Apple_News_for_Apple.sgmodule",
+      "sourceId": "nsringo-news",
+      "sourceName": "NSRingo · News",
+      "sourceUrl": "https://github.com/NSRingo/News",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "nsringo-news:archive--modules--apple_news_for_apple_blank_icon",
+      "kind": "updated",
+      "name": " Unlock Apple News 🇺🇸US",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/NSRingo/News/main/archive/modules/Apple_News_for_Apple_blank_icon.sgmodule",
+      "sourceId": "nsringo-news",
+      "sourceName": "NSRingo · News",
+      "sourceUrl": "https://github.com/NSRingo/News",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "nsringo-news:archive--modules--apple_news_for_apple_icon",
+      "kind": "updated",
+      "name": " Unlock Apple News 🇺🇸US",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/NSRingo/News/main/archive/modules/Apple_News_for_Apple_icon.sgmodule",
+      "sourceId": "nsringo-news",
+      "sourceName": "NSRingo · News",
+      "sourceUrl": "https://github.com/NSRingo/News",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "nsringo-news:archive--modules--apple_news_for_apple_news",
+      "kind": "updated",
+      "name": " Unlock Apple News 🇺🇸US",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/NSRingo/News/main/archive/modules/Apple_News_for_Apple_News.sgmodule",
+      "sourceId": "nsringo-news",
+      "sourceName": "NSRingo · News",
+      "sourceUrl": "https://github.com/NSRingo/News",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "nsringo-news:archive--modules--apple_news_for_divineengine",
+      "kind": "updated",
+      "name": " Unlock Apple News 🇺🇸US",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/NSRingo/News/main/archive/modules/Apple_News_for_DivineEngine.sgmodule",
+      "sourceId": "nsringo-news",
+      "sourceName": "NSRingo · News",
+      "sourceUrl": "https://github.com/NSRingo/News",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "nsringo-news:archive--modules--apple_news_for_proxy",
+      "kind": "updated",
+      "name": " Unlock Apple News 🇺🇸US",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/NSRingo/News/main/archive/modules/Apple_News_for_Proxy.sgmodule",
+      "sourceId": "nsringo-news",
+      "sourceName": "NSRingo · News",
+      "sourceUrl": "https://github.com/NSRingo/News",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "nsringo-news:archive--modules--apple_news_for_surgio",
+      "kind": "updated",
+      "name": " Unlock Apple News 🇺🇸US",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/NSRingo/News/main/archive/modules/Apple_News_for_Surgio.sgmodule",
+      "sourceId": "nsringo-news",
+      "sourceName": "NSRingo · News",
+      "sourceUrl": "https://github.com/NSRingo/News",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "nsringo-news:archive--modules--apple_news_for_uppercase_proxy",
+      "kind": "updated",
+      "name": " Unlock Apple News 🇺🇸US",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/NSRingo/News/main/archive/modules/Apple_News_for_Uppercase_PROXY.sgmodule",
+      "sourceId": "nsringo-news",
+      "sourceName": "NSRingo · News",
+      "sourceUrl": "https://github.com/NSRingo/News",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "nsringo-news:archive--modules--apple_news_for_us_icon",
+      "kind": "updated",
+      "name": " Unlock Apple News 🇺🇸US",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/NSRingo/News/main/archive/modules/Apple_News_for_US_icon.sgmodule",
+      "sourceId": "nsringo-news",
+      "sourceName": "NSRingo · News",
+      "sourceUrl": "https://github.com/NSRingo/News",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "nsringo-news:archive--modules--apple_news_for_us_icon.beta",
+      "kind": "updated",
+      "name": " Unlock Apple News 🇺🇸US",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/NSRingo/News/main/archive/modules/Apple_News_for_US_icon.beta.sgmodule",
+      "sourceId": "nsringo-news",
+      "sourceName": "NSRingo · News",
+      "sourceUrl": "https://github.com/NSRingo/News",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "nuvora-f44c84:modules--bilibili-pcdn-block",
+      "kind": "updated",
+      "name": "哔哩哔哩 · PCDN 节点屏蔽",
+      "prevVersion": "0.1.0",
+      "rawUrl": "https://raw.githubusercontent.com/nuvora-f44c84/surge-modules/main/modules/Bilibili-PCDN-Block.sgmodule",
+      "sourceId": "nuvora-f44c84",
+      "sourceName": "nuvora-f44c84",
+      "sourceUrl": "https://github.com/nuvora-f44c84/surge-modules",
+      "updatedAt": "",
+      "version": "0.1.0"
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "nuvora-f44c84:modules--cf-autorank-0.1.18",
+      "kind": "updated",
+      "name": "Cloudflare 一键优选（预览版）",
+      "prevVersion": "0.1.18",
+      "rawUrl": "https://raw.githubusercontent.com/nuvora-f44c84/surge-modules/main/modules/CF-AutoRank-0.1.18.sgmodule",
+      "sourceId": "nuvora-f44c84",
+      "sourceName": "nuvora-f44c84",
+      "sourceUrl": "https://github.com/nuvora-f44c84/surge-modules",
+      "updatedAt": "",
+      "version": "0.1.18"
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "nuvora-f44c84:modules--cf-autorank-0.1.19",
+      "kind": "updated",
+      "name": "Cloudflare 一键优选（预览版）",
+      "prevVersion": "0.1.19",
+      "rawUrl": "https://raw.githubusercontent.com/nuvora-f44c84/surge-modules/main/modules/CF-AutoRank-0.1.19.sgmodule",
+      "sourceId": "nuvora-f44c84",
+      "sourceName": "nuvora-f44c84",
+      "sourceUrl": "https://github.com/nuvora-f44c84/surge-modules",
+      "updatedAt": "",
+      "version": "0.1.19"
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "nuvora-f44c84:modules--cf-autorank-0.1.20",
+      "kind": "updated",
+      "name": "Cloudflare 一键优选（预览版）",
+      "prevVersion": "0.1.20",
+      "rawUrl": "https://raw.githubusercontent.com/nuvora-f44c84/surge-modules/main/modules/CF-AutoRank-0.1.20.sgmodule",
+      "sourceId": "nuvora-f44c84",
+      "sourceName": "nuvora-f44c84",
+      "sourceUrl": "https://github.com/nuvora-f44c84/surge-modules",
+      "updatedAt": "",
+      "version": "0.1.20"
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "nuvora-f44c84:modules--direct-link",
+      "kind": "updated",
+      "name": "外链中转页 · 自动直跳",
+      "prevVersion": "0.1.0",
+      "rawUrl": "https://raw.githubusercontent.com/nuvora-f44c84/surge-modules/main/modules/Direct-Link.sgmodule",
+      "sourceId": "nuvora-f44c84",
+      "sourceName": "nuvora-f44c84",
+      "sourceUrl": "https://github.com/nuvora-f44c84/surge-modules",
+      "updatedAt": "",
+      "version": "0.1.0"
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "nuvora-f44c84:modules--iringo-siri-spotlight",
+      "kind": "updated",
+      "name": "Siri 与聚焦搜索（iRingo）",
+      "prevVersion": "0.1.1",
+      "rawUrl": "https://raw.githubusercontent.com/nuvora-f44c84/surge-modules/main/modules/iRingo-Siri-Spotlight.sgmodule",
+      "sourceId": "nuvora-f44c84",
+      "sourceName": "nuvora-f44c84",
+      "sourceUrl": "https://github.com/nuvora-f44c84/surge-modules",
+      "updatedAt": "",
+      "version": "0.1.1"
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "nuvora-f44c84:modules--youtube-premium-panel",
+      "kind": "updated",
+      "name": "YouTube · Premium 解锁面板",
+      "prevVersion": "0.1.1",
+      "rawUrl": "https://raw.githubusercontent.com/nuvora-f44c84/surge-modules/main/modules/YouTube-Premium-Panel.sgmodule",
+      "sourceId": "nuvora-f44c84",
+      "sourceName": "nuvora-f44c84",
+      "sourceUrl": "https://github.com/nuvora-f44c84/surge-modules",
+      "updatedAt": "",
+      "version": "0.1.1"
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "ppproxy:module--302",
+      "kind": "updated",
+      "name": "302 Rewrite",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/ppproxy/4surge/main/Module/302.sgmodule",
+      "sourceId": "ppproxy",
+      "sourceName": "ppproxy",
+      "sourceUrl": "https://github.com/ppproxy/4surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "ppproxy:module--allai",
+      "kind": "updated",
+      "name": "All about AI",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/ppproxy/4surge/main/Module/AllAI.sgmodule",
+      "sourceId": "ppproxy",
+      "sourceName": "ppproxy",
+      "sourceUrl": "https://github.com/ppproxy/4surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "ppproxy:module--block_quic",
+      "kind": "updated",
+      "name": "Block QUIC Protocol",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/ppproxy/4surge/main/Module/Block_QUIC.sgmodule",
+      "sourceId": "ppproxy",
+      "sourceName": "ppproxy",
+      "sourceUrl": "https://github.com/ppproxy/4surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "ppproxy:module--jdhprice",
+      "kind": "updated",
+      "name": "JD historical price",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/ppproxy/4surge/main/Module/JDHprice.sgmodule",
+      "sourceId": "ppproxy",
+      "sourceName": "ppproxy",
+      "sourceUrl": "https://github.com/ppproxy/4surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "ppproxy:module--reddit",
+      "kind": "updated",
+      "name": "All about Reddit",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/ppproxy/4surge/main/Module/reddit.sgmodule",
+      "sourceId": "ppproxy",
+      "sourceName": "ppproxy",
+      "sourceUrl": "https://github.com/ppproxy/4surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId",
+        "riskFlags"
+      ],
+      "id": "ppproxy:module--tiktok-kr",
+      "kind": "updated",
+      "name": "TikTok Unlock for KR",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/ppproxy/4surge/main/Module/TikTok-KR.sgmodule",
+      "sourceId": "ppproxy",
+      "sourceName": "ppproxy",
+      "sourceUrl": "https://github.com/ppproxy/4surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "ppproxy:module--ua4edge",
+      "kind": "updated",
+      "name": "User-Agent for Edge",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/ppproxy/4surge/main/Module/UA4Edge.sgmodule",
+      "sourceId": "ppproxy",
+      "sourceName": "ppproxy",
+      "sourceUrl": "https://github.com/ppproxy/4surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "siriusrry:module--apple--apple-list",
+      "kind": "updated",
+      "name": " Apple 分流",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Siriusrry/Surge/master/Module/Apple/Apple-List.sgmodule",
+      "sourceId": "siriusrry",
+      "sourceName": "Siriusrry",
+      "sourceUrl": "https://github.com/Siriusrry/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId",
+        "riskFlags"
+      ],
+      "id": "siriusrry:module--bilibili--bilibili-plus",
+      "kind": "updated",
+      "name": "Bilibili-Plus",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Siriusrry/Surge/master/Module/Bilibili/Bilibili-Plus.sgmodule",
+      "sourceId": "siriusrry",
+      "sourceName": "Siriusrry",
+      "sourceUrl": "https://github.com/Siriusrry/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId",
+        "riskFlags"
+      ],
+      "id": "siriusrry:module--bilibili--bilibili-plus-ipad",
+      "kind": "updated",
+      "name": "Bilibili-Plus-iPad",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Siriusrry/Surge/master/Module/Bilibili/Bilibili-Plus-iPad.sgmodule",
+      "sourceId": "siriusrry",
+      "sourceName": "Siriusrry",
+      "sourceUrl": "https://github.com/Siriusrry/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "siriusrry:module--iqiyi--iqiyi",
+      "kind": "updated",
+      "name": "iQiyi",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Siriusrry/Surge/master/Module/IQIYI/IQIYI.sgmodule",
+      "sourceId": "siriusrry",
+      "sourceName": "Siriusrry",
+      "sourceUrl": "https://github.com/Siriusrry/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "上游链接变更",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId",
+        "rawUrl"
+      ],
+      "id": "siriusrry:module--jd-tb-price--price-90ffc40d",
+      "kind": "updated",
+      "name": "京东\u0026淘宝历史价格",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Siriusrry/Surge/master/Module/Jd%20\u0026%20Tb-Price/Price.sgmodule",
+      "sourceId": "siriusrry",
+      "sourceName": "Siriusrry",
+      "sourceUrl": "https://github.com/Siriusrry/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "siriusrry:module--routing-rules--routing-rules",
+      "kind": "updated",
+      "name": "Traffic Routing Rules",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Siriusrry/Surge/master/Module/Routing-Rules/Routing-Rules.sgmodule",
+      "sourceId": "siriusrry",
+      "sourceName": "Siriusrry",
+      "sourceUrl": "https://github.com/Siriusrry/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId",
+        "riskFlags"
+      ],
+      "id": "siriusrry:module--tiktok--tiktok-us",
+      "kind": "updated",
+      "name": "TikTok-US",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Siriusrry/Surge/master/Module/TikTok/TikTok-US.sgmodule",
+      "sourceId": "siriusrry",
+      "sourceName": "Siriusrry",
+      "sourceUrl": "https://github.com/Siriusrry/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "siriusrry:module--wechat--wechat",
+      "kind": "updated",
+      "name": "WeChat",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Siriusrry/Surge/master/Module/Wechat/Wechat.sgmodule",
+      "sourceId": "siriusrry",
+      "sourceName": "Siriusrry",
+      "sourceUrl": "https://github.com/Siriusrry/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "tartarus2014:cookie",
+      "kind": "updated",
+      "name": "Tartarus iOS Cookies Module",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Tartarus2014/Surge-Script/master/Cookie.sgmodule",
+      "sourceId": "tartarus2014",
+      "sourceName": "Tartarus2014",
+      "sourceUrl": "https://github.com/Tartarus2014/Surge-Script",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId",
+        "riskFlags"
+      ],
+      "id": "tartarus2014:fake_vip",
+      "kind": "updated",
+      "name": "Fake_Vip",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Tartarus2014/Surge-Script/master/Fake_Vip.sgmodule",
+      "sourceId": "tartarus2014",
+      "sourceName": "Tartarus2014",
+      "sourceUrl": "https://github.com/Tartarus2014/Surge-Script",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "tartarus2014:historical-price-8ee7f313",
+      "kind": "updated",
+      "name": "历史价格",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Tartarus2014/Surge-Script/master/Historical%20Price.sgmodule",
+      "sourceId": "tartarus2014",
+      "sourceName": "Tartarus2014",
+      "sourceUrl": "https://github.com/Tartarus2014/Surge-Script",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "tartarus2014:jd",
+      "kind": "updated",
+      "name": "JD iOS Tasks\u0026Cookies Module",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Tartarus2014/Surge-Script/master/JD.sgmodule",
+      "sourceId": "tartarus2014",
+      "sourceName": "Tartarus2014",
+      "sourceUrl": "https://github.com/Tartarus2014/Surge-Script",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId",
+        "riskFlags"
+      ],
+      "id": "tartarus2014:unlock--tiktokjp",
+      "kind": "updated",
+      "name": "TikTok JP",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Tartarus2014/Surge-Script/master/Unlock/TikTokJP.sgmodule",
+      "sourceId": "tartarus2014",
+      "sourceName": "Tartarus2014",
+      "sourceUrl": "https://github.com/Tartarus2014/Surge-Script",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId",
+        "riskFlags"
+      ],
+      "id": "tartarus2014:unlock--tiktokkr",
+      "kind": "updated",
+      "name": "TikTok KR",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Tartarus2014/Surge-Script/master/Unlock/TikTokKR.sgmodule",
+      "sourceId": "tartarus2014",
+      "sourceName": "Tartarus2014",
+      "sourceUrl": "https://github.com/Tartarus2014/Surge-Script",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId",
+        "riskFlags"
+      ],
+      "id": "tartarus2014:unlock--tiktoktw",
+      "kind": "updated",
+      "name": "TikTok TW",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Tartarus2014/Surge-Script/master/Unlock/TikTokTW.sgmodule",
+      "sourceId": "tartarus2014",
+      "sourceName": "Tartarus2014",
+      "sourceUrl": "https://github.com/Tartarus2014/Surge-Script",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId",
+        "riskFlags"
+      ],
+      "id": "tartarus2014:unlock--tiktokuk",
+      "kind": "updated",
+      "name": "TikTok UK",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Tartarus2014/Surge-Script/master/Unlock/TikTokUK.sgmodule",
+      "sourceId": "tartarus2014",
+      "sourceName": "Tartarus2014",
+      "sourceUrl": "https://github.com/Tartarus2014/Surge-Script",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId",
+        "riskFlags"
+      ],
+      "id": "tartarus2014:unlock--tiktokus",
+      "kind": "updated",
+      "name": "TikTok US",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Tartarus2014/Surge-Script/master/Unlock/TikTokUS.sgmodule",
+      "sourceId": "tartarus2014",
+      "sourceName": "Tartarus2014",
+      "sourceUrl": "https://github.com/Tartarus2014/Surge-Script",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "tickmao:surge--module--boxjs",
+      "kind": "updated",
+      "name": "BoxJs",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/tickmao/Rules/master/Surge/Module/BoxJs.sgmodule",
+      "sourceId": "tickmao",
+      "sourceName": "tickmao",
+      "sourceUrl": "https://github.com/tickmao/Rules",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "turing1988-groupip:groupip",
+      "kind": "updated",
+      "name": "策略组入口与落地 · GroupIP",
+      "prevVersion": "2.22.8",
+      "rawUrl": "https://raw.githubusercontent.com/turing1988/GroupIP/main/GroupIP.sgmodule",
+      "sourceId": "turing1988-groupip",
+      "sourceName": "turing1988 · GroupIP",
+      "sourceUrl": "https://github.com/turing1988/GroupIP",
+      "updatedAt": "",
+      "version": "2.22.8"
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "vaerios-nyora:module--youtube-for-safari-025811b4",
+      "kind": "updated",
+      "name": "YouTube for Safari",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Vaerios/Nyora/Surge/Module/YouTube%20for%20Safari.sgmodule",
+      "sourceId": "vaerios-nyora",
+      "sourceName": "Vaerios · Nyora",
+      "sourceUrl": "https://github.com/Vaerios/Nyora",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "vfelix7:surge--module--ip_purity_surge",
+      "kind": "updated",
+      "name": "IP 纯净度",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/vfelix7/rule_module_script/master/surge/module/IP_Purity_Surge.sgmodule",
+      "sourceId": "vfelix7",
+      "sourceName": "vfelix7",
+      "sourceUrl": "https://github.com/vfelix7/rule_module_script",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "vfelix7:surge--module--ippure_surge",
+      "kind": "updated",
+      "name": "IP 纯净度 · IPPure",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/vfelix7/rule_module_script/master/surge/module/IPPure_Surge.sgmodule",
+      "sourceId": "vfelix7",
+      "sourceName": "vfelix7",
+      "sourceUrl": "https://github.com/vfelix7/rule_module_script",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "能力或风险标记变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "riskFlags"
+      ],
+      "id": "vfelix7:surge--module--media_ai_unlock_surge",
+      "kind": "updated",
+      "name": "流媒体与 AI 解锁",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/vfelix7/rule_module_script/master/surge/module/Media_AI_Unlock_Surge.sgmodule",
+      "sourceId": "vfelix7",
+      "sourceName": "vfelix7",
+      "sourceUrl": "https://github.com/vfelix7/rule_module_script",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "xream-scripts:surge--modules--dns--dns",
+      "kind": "updated",
+      "name": "DNS 脚本",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/xream/scripts/main/surge/modules/dns/dns.sgmodule",
+      "sourceId": "xream-scripts",
+      "sourceName": "xream",
+      "sourceUrl": "https://github.com/xream/scripts",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "xream-scripts:surge--modules--google_translate_redirect--google_trans-13a08b08",
+      "kind": "updated",
+      "name": "Google Translate Redirect",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/xream/scripts/main/surge/modules/google_translate_redirect/google_translate_redirect.sgmodule",
+      "sourceId": "xream-scripts",
+      "sourceName": "xream",
+      "sourceUrl": "https://github.com/xream/scripts",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "xream-scripts:surge--modules--sdgun--sdgun",
+      "kind": "updated",
+      "name": "SDGun 社区 Tablet 访问",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/xream/scripts/main/surge/modules/sdgun/sdgun.sgmodule",
+      "sourceId": "xream-scripts",
+      "sourceName": "xream",
+      "sourceUrl": "https://github.com/xream/scripts",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "yxjxx:aliyunpancheckin",
+      "kind": "updated",
+      "name": "阿里云盘签到",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/yxjxx/Maintaining-Scripts/master/aliYunPanCheckIn.sgmodule",
+      "sourceId": "yxjxx",
+      "sourceName": "yxjxx",
+      "sourceUrl": "https://github.com/yxjxx/Maintaining-Scripts",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "yxjxx:backup--iqiyi",
+      "kind": "updated",
+      "name": "爱奇艺每日签到",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/yxjxx/Maintaining-Scripts/master/backup/iQIYI.sgmodule",
+      "sourceId": "yxjxx",
+      "sourceName": "yxjxx",
+      "sourceUrl": "https://github.com/yxjxx/Maintaining-Scripts",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "yxjxx:backup--jddailybonus",
+      "kind": "updated",
+      "name": "京东多合一签到脚本",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/yxjxx/Maintaining-Scripts/master/backup/JDDailyBonus.sgmodule",
+      "sourceId": "yxjxx",
+      "sourceName": "yxjxx",
+      "sourceUrl": "https://github.com/yxjxx/Maintaining-Scripts",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "yxjxx:bing",
+      "kind": "updated",
+      "name": "Bing",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/yxjxx/Maintaining-Scripts/master/Bing.sgmodule",
+      "sourceId": "yxjxx",
+      "sourceName": "yxjxx",
+      "sourceUrl": "https://github.com/yxjxx/Maintaining-Scripts",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "yxjxx:boxswitcher",
+      "kind": "updated",
+      "name": "Box.js Switcher",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/yxjxx/Maintaining-Scripts/master/BoxSwitcher.sgmodule",
+      "sourceId": "yxjxx",
+      "sourceName": "yxjxx",
+      "sourceUrl": "https://github.com/yxjxx/Maintaining-Scripts",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "yxjxx:capturemode",
+      "kind": "updated",
+      "name": "captureMode",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/yxjxx/Maintaining-Scripts/master/captureMode.sgmodule",
+      "sourceId": "yxjxx",
+      "sourceName": "yxjxx",
+      "sourceUrl": "https://github.com/yxjxx/Maintaining-Scripts",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "yxjxx:dingdong",
+      "kind": "updated",
+      "name": "叮咚买菜",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/yxjxx/Maintaining-Scripts/master/dingdong.sgmodule",
+      "sourceId": "yxjxx",
+      "sourceName": "yxjxx",
+      "sourceUrl": "https://github.com/yxjxx/Maintaining-Scripts",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "yxjxx:flyert",
+      "kind": "updated",
+      "name": "叮咚买菜",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/yxjxx/Maintaining-Scripts/master/flyert.sgmodule",
+      "sourceId": "yxjxx",
+      "sourceName": "yxjxx",
+      "sourceUrl": "https://github.com/yxjxx/Maintaining-Scripts",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "yxjxx:getcookies",
+      "kind": "updated",
+      "name": "Get Cookies",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/yxjxx/Maintaining-Scripts/master/GetCookies.sgmodule",
+      "sourceId": "yxjxx",
+      "sourceName": "yxjxx",
+      "sourceUrl": "https://github.com/yxjxx/Maintaining-Scripts",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "yxjxx:iqiyi",
+      "kind": "updated",
+      "name": "爱奇艺签到",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/yxjxx/Maintaining-Scripts/master/iqiyi.sgmodule",
+      "sourceId": "yxjxx",
+      "sourceName": "yxjxx",
+      "sourceUrl": "https://github.com/yxjxx/Maintaining-Scripts",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "zqzess:js--mine--adrivecheckin--adrivecheckin",
+      "kind": "updated",
+      "name": "阿里网盘签到",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/zqzess/rule_for_quantumultX/master/js/Mine/aDriveCheckIn/aDriveCheckIn.sgmodule",
+      "sourceId": "zqzess",
+      "sourceName": "zqzess",
+      "sourceUrl": "https://github.com/zqzess/rule_for_quantumultX",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "zqzess:js--mine--adrivecheckin--adrivecheckin_token",
+      "kind": "updated",
+      "name": "阿里网盘token获取",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/zqzess/rule_for_quantumultX/master/js/Mine/aDriveCheckIn/aDriveCheckIn_token.sgmodule",
+      "sourceId": "zqzess",
+      "sourceName": "zqzess",
+      "sourceUrl": "https://github.com/zqzess/rule_for_quantumultX",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "zqzess:js--mine--switchpricemonitor--switchgamepricemonitor",
+      "kind": "updated",
+      "name": "switch游戏价格监控 @zqzess",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/zqzess/rule_for_quantumultX/master/js/Mine/switchPriceMonitor/SwitchGamePriceMonitor.sgmodule",
+      "sourceId": "zqzess",
+      "sourceName": "zqzess",
+      "sourceUrl": "https://github.com/zqzess/rule_for_quantumultX",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "zqzess:js--mine--v2freecheckin--v2freecheckin",
+      "kind": "updated",
+      "name": "v2free机场签到 @zqzess",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/zqzess/rule_for_quantumultX/master/js/Mine/v2freeCheckIn/v2freeCheckIn.sgmodule",
+      "sourceId": "zqzess",
+      "sourceName": "zqzess",
+      "sourceUrl": "https://github.com/zqzess/rule_for_quantumultX",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "zqzess:js--mine--v2freecheckin--v2freecheckin_cookie",
+      "kind": "updated",
+      "name": "v2free机场签到cookie获取 @zqzess",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/zqzess/rule_for_quantumultX/master/js/Mine/v2freeCheckIn/v2freeCheckIn_cookie.sgmodule",
+      "sourceId": "zqzess",
+      "sourceName": "zqzess",
+      "sourceUrl": "https://github.com/zqzess/rule_for_quantumultX",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "zqzess:surge--module--kuwo",
+      "kind": "updated",
+      "name": "酷我增强模组",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/zqzess/rule_for_quantumultX/master/Surge/Module/kuwo.sgmodule",
+      "sourceId": "zqzess",
+      "sourceName": "zqzess",
+      "sourceUrl": "https://github.com/zqzess/rule_for_quantumultX",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-23T11:09:57Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "zqzess:surge--module--mycookie",
+      "kind": "updated",
+      "name": "自用cookie",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/zqzess/rule_for_quantumultX/master/Surge/Module/MyCookie.sgmodule",
+      "sourceId": "zqzess",
+      "sourceName": "zqzess",
+      "sourceUrl": "https://github.com/zqzess/rule_for_quantumultX",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
       "categoryId": "enhance",
       "changeSummary": "能力或风险标记变化",
       "detectedAt": "2026-12-23T10:41:07Z",
@@ -1059,6 +6149,6 @@
       "version": ""
     }
   ],
-  "generatedAt": "2026-12-23T10:41:07Z",
+  "generatedAt": "2026-12-23T11:09:57Z",
   "schemaVersion": 1
 }
