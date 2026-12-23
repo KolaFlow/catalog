@@ -23,6 +23,7 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: ./.github/actions/setup-cached-go
 
       - name: 恢复 blob 增量缓存
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
@@ -67,7 +68,7 @@ jobs:
           elif [ -f "${PREV}/catalog-index.json" ]; then
             PREV_TRACK="$PREV"
           fi
-          TRACK_ARGS=(catalog --out-dir "$OUT")
+          TRACK_ARGS=(track-updates --out-dir "$OUT")
           if [ -n "$PREV_TRACK" ]; then
             TRACK_ARGS+=(--prev-dir "$PREV_TRACK")
           fi
@@ -77,9 +78,10 @@ jobs:
           if [ -f "$PREV_META" ]; then
             TRACK_ARGS+=(--prev-meta-file "$PREV_META")
           fi
-          python3 scripts/catalog/track_updates.py "${TRACK_ARGS[@]}"
+          go build -o /tmp/feeds ./cmd/feeds
+          /tmp/feeds "${TRACK_ARGS[@]}"
           if [ -f "$META" ]; then
-            python3 scripts/catalog/check_script_links.py --urls-file "$META" --status-file "${OUT}/status.json" --workers 16 --timeout 10
+            /tmp/feeds check-script-links --urls-file "$META" --status-file "${OUT}/status.json" --workers 16 --timeout 10
             cp "$META" "$PREV_META"
           fi
           rm -rf "$PREV"

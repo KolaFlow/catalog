@@ -9,7 +9,9 @@ import (
 	"os"
 	"path/filepath"
 	"strings"
+	"time"
 
+	"github.com/KolaFlow/catalog/internal/catalogmeta"
 	"github.com/KolaFlow/catalog/internal/dcsource"
 	"github.com/KolaFlow/catalog/internal/mtprotodc"
 	"github.com/KolaFlow/catalog/internal/ruleset"
@@ -44,6 +46,10 @@ func main() {
 		err = rulesetHealthRun(args)
 	case "upstream-watch":
 		err = upstreamWatchRun(args)
+	case "track-updates":
+		err = trackUpdatesRun(args)
+	case "check-script-links":
+		err = checkScriptLinksRun(args)
 	case "-h", "--help", "help":
 		usage()
 		return
@@ -70,8 +76,10 @@ func usage() {
   dc-verify         比对本地 DC 表与远端 URL 或另一份文件
   dc-source-health  探测三个 DC 表来源并做交叉核对与漂移检查
   surge-beta-watch  抓取 Surge 官方 Beta 频道增量并追加到留档 Markdown
-  ruleset-health    基于基线文件检查外部规则集可用性与条目数漂移
-  upstream-watch    采集上游模块内容指纹并比对基线`)
+  ruleset-health      基于基线文件检查外部规则集可用性与条目数漂移
+  upstream-watch      采集上游模块内容指纹并比对基线
+  track-updates       对比目录快照与分节指纹，更新 status.json 和 changelog.json
+  check-script-links  并发只读探测外链脚本可用性，更新 status.json 的 linkCheck`)
 }
 
 func repoRoot() string {
@@ -293,5 +301,57 @@ func upstreamWatchRun(args []string) error {
 	if *failOnChange && len(result.Changes) > 0 {
 		return exitError{code: 1, err: fmt.Errorf("发现 %d 处实质变更", len(result.Changes))}
 	}
+	return nil
+}
+
+func trackUpdatesRun(args []string) error {
+	flags := flag.NewFlagSet("track-updates", flag.ExitOnError)
+	outDir := flags.String("out-dir", "", "新快照目录（必填）")
+	prevDir := flags.String("prev-dir", "", "上一版快照目录（可选）")
+	metaFile := flags.String("meta-file", "", "新分节指纹 JSON（可选）")
+	prevMetaFile := flags.String("prev-meta-file", "", "上一版分节指纹 JSON（可选）")
+	if err := flags.Parse(args); err != nil {
+		return err
+	}
+	if *outDir == "" {
+		return errors.New("缺少 --out-dir")
+	}
+	res, err := catalogmeta.TrackUpdates(catalogmeta.TrackOptions{
+		OutDir:       *outDir,
+		PrevDir:      *prevDir,
+		MetaFile:     *metaFile,
+		PrevMetaFile: *prevMetaFile,
+	})
+	if err != nil {
+		return err
+	}
+	fmt.Printf("Updated status.json & changelog.json: +%d ~%d -%d (kept %d events)\n",
+		res.Added, res.Updated, res.Removed, res.Kept)
+	return nil
+}
+
+func checkScriptLinksRun(args []string) error {
+	flags := flag.NewFlagSet("check-script-links", flag.ExitOnError)
+	urlsFile := flags.String("urls-file", "", "包含 scriptUrls 的 JSON 文件（必填）")
+	statusFile := flags.String("status-file", "catalog/dist/status.json", "待更新的 status.json")
+	workers := flags.Int("workers", 16, "并发数")
+	timeoutSec := flags.Int("timeout", 10, "单次请求超时秒数")
+	if err := flags.Parse(args); err != nil {
+		return err
+	}
+	if *urlsFile == "" {
+		return errors.New("缺少 --urls-file")
+	}
+	res, err := catalogmeta.CheckScriptLinks(catalogmeta.LinkCheckOptions{
+		URLsFile:   *urlsFile,
+		StatusFile: *statusFile,
+		Workers:    *workers,
+		Timeout:    time.Duration(*timeoutSec) * time.Second,
+	})
+	if err != nil {
+		return err
+	}
+	fmt.Printf("Probed %d script URLs: ok=%d dead=%d unknown=%d\n",
+		res.Probed, res.OK, res.Dead, res.Unknown)
 	return nil
 }
