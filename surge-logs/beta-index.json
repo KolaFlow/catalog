@@ -47,14 +47,14 @@
         "Prevent network traffic from bypassing Surge when Enhanced Mode is unexpectedly interrupted, including during crashes, software updates, or network extension failures.",
         "VIF Lockdown uses kernel-enforced reject routes that remain effective even when Surge is not running.",
         "Enable it in Settings → General → Network.",
-        "Advanced TLS & Cryptography",
+        "Advanced TLS \u0026 Cryptography",
         "Native TLS client fingerprint emulation for Apple and Chromium clients.",
         "Encrypted Client Hello (ECH) support for TLS- and QUIC-based proxies, with no insecure fallback.",
         "Post-quantum ML-DSA-65 server authentication for VLESS REALITY.",
         "Post-quantum hybrid key exchange (ML-KEM-768 + X25519) for SSH proxies.",
         "Expanded TLS elliptic curve compatibility.",
         "Client random prefix support for TrustTunnel.",
-        "Tailscale & WireGuard",
+        "Tailscale \u0026 WireGuard",
         "Configurable UDP listening port for Tailscale, enabling static port forwarding.",
         "MagicDNS short name support.",
         "Configurable peer passthrough ports with original peer IP preservation.",
@@ -66,14 +66,14 @@
         "The built-in Web Dashboard has been completely rewritten, replacing yasd with a comprehensive web-based management interface.",
         "Manage policies, inspect requests, monitor traffic, capture HTTP traffic, edit rules, manage DNS, modules, scripts, profiles, external resources, devices, and settings directly from your browser.",
         "Also introduces a new real-time traffic speed API.",
-        "MitM & Scripting",
+        "MitM \u0026 Scripting",
         "Support for importing ECDSA MitM CAs.",
         "Faster MitM handshakes and lower computational overhead.",
         "Significantly reduced memory consumption for WebView scripts.",
         "Improved consistency between JavaScriptCore and WebView scripting engines.",
         "Improved script execution stability, concurrency, and resource management.",
         "Keystore export and easier migration of MitM CAs to the system Keychain.",
-        "More Powerful Configuration & Management",
+        "More Powerful Configuration \u0026 Management",
         "PROCESS-NAME rules can now match child processes and attributable system networking services with include-children.",
         "Direct text editing for rules, with real-time validation.",
         "Editable profile sections spanning multiple local #!include files.",
@@ -83,7 +83,7 @@
         "Improved external resource management, proxy sharing, and DNS inspection.",
         "Expanded Language Support",
         "Surge Mac and Surge Dashboard are now available in Japanese, Korean, and Russian, alongside improved localization and VoiceOver accessibility.",
-        "Performance & Reliability",
+        "Performance \u0026 Reliability",
         "Extensive improvements and fixes across HTTP/2, HTTP/3, QUIC, XHTTP, VLESS, TrustTunnel, Ponte, Tailscale, WireGuard, encrypted DNS, scripting, and profile management."
       ]
     },
@@ -97,6 +97,7 @@
       "id": "SurgeTestFlightFeed/488",
       "date": "2026-12-12",
       "title": "Beta Updates",
+      "platform": "Engine",
       "items": [
         "Surge devices no longer show \"update available\" in the Tailscale admin console. Surge now reports Tailscale 1.106.5. When connected to Tailscale's own coordination server, it also adopts the latest stable release the server announces, so the indicator clears without waiting for a Surge update. Other coordination servers, such as Headscale, keep the built-in version.",
         "A profile section made only of #!include lines naming two or more local files is now editable. Before, editing a policy group in such a [Proxy Group] failed with \"Detached section ... is in a readonly file or managed profile\". Each entry is written back to the file it came from, and new entries go to the main profile. This covers [Proxy], [Proxy Group] and line-based sections such as [Rule] and [Host]. Sections with a URL, enterprise or managed source, and key-value sections such as [General], stay read-only.",
@@ -109,8 +110,7 @@
         "Smart Decisions is now available for a Smart group that is a member of another group, such as a select group: touch and hold it in the Policy Groups list.",
         "Fixed a custom card color chosen with Choose Color being lost when the color picker was closed with a swipe. The color is now applied as soon as you pick it, and the card preview updates while you choose.",
         "Fixed the Recent Requests Picture-in-Picture window cutting off its first and last lines when the system shows the window smaller than its content, as on iOS 27."
-      ],
-      "platform": "Engine"
+      ]
     },
     {
       "id": "SurgeTestFlightFeed/487",
@@ -125,6 +125,7 @@
       "id": "SurgeTestFlightFeed/486",
       "date": "2026-12-11",
       "title": "Beta Updates",
+      "platform": "Engine",
       "items": [
         "Smart Group now groups connections made directly to IP addresses by the autonomous system (network) the address belongs to, so the servers of one service use the same policy. A connection failure affects only the address that failed, unless several addresses of the same network fail in a row through the same policy.",
         "When a proxy uses a Smart Group as its underlying-proxy and the selected member drops the connection during the proxy's handshake, the request is now retried through the member the group picks next, up to two times, instead of failing at once. This matters most for proxies that reuse connections, such as AnyTLS. The failure log for such a proxy also names the members involved.",
@@ -136,13 +137,13 @@
         "More interface text is now translated instead of appearing in English, including several setting names, module diagnostics, the license links in the activation window and counts with correct plural forms. The mode buttons on the Activity page, the cards on the Overview and Rewrite pages, the AI Integration titles and the Server Certificates button now grow to show longer translations in full.",
         "Fixed Set as System Proxy turning off after restarting the engine or updating Surge with Enhanced Mode on, which could leave another app's proxy settings (such as Clash Verge's) in effect. Surge now keeps the system proxy in place during a restart, and turning the option off or quitting Surge clears only the settings Surge wrote instead of restoring older ones.",
         "Fixed turning the system proxy off leaving Surge's settings on other network services while another app held the primary one, turning it off during an engine restart being undone, and turning it on during a restart being ignored. The \"changed by another process\" warning no longer appears during a restart."
-      ],
-      "platform": "Engine"
+      ]
     },
     {
       "id": "SurgeTestFlightFeed/485",
       "date": "2026-12-10",
       "title": "Beta Updates",
+      "platform": "Engine",
       "items": [
         "Smart Group now treats all domains of Google (including its country domains and YouTube) as a single site, so they share one policy and change policy together. Sign-in, reCAPTCHA and YouTube playback no longer fail because requests in one session left through different policies.",
         "A dns-server in a Tailscale section is now queried through the tailnet only when a peer, a subnet route or the selected exit node covers it. Other servers are queried over the device's own network. Before, a public resolver timed out on a tailnet without an exit node. On a tailnet whose control plane does not override local DNS, you can now set public resolvers in dns-server to reach services on subnet routes by names that resolve to private addresses.",
@@ -156,13 +157,13 @@
         "Improved VoiceOver on the Home screen cards. Each reading, row and footer is read as one element, and the round-trip times on the Network card are read aloud. Card titles are announced as headings, and on cards that open a page, the title is a button that opens it.",
         "Optimize the warm-up process of the script engine to improve response speed.",
         "Due to App Store policy, the reflect action in [IP Rewrite] has been removed; existing reflect lines are now ignored."
-      ],
-      "platform": "Engine"
+      ]
     },
     {
       "id": "SurgeTestFlightFeed/484",
       "date": "2026-12-09",
       "title": "Beta Updates",
+      "platform": "Engine",
       "items": [
         "WireGuard and Tailscale sections have a new peer-passthrough-ports option, a comma-separated list of ports and port ranges. When peer access is on, connections that peers make to these ports are handed to the system network stack unchanged and keep the peer's real address, as Surge already does for Apple Screen Sharing. Traffic this device sends from these ports to peers is handled the same way. This lets peers reach services that reject connections arriving from the loopback address. The listed ports apply to both TCP and UDP and replace the default Apple Screen Sharing ports (TCP 5900, UDP 5900-5909). The Mac and iOS policy editors offer the option as Passthrough Ports.",
         "Fixed requests to MitM hostnames hanging after a network change. Surge no longer reuses an upstream connection that has stopped responding: new requests open a fresh connection, and requests already in progress are allowed to finish.",
@@ -172,13 +173,13 @@
         "Improved VoiceOver support. Entries on the More page are announced with their titles and descriptions instead of as unnamed buttons. In the settings panels, VoiceOver reads the name of each switch, pop-up button and text field. In the module list, each module is announced as a group named after the module, and its checkbox is announced with the module's name instead of \"Enabled\". VO-Shift-M opens a module's shortcut menu, and its commands are also in the VoiceOver Actions rotor.",
         "Fixed a Mac acting as a gateway no longer forwarding traffic for its LAN clients on macOS 14 when Enhanced Mode started with VIF Lockdown routes already in place, for example after an update relaunch. Updating the Surge Helper asks for an administrator password once.",
         "The More menu on the main screen has a new Diagnostic Settings submenu with Log Level and Log File Size Limit, and the Play/Pause action sheet offers the same choices. You can now collect a verbose log from the Apple TV again. The settings are stored on the Apple TV, and a running engine applies them right away."
-      ],
-      "platform": "Engine"
+      ]
     },
     {
       "id": "SurgeTestFlightFeed/483",
       "date": "2026-12-08",
       "title": "Beta Updates",
+      "platform": "Engine",
       "items": [
         "Fixed a rule set matching nothing after a rule that uses its file was changed from DOMAIN-SET to RULE-SET, or the other way around, even after restarting or updating the set. The rule set is now indexed again for its new type, which also repairs rule sets already affected.",
         "Fixed saving a profile moving a comment, and every comment after it, to the end of its section. This could happen after turning a [General] option off and on in the same edit, with a key written twice, or around a removed option such as loglevel. Comments, section headings and blank lines now stay with their settings.",
@@ -190,8 +191,7 @@
         "Dropbox sync no longer stops after a failure. It retries, and it syncs again when the network connection comes back.",
         "Fixed Dropbox syncs started in the background timing out and showing up as Dropbox errors. Those syncs now wait until Surge returns to the foreground.",
         "Fixed files uploaded or removed while the iCloud account was changing being dropped, so that the next sync could treat a file as deleted in iCloud."
-      ],
-      "platform": "Engine"
+      ]
     },
     {
       "id": "SurgeTestFlightFeed/482",
@@ -209,6 +209,7 @@
       "id": "SurgeTestFlightFeed/481",
       "date": "2026-12-07",
       "title": "• A policy group tile's menu now has Show All Policies, which opens a window that lists every policy of the group as tiles, including the policies of an external group (policy-path), which never appeared on the Proxy page. In the window you can filter by name, test all the policies shown, and open Diagnostics for a proxy. It stays responsive with thousands of policies. Opening Proxy Diagnostics from a tile now selects that policy.",
+      "platform": "iOS",
       "items": [
         "The External Resource list's right-click menu adds View Content, which opens the file in a read-only, searchable window, and Reveal in Finder. Remote resources also offer Copy URL. Local resources now have a menu too.",
         "Local DNS Mapping settings can now map a domain to a DNS script, chosen from the profile's dns scripts, matching Surge iOS. Fixed editing an existing script mapping failing with an invalid value error.",
@@ -232,28 +233,28 @@
         "Fixed the policy group cards waiting about a second before paging after a card's menu closed, and a page sliding under a card's menu.",
         "Fixed a deleted row briefly reappearing while swiping to delete in Version History.",
         "Updating a linked profile without a #!MANAGED-CONFIG line now explains why it cannot be updated instead of showing an empty message."
-      ],
-      "platform": "iOS"
+      ]
     },
     {
       "id": "SurgeTestFlightFeed/480",
       "date": "2026-12-07",
       "title": "Beta Updates",
+      "platform": "Engine",
       "items": [
-        "TrustTunnel proxies have a new client-random-prefix parameter, written as client-random-prefix=<hex>[/<mask>], for servers that admit clients by a client random prefix. The TLS client random starts with that prefix in every bit the mask sets, over both HTTP/2 and HTTP/3. TrustTunnel share links with a client random prefix now import instead of being rejected. It cannot be combined with client-random-auth-key; when a share link has both, the auth key is kept. The Mac and iOS proxy editors offer the field, and sanitized profiles mask the prefix.",
+        "TrustTunnel proxies have a new client-random-prefix parameter, written as client-random-prefix=\u003chex\u003e[/\u003cmask\u003e], for servers that admit clients by a client random prefix. The TLS client random starts with that prefix in every bit the mask sets, over both HTTP/2 and HTTP/3. TrustTunnel share links with a client random prefix now import instead of being rejected. It cannot be combined with client-random-auth-key; when a share link has both, the auth key is kept. The Mac and iOS proxy editors offer the field, and sanitized profiles mask the prefix.",
         "Copy Proxy Line, in a proxy's right-click menu on Mac and its touch-and-hold menu in the iOS policy group list, copies the proxy's profile line with its credentials. Surge can import that line as a share link, or you can paste it into another profile's [Proxy] section. It is offered only for proxies in your own profile, not a managed or enterprise one. It is not offered for WireGuard, Tailscale, external program and Ponte device proxies, or for proxies that use a keystore item.",
         "[Proxy] and [Proxy Group] sections that mix their own lines with #!include now stay editable when every included file is local and writable. An edited entry is saved back to the file it came from, new entries go to the main profile, and comments stay with their own file.",
         "Idle QUIC connections forwarded through the virtual network interface are now kept for 180 seconds instead of 60. This fixes stalls when an app such as one using Apple's QUIC stack resumes a quiet connection to a server that routes by address and port.",
         "Fixed a closed port on a Tailscale or WireGuard peer being reported as \"Proxy encountered a fatal error: Connection refused\", with a notification and the policy marked as failed, even though the tunnel was working. The request still fails at once.",
         "Fixed testing this device's own DEVICE policy failing with \"Can't start Ponte to self device\". It now counts as reachable, so url-test and fallback groups no longer treat it as down.",
         "Fixed the latency test dropping the query string from a test-url or proxy-test-url and decoding percent-escapes in its path. The Host header now also includes a port written in the URL, and IPv6 addresses are put in brackets."
-      ],
-      "platform": "Engine"
+      ]
     },
     {
       "id": "SurgeTestFlightFeed/479",
       "date": "2026-12-04",
       "title": "Beta Updates",
+      "platform": "Engine",
       "items": [
         "VLESS proxies with REALITY can now verify the server's ML-DSA-65 handshake signature with the new reality-mldsa65-verify parameter. When it is set, a missing or mismatched signature fails the connection. Share links map pqv to it, and the Mac and iOS proxy editors offer it as ML-DSA-65 Public Key.",
         "TLS now also offers the P-384 and P-521 key exchange groups by default, matching Chromium and Apple. This fixes MitM failing with a handshake error on sites that accept only one of these curves, even though the app itself could connect to them directly. TLS 1.3 connections are unchanged.",
@@ -272,8 +273,7 @@
         "Filters in Recent Requests can now be reordered: long-press a filter and drag it along the bar. The new order is saved.",
         "Fixed the external controller, HTTP API and Wi-Fi Access staying on an outdated Wi-Fi address, or on none at all, after Surge suspended on a network, for example when joining a suspended Wi-Fi network from cellular.",
         "Fixed the app sometimes hanging at launch or when returning to the foreground."
-      ],
-      "platform": "Engine"
+      ]
     },
     {
       "id": "SurgeTestFlightFeed/478",
@@ -288,6 +288,7 @@
       "id": "SurgeTestFlightFeed/476",
       "date": "2026-12-01",
       "title": "Beta Updates",
+      "platform": "Engine",
       "items": [
         "Fixed DNS-over-HTTP/3 servers stopping answering after Surge had been running for a while: once enough lookups added up, every later query hung.",
         "Fixed XHTTP over HTTP/3 sometimes losing the end of a response. Also fixed VLESS Encryption connections all failing with \"Read stream EOF\" after the server rejected a stale 0-RTT ticket. Surge now discards the ticket and connects again.",
@@ -295,13 +296,13 @@
         "Fixed a crash with HTTP/2 connections, such as TrustTunnel and HTTP/2 CONNECT proxies, when the connection dropped while data was being sent.",
         "Traffic through a plain alias of DIRECT, such as On = direct, is now counted as DIRECT traffic in the traffic statistics, such as the iOS home usage card. Before, it was counted as proxy traffic. The request list still shows the alias name.",
         "Fixed the app sometimes hanging at launch or when returning to the foreground."
-      ],
-      "platform": "Engine"
+      ]
     },
     {
       "id": "SurgeTestFlightFeed/475",
       "date": "2026-11-30",
       "title": "• Rule sheets now have a Fields / Text switch for editing a rule as it is written in the profile, with parse errors shown before saving. Rules with no field editor, such as SCRIPT, SRC-PORT and MAC-ADDRESS, and rules whose policy is not in the policy menu, such as REJECT-DROP, now open as text instead of ignoring the double click or replacing the policy.",
+      "platform": "iOS",
       "items": [
         "Fixed editing a disabled logical rule or ruleset in the rule sheet enabling it again.",
         "Fixed the rule sheet's options being cut off by the button bar. The sheet now sizes to its content.",
@@ -315,7 +316,7 @@
         "Fixed the buttons of the keystore sheet opened from the MitM page not working.",
         "Failures to generate a CA or to add a keystore item to the keychain are now reported.",
         "When the release notes in the update window fail to load, the window now shows the error and a Try Again link instead of a blank area.",
-        "Battery diagnostics: a new switch in More > Diagnostic records what Surge does in the background. It is off by default and turns itself off after 7 days. The new Battery Usage page explains them: Surge's CPU energy, the device's standby figures, what woke the device and Surge's background tasks. Scripts are listed as scheduled, triggered by traffic or other, with their runs, total run time and timeouts.",
+        "Battery diagnostics: a new switch in More \u003e Diagnostic records what Surge does in the background. It is off by default and turns itself off after 7 days. The new Battery Usage page explains them: Surge's CPU energy, the device's standby figures, what woke the device and Surge's background tasks. Scripts are listed as scheduled, triggered by traffic or other, with their runs, total run time and timeouts.",
         "Icons are now the same for the same feature across the app, its widgets and Surge tvOS, including external resources, scripting, Rewrite, MitM, Kill, Replay, Add Rule and Latency Benchmark.",
         "Fixed edits from MCP and the controller being refused with \"more than 200 files and folders\" when iCloud Drive was on and Surge was started from the VPN settings or On Demand, or was already running when iCloud Drive was turned on.",
         "Fixed SSID suspend ending when iOS briefly failed to report the current Wi-Fi network, so Surge stayed active until the network changed again, for example when cellular data was toggled.",
@@ -324,18 +325,18 @@
         "Fixed the category bar on the policy group card pages scrolling back to the start after switching categories, which hid the selected category.",
         "Icons now match Surge iOS, including external resources on the start page, MitM and Rewrite.",
         "Sync other improvements from iOS."
-      ],
-      "platform": "iOS"
+      ]
     },
     {
       "id": "SurgeTestFlightFeed/474",
       "date": "2026-11-30",
       "title": "Beta Updates",
+      "platform": "Engine",
       "items": [
         "New Web Dashboard: the dashboard served at /web/ by the HTTP API is rewritten from scratch and replaces yasd. It covers policies, requests, traffic, HTTP capture, rules (with editing), DNS, modules, scripts, profile, external resources, devices and settings. New HTTP API endpoint GET /v1/traffic/speed returns the current speed and its last minute. The profile section endpoints of the HTTP API now also work on iOS and tvOS.",
         "The log level, log file size limit, CPU and memory debug options and Ponte debug notifications are now settings of each device, not of the profile, so a synced, shared or managed profile no longer applies them to every device. The loglevel, log-file-size-limit, debug-cpu-usage and debug-memory-usage profile keys are ignored and removed when the profile is saved. Set them in the new Diagnostic Settings tab in Settings on Mac or the Diagnostic page under More on iOS, with surge-cli diagnostic-setting, GET/POST /v1/diagnostic-settings in the HTTP API, or the MCP tools. A log level changed with set-log-level is now kept, and invalid levels are rejected.",
         "New magic-dns-short-name option for Tailscale policies, also a MagicDNS Short Names switch in the Mac and iOS editors: bare node names such as nas resolve and route through the tailnet, not only full MagicDNS names. It is off by default, because a node's name would take over the same bare name on your LAN.",
-        "Newly generated MitM CAs now use an ECDSA P-256 key instead of RSA-2048 and are named \"Surge Generated CA <ID> (ECDSA P-256)\". Host certificates use the same key type as the CA, so existing RSA CAs work as before.",
+        "Newly generated MitM CAs now use an ECDSA P-256 key instead of RSA-2048 and are named \"Surge Generated CA \u003cID\u003e (ECDSA P-256)\". Host certificates use the same key type as the CA, so existing RSA CAs work as before.",
         "Keystore items can now be exported as files, with a save panel on Mac and the share sheet on iOS. The PKCS #12 passphrase is shown.",
         "Fixed generating or importing a MitM CA leaving the old CA in use when the profile referenced a keystore CA with ca-keystore-name.",
         "SSH policies now prefer the post-quantum hybrid key exchange mlkem768x25519-sha256 (the OpenSSH 10 default), and fall back to curve25519-sha256 for servers that don't support it.",
@@ -347,18 +348,18 @@
         "The latency test of a DEVICE policy now pings the device over the same LAN or Internet path a connection would use, so the result can be compared with WireGuard and Tailscale latency. Previously it set up a full Ponte connection and made an HTTP request.",
         "When a #!include URL has not been downloaded yet, the error now names the URL and says how to download it, instead of just \"Linked profile not ready\".",
         "Large remote icons, such as policy group icons from big icon sets, are now scaled down when they are loaded and cached, and only a few are downloaded from each host at a time. This fixes the icon picker lagging and crashing with large icon sets. Animated images keep their animation on Mac."
-      ],
-      "platform": "Engine"
+      ]
     },
     {
       "id": "SurgeTestFlightFeed/473",
       "date": "2026-11-30",
       "title": "Beta Updates",
+      "platform": "Engine",
       "items": [
         "New Web Dashboard: the dashboard served at /web/ by the HTTP API is rewritten from scratch and replaces yasd. It covers policies, requests, traffic, HTTP capture, rules (with editing), DNS, modules, scripts, profile, external resources, devices and settings. New HTTP API endpoint GET /v1/traffic/speed returns the current speed and its last minute. The profile section endpoints of the HTTP API now also work on iOS and tvOS.",
         "The log level, log file size limit, CPU and memory debug options and Ponte debug notifications are now settings of each device, not of the profile, so a synced, shared or managed profile no longer applies them to every device. The loglevel, log-file-size-limit, debug-cpu-usage and debug-memory-usage profile keys are ignored and removed when the profile is saved. Set them in the new Diagnostic Settings tab in Settings on Mac or the Diagnostic page under More on iOS, with surge-cli diagnostic-setting, GET/POST /v1/diagnostic-settings in the HTTP API, or the MCP tools. A log level changed with set-log-level is now kept, and invalid levels are rejected.",
         "New magic-dns-short-name option for Tailscale policies, also a MagicDNS Short Names switch in the Mac and iOS editors: bare node names such as nas resolve and route through the tailnet, not only full MagicDNS names. It is off by default, because a node's name would take over the same bare name on your LAN.",
-        "Newly generated MitM CAs now use an ECDSA P-256 key instead of RSA-2048 and are named \"Surge Generated CA <ID> (ECDSA P-256)\". Host certificates use the same key type as the CA, so existing RSA CAs work as before.",
+        "Newly generated MitM CAs now use an ECDSA P-256 key instead of RSA-2048 and are named \"Surge Generated CA \u003cID\u003e (ECDSA P-256)\". Host certificates use the same key type as the CA, so existing RSA CAs work as before.",
         "Keystore items can now be exported as files, with a save panel on Mac and the share sheet on iOS. The PKCS #12 passphrase is shown.",
         "Fixed generating or importing a MitM CA leaving the old CA in use when the profile referenced a keystore CA with ca-keystore-name.",
         "SSH policies now prefer the post-quantum hybrid key exchange mlkem768x25519-sha256 (the OpenSSH 10 default), and fall back to curve25519-sha256 for servers that don't support it.",
@@ -370,8 +371,7 @@
         "The latency test of a DEVICE policy now pings the device over the same LAN or Internet path a connection would use, so the result can be compared with WireGuard and Tailscale latency. Previously it set up a full Ponte connection and made an HTTP request.",
         "When a #!include URL has not been downloaded yet, the error now names the URL and says how to download it, instead of just \"Linked profile not ready\".",
         "Large remote icons, such as policy group icons from big icon sets, are now scaled down when they are loaded and cached, and only a few are downloaded from each host at a time. This fixes the icon picker lagging and crashing with large icon sets. Animated images keep their animation on Mac."
-      ],
-      "platform": "Engine"
+      ]
     },
     {
       "id": "SurgeTestFlightFeed/472",
@@ -388,6 +388,7 @@
       "id": "SurgeTestFlightFeed/471",
       "date": "2026-11-26",
       "title": "Beta Updates",
+      "platform": "Engine",
       "items": [
         "WireGuard sections can now take their private key from the keystore with private-key-keystore-name instead of writing private-key inline. The key stays in the device's keychain and out of the profile, so a profile synced across devices can use a different key on each one. The Mac and iOS Keystore screens can add a WireGuard private key and show its public key, and the WireGuard editors can pick it. If the key can't be read, for example before the device is first unlocked, the error names the keystore item and the policy tries again on its next connection or test.",
         "New listen-port option for Tailscale sections, also available in the Mac and iOS editors: Surge's direct UDP connections use this port instead of a random one, so a router without UPnP can keep a fixed port forwarding rule for them. If the port can't be used, Surge falls back to a random port and shows a warning.",
@@ -397,13 +398,13 @@
         "The Modules page again shows each category on its own collapsible card by default, headed by its title and the number of enabled modules. Tap the header to fold or unfold the card; folded categories are remembered. The category bar is still available under Show Categories As in the More menu.",
         "Events, network diagnostics and Ponte diagnostics now follow the language chosen for Surge in Settings, instead of the system language.",
         "Fixed the full-size policy group cards overflowing under the vertical status bar on iPhone Duo."
-      ],
-      "platform": "Engine"
+      ]
     },
     {
       "id": "SurgeTestFlightFeed/470",
       "date": "2026-11-25",
       "title": "Beta Updates",
+      "platform": "Engine",
       "items": [
         "[Map Local] rules whose data is a remote file now support update-interval, like RULE-SET: 0 keeps the 24-hour default and a negative value disables automatic updates. Previously the file always refreshed every 24 hours and the option was dropped when the rule was saved. Both editors offer the interval for remote files.",
         "Fixed script-update-interval=-1 (Disable in the iOS script editor) no longer stopping remote script updates.",
@@ -420,13 +421,13 @@
         "Fixed a vertical scroll on the Profile and Modules pages sometimes being taken as a category swipe, so the list did not scroll until the finger was lifted.",
         "Fixed a policy group icon sometimes being replaced by an oversized remote image on first load.",
         "Fixed picking an encoding in the text viewer not closing the picker or updating its check mark."
-      ],
-      "platform": "Engine"
+      ]
     },
     {
       "id": "SurgeTestFlightFeed/469",
       "date": "2026-11-24",
       "title": "Beta Updates",
+      "platform": "Engine",
       "items": [
         "Fixed requests to a Tailscale or WireGuard peer on a port that refuses connections waiting out the setup timeout (20 seconds for Tailscale) and then failing with 503. They now fail right away with \"Connection refused\". With prefer-ipv6, this affected every request to a peer service that listens only on IPv4.",
         "Tailscale now warns when a DNS server, such as dns-server, a resolver from the tailnet or a Split DNS nameserver, cannot be reached through any peer, subnet route or selected exit node. Previously, queries to such a server only timed out after 5 seconds. The warning names the unreachable servers and goes away once they become reachable.",
@@ -434,8 +435,7 @@
         "Outgoing TCP connections use BSD sockets again instead of Network.framework, which limited each connection's receive buffer to about 7 MB and could halve single-connection download speed on high-latency paths. Heavy multi-connection traffic still can't exhaust the kernel's network buffers: when a client reads more slowly than the server sends, Surge now limits how much data waits in the kernel. Activity Monitor no longer counts that TCP buffer memory under Surge.",
         "Fixed a crash when opening the proxy editor.",
         "Fixed black notches on the policy group cards below an expanded card in the card style."
-      ],
-      "platform": "Engine"
+      ]
     },
     {
       "id": "SurgeTestFlightFeed/468",
@@ -456,6 +456,7 @@
       "id": "SurgeTestFlightFeed/467",
       "date": "2026-11-23",
       "title": "Beta Updates",
+      "platform": "Engine",
       "items": [
         "The ecn parameter now also applies to TCP proxies on macOS 15 and later and iOS 18 and later: ecn=true or ecn=false turns ECN on or off for the connection to the server, and Auto leaves it to the system.",
         "Fixed connections that closed normally being listed as failed with \"Reset by client\" or \"Reset by remote\" since 6.12.0.",
@@ -475,8 +476,7 @@
         "Because the TCP buffers of these connections now live in Surge's own process rather than in the kernel, Activity Monitor attributes that memory to Surge. Surge's memory usage may therefore appear higher than before, but the system's total memory usage has not changed; the same memory is simply counted under Surge instead of the kernel.",
         "The ECN option in the proxy editor is now an Auto / On / Off choice and is available for TCP proxies on macOS 15 and later. Fixed Auto showing as on and any click writing an explicit ecn.",
         "Fixed updates failing to install with a timeout, for example while a macOS update was pending."
-      ],
-      "platform": "Engine"
+      ]
     },
     {
       "id": "SurgeTestFlightFeed/466",
@@ -496,6 +496,7 @@
       "id": "SurgeTestFlightFeed/465",
       "date": "2026-11-19",
       "title": "Beta Updates",
+      "platform": "Engine",
       "items": [
         "Smart Group improvements",
         "Steadier exits: a site stays on the policy it is using unless another one is clearly faster, and connections opened to a new site at the same moment use the same policy.",
@@ -518,8 +519,7 @@
         "The proxy editor has new Client Fingerprint and ECH Configuration options.",
         "Fixed hybrid sending encrypted DNS queries directly over cellular, bypassing the route chosen by the rules, when encrypted-dns-follow-outbound-mode is enabled.",
         "Fixed the Face ID overlay flashing white over the launch screen in Dark Mode."
-      ],
-      "platform": "Engine"
+      ]
     },
     {
       "id": "SurgeTestFlightFeed/464",
