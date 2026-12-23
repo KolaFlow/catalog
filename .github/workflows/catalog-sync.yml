@@ -99,9 +99,16 @@ jobs:
       - name: 同步分片索引到 catalog/dist/（有变化才提交）
         run: |
           set -euo pipefail
+          mkdir -p catalog/dist
+          if [ -f catalog/dist/dead-links.json ]; then
+            cp catalog/dist/dead-links.json "${RUNNER_TEMP}/dead-links.json.bak"
+          fi
           rm -rf catalog/dist
           mkdir -p catalog/dist
           cp -r "${RUNNER_TEMP}/catalog-snapshot/." catalog/dist/
+          if [ -f "${RUNNER_TEMP}/dead-links.json.bak" ]; then
+            cp "${RUNNER_TEMP}/dead-links.json.bak" catalog/dist/dead-links.json
+          fi
           git add -A catalog/dist
           if git diff --cached --quiet; then
             echo "索引无变化，跳过提交"
@@ -122,9 +129,15 @@ jobs:
             echo "推送失败，拉取最新 main 并用本次已校验产物覆盖 catalog/dist/ 后重试（${attempt}/3）"
             git fetch origin main
             git reset --hard origin/main
+            if [ -f catalog/dist/dead-links.json ]; then
+              cp catalog/dist/dead-links.json "${RUNNER_TEMP}/dead-links.json.bak"
+            fi
             rm -rf catalog/dist
             mkdir -p catalog/dist
             cp -r "${RUNNER_TEMP}/catalog-snapshot/." catalog/dist/
+            if [ -f "${RUNNER_TEMP}/dead-links.json.bak" ]; then
+              cp "${RUNNER_TEMP}/dead-links.json.bak" catalog/dist/dead-links.json
+            fi
             git add -A catalog/dist
             if git diff --cached --quiet; then
               echo "与远端最新索引一致，跳过提交"
