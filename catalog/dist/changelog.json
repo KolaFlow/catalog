@@ -1,6 +1,24 @@
 {
   "events": [
     {
+      "categoryId": "utility",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-24T17:58:12Z",
+      "commitMessage": "创建 naruto-checkin.sgmodule",
+      "commitUrl": "https://github.com/ouyubaixibao/Surge/commit/9a46fce7375a43e943fe49024dcee38429dc3f07",
+      "detectedAt": "2026-12-24T18:59:59Z",
+      "fieldsChanged": [],
+      "id": "ouyubaixibao-surge:naruto-checkin",
+      "kind": "added",
+      "name": "火影忍者福利站签到",
+      "rawUrl": "https://raw.githubusercontent.com/ouyubaixibao/Surge/main/naruto-checkin.sgmodule",
+      "sourceId": "ouyubaixibao-surge",
+      "sourceName": "ouyubaixibao · Surge",
+      "sourceUrl": "https://github.com/ouyubaixibao/Surge",
+      "updatedAt": "2026-12-24T17:58:12Z",
+      "version": ""
+    },
+    {
       "categoryId": "network",
       "changeSummary": "新增收录",
       "commitDate": "2026-12-24T14:43:16Z",
@@ -837,6 +855,9 @@
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2025-07-16T10:24:00Z",
+      "commitMessage": "Bug fixes and improvements.",
+      "commitUrl": "https://github.com/BlackSpacee/Surge/commit/0b9d855b66bca4585cf0206080bb2ba2fff8ff77",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -855,6 +876,9 @@
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-08-11T06:48:53Z",
+      "commitMessage": "Release",
+      "commitUrl": "https://github.com/BlackSpacee/Surge/commit/63f60b2a2c76fa5fca2800d9f217f91adb8bdafe",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -873,6 +897,9 @@
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-08-11T06:48:53Z",
+      "commitMessage": "Release",
+      "commitUrl": "https://github.com/BlackSpacee/Surge/commit/63f60b2a2c76fa5fca2800d9f217f91adb8bdafe",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -891,6 +918,9 @@
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-08-11T06:48:53Z",
+      "commitMessage": "Release",
+      "commitUrl": "https://github.com/BlackSpacee/Surge/commit/63f60b2a2c76fa5fca2800d9f217f91adb8bdafe",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -909,6 +939,9 @@
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-08-11T06:48:53Z",
+      "commitMessage": "Release",
+      "commitUrl": "https://github.com/BlackSpacee/Surge/commit/63f60b2a2c76fa5fca2800d9f217f91adb8bdafe",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -927,6 +960,9 @@
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-08-11T06:48:53Z",
+      "commitMessage": "Release",
+      "commitUrl": "https://github.com/BlackSpacee/Surge/commit/63f60b2a2c76fa5fca2800d9f217f91adb8bdafe",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -945,6 +981,9 @@
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-08-11T06:48:53Z",
+      "commitMessage": "Release",
+      "commitUrl": "https://github.com/BlackSpacee/Surge/commit/63f60b2a2c76fa5fca2800d9f217f91adb8bdafe",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -963,6 +1002,9 @@
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-08-11T06:48:53Z",
+      "commitMessage": "Release",
+      "commitUrl": "https://github.com/BlackSpacee/Surge/commit/63f60b2a2c76fa5fca2800d9f217f91adb8bdafe",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -981,6 +1023,9 @@
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-08-11T06:48:53Z",
+      "commitMessage": "Release",
+      "commitUrl": "https://github.com/BlackSpacee/Surge/commit/63f60b2a2c76fa5fca2800d9f217f91adb8bdafe",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -999,6 +1044,9 @@
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-08-11T06:48:53Z",
+      "commitMessage": "Release",
+      "commitUrl": "https://github.com/BlackSpacee/Surge/commit/63f60b2a2c76fa5fca2800d9f217f91adb8bdafe",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -1017,6 +1065,9 @@
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-08-11T06:48:53Z",
+      "commitMessage": "Release",
+      "commitUrl": "https://github.com/BlackSpacee/Surge/commit/63f60b2a2c76fa5fca2800d9f217f91adb8bdafe",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -1035,6 +1086,9 @@
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-08-11T06:48:53Z",
+      "commitMessage": "Release",
+      "commitUrl": "https://github.com/BlackSpacee/Surge/commit/63f60b2a2c76fa5fca2800d9f217f91adb8bdafe",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -1053,6 +1107,9 @@
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-08-11T06:48:53Z",
+      "commitMessage": "Release",
+      "commitUrl": "https://github.com/BlackSpacee/Surge/commit/63f60b2a2c76fa5fca2800d9f217f91adb8bdafe",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -1071,6 +1128,9 @@
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-08-11T06:48:53Z",
+      "commitMessage": "Release",
+      "commitUrl": "https://github.com/BlackSpacee/Surge/commit/63f60b2a2c76fa5fca2800d9f217f91adb8bdafe",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -1089,6 +1149,9 @@
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-08-11T06:48:53Z",
+      "commitMessage": "Release",
+      "commitUrl": "https://github.com/BlackSpacee/Surge/commit/63f60b2a2c76fa5fca2800d9f217f91adb8bdafe",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -1107,6 +1170,9 @@
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-08-11T06:48:53Z",
+      "commitMessage": "Release",
+      "commitUrl": "https://github.com/BlackSpacee/Surge/commit/63f60b2a2c76fa5fca2800d9f217f91adb8bdafe",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -1125,6 +1191,9 @@
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-08-11T06:48:53Z",
+      "commitMessage": "Release",
+      "commitUrl": "https://github.com/BlackSpacee/Surge/commit/63f60b2a2c76fa5fca2800d9f217f91adb8bdafe",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -1143,6 +1212,9 @@
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-08-11T06:48:53Z",
+      "commitMessage": "Release",
+      "commitUrl": "https://github.com/BlackSpacee/Surge/commit/63f60b2a2c76fa5fca2800d9f217f91adb8bdafe",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -1161,6 +1233,9 @@
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-08-11T06:48:53Z",
+      "commitMessage": "Release",
+      "commitUrl": "https://github.com/BlackSpacee/Surge/commit/63f60b2a2c76fa5fca2800d9f217f91adb8bdafe",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -1179,6 +1254,9 @@
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-08-11T06:48:53Z",
+      "commitMessage": "Release",
+      "commitUrl": "https://github.com/BlackSpacee/Surge/commit/63f60b2a2c76fa5fca2800d9f217f91adb8bdafe",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -1197,6 +1275,9 @@
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-08-11T06:48:53Z",
+      "commitMessage": "Release",
+      "commitUrl": "https://github.com/BlackSpacee/Surge/commit/63f60b2a2c76fa5fca2800d9f217f91adb8bdafe",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -1215,6 +1296,9 @@
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-08-11T06:48:53Z",
+      "commitMessage": "Release",
+      "commitUrl": "https://github.com/BlackSpacee/Surge/commit/63f60b2a2c76fa5fca2800d9f217f91adb8bdafe",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -1233,6 +1317,9 @@
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-08-11T06:48:53Z",
+      "commitMessage": "Release",
+      "commitUrl": "https://github.com/BlackSpacee/Surge/commit/63f60b2a2c76fa5fca2800d9f217f91adb8bdafe",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -1251,6 +1338,9 @@
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-08-11T06:48:53Z",
+      "commitMessage": "Release",
+      "commitUrl": "https://github.com/BlackSpacee/Surge/commit/63f60b2a2c76fa5fca2800d9f217f91adb8bdafe",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -1269,6 +1359,9 @@
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-08-11T06:48:53Z",
+      "commitMessage": "Release",
+      "commitUrl": "https://github.com/BlackSpacee/Surge/commit/63f60b2a2c76fa5fca2800d9f217f91adb8bdafe",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -1287,6 +1380,9 @@
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-08-11T06:48:53Z",
+      "commitMessage": "Release",
+      "commitUrl": "https://github.com/BlackSpacee/Surge/commit/63f60b2a2c76fa5fca2800d9f217f91adb8bdafe",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -1305,6 +1401,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -1323,6 +1422,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -1341,6 +1443,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -1359,6 +1464,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -1377,6 +1485,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -1395,6 +1506,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -1413,6 +1527,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -1431,6 +1548,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -1449,6 +1569,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -1467,6 +1590,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -1485,6 +1611,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -1503,6 +1632,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -1521,6 +1653,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -9095,26 +9230,8 @@
       "sourceUrl": "https://github.com/fmz200/wool_scripts",
       "updatedAt": "2026-11-11",
       "version": ""
-    },
-    {
-      "categoryId": "adblock",
-      "changeSummary": "仅说明信息变化",
-      "detectedAt": "2026-12-24T17:19:31Z",
-      "fieldsChanged": [
-        "updatedAt"
-      ],
-      "id": "fmz200:surge--module--split--parts--sfbest",
-      "kind": "updated",
-      "name": "顺丰优选",
-      "prevVersion": "",
-      "rawUrl": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Surge/module/split/partS/SFBest.sgmodule",
-      "sourceId": "fmz200",
-      "sourceName": "fmz200",
-      "sourceUrl": "https://github.com/fmz200/wool_scripts",
-      "updatedAt": "2026-11-11",
-      "version": ""
     }
   ],
-  "generatedAt": "2026-12-24T17:19:31Z",
+  "generatedAt": "2026-12-24T18:59:59Z",
   "schemaVersion": 1
 }
