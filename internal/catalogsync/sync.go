@@ -12,6 +12,7 @@ import (
 	"errors"
 	"fmt"
 	"io"
+	"math"
 	"net/http"
 	"net/url"
 	"os"
@@ -65,7 +66,8 @@ var (
 	headerRe      = regexp.MustCompile(`^#!([a-zA-Z0-9_-]+)\s*=\s*(.*)$`)
 	sectionRe     = regexp.MustCompile(`^\[([^\]]+)\]\s*$`)
 	safeSlugRe    = regexp.MustCompile(`[^a-z0-9._-]+`)
-	tagSplitRe    = regexp.MustCompile(`[,，]`)
+	dateISOExtractRe = regexp.MustCompile(`\b(20\d{2})[-/.](0?[1-9]|1[0-2])[-/.](0?[1-9]|[12]\d|3[01])\b`)
+	tagSplitRe       = regexp.MustCompile(`[,，]`)
 	sha256HexRe   = regexp.MustCompile(`^[0-9a-f]{64}$`)
 	riskCookieRe  = regexp.MustCompile(`(?i)(?:cookie\s*(?:抓取|捕获|获取)|(?:抓取|获取|捕获)\s*(?:cookie|token|令牌|凭据)|boxjs|token\s*(?:抓取|捕获)|cookie_capture)`)
 	riskUnlockRe  = regexp.MustCompile(`(?i)(?:解锁|unlock|内购|收据校验|会员伪装|破解|(?:^|[\s\-_])(?:vip|svip|pro)\s*(?:解锁|增强)|product\s*status)`)
@@ -222,6 +224,53 @@ func escapePathSegments(relPath string) string {
 }
 
 // ParseSGModule extracts pure metadata from a Surge .sgmodule file.
+func normalizeVersion(raw string) string {
+	v := strings.TrimSpace(raw)
+	if v == "" {
+		return ""
+	}
+	lower := strings.ToLower(v)
+	if lower == "unknown" || lower == "n/a" || lower == "none" || lower == "-" {
+		return ""
+	}
+	for len(v) > 1 && (v[0] == 'v' || v[0] == 'V') && (v[1] == 'v' || v[1] == 'V' || (v[1] >= '0' && v[1] <= '9')) {
+		v = v[1:]
+	}
+	return strings.TrimSpace(v)
+}
+
+func normalizeDate(raw string) string {
+	s := strings.TrimSpace(raw)
+	if s == "" {
+		return ""
+	}
+	m := dateISOExtractRe.FindStringSubmatch(s)
+	if m == nil {
+		return ""
+	}
+	y, mo, d := m[1], m[2], m[3]
+	if len(mo) == 1 {
+		mo = "0" + mo
+	}
+	if len(d) == 1 {
+		d = "0" + d
+	}
+	return y + "-" + mo + "-" + d
+}
+
+func cleanAuthor(raw, fallback string) string {
+	s := strings.Join(strings.Fields(raw), " ")
+	s = strings.TrimLeft(s, "@ ")
+	if s == "" {
+		return strings.TrimSpace(fallback)
+	}
+	lower := strings.ToLower(s)
+	if lower == "unknown" || lower == "n/a" || lower == "-" || lower == "none" {
+		return strings.TrimSpace(fallback)
+	}
+	return s
+}
+
 func ParseSGModule(text, relPath string, cfg SourceConfig, fetchedAt, blobSHA string) map[string]any {
 	headers := make(map[string]string)
 	seenSections := make(map[string]bool)
@@ -343,7 +392,7 @@ func ParseSGModule(text, relPath string, cfg SourceConfig, fetchedAt, blobSHA st
 		"sourceName":     cfg.Name,
 		"name":           name,
 		"description":    headers["desc"],
-		"author":         firstNonEmpty(headers["author"], owner),
+		"author":         cleanAuthor(headers["author"], owner),
 		"maintainer":     owner,
 		"rawCategory":    headers["category"],
 		"tags":           tags,
@@ -351,8 +400,8 @@ func ParseSGModule(text, relPath string, cfg SourceConfig, fetchedAt, blobSHA st
 		"canonicalUrl":   fmt.Sprintf("https://github.com/%s/blob/%s/%s", cfg.Repo, quotedBranch, quotedPath),
 		"rawUrl":         fmt.Sprintf("https://raw.githubusercontent.com/%s/%s/%s", cfg.Repo, quotedBranch, quotedPath),
 		"avatarOwner":    owner,
-		"version":        headers["version"],
-		"updatedAt":      "",
+		"version":        normalizeVersion(firstNonEmpty(headers["version"], headers["ver"])),
+		"updatedAt":      normalizeDate(firstNonEmpty(headers["date"], firstNonEmpty(headers["updated"], headers["update"]))),
 		"fetchedAt":      fetchedAt,
 		"platforms":      platforms,
 		"requirements":   requirements,
@@ -760,6 +809,9 @@ func BuildSnapshot(opts BuildOptions) (*IndexDoc, error) {
 	fallbackSources := []string{}
 	unmappedCount := 0
 	totalModules := 0
+	withVersionCount := 0
+	withDateCount := 0
+	withAuthorCount := 0
 	seenIDs := make(map[string]bool)
 	metaByID := make(map[string]map[string][]string)
 	urlSet := make(map[string]struct{})
@@ -811,6 +863,15 @@ func BuildSnapshot(opts BuildOptions) (*IndexDoc, error) {
 				unmappedCount++
 			}
 			rec["categoryId"] = catID
+			if v, _ := rec["version"].(string); strings.TrimSpace(v) != "" {
+				withVersionCount++
+			}
+			if d, _ := rec["updatedAt"].(string); strings.TrimSpace(d) != "" {
+				withDateCount++
+			}
+			if a, _ := rec["author"].(string); strings.TrimSpace(a) != "" {
+				withAuthorCount++
+			}
 			clean = append(clean, rec)
 		}
 		sort.Slice(clean, func(i, j int) bool {
@@ -907,6 +968,12 @@ func BuildSnapshot(opts BuildOptions) (*IndexDoc, error) {
 		return nil, err
 	}
 
+	pct := func(n, total int) float64 {
+		if total <= 0 {
+			return 0
+		}
+		return math.Round(float64(n)*1000/float64(total)) / 10
+	}
 	auditBytes, err := canonicalJSONBytes(map[string]any{
 		"schemaVersion":   1,
 		"snapshotVersion": snapVer,
@@ -915,6 +982,14 @@ func BuildSnapshot(opts BuildOptions) (*IndexDoc, error) {
 		"unmappedCount":   unmappedCount,
 		"totalModules":    totalModules,
 		"totalSources":    len(inputs),
+		"quality": map[string]any{
+			"withVersion":        withVersionCount,
+			"withDate":           withDateCount,
+			"withAuthor":         withAuthorCount,
+			"versionCoveragePct": pct(withVersionCount, totalModules),
+			"dateCoveragePct":    pct(withDateCount, totalModules),
+			"authorCoveragePct":  pct(withAuthorCount, totalModules),
+		},
 	}, false)
 	if err != nil {
 		return nil, err
