@@ -570,8 +570,17 @@ func TrackUpdates(opts TrackOptions) (TrackResult, error) {
 		status[k] = v
 	}
 	status["schemaVersion"] = 1
+	// A fallback is a completed check, not proof that every source succeeded.
+	lastSuccess := now
+	if len(fallbacks) > 0 {
+		lastSuccess = ""
+		if prior, ok := prevStatus["catalog"].(map[string]any); ok {
+			lastSuccess = strVal(prior, "lastSuccessAt")
+		}
+	}
 	status["catalog"] = map[string]any{
-		"lastSuccessAt":   now,
+		"lastCheckedAt":   now,
+		"lastSuccessAt":   lastSuccess,
 		"snapshotVersion": strVal(idx, "snapshotVersion"),
 		"totalSources":    intFromAny(summary["totalSources"]),
 		"totalModules":    intFromAny(summary["totalModules"]),

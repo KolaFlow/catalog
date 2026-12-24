@@ -57,10 +57,10 @@ jobs:
             --verbose
             --out "$OUT"
           )
-          if [ -f "${PREV}/catalog-index.json" ]; then
-            ARGS+=(--previous-dir "$PREV")
-          elif [ -f "catalog/dist/catalog-index.json" ]; then
+          if [ -f "catalog/dist/catalog-index.json" ]; then
             ARGS+=(--previous-dir "catalog/dist")
+          elif [ -f "${PREV}/catalog-index.json" ]; then
+            ARGS+=(--previous-dir "$PREV")
           fi
           /tmp/feeds "${ARGS[@]}"
           /tmp/feeds catalog-sync verify "$OUT"
@@ -98,8 +98,17 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: 同步分片索引到 catalog/dist/（有变化才提交）
+        id: publish
         run: |
           set -euo pipefail
+          OUT="${RUNNER_TEMP}/catalog-snapshot"
+          /tmp/feeds catalog-sync semantic-digest "$OUT" catalog/sources.json catalog/authors.json > "$OUT/semantic-digest.txt"
+          # Health/audit remain in the run artifact even when no data is published.
+          if [ -f catalog/dist/semantic-digest.txt ] && cmp -s "$OUT/semantic-digest.txt" catalog/dist/semantic-digest.txt; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Business content unchanged; keep published data and record health in artifact."
+            exit 0
+          fi
           mkdir -p catalog/dist
           if [ -f catalog/dist/dead-links.json ]; then
             cp catalog/dist/dead-links.json "${RUNNER_TEMP}/dead-links.json.bak"
@@ -125,10 +134,17 @@ jobs:
 
           for attempt in 1 2 3; do
             if git push; then
+              echo "changed=true" >> "$GITHUB_OUTPUT"
+              echo "producer_sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
               exit 0
             fi
             echo "推送失败，拉取最新 main 并用本次已校验产物覆盖 catalog/dist/ 后重试（${attempt}/3）"
             git fetch origin main
+            # Never publish a payload built against superseded registry or code.
+            if ! git diff --quiet HEAD origin/main -- catalog/sources.json catalog/authors.json catalog/taxonomy.json internal/catalogsync internal/catalogmeta cmd/feeds .github/workflows/catalog-sync.yml; then
+              echo "::error::Catalog inputs changed during build; discard stale snapshot and retry next run"
+              exit 1
+            fi
             git reset --hard origin/main
             if [ -f catalog/dist/dead-links.json ]; then
               cp catalog/dist/dead-links.json "${RUNNER_TEMP}/dead-links.json.bak"
@@ -150,7 +166,9 @@ jobs:
           exit 1
 
       - name: 通知 miniapp-server 拉取最新索引（需配置 SERVER_DISPATCH_TOKEN）
+        if: steps.publish.outputs.changed == 'true'
         env:
+          PRODUCER_SHA: ${{ steps.publish.outputs.producer_sha }}
           DISPATCH_TOKEN: ${{ secrets.SERVER_DISPATCH_TOKEN }}
         run: |
           set -euo pipefail
@@ -166,7 +184,7 @@ jobs:
             -H "Accept: application/vnd.github+json" \
             -H "Authorization: Bearer ${DISPATCH_TOKEN}" \
             https://api.github.com/repos/KolaFlow/miniapp-server/dispatches \
-            -d "{\"event_type\":\"catalog-updated\",\"client_payload\":{\"snapshotVersion\":\"${SNAP}\",\"sources\":${SOURCES},\"totalModules\":${TOTAL},\"producerSha\":\"${GITHUB_SHA}\"}}"; then
+            -d "{\"event_type\":\"catalog-updated\",\"client_payload\":{\"snapshotVersion\":\"${SNAP}\",\"sources\":${SOURCES},\"totalModules\":${TOTAL},\"producerSha\":\"${PRODUCER_SHA}\"}}"; then
             echo "::error title=Catalog dispatch failed::通知 KolaFlow/miniapp-server 失败（snapshotVersion=${SNAP}）。"
             exit 1
           fi

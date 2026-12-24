@@ -28,9 +28,10 @@ import (
 )
 
 const (
-	MaxShardBytes = 512 * 1024
-	MaxJSONBytes  = 4 << 20
-	githubAPIUA   = "KolaFlow-catalog-sync/2.0 (+https://github.com/KolaFlow/catalog)"
+	blobCacheVersion = 2 // bump on changes to parsed metadata semantics
+	MaxShardBytes    = 512 * 1024
+	MaxJSONBytes     = 4 << 20
+	githubAPIUA      = "KolaFlow-catalog-sync/2.0 (+https://github.com/KolaFlow/catalog)"
 )
 
 // ShardFields defines the exact column order required by downstream consumers.
@@ -63,15 +64,15 @@ var ShardFields = []string{
 }
 
 var (
-	headerRe      = regexp.MustCompile(`^#!([a-zA-Z0-9_-]+)\s*=\s*(.*)$`)
-	sectionRe     = regexp.MustCompile(`^\[([^\]]+)\]\s*$`)
-	safeSlugRe    = regexp.MustCompile(`[^a-z0-9._-]+`)
+	headerRe         = regexp.MustCompile(`^#!([a-zA-Z0-9_-]+)\s*=\s*(.*)$`)
+	sectionRe        = regexp.MustCompile(`^\[([^\]]+)\]\s*$`)
+	safeSlugRe       = regexp.MustCompile(`[^a-z0-9._-]+`)
 	dateISOExtractRe = regexp.MustCompile(`\b(20\d{2})[-/.](0?[1-9]|1[0-2])[-/.](0?[1-9]|[12]\d|3[01])\b`)
 	tagSplitRe       = regexp.MustCompile(`[,，]`)
-	sha256HexRe   = regexp.MustCompile(`^[0-9a-f]{64}$`)
-	riskCookieRe  = regexp.MustCompile(`(?i)(?:cookie\s*(?:抓取|捕获|获取)|(?:抓取|获取|捕获)\s*(?:cookie|token|令牌|凭据)|boxjs|token\s*(?:抓取|捕获)|cookie_capture)`)
-	riskUnlockRe  = regexp.MustCompile(`(?i)(?:解锁|unlock|内购|收据校验|会员伪装|破解|(?:^|[\s\-_])(?:vip|svip|pro)\s*(?:解锁|增强)|product\s*status)`)
-	safeHTTPSHost = func(s string) bool {
+	sha256HexRe      = regexp.MustCompile(`^[0-9a-f]{64}$`)
+	riskCookieRe     = regexp.MustCompile(`(?i)(?:cookie\s*(?:抓取|捕获|获取)|(?:抓取|获取|捕获)\s*(?:cookie|token|令牌|凭据)|boxjs|token\s*(?:抓取|捕获)|cookie_capture)`)
+	riskUnlockRe     = regexp.MustCompile(`(?i)(?:解锁|unlock|内购|收据校验|会员伪装|破解|(?:^|[\s\-_])(?:vip|svip|pro)\s*(?:解锁|增强)|product\s*status)`)
+	safeHTTPSHost    = func(s string) bool {
 		if !strings.HasPrefix(s, "https://") {
 			return false
 		}
@@ -144,8 +145,8 @@ type IndexDoc struct {
 
 // BlobCacheEntry caches parsed metadata for one blob SHA.
 type BlobCacheEntry struct {
-	Record map[string]any      `json:"record"`
-	Meta   *CachedModuleMeta   `json:"meta,omitempty"`
+	Record map[string]any    `json:"record"`
+	Meta   *CachedModuleMeta `json:"meta,omitempty"`
 }
 
 // CachedModuleMeta holds pure-metadata section hashes and script URLs for one blob.
@@ -155,7 +156,7 @@ type CachedModuleMeta struct {
 	ScriptURLs []string            `json:"scriptUrls"`
 }
 
-// BlobCache maps sourceId -> blobSHA -> BlobCacheEntry.
+// BlobCache maps sourceId -> parser+config+path+blob key -> BlobCacheEntry.
 type BlobCache map[string]map[string]BlobCacheEntry
 
 func sha256Hex(data []byte) string {
@@ -736,7 +737,15 @@ func loadPreviousShards(prevDir, sourceID string) ([]IndexShard, [][]byte) {
 		if s.SourceID != sourceID {
 			continue
 		}
-		raw, err := os.ReadFile(filepath.Join(prevDir, s.File))
+		if filepath.Base(s.File) != s.File || strings.Contains(s.File, "..") {
+			return nil, nil
+		}
+		path := filepath.Join(prevDir, s.File)
+		info, err := os.Lstat(path)
+		if err != nil || !info.Mode().IsRegular() {
+			return nil, nil
+		}
+		raw, err := os.ReadFile(path)
 		if err != nil || len(raw) != s.Bytes || sha256Hex(raw) != s.SHA256 || len(raw) > MaxShardBytes {
 			return nil, nil
 		}
@@ -805,6 +814,15 @@ func BuildSnapshot(opts BuildOptions) (*IndexDoc, error) {
 	now := time.Now().UTC().Format("2006-01-02T15:04:05Z")
 
 	inputs := make(map[string]string)
+	sourceHealth := map[string]map[string]any{}
+	// Blob identities detect script-only content changes even with a cold cache.
+	blobHeads := map[string]map[string]string{}
+	previousHeads := map[string]map[string]string{}
+	if opts.PreviousDir != "" {
+		if raw, err := os.ReadFile(filepath.Join(opts.PreviousDir, "module-blobs.json")); err == nil {
+			_ = json.Unmarshal(raw, &previousHeads)
+		}
+	}
 	var shards []IndexShard
 	fallbackSources := []string{}
 	unmappedCount := 0
@@ -834,6 +852,10 @@ func BuildSnapshot(opts BuildOptions) (*IndexDoc, error) {
 				fmt.Fprintf(os.Stderr, "[fallback] %s: %s\n", cfg.SourceID, reason)
 			}
 			fallbackSources = append(fallbackSources, cfg.SourceID)
+			sourceHealth[cfg.SourceID] = map[string]any{"status": "fallback", "lastCheckedAt": now, "reason": reason}
+			if heads, ok := previousHeads[cfg.SourceID]; ok {
+				blobHeads[cfg.SourceID] = heads
+			}
 			for i, pm := range prevMetas {
 				if err := os.WriteFile(filepath.Join(opts.OutDir, pm.File), prevRaws[i], 0o644); err != nil {
 					return nil, err
@@ -878,6 +900,12 @@ func BuildSnapshot(opts BuildOptions) (*IndexDoc, error) {
 			return fmt.Sprint(clean[i]["id"]) < fmt.Sprint(clean[j]["id"])
 		})
 
+		heads := map[string]string{}
+		for _, rec := range clean {
+			heads[fmt.Sprint(rec["id"])] = fmt.Sprint(rec["_blobSha"])
+		}
+		blobHeads[cfg.SourceID] = heads
+		preservePublishedTimestamps(opts.PreviousDir, cfg.SourceID, clean, now)
 		encShards, err := encodeShards(cfg.SourceID, clean)
 		if err != nil {
 			return nil, err
@@ -901,16 +929,17 @@ func BuildSnapshot(opts BuildOptions) (*IndexDoc, error) {
 			})
 		}
 		inputs[cfg.SourceID] = ref
+		sourceHealth[cfg.SourceID] = map[string]any{"status": "ok", "lastCheckedAt": now, "lastSuccessAt": now, "sourceHead": ref}
 		totalModules += len(clean)
 
 		// Collect pure-metadata section hashes & script URLs.
 		if bucket, ok := cache[cfg.SourceID]; ok {
 			for _, rec := range clean {
-				sha, _ := rec["_blobSha"].(string)
-				if sha == "" {
+				key, _ := rec["_cacheKey"].(string)
+				if key == "" {
 					continue
 				}
-				entry, ok := bucket[sha]
+				entry, ok := bucket[key]
 				if !ok || entry.Meta == nil {
 					continue
 				}
@@ -930,10 +959,14 @@ func BuildSnapshot(opts BuildOptions) (*IndexDoc, error) {
 	}
 
 	sort.Strings(fallbackSources)
-	// Deterministic snapshot version from shard hashes + taxonomy SHA.
+	// Display identity binds actual shard bytes, not mutable source tree refs.
+	shardHashes := make([][]string, 0, len(shards))
+	for _, shard := range shards {
+		shardHashes = append(shardHashes, []string{shard.SourceID, shard.File, shard.SHA256})
+	}
 	verHashInput, _ := canonicalJSONBytes(map[string]any{
 		"taxonomySha256": taxSHA,
-		"inputs":         inputs,
+		"shards":         shardHashes,
 	}, true)
 	snapVer := "snap-" + sha256Hex(verHashInput)[:12]
 
@@ -979,6 +1012,7 @@ func BuildSnapshot(opts BuildOptions) (*IndexDoc, error) {
 		"snapshotVersion": snapVer,
 		"generatedAt":     now,
 		"fallbackSources": fallbackSources,
+		"sourceHealth":    sourceHealth,
 		"unmappedCount":   unmappedCount,
 		"totalModules":    totalModules,
 		"totalSources":    len(inputs),
@@ -995,6 +1029,14 @@ func BuildSnapshot(opts BuildOptions) (*IndexDoc, error) {
 		return nil, err
 	}
 	if err := os.WriteFile(filepath.Join(opts.OutDir, "catalog-audit.json"), auditBytes, 0o644); err != nil {
+		return nil, err
+	}
+
+	headsRaw, err := canonicalJSONBytes(blobHeads, true)
+	if err != nil {
+		return nil, err
+	}
+	if err := os.WriteFile(filepath.Join(opts.OutDir, "module-blobs.json"), headsRaw, 0o644); err != nil {
 		return nil, err
 	}
 
@@ -1030,6 +1072,13 @@ func BuildSnapshot(opts BuildOptions) (*IndexDoc, error) {
 	}
 
 	return indexDoc, nil
+}
+
+// Parser output depends on path (ID/URL), source configuration and parser
+// revision as well as blob bytes. Legacy SHA-only entries cannot be reused.
+func blobCacheKey(cfg SourceConfig, path, sha string) string {
+	raw, _ := canonicalJSONBytes([]any{blobCacheVersion, cfg, path, sha}, true)
+	return sha256Hex(raw)
 }
 
 func fetchSource(gh *GitHubClient, cfg SourceConfig, fetchedAt string, cache BlobCache, workers int) ([]map[string]any, string, error) {
@@ -1069,12 +1118,14 @@ func fetchSource(gh *GitHubClient, cfg SourceConfig, fetchedAt string, cache Blo
 			continue
 		}
 		sha, _ := item["sha"].(string)
-		if entry, ok := bucket[sha]; ok && sha != "" && entry.Record != nil && entry.Meta != nil {
+		key := blobCacheKey(cfg, relPath, sha)
+		if entry, ok := bucket[key]; ok && sha != "" && entry.Record != nil && entry.Meta != nil {
 			rec := cloneMap(entry.Record)
 			if cur, _ := rec["fetchedAt"].(string); cur == "" {
 				rec["fetchedAt"] = fetchedAt
 			}
 			rec["_blobSha"] = sha
+			rec["_cacheKey"] = key
 			records = append(records, rec)
 			continue
 		}
@@ -1084,6 +1135,7 @@ func fetchSource(gh *GitHubClient, cfg SourceConfig, fetchedAt string, cache Blo
 	if len(todo) > 0 {
 		type blobResult struct {
 			sha   string
+			key   string
 			entry BlobCacheEntry
 			err   error
 		}
@@ -1102,9 +1154,10 @@ func fetchSource(gh *GitHubClient, cfg SourceConfig, fetchedAt string, cache Blo
 			wg.Go(func() {
 				for j := range jobs {
 					text, err := gh.getBlobText(cfg.Repo, j.sha)
-					res := blobResult{sha: j.sha, err: err}
+					res := blobResult{sha: j.sha, key: blobCacheKey(cfg, j.path, j.sha), err: err}
 					if err == nil {
 						rec := ParseSGModule(text, j.path, cfg, fetchedAt, j.sha)
+						rec["_cacheKey"] = res.key
 						res.entry = BlobCacheEntry{
 							Record: rec,
 							Meta: &CachedModuleMeta{
@@ -1128,11 +1181,18 @@ func fetchSource(gh *GitHubClient, cfg SourceConfig, fetchedAt string, cache Blo
 				return nil, "", r.err
 			}
 			if r.sha != "" {
-				bucket[r.sha] = r.entry
+				bucket[r.key] = r.entry
 			}
 			records = append(records, cloneMap(r.entry.Record))
 		}
 	}
+	sort.Slice(records, func(i, j int) bool {
+		a, b := fmt.Sprint(records[i]["id"]), fmt.Sprint(records[j]["id"])
+		if a != b {
+			return a < b
+		}
+		return fmt.Sprint(records[i]["rawUrl"]) < fmt.Sprint(records[j]["rawUrl"])
+	})
 	return records, ref, nil
 }
 
