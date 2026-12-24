@@ -1,6 +1,34 @@
 {
   "events": [
     {
+      "categoryId": "adblock",
+      "changeSummary": "版本 5 → 7（脚本 +1 -1）",
+      "commitDate": "2026-12-24T07:25:58Z",
+      "commitMessage": "fix(AppleNews): Hey News! v7，消除大图触发的响应超限警告",
+      "commitUrl": "https://github.com/Hey-sayiwanna/Surge-Modules/commit/659e2b6bf14b229a54bdb20324551f2eec9b8eec",
+      "detectedAt": "2026-12-24T10:43:47Z",
+      "fieldsChanged": [
+        "description",
+        "version"
+      ],
+      "id": "hey-sayiwanna:applenews--applenewsbilingual",
+      "kind": "updated",
+      "name": "Hey News！",
+      "prevVersion": "5",
+      "rawUrl": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/AppleNews/AppleNewsBilingual.sgmodule",
+      "sectionDiff": {
+        "Script": {
+          "added": 1,
+          "removed": 1
+        }
+      },
+      "sourceId": "hey-sayiwanna",
+      "sourceName": "Hey-sayiwanna",
+      "sourceUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
+      "updatedAt": "2026-12-24T07:25:58Z",
+      "version": "7"
+    },
+    {
       "categoryId": "enhance",
       "changeSummary": "新增收录",
       "commitDate": "2026-12-23T16:09:19Z",
@@ -1668,6 +1696,9 @@
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2023-09-11T03:12:11Z",
+      "commitMessage": "u",
+      "commitUrl": "https://github.com/gsons/boxjs/commit/c947c3eab8965170d459cf57e61a806466d597d7",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1680,12 +1711,15 @@
       "sourceId": "gsons",
       "sourceName": "gsons",
       "sourceUrl": "https://github.com/gsons/boxjs",
-      "updatedAt": "",
+      "updatedAt": "2023-09-11T03:12:11Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-01-15T02:54:29Z",
+      "commitMessage": "m",
+      "commitUrl": "https://github.com/gsons/boxjs/commit/06efa920395ecabf2de6d1efefab152ba42338db",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1698,12 +1732,15 @@
       "sourceId": "gsons",
       "sourceName": "gsons",
       "sourceUrl": "https://github.com/gsons/boxjs",
-      "updatedAt": "",
+      "updatedAt": "2024-01-15T02:54:29Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-01-19T09:14:09Z",
+      "commitMessage": "fixed:修复圈X http响应问题",
+      "commitUrl": "https://github.com/gsons/boxjs/commit/86c7ce432b55a93b31c5d9ab20cc87507f1981f7",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1716,12 +1753,15 @@
       "sourceId": "gsons",
       "sourceName": "gsons",
       "sourceUrl": "https://github.com/gsons/boxjs",
-      "updatedAt": "",
+      "updatedAt": "2024-01-19T09:14:09Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-04-29T03:21:20Z",
+      "commitMessage": "feat:wps更新",
+      "commitUrl": "https://github.com/gsons/boxjs/commit/6f310a2ab8fa8f1e50577e83d35a64a82e4daa63",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1734,12 +1774,15 @@
       "sourceId": "gsons",
       "sourceName": "gsons",
       "sourceUrl": "https://github.com/gsons/boxjs",
-      "updatedAt": "",
+      "updatedAt": "2024-04-29T03:21:20Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2025-02-08T09:47:51Z",
+      "commitMessage": "新增检测内容是否变化",
+      "commitUrl": "https://github.com/gys619/surge-tools/commit/90ed4d6a198b69abe95be351e05ac94e219dab0b",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1752,12 +1795,15 @@
       "sourceId": "gys619",
       "sourceName": "gys619",
       "sourceUrl": "https://github.com/gys619/surge-tools",
-      "updatedAt": "",
+      "updatedAt": "2025-02-08T09:47:51Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-09-06T02:49:05Z",
+      "commitMessage": "Update rules and modules",
+      "commitUrl": "https://github.com/gys619/surge-tools/commit/fcde464ca29a7712235b4a1889f2f5d548aaaace",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1770,12 +1816,15 @@
       "sourceId": "gys619",
       "sourceName": "gys619",
       "sourceUrl": "https://github.com/gys619/surge-tools",
-      "updatedAt": "",
+      "updatedAt": "2026-09-06T02:49:05Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-08-12T07:00:08Z",
+      "commitMessage": "Batch update 10 modules",
+      "commitUrl": "https://github.com/gys619/surge-tools/commit/7a1c0c769af86b21d63fcb061582129803fa6e86",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1788,12 +1837,15 @@
       "sourceId": "gys619",
       "sourceName": "gys619",
       "sourceUrl": "https://github.com/gys619/surge-tools",
-      "updatedAt": "",
+      "updatedAt": "2026-08-12T07:00:08Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-07-17T02:24:15Z",
+      "commitMessage": "Update rules and modules",
+      "commitUrl": "https://github.com/gys619/surge-tools/commit/018a4f92e1db236005eccd96d3c208b90ba76fd5",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1806,12 +1858,15 @@
       "sourceId": "gys619",
       "sourceName": "gys619",
       "sourceUrl": "https://github.com/gys619/surge-tools",
-      "updatedAt": "",
+      "updatedAt": "2026-07-17T02:24:15Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-07-16T04:46:19Z",
+      "commitMessage": "Batch update 5 modules",
+      "commitUrl": "https://github.com/gys619/surge-tools/commit/2620a02f74f2e0a010174b891468df7ede714301",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1824,12 +1879,15 @@
       "sourceId": "gys619",
       "sourceName": "gys619",
       "sourceUrl": "https://github.com/gys619/surge-tools",
-      "updatedAt": "",
+      "updatedAt": "2026-07-16T04:46:19Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-01-30T08:31:23Z",
+      "commitMessage": "Batch update 6 modules",
+      "commitUrl": "https://github.com/gys619/surge-tools/commit/8a8c646bc15fd88d7b7bf7edff502b05c4340c44",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1842,12 +1900,15 @@
       "sourceId": "gys619",
       "sourceName": "gys619",
       "sourceUrl": "https://github.com/gys619/surge-tools",
-      "updatedAt": "",
+      "updatedAt": "2026-01-30T08:31:23Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2025-02-16T17:16:36Z",
+      "commitMessage": "Batch update 5 modules",
+      "commitUrl": "https://github.com/gys619/surge-tools/commit/9cb23fb203e39cfaa88093ad14de2195ef7203ce",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1860,12 +1921,15 @@
       "sourceId": "gys619",
       "sourceName": "gys619",
       "sourceUrl": "https://github.com/gys619/surge-tools",
-      "updatedAt": "",
+      "updatedAt": "2025-02-16T17:16:36Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-07-10T02:43:19Z",
+      "commitMessage": "Update rules and modules",
+      "commitUrl": "https://github.com/gys619/surge-tools/commit/e3bdccb78f686f7e183e68c32b3ba6f58212838b",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1878,12 +1942,15 @@
       "sourceId": "gys619",
       "sourceName": "gys619",
       "sourceUrl": "https://github.com/gys619/surge-tools",
-      "updatedAt": "",
+      "updatedAt": "2026-07-10T02:43:19Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-08-12T07:00:08Z",
+      "commitMessage": "Batch update 10 modules",
+      "commitUrl": "https://github.com/gys619/surge-tools/commit/7a1c0c769af86b21d63fcb061582129803fa6e86",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1896,12 +1963,15 @@
       "sourceId": "gys619",
       "sourceName": "gys619",
       "sourceUrl": "https://github.com/gys619/surge-tools",
-      "updatedAt": "",
+      "updatedAt": "2026-08-12T07:00:08Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-08-12T07:00:08Z",
+      "commitMessage": "Batch update 10 modules",
+      "commitUrl": "https://github.com/gys619/surge-tools/commit/7a1c0c769af86b21d63fcb061582129803fa6e86",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1914,12 +1984,15 @@
       "sourceId": "gys619",
       "sourceName": "gys619",
       "sourceUrl": "https://github.com/gys619/surge-tools",
-      "updatedAt": "",
+      "updatedAt": "2026-08-12T07:00:08Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-01-30T08:31:23Z",
+      "commitMessage": "Batch update 6 modules",
+      "commitUrl": "https://github.com/gys619/surge-tools/commit/8a8c646bc15fd88d7b7bf7edff502b05c4340c44",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1932,12 +2005,15 @@
       "sourceId": "gys619",
       "sourceName": "gys619",
       "sourceUrl": "https://github.com/gys619/surge-tools",
-      "updatedAt": "",
+      "updatedAt": "2026-01-30T08:31:23Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-01-30T08:31:23Z",
+      "commitMessage": "Batch update 6 modules",
+      "commitUrl": "https://github.com/gys619/surge-tools/commit/8a8c646bc15fd88d7b7bf7edff502b05c4340c44",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1950,12 +2026,15 @@
       "sourceId": "gys619",
       "sourceName": "gys619",
       "sourceUrl": "https://github.com/gys619/surge-tools",
-      "updatedAt": "",
+      "updatedAt": "2026-01-30T08:31:23Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-08-12T07:00:08Z",
+      "commitMessage": "Batch update 10 modules",
+      "commitUrl": "https://github.com/gys619/surge-tools/commit/7a1c0c769af86b21d63fcb061582129803fa6e86",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1968,12 +2047,15 @@
       "sourceId": "gys619",
       "sourceName": "gys619",
       "sourceUrl": "https://github.com/gys619/surge-tools",
-      "updatedAt": "",
+      "updatedAt": "2026-08-12T07:00:08Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-08-12T07:00:08Z",
+      "commitMessage": "Batch update 10 modules",
+      "commitUrl": "https://github.com/gys619/surge-tools/commit/7a1c0c769af86b21d63fcb061582129803fa6e86",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1986,12 +2068,15 @@
       "sourceId": "gys619",
       "sourceName": "gys619",
       "sourceUrl": "https://github.com/gys619/surge-tools",
-      "updatedAt": "",
+      "updatedAt": "2026-08-12T07:00:08Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-08-12T07:00:08Z",
+      "commitMessage": "Batch update 10 modules",
+      "commitUrl": "https://github.com/gys619/surge-tools/commit/7a1c0c769af86b21d63fcb061582129803fa6e86",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -2004,12 +2089,15 @@
       "sourceId": "gys619",
       "sourceName": "gys619",
       "sourceUrl": "https://github.com/gys619/surge-tools",
-      "updatedAt": "",
+      "updatedAt": "2026-08-12T07:00:08Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-01-30T08:31:23Z",
+      "commitMessage": "Batch update 6 modules",
+      "commitUrl": "https://github.com/gys619/surge-tools/commit/8a8c646bc15fd88d7b7bf7edff502b05c4340c44",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -2022,12 +2110,15 @@
       "sourceId": "gys619",
       "sourceName": "gys619",
       "sourceUrl": "https://github.com/gys619/surge-tools",
-      "updatedAt": "",
+      "updatedAt": "2026-01-30T08:31:23Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2025-02-15T12:45:36Z",
+      "commitMessage": "Update 奶茶多合一签到.sgmodule",
+      "commitUrl": "https://github.com/gys619/surge-tools/commit/3bd349e9171cc8c40d02ca1243b5ff6b386b1d2e",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -2040,12 +2131,15 @@
       "sourceId": "gys619",
       "sourceName": "gys619",
       "sourceUrl": "https://github.com/gys619/surge-tools",
-      "updatedAt": "",
+      "updatedAt": "2025-02-15T12:45:36Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2025-02-15T14:11:32Z",
+      "commitMessage": "Batch update 2 modules",
+      "commitUrl": "https://github.com/gys619/surge-tools/commit/ce9b9419dbecfaa2920b21b9bf93a09c88bf02de",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -2058,12 +2152,15 @@
       "sourceId": "gys619",
       "sourceName": "gys619",
       "sourceUrl": "https://github.com/gys619/surge-tools",
-      "updatedAt": "",
+      "updatedAt": "2025-02-15T14:11:32Z",
       "version": ""
     },
     {
       "categoryId": "adblock",
       "changeSummary": "版本 4 → 5（脚本 +1 -1）",
+      "commitDate": "2026-12-24T07:25:58Z",
+      "commitMessage": "fix(AppleNews): Hey News! v7，消除大图触发的响应超限警告",
+      "commitUrl": "https://github.com/Hey-sayiwanna/Surge-Modules/commit/659e2b6bf14b229a54bdb20324551f2eec9b8eec",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "description",
@@ -2083,12 +2180,15 @@
       "sourceId": "hey-sayiwanna",
       "sourceName": "Hey-sayiwanna",
       "sourceUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
-      "updatedAt": "",
+      "updatedAt": "2026-12-24T07:25:58Z",
       "version": "5"
     },
     {
       "categoryId": "privacy",
       "changeSummary": "版本 1.0.3 → 1.0.5（规则 +4 -0）",
+      "commitDate": "2026-12-23T14:03:57Z",
+      "commitMessage": "feat(rules): support both \u003c27.3 and 27.3+ with opt-in Siri AI CH/A module (v1.0.5)",
+      "commitUrl": "https://github.com/Kianuni/AppleFlow/commit/2fd12ea8faa4daa84a15163786d440ede92e67df",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "version"
@@ -2107,12 +2207,15 @@
       "sourceId": "kianuni-appleflow",
       "sourceName": "Kianuni · AppleFlow",
       "sourceUrl": "https://github.com/Kianuni/AppleFlow",
-      "updatedAt": "",
+      "updatedAt": "2026-12-23T14:03:57Z",
       "version": "1.0.5"
     },
     {
       "categoryId": "privacy",
       "changeSummary": "版本 1.0.3 → 1.0.5（规则 +4 -0）",
+      "commitDate": "2026-12-23T14:03:57Z",
+      "commitMessage": "feat(rules): support both \u003c27.3 and 27.3+ with opt-in Siri AI CH/A module (v1.0.5)",
+      "commitUrl": "https://github.com/Kianuni/AppleFlow/commit/2fd12ea8faa4daa84a15163786d440ede92e67df",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "version"
@@ -2131,12 +2234,15 @@
       "sourceId": "kianuni-appleflow",
       "sourceName": "Kianuni · AppleFlow",
       "sourceUrl": "https://github.com/Kianuni/AppleFlow",
-      "updatedAt": "",
+      "updatedAt": "2026-12-23T14:03:57Z",
       "version": "1.0.5"
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-12T10:54:33Z",
+      "commitMessage": "初始提交：Surge 规则集、脚本与模块",
+      "commitUrl": "https://github.com/mickeu/surge/commit/64936224d84c79429088aef51c2bd17c4bc94f24",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -2149,12 +2255,15 @@
       "sourceId": "mickeu",
       "sourceName": "mickeu",
       "sourceUrl": "https://github.com/mickeu/surge",
-      "updatedAt": "",
+      "updatedAt": "2026-12-12T10:54:33Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-12T10:54:33Z",
+      "commitMessage": "初始提交：Surge 规则集、脚本与模块",
+      "commitUrl": "https://github.com/mickeu/surge/commit/64936224d84c79429088aef51c2bd17c4bc94f24",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -2167,12 +2276,15 @@
       "sourceId": "mickeu",
       "sourceName": "mickeu",
       "sourceUrl": "https://github.com/mickeu/surge",
-      "updatedAt": "",
+      "updatedAt": "2026-12-12T10:54:33Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-12T10:54:33Z",
+      "commitMessage": "初始提交：Surge 规则集、脚本与模块",
+      "commitUrl": "https://github.com/mickeu/surge/commit/64936224d84c79429088aef51c2bd17c4bc94f24",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -2185,12 +2297,15 @@
       "sourceId": "mickeu",
       "sourceName": "mickeu",
       "sourceUrl": "https://github.com/mickeu/surge",
-      "updatedAt": "",
+      "updatedAt": "2026-12-12T10:54:33Z",
       "version": ""
     },
     {
       "categoryId": "network",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-20T01:08:59Z",
+      "commitMessage": "模块图标：补全远程模块 #!icon（Reloc/YouTube/机场面板/MCP打断/蛋蛋/回环/Tailscale/Sub-Store 镜像）",
+      "commitUrl": "https://github.com/mickeu/surge/commit/624adbec7d3aa8030b63aa59fb66255b53720332",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -2203,12 +2318,15 @@
       "sourceId": "mickeu",
       "sourceName": "mickeu",
       "sourceUrl": "https://github.com/mickeu/surge",
-      "updatedAt": "",
+      "updatedAt": "2026-12-20T01:08:59Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-23T08:25:15Z",
+      "commitMessage": "updates",
+      "commitUrl": "https://github.com/nekosayax/simple_live_web/commit/11458f5fa02aa505a38a3ea98e606d4ec06b66dd",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -2221,12 +2339,15 @@
       "sourceId": "nekosayax-simplelive",
       "sourceName": "nekosayax · SimpleLive",
       "sourceUrl": "https://github.com/nekosayax/simple_live_web",
-      "updatedAt": "",
+      "updatedAt": "2026-12-23T08:25:15Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-24T05:34:44Z",
+      "commitMessage": "updates",
+      "commitUrl": "https://github.com/nekosayax/TiebaLite/commit/a48f2d1be354f9990754f56bf2837dc57743ca54",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -2239,12 +2360,15 @@
       "sourceId": "nekosayax-tiebalite",
       "sourceName": "nekosayax · TiebaLite",
       "sourceUrl": "https://github.com/nekosayax/TiebaLite",
-      "updatedAt": "",
+      "updatedAt": "2026-12-24T05:34:44Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-08-12T17:55:26Z",
+      "commitMessage": "Minor improvements.",
+      "commitUrl": "https://github.com/NobyDa/Script/commit/0b8d083d444f4476700cb9d5d059c07b42da85eb",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -2257,12 +2381,15 @@
       "sourceId": "nobyda",
       "sourceName": "NobyDa",
       "sourceUrl": "https://github.com/NobyDa/Script",
-      "updatedAt": "",
+      "updatedAt": "2026-08-12T17:55:26Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-06-02T13:14:01Z",
+      "commitMessage": "Subscription improvements.",
+      "commitUrl": "https://github.com/NobyDa/Script/commit/c3289c86fad8e6449e2a20c90eeca5e38006fa14",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -2275,12 +2402,15 @@
       "sourceId": "nobyda",
       "sourceName": "NobyDa",
       "sourceUrl": "https://github.com/NobyDa/Script",
-      "updatedAt": "",
+      "updatedAt": "2024-06-02T13:14:01Z",
       "version": ""
     },
     {
       "categoryId": "network",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-05-05T09:25:20Z",
+      "commitMessage": "Fix module issues.",
+      "commitUrl": "https://github.com/NobyDa/Script/commit/b929f675231f6499f454ca231de4ecc77822f33d",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -2293,12 +2423,15 @@
       "sourceId": "nobyda",
       "sourceName": "NobyDa",
       "sourceUrl": "https://github.com/NobyDa/Script",
-      "updatedAt": "",
+      "updatedAt": "2024-05-05T09:25:20Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2022-07-11T07:04:40Z",
+      "commitMessage": "Update Surge modules.",
+      "commitUrl": "https://github.com/NobyDa/Script/commit/18dd5361c8101d981fdcec31432714f00946eddd",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -2311,12 +2444,15 @@
       "sourceId": "nobyda",
       "sourceName": "NobyDa",
       "sourceUrl": "https://github.com/NobyDa/Script",
-      "updatedAt": "",
+      "updatedAt": "2022-07-11T07:04:40Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2022-01-25T17:13:34Z",
+      "commitMessage": "fix possible script conflicts.",
+      "commitUrl": "https://github.com/NobyDa/Script/commit/6225185977c5b17fe91259d01c2c0e5e586914de",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -2329,12 +2465,15 @@
       "sourceId": "nobyda",
       "sourceName": "NobyDa",
       "sourceUrl": "https://github.com/NobyDa/Script",
-      "updatedAt": "",
+      "updatedAt": "2022-01-25T17:13:34Z",
       "version": ""
     },
     {
       "categoryId": "network",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-10-16T04:24:38Z",
+      "commitMessage": "Update module resource URLs for the account namespace",
+      "commitUrl": "https://github.com/nuvora-f44c84/surge-modules/commit/115f5a5a6b6d4999ed10c06d6057e45502414221",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -2347,12 +2486,15 @@
       "sourceId": "nuvora-f44c84",
       "sourceName": "nuvora-f44c84",
       "sourceUrl": "https://github.com/nuvora-f44c84/surge-modules",
-      "updatedAt": "",
+      "updatedAt": "2026-10-16T04:24:38Z",
       "version": "0.1.10"
     },
     {
       "categoryId": "network",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-10-16T04:24:38Z",
+      "commitMessage": "Update module resource URLs for the account namespace",
+      "commitUrl": "https://github.com/nuvora-f44c84/surge-modules/commit/115f5a5a6b6d4999ed10c06d6057e45502414221",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -2365,12 +2507,15 @@
       "sourceId": "nuvora-f44c84",
       "sourceName": "nuvora-f44c84",
       "sourceUrl": "https://github.com/nuvora-f44c84/surge-modules",
-      "updatedAt": "",
+      "updatedAt": "2026-10-16T04:24:38Z",
       "version": "0.1.11"
     },
     {
       "categoryId": "network",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-10-16T05:31:57Z",
+      "commitMessage": "Require YouTube Premium availability before publishing ranked nodes",
+      "commitUrl": "https://github.com/nuvora-f44c84/surge-modules/commit/771e2c80d39142758716795dceed10207bf39b80",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -2383,7 +2528,7 @@
       "sourceId": "nuvora-f44c84",
       "sourceName": "nuvora-f44c84",
       "sourceUrl": "https://github.com/nuvora-f44c84/surge-modules",
-      "updatedAt": "",
+      "updatedAt": "2026-10-16T05:31:57Z",
       "version": "0.1.12"
     },
     {
@@ -9695,26 +9840,8 @@
       "sourceUrl": "https://github.com/NSRingo/News",
       "updatedAt": "",
       "version": ""
-    },
-    {
-      "categoryId": "network",
-      "changeSummary": "能力或风险标记变化",
-      "detectedAt": "2026-12-23T11:09:57Z",
-      "fieldsChanged": [
-        "riskFlags"
-      ],
-      "id": "nsringo-news:archive--modules--apple_news_for_apple",
-      "kind": "updated",
-      "name": " Unlock Apple News 🇺🇸US",
-      "prevVersion": "",
-      "rawUrl": "https://raw.githubusercontent.com/NSRingo/News/main/archive/modules/Apple_News_for_Apple.sgmodule",
-      "sourceId": "nsringo-news",
-      "sourceName": "NSRingo · News",
-      "sourceUrl": "https://github.com/NSRingo/News",
-      "updatedAt": "",
-      "version": ""
     }
   ],
-  "generatedAt": "2026-12-24T01:36:36Z",
+  "generatedAt": "2026-12-24T10:43:47Z",
   "schemaVersion": 1
 }
