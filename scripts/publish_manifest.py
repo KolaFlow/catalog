@@ -18,7 +18,7 @@ def build(out, registry, commit):
         shutil.copyfile(registry / src, out / dst)
     idx = json.loads((out / "catalog-index.json").read_bytes())
     names = {"catalog-index.json","catalog-audit.json","registry.json","authors.json","taxonomy.json",
-             "changelog.json","module-notes.json","module-blobs.json","semantic-digest.txt"}
+             "changelog.json","module-notes.json","module-blobs.json","semantic-digest.txt","status.json","dead-links.json"}
     for entry in idx["shards"]:
         name = entry["file"]
         if not re.fullmatch(r"catalog-[a-z0-9-]+\.json", name):

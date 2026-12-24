@@ -121,4 +121,37 @@ func TestTrackUpdates(t *testing.T) {
 	if res.Added != 0 || res.Updated != 1 || res.Removed != 0 || res.Kept != 1 {
 		t.Fatalf("unexpected result: %+v", res)
 	}
+	// A first-time source failure is not a successful complete crawl.
+	prior := map[string]any{"catalog": map[string]any{"lastSuccessAt": "2026-12-23T00:00:00Z"}}
+	if err := writeJSON(filepath.Join(prev, "status.json"), prior); err != nil {
+		t.Fatal(err)
+	}
+	idx, err := os.ReadFile(filepath.Join(curr, "catalog-index.json"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	var doc map[string]any
+	if err := json.Unmarshal(idx, &doc); err != nil {
+		t.Fatal(err)
+	}
+	doc["summary"].(map[string]any)["isolatedSources"] = []any{"bad"}
+	if err := writeJSON(filepath.Join(curr, "catalog-index.json"), doc); err != nil {
+		t.Fatal(err)
+	}
+	if _, err := TrackUpdates(TrackOptions{OutDir: curr, PrevDir: prev}); err != nil {
+		t.Fatal(err)
+	}
+	var status map[string]any
+	raw, err := os.ReadFile(filepath.Join(curr, "status.json"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if err = json.Unmarshal(raw, &status); err != nil {
+		t.Fatal(err)
+	}
+	c := status["catalog"].(map[string]any)
+	if c["lastSuccessAt"] != "2026-12-23T00:00:00Z" || c["isolatedSources"] != float64(1) || c["fallbackSources"] != float64(0) {
+		t.Fatalf("bad degradation status: %v", c)
+	}
+
 }

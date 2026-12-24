@@ -124,6 +124,7 @@ type IndexShard struct {
 type IndexSummary struct {
 	ExcludedByReview int      `json:"excludedByReview"`
 	FallbackSources  []string `json:"fallbackSources"`
+	IsolatedSources  []string `json:"isolatedSources"`
 	TotalModules     int      `json:"totalModules"`
 	TotalSources     int      `json:"totalSources"`
 	UnmappedCount    int      `json:"unmappedCount"`
@@ -825,6 +826,7 @@ func BuildSnapshot(opts BuildOptions) (*IndexDoc, error) {
 	}
 	var shards []IndexShard
 	fallbackSources := []string{}
+	isolatedSources := []string{}
 	unmappedCount := 0
 	totalModules := 0
 	withVersionCount := 0
@@ -847,6 +849,7 @@ func BuildSnapshot(opts BuildOptions) (*IndexDoc, error) {
 			prevMetas, prevRaws := loadPreviousShards(opts.PreviousDir, cfg.SourceID)
 			if len(prevMetas) == 0 {
 				// A previously unseen source is isolated rather than preventing healthy releases.
+				isolatedSources = append(isolatedSources, cfg.SourceID)
 				sourceHealth[cfg.SourceID] = map[string]any{"status": "isolated", "lastCheckedAt": now, "reason": reason}
 				continue
 			}
@@ -987,6 +990,7 @@ func BuildSnapshot(opts BuildOptions) (*IndexDoc, error) {
 		Summary: IndexSummary{
 			ExcludedByReview: 0,
 			FallbackSources:  fallbackSources,
+			IsolatedSources:  isolatedSources,
 			TotalModules:     totalModules,
 			TotalSources:     len(inputs),
 			UnmappedCount:    unmappedCount,
@@ -1014,6 +1018,7 @@ func BuildSnapshot(opts BuildOptions) (*IndexDoc, error) {
 		"snapshotVersion": snapVer,
 		"generatedAt":     now,
 		"fallbackSources": fallbackSources,
+		"isolatedSources": isolatedSources,
 		"sourceHealth":    sourceHealth,
 		"unmappedCount":   unmappedCount,
 		"totalModules":    totalModules,
