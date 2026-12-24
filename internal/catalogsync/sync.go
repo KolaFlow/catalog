@@ -996,7 +996,9 @@ func fetchSource(gh *GitHubClient, cfg SourceConfig, fetchedAt string, cache Blo
 		sha, _ := item["sha"].(string)
 		if entry, ok := bucket[sha]; ok && sha != "" && entry.Record != nil && entry.Meta != nil {
 			rec := cloneMap(entry.Record)
-			rec["fetchedAt"] = fetchedAt
+			if cur, _ := rec["fetchedAt"].(string); cur == "" {
+				rec["fetchedAt"] = fetchedAt
+			}
 			rec["_blobSha"] = sha
 			records = append(records, rec)
 			continue
