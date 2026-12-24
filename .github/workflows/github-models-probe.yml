@@ -1,0 +1,188 @@
+name: 探针 · GitHub Models 可用性最小实测
+
+# 对应 miniapp-server discussion #127 Step 2：
+# 验证公开仓 Actions 内 GITHUB_TOKEN + `models: read` 能否调用 GitHub Models
+# （模型清单 + 最小 chat completion）。
+# 仅手动触发；不写任何 secret，不使用真实业务数据，不产出仓库文件。
+
+on:
+  workflow_dispatch:
+
+permissions:
+  models: read
+
+jobs:
+  probe:
+    name: 探测 GitHub Models（清单 + 最小推理）
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    steps:
+      - name: 探测模型清单与最小 chat completion
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -u
+          BASE="https://models.github.ai"
+          WORK="$(mktemp -d)"
+          SUMMARY="$WORK/summary.md"
+          : > "$SUMMARY"
+          MODELS_PARSED=0
+          CHAT_OK=0
+          CHAT_MODEL=""
+
+          log() { printf '%s\n' "$*" | tee -a "$SUMMARY"; }
+          log_block() { { printf '```\n'; cat; printf '\n```\n'; } | tee -a "$SUMMARY"; }
+
+          chat_once() {
+            local model="$1" label="$2"
+            local req="$WORK/req_${label}.json"
+            local resp="$WORK/chat_${label}.json"
+            local errf="$WORK/chat_${label}.err"
+            local status rc
+            jq --arg m "$model" '.model = $m' "$WORK/req_base.json" > "$req"
+            status="$(curl -sS -m 60 -o "$resp" \
+              -w '%{http_code} %{time_total} %{content_type} %{size_download}' \
+              -X POST \
+              -H "Authorization: Bearer ${GITHUB_TOKEN}" \
+              -H 'Content-Type: application/json' \
+              -H 'Accept: application/json' \
+              -H 'User-Agent: kolaflow-catalog-github-models-probe' \
+              --data-binary "@$req" \
+              "$BASE/inference/chat/completions" 2> "$errf")"
+            rc=$?
+            log "- 模型 \`${model}\`：curl exit=\`${rc}\`；http_code time_total content_type size=\`${status:-<none>}\`"
+            if [ -s "$errf" ]; then
+              log "- curl stderr："
+              log_block < "$errf"
+            fi
+            if jq -e '(.choices | type == "array") and (.choices | length > 0) and (.choices[0].message.content | type == "string" and length > 0)' "$resp" >/dev/null 2>&1; then
+              CHAT_OK=1
+              CHAT_MODEL="$model"
+              log "- 调用成功：响应为合法 JSON，含 choices[0].message.content"
+              log "- 译文内容："
+              jq -r '.choices[0].message.content' "$resp" | head -c 1000 > "$WORK/chat_${label}.txt"
+              log_block < "$WORK/chat_${label}.txt"
+              log "- 响应关键字段（id/model/finish_reason/usage）："
+              jq -c '{id, model, finish_reason: .choices[0].finish_reason, usage}' "$resp" | head -c 1600 > "$WORK/chat_${label}.meta"
+              log_block < "$WORK/chat_${label}.meta"
+              return 0
+            fi
+            log "- 调用未返回预期的 chat completion JSON；原始响应（最多 1500 字节）："
+            head -c 1500 "$resp" > "$WORK/chat_${label}.head"
+            log_block < "$WORK/chat_${label}.head"
+            return 1
+          }
+
+          log "## GitHub Models 可用性探测"
+          log ""
+          log "- 仓库：\`${GITHUB_REPOSITORY}\`"
+          log "- 触发 ref：\`${GITHUB_REF}\`"
+          log "- commit：\`${GITHUB_SHA}\`"
+          log "- runner：\`${RUNNER_OS:-unknown}/${RUNNER_ARCH:-unknown}\`，kernel \`$(uname -r)\`"
+          if [ -n "${GITHUB_TOKEN:-}" ]; then
+            log "- GITHUB_TOKEN：存在（长度 ${#GITHUB_TOKEN}，不输出内容）"
+          else
+            log "- GITHUB_TOKEN：**缺失**"
+          fi
+
+          log ""
+          log "### 1. 模型清单 \`GET /catalog/models\`"
+          status="$(curl -sS -m 30 -o "$WORK/models.json" \
+            -w '%{http_code} %{time_total} %{content_type} %{size_download}' \
+            -H "Authorization: Bearer ${GITHUB_TOKEN}" \
+            -H 'Accept: application/vnd.github+json' \
+            -H 'User-Agent: kolaflow-catalog-github-models-probe' \
+            "$BASE/catalog/models" 2> "$WORK/models.err")"
+          rc=$?
+          log "- curl exit=\`${rc}\`；http_code time_total content_type size=\`${status:-<none>}\`"
+          if [ -s "$WORK/models.err" ]; then
+            log "- curl stderr："
+            log_block < "$WORK/models.err"
+          fi
+          if jq -e 'type == "array" and length > 0' "$WORK/models.json" >/dev/null 2>&1; then
+            MODELS_PARSED=1
+            log "- 清单解析成功：模型总数 \`$(jq 'length' "$WORK/models.json")\`"
+            if jq -e 'any(.[]; .id == "openai/gpt-4o-mini")' "$WORK/models.json" >/dev/null 2>&1; then
+              log "- 清单包含 \`openai/gpt-4o-mini\`：是"
+            else
+              log "- 清单包含 \`openai/gpt-4o-mini\`：否"
+            fi
+            log "- 模型 id（最多列出 80 个）："
+            jq -r '.[].id // empty' "$WORK/models.json" | head -n 80 > "$WORK/model_ids.txt"
+            log_block < "$WORK/model_ids.txt"
+          else
+            log "- 响应不是非空 JSON 数组；原始响应（最多 1500 字节）："
+            head -c 1500 "$WORK/models.json" > "$WORK/models.head"
+            log_block < "$WORK/models.head"
+          fi
+
+          log ""
+          log "### 1b. 辅助诊断 \`GET /inference/models\`（历史路径）"
+          status_alt="$(curl -sS -m 30 -o "$WORK/models_alt.body" \
+            -w '%{http_code} %{time_total} %{content_type} %{size_download}' \
+            -H "Authorization: Bearer ${GITHUB_TOKEN}" \
+            -H 'User-Agent: kolaflow-catalog-github-models-probe' \
+            "$BASE/inference/models" 2> "$WORK/models_alt.err")"
+          rc_alt=$?
+          log "- curl exit=\`${rc_alt}\`；http_code time_total content_type size=\`${status_alt:-<none>}\`"
+          if [ -s "$WORK/models_alt.err" ]; then
+            log "- curl stderr："
+            log_block < "$WORK/models_alt.err"
+          fi
+          log "- 原始响应（最多 500 字节）："
+          head -c 500 "$WORK/models_alt.body" > "$WORK/models_alt.head"
+          log_block < "$WORK/models_alt.head"
+
+          cat > "$WORK/req_base.json" <<'JSON'
+          {
+            "model": "openai/gpt-4o-mini",
+            "messages": [
+              {"role": "system", "content": "你是技术更新日志的中译助手。把用户给的英文句子译成简体中文，只输出译文。"},
+              {"role": "user", "content": "Fixed an issue where DNS resolution could fail when a custom DoH server was configured."}
+            ],
+            "temperature": 0,
+            "max_tokens": 64
+          }
+          JSON
+          jq . "$WORK/req_base.json" >/dev/null
+
+          log ""
+          log "### 2. 最小 chat completion（翻译一句英文 changelog）"
+          log "请求：\`POST ${BASE}/inference/chat/completions\`，首选模型 \`openai/gpt-4o-mini\`，temperature=0，max_tokens=64"
+          chat_once "openai/gpt-4o-mini" "primary" || true
+
+          if [ "$CHAT_OK" != "1" ] && [ "$MODELS_PARSED" = "1" ]; then
+            FALLBACK="$(jq -r '.[].id // empty' "$WORK/models.json" \
+              | grep -E 'gpt-4o-mini|gpt-4\.1-mini|Phi-4-mini|Llama-3\.2|Mistral-Small' \
+              | grep -vx 'openai/gpt-4o-mini' | head -n 1 || true)"
+            if [ -z "$FALLBACK" ]; then
+              FALLBACK="$(jq -r '.[].id // empty' "$WORK/models.json" | grep -vx 'openai/gpt-4o-mini' | head -n 1 || true)"
+            fi
+            if [ -n "$FALLBACK" ]; then
+              log "- 首选失败，按清单改用回退模型 \`${FALLBACK}\`："
+              chat_once "$FALLBACK" "fallback" || true
+            else
+              log "- 清单中找不到可用回退模型，跳过回退。"
+            fi
+          elif [ "$CHAT_OK" != "1" ]; then
+            log "- 模型清单解析失败，无法从清单挑选回退模型，跳过回退。"
+          fi
+
+          log ""
+          log "### 结论"
+          if [ "$CHAT_OK" = "1" ]; then
+            log "- **可用**：\`${CHAT_MODEL}\` 返回了合法 chat completion JSON。"
+          else
+            log "- **不可用**：chat completion 未返回合法的 OpenAI 兼容 JSON（见上方状态码与原始响应）。"
+          fi
+          log "- 模型清单可解析：$([ "$MODELS_PARSED" = "1" ] && echo 是 || echo 否)"
+
+          if [ -n "${GITHUB_STEP_SUMMARY:-}" ]; then
+            cat "$SUMMARY" >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+          if [ "$CHAT_OK" = "1" ]; then
+            exit 0
+          fi
+          echo "::error::GitHub Models 探测失败：chat completion 未返回合法 JSON（见步骤摘要）"
+          exit 1
