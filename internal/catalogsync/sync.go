@@ -23,12 +23,14 @@ import (
 	"strings"
 	"sync"
 	"time"
+	"unicode"
+	"unicode/utf8"
 
 	"github.com/KolaFlow/catalog/internal/catalogmeta"
 )
 
 const (
-	blobCacheVersion = 2 // bump on changes to parsed metadata semantics
+	blobCacheVersion = 3 // bump on changes to parsed metadata semantics
 	MaxShardBytes    = 512 * 1024
 	MaxJSONBytes     = 4 << 20
 	githubAPIUA      = "KolaFlow-catalog-sync/2.0 (+https://github.com/KolaFlow/catalog)"
@@ -68,6 +70,13 @@ var (
 	sectionRe        = regexp.MustCompile(`^\[([^\]]+)\]\s*$`)
 	safeSlugRe       = regexp.MustCompile(`[^a-z0-9._-]+`)
 	dateISOExtractRe = regexp.MustCompile(`\b(20\d{2})[-/.](0?[1-9]|1[0-2])[-/.](0?[1-9]|[12]\d|3[01])\b`)
+	commentVersionRe = regexp.MustCompile(`(?i)^#\s*(?:版本|version)\s*[:：=]\s*([vV]?\d+\.\d+(?:\.\d+){0,2}(?:-[0-9A-Za-z.]+)?)\s*$`)
+	commentDateRe    = regexp.MustCompile(`(?i)^#\s*(?:更新日期|最后更新|更新|日期|date|updated)\s*[:：=]\s*(.+?)\s*$`)
+	mdLinkRe         = regexp.MustCompile(`\[([^\[\]]+)\]\([^)]*\)`)
+	bracketURLRe     = regexp.MustCompile(`(?i)\[(?:https?://[^\]]*)\]`)
+	bareURLRe        = regexp.MustCompile(`(?i)https?://\S+`)
+	minisNoteRe      = regexp.MustCompile(`(?i)[（(]\s*minis\s*转换\s*[)）]`)
+	authorSplitRe    = regexp.MustCompile(`[,，、;；|｜]+|\s+&\s+|@+`)
 	tagSplitRe       = regexp.MustCompile(`[,，]`)
 	sha256HexRe      = regexp.MustCompile(`^[0-9a-f]{64}$`)
 	riskCookieRe     = regexp.MustCompile(`(?i)(?:cookie\s*(?:抓取|捕获|获取)|(?:抓取|获取|捕获)\s*(?:cookie|token|令牌|凭据)|boxjs|token\s*(?:抓取|捕获)|cookie_capture)`)
@@ -260,27 +269,96 @@ func normalizeDate(raw string) string {
 	return y + "-" + mo + "-" + d
 }
 
+var authorPlaceholders = map[string]bool{
+	"unknown": true, "n/a": true, "none": true, "-": true, "null": true,
+	"无": true, "未提供": true, "未注明": true, "未注明作者": true,
+	"未知": true, "未知作者": true, "暂无": true, "佚名": true,
+}
+
 func cleanAuthor(raw, fallback string) string {
 	s := strings.Join(strings.Fields(raw), " ")
-	s = strings.TrimLeft(s, "@ ")
+	fb := strings.TrimSpace(fallback)
 	if s == "" {
-		return strings.TrimSpace(fallback)
+		return fb
 	}
-	lower := strings.ToLower(s)
-	if lower == "unknown" || lower == "n/a" || lower == "-" || lower == "none" {
-		return strings.TrimSpace(fallback)
+	s = mdLinkRe.ReplaceAllString(s, "${1}")
+	s = bracketURLRe.ReplaceAllString(s, " ")
+	s = bareURLRe.ReplaceAllString(s, " ")
+	s = minisNoteRe.ReplaceAllString(s, " ")
+	cleaned := make([]string, 0, 5)
+	seen := make(map[string]bool)
+	for _, part := range authorSplitRe.Split(s, -1) {
+		tok := strings.Trim(part, " @·，,、:：-\t\n")
+		if tok == "" || authorPlaceholders[strings.ToLower(tok)] {
+			continue
+		}
+		if strings.IndexFunc(tok, func(r rune) bool { return unicode.IsLetter(r) || unicode.IsDigit(r) }) < 0 {
+			continue
+		}
+		low := strings.ToLower(tok)
+		if !seen[low] {
+			seen[low] = true
+			cleaned = append(cleaned, tok)
+		}
 	}
-	return s
+	if len(cleaned) > 1 {
+		nonTG := make([]string, 0, len(cleaned))
+		for _, t := range cleaned {
+			if strings.ToLower(t) != "tg" {
+				nonTG = append(nonTG, t)
+			}
+		}
+		if len(nonTG) > 0 {
+			cleaned = nonTG
+		}
+	}
+	keep := make([]string, 0, 5)
+	curLen := 0
+	for _, tok := range cleaned {
+		if len(keep) >= 5 {
+			break
+		}
+		add := utf8.RuneCountInString(tok)
+		if len(keep) > 0 {
+			add += 2
+		}
+		if curLen+add > 80 {
+			break
+		}
+		keep = append(keep, tok)
+		curLen += add
+	}
+	if len(keep) == 0 {
+		return fb
+	}
+	return strings.Join(keep, ", ")
 }
 
 func ParseSGModule(text, relPath string, cfg SourceConfig, fetchedAt, blobSHA string) map[string]any {
 	headers := make(map[string]string)
 	seenSections := make(map[string]bool)
+	inHeader := true
+	commentVersion := ""
+	commentDate := ""
 
 	for rawLine := range strings.SplitSeq(strings.ReplaceAll(text, "\r\n", "\n"), "\n") {
 		line := strings.TrimSpace(rawLine)
 		if line == "" {
 			continue
+		}
+		if inHeader && sectionRe.MatchString(line) {
+			inHeader = false
+		} else if inHeader && strings.HasPrefix(line, "#") && !strings.HasPrefix(line, "#!") {
+			if commentVersion == "" {
+				if vm := commentVersionRe.FindStringSubmatch(line); vm != nil {
+					commentVersion = vm[1]
+				}
+			}
+			if commentDate == "" {
+				if dm := commentDateRe.FindStringSubmatch(line); dm != nil {
+					commentDate = normalizeDate(dm[1])
+				}
+			}
 		}
 		if hm := headerRe.FindStringSubmatch(line); hm != nil {
 			key := strings.ToLower(strings.TrimSpace(hm[1]))
@@ -402,8 +480,8 @@ func ParseSGModule(text, relPath string, cfg SourceConfig, fetchedAt, blobSHA st
 		"canonicalUrl":   fmt.Sprintf("https://github.com/%s/blob/%s/%s", cfg.Repo, quotedBranch, quotedPath),
 		"rawUrl":         fmt.Sprintf("https://raw.githubusercontent.com/%s/%s/%s", cfg.Repo, quotedBranch, quotedPath),
 		"avatarOwner":    owner,
-		"version":        normalizeVersion(firstNonEmpty(headers["version"], headers["ver"])),
-		"updatedAt":      normalizeDate(firstNonEmpty(headers["date"], firstNonEmpty(headers["updated"], headers["update"]))),
+		"version":        firstNonEmpty(normalizeVersion(firstNonEmpty(headers["version"], headers["ver"])), normalizeVersion(commentVersion)),
+		"updatedAt":      firstNonEmpty(normalizeDate(firstNonEmpty(headers["date"], firstNonEmpty(headers["updated"], headers["update"]))), commentDate),
 		"fetchedAt":      fetchedAt,
 		"platforms":      platforms,
 		"requirements":   requirements,

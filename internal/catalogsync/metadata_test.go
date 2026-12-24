@@ -54,3 +54,57 @@ func TestParseSGModuleBackfillsVersionAndDate(t *testing.T) {
 		t.Fatalf("author = %v, want Alice Dev", rec["author"])
 	}
 }
+
+func TestCleanAuthorDirtyPatterns(t *testing.T) {
+	cases := []struct{ in, want string }{
+		{"VirgilClyne[https://github.com/VirgilClyne]", "VirgilClyne"},
+		{"xream https://t.me/zhetengsha", "xream"},
+		{"可莉🅥[https://github.com/luestr/ProxyResource/blob/main/README.md]", "可莉🅥"},
+		{"keywos @xream https://t.me/zhetengsha", "keywos, xream"},
+		{"VirgilClyne[https://github.com/VirgilClyne],WordlessEcho[https://github.com/WordlessEcho],001[https://github.com/001],hhh2210[https://github.com/hhh]", "VirgilClyne, WordlessEcho, 001, hhh2210"},
+		{"未提供（Minis 转换）", "fallback"},
+		{"未注明 (Minis 转换)", "fallback"},
+		{"6otho（Minis 转换）", "6otho"},
+		{"KELI@litieyin", "KELI, litieyin"},
+		{"TG@ZenMoFiShi", "ZenMoFiShi"},
+		{"[Name](https://example.com)", "Name"},
+		{"N/A", "fallback"},
+		{"", "fallback"},
+	}
+	for _, tc := range cases {
+		if got := cleanAuthor(tc.in, "fallback"); got != tc.want {
+			t.Errorf("cleanAuthor(%q) = %q, want %q", tc.in, got, tc.want)
+		}
+	}
+	// Parenthesized porting note must not be split inside parentheses by '+'.
+	if got := cleanAuthor("Minis (移植自 6otho/Loon_tool + chxm1023/Rewrite)", "fallback"); got != "Minis (移植自 6otho/Loon_tool + chxm1023/Rewrite)" {
+		t.Errorf("porting note mangled: %q", got)
+	}
+	// Long list capped at 5 authors.
+	got := cleanAuthor("a1,a2,a3,a4,a5,a6,a7", "fallback")
+	if got != "a1, a2, a3, a4, a5" {
+		t.Errorf("author cap = %q", got)
+	}
+}
+
+func TestParseSGModuleCommentHeaderFallback(t *testing.T) {
+	cfg := SourceConfig{SourceID: "demo", SourceType: "third_party", Name: "Demo", Repo: "alice/demo", Branch: "main"}
+	text := "# 版本：3.3\n# 更新日期：2024.09.09\n#!name=Demo\n#!loon_version=1.0.0\n[Rule]\n# 版本：99.9.9\nDOMAIN,example.com,DIRECT\n"
+	rec := ParseSGModule(text, "m.sgmodule", cfg, "2026-12-25T00:00:00Z", "abc")
+	if rec["version"] != "3.3" {
+		t.Fatalf("comment version = %v, want 3.3", rec["version"])
+	}
+	if rec["updatedAt"] != "2024-09-09" {
+		t.Fatalf("comment date = %v, want 2024-09-09", rec["updatedAt"])
+	}
+
+	// Explicit #!version/#!date win over comment lines; body comments never apply.
+	explicit := "# 版本：3.3\n#!version=v1.2.0\n[Rule]\n# 版本：9.9.9\n"
+	rec2 := ParseSGModule(explicit, "m2.sgmodule", cfg, "2026-12-25T00:00:00Z", "abc")
+	if rec2["version"] != "1.2.0" {
+		t.Fatalf("explicit version = %v, want 1.2.0", rec2["version"])
+	}
+	if rec2["updatedAt"] != "" {
+		t.Fatalf("unexpected updatedAt = %v", rec2["updatedAt"])
+	}
+}
