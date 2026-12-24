@@ -153,5 +153,4 @@ func TestTrackUpdates(t *testing.T) {
 	if c["lastSuccessAt"] != "2026-12-23T00:00:00Z" || c["isolatedSources"] != float64(1) || c["fallbackSources"] != float64(0) {
 		t.Fatalf("bad degradation status: %v", c)
 	}
-
 }

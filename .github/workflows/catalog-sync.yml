@@ -74,7 +74,11 @@ jobs:
           elif [ -f "${PREV}/catalog-index.json" ]; then
             PREV_TRACK="$PREV"
           fi
-          if [ -n "$PREV_TRACK" ] && [ -f catalog/health.json ]; then
+          # prevStatus.linkCheck/ruleset come from catalog/dist (latest main checkout, including
+          # link-check.yml commits); lastSuccessAt follows the latest health.json observation so a
+          # business publish between health-only commits cannot resurrect a stale lastSuccessAt.
+          if [ -n "$PREV_TRACK" ] && [ -f "$PREV_TRACK/status.json" ] && [ -f catalog/health.json ]; then
+            rm -rf "$RUNNER_TEMP/tracking-previous"
             cp -r "$PREV_TRACK" "$RUNNER_TEMP/tracking-previous"
             PREV_TRACK="$RUNNER_TEMP/tracking-previous"
             jq --slurpfile health catalog/health.json '.catalog.lastSuccessAt = ($health[0].status.catalog.lastSuccessAt // .catalog.lastSuccessAt)' "$PREV_TRACK/status.json" > "$PREV_TRACK/status.tmp"
@@ -103,7 +107,7 @@ jobs:
           {
             echo "## 多源目录索引同步（Go 1.27.5）"
             echo
-            jq -r '"- 快照版本：\(.snapshotVersion)\n- 总模块数：\(.summary.totalModules)\n- 总来源数：\(.summary.totalSources)\n- 未映射数：\(.summary.unmappedCount)\n- 回退来源：\(.summary.fallbackSources | if length == 0 then "无" else join(", ") end)"' "${OUT}/catalog-index.json"
+            jq -r '"- 快照版本：\(.snapshotVersion)\n- 总模块数：\(.summary.totalModules)\n- 总来源数：\(.summary.totalSources)\n- 未映射数：\(.summary.unmappedCount)\n- 回退来源：\(.summary.fallbackSources | if length == 0 then "无" else join(", ") end)\n- 隔离来源：\(.summary.isolatedSources | if length == 0 then "无" else join(", ") end)"' "${OUT}/catalog-index.json"
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: 同步分片索引到 catalog/dist/（有变化才提交）
@@ -113,45 +117,66 @@ jobs:
           OUT="${RUNNER_TEMP}/catalog-snapshot"
           /tmp/feeds catalog-sync semantic-digest "$OUT" catalog/sources.json catalog/authors.json > "$OUT/semantic-digest.txt"
           BASE="$(git rev-parse HEAD)"
-          # Module notes/changelog are published only with business changes; health is independent.
+          # Module notes/changelog and dist status/dead-links are published only with business changes.
           # Health is a separate mutable monitoring channel, never a business generation.
-          if [ -f catalog/dist/dead-links.json ]; then
+          if [ -f catalog/dist/dead-links.json ] && jq -e '.deadUrls | type == "array"' catalog/dist/dead-links.json >/dev/null 2>&1; then
             cp catalog/dist/dead-links.json "$OUT/dead-links.json"
           else
-            printf '{"schemaVersion":1,"deadUrls":[]}\n' > "$OUT/dead-links.json"
+            printf '{"schemaVersion":1,"generatedAt":null,"count":0,"deadUrls":[]}\n' > "$OUT/dead-links.json"
           fi
-          jq -n --slurpfile status "$OUT/status.json" --slurpfile audit "$OUT/catalog-audit.json" --slurpfile dead "$OUT/dead-links.json"             '{schemaVersion:1,status:$status[0],sourceHealth:$audit[0].sourceHealth,deadUrls:$dead[0].deadUrls}' > catalog/health.json
+          jq -n --slurpfile status "$OUT/status.json" --slurpfile audit "$OUT/catalog-audit.json" --slurpfile dead "$OUT/dead-links.json" \
+            '{schemaVersion:1,status:$status[0],sourceHealth:($audit[0].sourceHealth // {}),deadUrls:($dead[0].deadUrls // [])}' > catalog/health.json
           changed=true
           if [ -f catalog/dist/producer-manifest.json ] && [ -f catalog/dist/semantic-digest.txt ] && jq -e '.files["status.json"] and .files["dead-links.json"]' catalog/dist/producer-manifest.json >/dev/null && cmp -s "$OUT/semantic-digest.txt" catalog/dist/semantic-digest.txt; then
             changed=false
           fi
           if [ "$changed" = true ]; then
+            # --commit records the input registry commit (registryCommit), not the output commit SHA.
             python3 scripts/publish_manifest.py --out "$OUT" --registry catalog --commit "$BASE"
             rm -rf catalog/dist
             mkdir -p catalog/dist
             cp -r "$OUT/." catalog/dist/
+            /tmp/feeds catalog-sync verify catalog/dist
+            # script-urls.json stays in dist only as an operational input for link-check.yml; it is
+            # excluded from producer-manifest.json and never read by miniapp-server consumers.
           fi
           git add -A catalog/dist catalog/health.json
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           if ! git diff --cached --quiet; then
             git commit --quiet -m "chore(catalog): reconcile catalog data and health"
+            pushed=false
             for attempt in 1 2 3; do
-              if git push; then break; fi
+              if git push origin HEAD:main; then
+                pushed=true
+                break
+              fi
+              if [ "$attempt" = 3 ]; then
+                break
+              fi
               git fetch origin main
               if ! git diff --quiet "$BASE" origin/main -- catalog internal cmd scripts .github/workflows; then
                 echo "::error::Inputs, health or dist advanced; discard stale build and retry next run"
                 exit 1
               fi
-              git rebase origin/main
-              if [ "$attempt" = 3 ]; then exit 1; fi
+              if ! git rebase origin/main; then
+                git rebase --abort || true
+                echo "::error::Rebase onto origin/main failed; aborting publish"
+                exit 1
+              fi
             done
+            if [ "$pushed" != true ]; then
+              echo "::error::连续三次推送 catalog 更新失败"
+              exit 1
+            fi
           fi
           echo "changed=$changed" >> "$GITHUB_OUTPUT"
           echo "producer_sha=$(git log -1 --format=%H -- catalog/dist/producer-manifest.json)" >> "$GITHUB_OUTPUT"
 
+      # repository_dispatch is only a business-update wake-up. Health-only refreshes are picked up
+      # by miniapp-server's 15-minute cron (which reads latest origin/main health.json independently).
       - name: 通知 miniapp-server 拉取最新索引（需配置 SERVER_DISPATCH_TOKEN）
-        if: steps.publish.outcome == 'success' && steps.publish.outputs.producer_sha != ''
+        if: steps.publish.outcome == 'success' && steps.publish.outputs.changed == 'true' && steps.publish.outputs.producer_sha != ''
         env:
           PRODUCER_SHA: ${{ steps.publish.outputs.producer_sha }}
           DISPATCH_TOKEN: ${{ secrets.SERVER_DISPATCH_TOKEN }}

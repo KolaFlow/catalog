@@ -869,7 +869,12 @@ func BuildSnapshot(opts BuildOptions) (*IndexDoc, error) {
 				shards = append(shards, pm)
 				totalModules += pm.Count
 			}
-			inputs[cfg.SourceID] = "fallback"
+			// Keep inputs aligned with the upstream ref of the reused shards rather than a sentinel.
+			if prevRef := prevMetas[0].SourceRef; prevRef != "" {
+				inputs[cfg.SourceID] = prevRef
+			} else {
+				inputs[cfg.SourceID] = "fallback"
+			}
 			continue
 		}
 
