@@ -30,7 +30,7 @@ import (
 )
 
 const (
-	blobCacheVersion = 4 // bump on changes to parsed metadata semantics
+	blobCacheVersion = 5 // bump on changes to parsed metadata semantics
 	MaxShardBytes    = 512 * 1024
 	MaxJSONBytes     = 4 << 20
 	githubAPIUA      = "KolaFlow-catalog-sync/2.0 (+https://github.com/KolaFlow/catalog)"
@@ -77,8 +77,10 @@ var (
 	mdLinkRe         = regexp.MustCompile(`\[([^\[\]]+)\]\([^)]*\)`)
 	bracketURLRe     = regexp.MustCompile(`(?i)\[(?:https?://[^\]]*)\]`)
 	bareURLRe        = regexp.MustCompile(`(?i)https?://\S+`)
+	bareDomainRe     = regexp.MustCompile(`(?i)\b(?:github\.com|raw\.githubusercontent\.com|t\.me)/\S+`)
 	minisNoteRe      = regexp.MustCompile(`(?i)[（(]\s*minis\s*转换\s*[)）]`)
-	authorSplitRe    = regexp.MustCompile(`[,，、;；|｜]+|\s+&\s+|@+`)
+	roleNoteRe       = regexp.MustCompile(`(?i)[（(][^（）()]*(?:移植|原版|转换|优化|原作者|自托管|optimized\s+by|converted\s+by|modified\s+by|adapted\s+from|ported\s+from)[^（）()]*[)）]`)
+	authorSplitRe    = regexp.MustCompile(`[,，、;；|｜]+|\s+&\s+|\s+/\s+|\s+\+\s+|@+`)
 	tagSplitRe       = regexp.MustCompile(`[,，]`)
 	sha256HexRe      = regexp.MustCompile(`^[0-9a-f]{64}$`)
 	riskCookieRe     = regexp.MustCompile(`(?i)(?:cookie\s*(?:抓取|捕获|获取)|(?:抓取|获取|捕获)\s*(?:cookie|token|令牌|凭据)|boxjs|token\s*(?:抓取|捕获)|cookie_capture)`)
@@ -275,6 +277,7 @@ var authorPlaceholders = map[string]bool{
 	"unknown": true, "n/a": true, "none": true, "-": true, "null": true,
 	"无": true, "未提供": true, "未注明": true, "未注明作者": true,
 	"未知": true, "未知作者": true, "暂无": true, "佚名": true,
+	"everyone in the community": true, "everyone": true,
 }
 
 func cleanAuthor(raw, fallback string) string {
@@ -286,7 +289,10 @@ func cleanAuthor(raw, fallback string) string {
 	s = mdLinkRe.ReplaceAllString(s, "${1}")
 	s = bracketURLRe.ReplaceAllString(s, " ")
 	s = bareURLRe.ReplaceAllString(s, " ")
+	s = bareDomainRe.ReplaceAllString(s, " ")
 	s = minisNoteRe.ReplaceAllString(s, " ")
+	s = roleNoteRe.ReplaceAllString(s, " ")
+	s = strings.Join(strings.Fields(s), " ")
 	cleaned := make([]string, 0, 5)
 	seen := make(map[string]bool)
 	for _, part := range authorSplitRe.Split(s, -1) {
@@ -832,6 +838,12 @@ func loadPreviousShards(prevDir, sourceID string) ([]IndexShard, [][]byte) {
 		}
 		raw, err := os.ReadFile(path)
 		if err != nil || len(raw) != s.Bytes || sha256Hex(raw) != s.SHA256 || len(raw) > MaxShardBytes {
+			return nil, nil
+		}
+		var schemaProbe struct {
+			Fields []string `json:"fields"`
+		}
+		if json.Unmarshal(raw, &schemaProbe) != nil || strings.Join(schemaProbe.Fields, "\x00") != strings.Join(ShardFields, "\x00") {
 			return nil, nil
 		}
 		metas = append(metas, s)

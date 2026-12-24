@@ -4,14 +4,16 @@
   "isolatedSources": [],
   "quality": {
     "authorCoveragePct": 100,
+    "committedAtCoveragePct": 0,
     "dateCoveragePct": 47.4,
     "versionCoveragePct": 6.4,
     "withAuthor": 1772,
+    "withCommittedAt": 0,
     "withDate": 840,
     "withVersion": 114
   },
   "schemaVersion": 1,
-  "snapshotVersion": "snap-a865a0e62bf1",
+  "snapshotVersion": "snap-de5a27518a92",
   "sourceHealth": {
     "aioneas-surge": {
       "lastCheckedAt": "2026-12-24T17:19:31Z",

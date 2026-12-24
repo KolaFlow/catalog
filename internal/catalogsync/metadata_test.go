@@ -76,9 +76,26 @@ func TestCleanAuthorDirtyPatterns(t *testing.T) {
 			t.Errorf("cleanAuthor(%q) = %q, want %q", tc.in, got, tc.want)
 		}
 	}
-	// Parenthesized porting note must not be split inside parentheses by '+'.
-	if got := cleanAuthor("Minis (移植自 6otho/Loon_tool + chxm1023/Rewrite)", "fallback"); got != "Minis (移植自 6otho/Loon_tool + chxm1023/Rewrite)" {
-		t.Errorf("porting note mangled: %q", got)
+	// Parenthesized porting note is stripped cleanly before '+' splitting.
+	if got := cleanAuthor("Minis (移植自 6otho/Loon_tool + chxm1023/Rewrite)", "fallback"); got != "Minis" {
+		t.Errorf("porting note = %q, want Minis", got)
+	}
+	v2Cases := [][2]string{
+		{"DivineEngine + app2smile + Maasea", "DivineEngine, app2smile, Maasea"},
+		{"Yjwj205 / 许舟（Surge 移植）", "Yjwj205, 许舟"},
+		{"VirgilClyne (optimized by Minis)", "VirgilClyne"},
+		{"TG@ZenMoFiShi（QX 原版）/ mickeu（Surge 移植）", "ZenMoFiShi, mickeu"},
+		{"wf021325, githubdulong, mw418（原作者）；mickeu（脚本自托管）", "wf021325, githubdulong, mw418, mickeu"},
+		{"@hututu0 & Everyone in the community", "hututu0"},
+		{"Foo github.com/bar/repo Baz t.me/chan", "Foo Baz"},
+	}
+	for _, tc := range v2Cases {
+		if got := cleanAuthor(tc[0], "fallback"); got != tc[1] {
+			t.Errorf("cleanAuthor(%q) = %q, want %q", tc[0], got, tc[1])
+		}
+		if again := cleanAuthor(tc[1], "fallback"); again != tc[1] {
+			t.Errorf("cleanAuthor not idempotent on %q: got %q", tc[1], again)
+		}
 	}
 	// Long list capped at 5 authors.
 	got := cleanAuthor("a1,a2,a3,a4,a5,a6,a7", "fallback")
