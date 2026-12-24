@@ -1,0 +1,232 @@
+name: 探针 · Cloudflare Workers AI 可用性最小实测
+
+# 对应 miniapp-server discussion #127 Step 2（修正版）：
+# 验证公开仓 catalog 的 Actions 内，使用 CATALOG_CF_AI_TOKEN（secret）+ CLOUDFLARE_ACCOUNT_ID（variable）
+# 调用 Cloudflare Workers AI：Text Generation 模型清单 + @cf/openai/gpt-oss-20b 最小中译。
+# 仅手动或 probe/workers-ai 分支 push 触发；不 checkout 代码、不写仓内文件、不打印 token。
+# 注：workflow_dispatch 要求 workflow 文件已存在于默认分支，故对探测分支本身
+# 额外挂一个仅匹配 probe/workers-ai 的 push 触发器，用于不合并 main 的实测。
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - probe/workers-ai
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    name: 探测 Workers AI（模型清单 + gpt-oss-20b 最小中译）
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    steps:
+      - name: 探测模型清单与 gpt-oss-20b 最小 chat completion
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          CF_AI_TOKEN: ${{ secrets.CATALOG_CF_AI_TOKEN }}
+        run: |
+          set -u
+          MODEL="@cf/openai/gpt-oss-20b"
+          WORK="$(mktemp -d)"
+          SUMMARY="$WORK/summary.md"
+          : > "$SUMMARY"
+          MODELS_OK=0
+          CHAT_OK=0
+          HAS_HAN=0
+          NEURONS=""
+
+          log() { printf '%s\n' "$*" | tee -a "$SUMMARY"; }
+          log_block() { { printf '```\n'; cat; printf '\n```\n'; } | tee -a "$SUMMARY"; }
+
+          log "## Cloudflare Workers AI 可用性探测（catalog Actions 内）"
+          log ""
+          log "- 仓库：\`${GITHUB_REPOSITORY}\`"
+          log "- 触发 ref：\`${GITHUB_REF}\`"
+          log "- commit：\`${GITHUB_SHA}\`"
+          log "- runner：\`${RUNNER_OS:-unknown}/${RUNNER_ARCH:-unknown}\`，kernel \`$(uname -r)\`"
+          if [ -n "${CLOUDFLARE_ACCOUNT_ID:-}" ]; then
+            log "- CLOUDFLARE_ACCOUNT_ID（vars）：已提供（长度 ${#CLOUDFLARE_ACCOUNT_ID}）"
+          else
+            log "- CLOUDFLARE_ACCOUNT_ID（vars）：**缺失**"
+          fi
+          if [ -n "${CF_AI_TOKEN:-}" ]; then
+            log "- CATALOG_CF_AI_TOKEN（secret）：已提供（长度 ${#CF_AI_TOKEN}，不输出内容）"
+          else
+            log "- CATALOG_CF_AI_TOKEN（secret）：**缺失**"
+          fi
+
+          if [ -z "${CLOUDFLARE_ACCOUNT_ID:-}" ] || [ -z "${CF_AI_TOKEN:-}" ]; then
+            log ""
+            log "### 结论"
+            log "- **不可用**：缺少 CLOUDFLARE_ACCOUNT_ID variable 或 CATALOG_CF_AI_TOKEN secret，无法发起调用。"
+            if [ -n "${GITHUB_STEP_SUMMARY:-}" ]; then
+              cat "$SUMMARY" >> "$GITHUB_STEP_SUMMARY"
+            fi
+            echo "::error::Workers AI 探测失败：缺少 CLOUDFLARE_ACCOUNT_ID 或 CATALOG_CF_AI_TOKEN"
+            exit 1
+          fi
+
+          BASE="https://api.cloudflare.com/client/v4/accounts/${CLOUDFLARE_ACCOUNT_ID}"
+
+          log ""
+          log "### 1. Text Generation 模型清单 \`GET /accounts/{id}/ai/models/search?task=Text%20Generation&per_page=100\`"
+          status="$(curl -sS -m 30 -o "$WORK/models.json" \
+            -w '%{http_code} %{time_total} %{content_type} %{size_download}' \
+            -H "Authorization: Bearer ${CF_AI_TOKEN}" \
+            -H 'Accept: application/json' \
+            -H 'User-Agent: kolaflow-catalog-workers-ai-probe' \
+            "${BASE}/ai/models/search?task=Text%20Generation&per_page=100" 2> "$WORK/models.err")"
+          rc=$?
+          log "- curl exit=\`${rc}\`；http_code time_total content_type size=\`${status:-<none>}\`"
+          if [ -s "$WORK/models.err" ]; then
+            log "- curl stderr："
+            log_block < "$WORK/models.err"
+          fi
+          if jq -e '(.success == true) and (.result | type == "array") and ((.result | length) > 0)' "$WORK/models.json" >/dev/null 2>&1; then
+            MODELS_OK=1
+            log "- 清单响应解析成功：success=true，Text Generation 模型数 \`$(jq '.result | length' "$WORK/models.json")\`"
+            log "- result[0] 字段：\`$(jq -r '.result[0] | keys | join(", ")' "$WORK/models.json")\`"
+            if jq -e --arg m "$MODEL" 'any(.result[]; ((.id // .name // .model // .model_name // "") == $m))' "$WORK/models.json" >/dev/null 2>&1; then
+              log "- 清单包含 \`${MODEL}\`：是"
+            else
+              log "- 清单包含 \`${MODEL}\`：否"
+            fi
+            log "- result[0] 示例（最多 1500 字节）："
+            jq '.result[0]' "$WORK/models.json" | head -c 1500 > "$WORK/model_first.json"
+            log_block < "$WORK/model_first.json"
+            log "- 模型 id 清单（最多 80 个）："
+            jq -r '.result[] | (.id // .name // .model // .model_name // empty)' "$WORK/models.json" | head -n 80 > "$WORK/model_ids.txt"
+            log_block < "$WORK/model_ids.txt"
+          else
+            log "- 响应不是预期的 Cloudflare envelope（success=true 且 result 为非空数组）；原始响应（最多 2000 字节）："
+            head -c 2000 "$WORK/models.json" > "$WORK/models.head"
+            log_block < "$WORK/models.head"
+          fi
+
+          cat > "$WORK/req.json" <<'JSON'
+          {
+            "messages": [
+              {"role": "system", "content": "你是技术更新日志的中译助手。把用户给出的英文 changelog 译成简体中文：保留 § 小标题前缀、版本号/构建号与 URL 原文不变；只输出译文，不要解释。"},
+              {"role": "user", "content": "§ DNS & Network\nVersion 6.13.0 (Build 3120) fixes an issue where DoH lookups could fail when using a custom resolver. Details: https://example.com/docs/doh"}
+            ],
+            "temperature": 0,
+            "max_tokens": 1024
+          }
+          JSON
+
+          log ""
+          log "### 2. 最小 chat completion：\`POST /accounts/{id}/ai/run/${MODEL}\`"
+          if jq -e 'type == "object"' "$WORK/req.json" >/dev/null 2>&1; then
+            log "- 输入（合成英文 changelog，含 § 小标题、版本号与 URL）："
+            jq -r '.messages[] | select(.role == "user") | .content' "$WORK/req.json" > "$WORK/input.txt"
+            log_block < "$WORK/input.txt"
+            log "- 请求参数：temperature=0，max_tokens=1024，stream 默认 false"
+          else
+            log "- 内部错误：请求 JSON 构造失败（heredoc/缩进异常）"
+            if [ -n "${GITHUB_STEP_SUMMARY:-}" ]; then
+              cat "$SUMMARY" >> "$GITHUB_STEP_SUMMARY"
+            fi
+            echo "::error::Workers AI 探测失败：请求 JSON 构造失败"
+            exit 1
+          fi
+
+          status="$(curl -sS -m 90 -o "$WORK/chat.json" -D "$WORK/chat.headers" \
+            -w '%{http_code} %{time_total} %{content_type} %{size_download}' \
+            -X POST \
+            -H "Authorization: Bearer ${CF_AI_TOKEN}" \
+            -H 'Content-Type: application/json' \
+            -H 'Accept: application/json' \
+            -H 'User-Agent: kolaflow-catalog-workers-ai-probe' \
+            --data-binary "@$WORK/req.json" \
+            "${BASE}/ai/run/${MODEL}" 2> "$WORK/chat.err")"
+          rc=$?
+          log "- curl exit=\`${rc}\`；http_code time_total content_type size=\`${status:-<none>}\`"
+          if [ -s "$WORK/chat.err" ]; then
+            log "- curl stderr："
+            log_block < "$WORK/chat.err"
+          fi
+          grep -iE '^(cf-ray|cf-ai-neurons|content-type|server|x-ratelimit[a-z-]*):' "$WORK/chat.headers" > "$WORK/chat.headers.sel" 2>/dev/null || true
+          if [ -s "$WORK/chat.headers.sel" ]; then
+            log "- 响应头摘录："
+            log_block < "$WORK/chat.headers.sel"
+          fi
+
+          CHAT_JSON_OK=0
+          if jq -e 'type == "object"' "$WORK/chat.json" >/dev/null 2>&1; then
+            CHAT_JSON_OK=1
+          fi
+          log "- 响应体 JSON 可解析：$([ "$CHAT_JSON_OK" = "1" ] && echo 是 || echo 否)"
+
+          # neurons：兼容响应体任意层级的 neurons 字段或 Cloudflare 响应头
+          NEURONS="$(jq -r '.. | objects | select(has("neurons")) | .neurons' "$WORK/chat.json" 2>/dev/null | head -n 1)"
+          if [ -z "$NEURONS" ]; then
+            NEURONS="$(grep -iE '^cf-ai-neurons:' "$WORK/chat.headers" 2>/dev/null | head -n 1 | awk -F: '{gsub(/[[:space:]]/, "", $2); print $2}')"
+          fi
+          log "- usage.neurons：$([ -n "$NEURONS" ] && echo "\`${NEURONS}\`" || echo "响应体与响应头中均未找到 neurons 字段")"
+
+          if [ "$CHAT_JSON_OK" = "1" ]; then
+            log "- success 字段：\`$(jq -c 'if has("success") then .success else "（无）" end' "$WORK/chat.json")\`"
+            if jq -e '.success == false' "$WORK/chat.json" >/dev/null 2>&1; then
+              log "- Cloudflare 返回错误："
+              jq -c '.errors // empty' "$WORK/chat.json" | head -c 1500 > "$WORK/chat.errors"
+              if [ -s "$WORK/chat.errors" ]; then
+                log_block < "$WORK/chat.errors"
+              fi
+            fi
+            jq -c '(.result // .) | .usage // empty' "$WORK/chat.json" | head -c 500 > "$WORK/chat.usage"
+            if [ -s "$WORK/chat.usage" ]; then
+              log "- usage：\`$(cat "$WORK/chat.usage")\`"
+            fi
+          fi
+
+          if [ "$CHAT_JSON_OK" = "1" ] && jq -e '
+            (.success != false) and
+            ((.result // .) | (.choices | type == "array") and (.choices | length > 0) and
+             (.choices[0].message.content | type == "string" and length > 0))
+          ' "$WORK/chat.json" >/dev/null 2>&1; then
+            jq -r '(.result // .) | .choices[0].message.content' "$WORK/chat.json" > "$WORK/chat.content.txt"
+            if jq -e -R -s 'test("\\p{Han}")' "$WORK/chat.content.txt" >/dev/null 2>&1; then
+              HAS_HAN=1
+            fi
+            if [ "$HAS_HAN" = "1" ]; then
+              CHAT_OK=1
+            fi
+            log "- choices[0].message.content 非空：是（$(wc -c < "$WORK/chat.content.txt" | tr -d ' ') 字节）；含中文：$([ "$HAS_HAN" = "1" ] && echo 是 || echo 否)"
+            log "- finish_reason：\`$(jq -r '(.result // .) | .choices[0].finish_reason // "（无）"' "$WORK/chat.json")\`"
+            log "- message 字段：\`$(jq -r '(.result // .) | .choices[0].message | keys | join(", ")' "$WORK/chat.json")\`"
+            log "- 译文内容（最多 1500 字节）："
+            head -c 1500 "$WORK/chat.content.txt" > "$WORK/chat.content.head"
+            log_block < "$WORK/chat.content.head"
+            log "- 结构保留参考（不计入通过判定）：§=$(grep -q '§' "$WORK/chat.content.txt" && echo 保留 || echo 未保留)，版本号 6.13.0=$(grep -q '6\.13\.0' "$WORK/chat.content.txt" && echo 保留 || echo 未保留)，URL=$(grep -q 'https://example.com/docs/doh' "$WORK/chat.content.txt" && echo 保留 || echo 未保留)"
+            jq -r '(.result // .) | .choices[0].message | (.reasoning_content // .reasoning // empty)' "$WORK/chat.json" > "$WORK/chat.reasoning.txt" 2>/dev/null || true
+            if [ -s "$WORK/chat.reasoning.txt" ]; then
+              log "- reasoning 长度 $(wc -c < "$WORK/chat.reasoning.txt" | tr -d ' ') 字节（前 300 字节）："
+              head -c 300 "$WORK/chat.reasoning.txt" > "$WORK/chat.reasoning.head"
+              log_block < "$WORK/chat.reasoning.head"
+            fi
+          else
+            log "- 未得到有效的 choices[0].message.content；原始响应（最多 2000 字节）："
+            head -c 2000 "$WORK/chat.json" > "$WORK/chat.head"
+            log_block < "$WORK/chat.head"
+          fi
+
+          log ""
+          log "### 结论"
+          if [ "$CHAT_OK" = "1" ]; then
+            log "- **可用**：\`${MODEL}\` 在 catalog Actions 内调用成功；choices[0].message.content 非空且含中文；usage.neurons=\`${NEURONS:-未提供}\`。"
+          else
+            log "- **不可用**：最小 chat completion 未通过校验（见上方 HTTP 状态、响应体与错误信息）。"
+          fi
+          log "- Text Generation 清单解析：$([ "$MODELS_OK" = "1" ] && echo 是 || echo 否)"
+
+          if [ -n "${GITHUB_STEP_SUMMARY:-}" ]; then
+            cat "$SUMMARY" >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+          if [ "$CHAT_OK" = "1" ]; then
+            exit 0
+          fi
+          echo "::error::Workers AI 探测失败：最小 chat completion 未通过校验（见步骤摘要）"
+          exit 1
