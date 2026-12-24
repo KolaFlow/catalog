@@ -1,0 +1,539 @@
+{
+  "schemaVersion": 1,
+  "authors": {
+    "aioneas": {
+      "github": "Aioneas",
+      "displayName": "oneasai",
+      "avatar": "https://avatars.githubusercontent.com/u/166183995?v=4",
+      "homepage": "https://github.com/Aioneas/Surge",
+      "sources": [
+        "aioneas-surge"
+      ]
+    },
+    "androidcn": {
+      "github": "androidcn",
+      "displayName": "androidcn",
+      "avatar": "https://avatars.githubusercontent.com/u/271715?v=4",
+      "homepage": "https://github.com/androidcn/userscripts",
+      "sources": [
+        "androidcn"
+      ]
+    },
+    "anyehttp": {
+      "github": "anyehttp",
+      "displayName": "anyehttp",
+      "avatar": "https://avatars.githubusercontent.com/u/93598563?v=4",
+      "homepage": "https://github.com/anyehttp/quantumult-x",
+      "sources": [
+        "anyehttp"
+      ]
+    },
+    "aoang": {
+      "github": "Aoang",
+      "displayName": "Aoang",
+      "avatar": "https://avatars.githubusercontent.com/u/22998599?v=4",
+      "homepage": "https://github.com/Aoang/Surge",
+      "sources": [
+        "aoang"
+      ]
+    },
+    "app2smile": {
+      "github": "app2smile",
+      "displayName": "app2smile",
+      "avatar": "https://avatars.githubusercontent.com/u/34903735?v=4",
+      "homepage": "https://github.com/app2smile/rules",
+      "sources": [
+        "app2smile"
+      ]
+    },
+    "biliverse": {
+      "github": "Biliverse",
+      "displayName": "哔哩万象",
+      "avatar": "https://avatars.githubusercontent.com/u/129515498?v=4",
+      "homepage": "https://github.com/Biliverse/ADBlock",
+      "sources": [
+        "biliverse-adblock",
+        "biliverse-global"
+      ]
+    },
+    "bit-kitchen": {
+      "github": "bit-kitchen",
+      "displayName": "bit.kitchen",
+      "avatar": "https://avatars.githubusercontent.com/u/61462267?v=4",
+      "homepage": "https://github.com/bit-kitchen/sgmodule",
+      "sources": [
+        "bit-kitchen"
+      ]
+    },
+    "black-magic-lab": {
+      "github": "Black-Magic-Lab",
+      "displayName": "Black Magic Lab",
+      "avatar": "https://avatars.githubusercontent.com/u/90143434?v=4",
+      "homepage": "https://github.com/Black-Magic-Lab/Surge",
+      "sources": [
+        "black-magic-lab"
+      ]
+    },
+    "blackspacee": {
+      "github": "BlackSpacee",
+      "displayName": "BlackSpacee",
+      "avatar": "https://avatars.githubusercontent.com/u/36952737?v=4",
+      "homepage": "https://github.com/BlackSpacee/Surge",
+      "sources": [
+        "blackspacee"
+      ]
+    },
+    "blankmagic": {
+      "github": "blankmagic",
+      "displayName": "MAICOO",
+      "avatar": "https://avatars.githubusercontent.com/u/61750006?v=4",
+      "homepage": "https://github.com/blankmagic/Surge",
+      "sources": [
+        "blankmagic"
+      ]
+    },
+    "bunizao": {
+      "github": "bunizao",
+      "displayName": "Lucian B",
+      "avatar": "https://avatars.githubusercontent.com/u/102936102?v=4",
+      "homepage": "https://github.com/bunizao/TutuBetterRules",
+      "sources": [
+        "bunizao"
+      ]
+    },
+    "cc63": {
+      "github": "cc63",
+      "displayName": "Uex",
+      "avatar": "https://avatars.githubusercontent.com/u/99179360?v=4",
+      "homepage": "https://github.com/cc63/Surge",
+      "sources": [
+        "cc63"
+      ]
+    },
+    "chavyleung": {
+      "github": "chavyleung",
+      "displayName": "Chavy",
+      "avatar": "https://avatars.githubusercontent.com/u/29748519?v=4",
+      "homepage": "https://github.com/chavyleung/scripts",
+      "sources": [
+        "chavyleung-scripts"
+      ]
+    },
+    "cyberenchanter": {
+      "github": "Cyberenchanter",
+      "displayName": "Zero J",
+      "avatar": "https://avatars.githubusercontent.com/u/90694237?v=4",
+      "homepage": "https://github.com/Cyberenchanter/surge-scripts",
+      "sources": [
+        "cyberenchanter"
+      ]
+    },
+    "deezertidal": {
+      "github": "deezertidal",
+      "displayName": "yfamily",
+      "avatar": "https://avatars.githubusercontent.com/u/539868?v=4",
+      "homepage": "https://github.com/deezertidal/shadowrocket-rules",
+      "sources": [
+        "deezertidal"
+      ]
+    },
+    "dualsubs": {
+      "github": "DualSubs",
+      "displayName": "DualSubs",
+      "avatar": "https://avatars.githubusercontent.com/u/100578089?v=4",
+      "homepage": "https://github.com/DualSubs/Universal",
+      "sources": [
+        "dualsubs-netflix",
+        "dualsubs-spotify",
+        "dualsubs-universal",
+        "dualsubs-youtube"
+      ]
+    },
+    "elnfnoosm": {
+      "github": "elnfnoosm",
+      "displayName": "elnfnoosm",
+      "avatar": "https://avatars.githubusercontent.com/u/1100988?v=4",
+      "homepage": "https://github.com/elnfnoosm/iOS_network",
+      "sources": [
+        "elnfnoosm"
+      ]
+    },
+    "fmz200": {
+      "github": "fmz200",
+      "displayName": "奶思(⸝⸝•‧̫•⸝⸝)",
+      "avatar": "https://avatars.githubusercontent.com/u/57740735?v=4",
+      "homepage": "https://github.com/fmz200",
+      "sources": [
+        "fmz200"
+      ]
+    },
+    "fokit": {
+      "github": "FoKit",
+      "displayName": "FoKit",
+      "avatar": "https://avatars.githubusercontent.com/u/44187836?v=4",
+      "homepage": "https://github.com/FoKit/Scripts",
+      "sources": [
+        "fokit"
+      ]
+    },
+    "funnyzak": {
+      "github": "funnyzak",
+      "displayName": "Leon",
+      "avatar": "https://avatars.githubusercontent.com/u/2562087?v=4",
+      "homepage": "https://github.com/funnyzak/network-rules",
+      "sources": [
+        "funnyzak"
+      ]
+    },
+    "githubdulong": {
+      "github": "githubdulong",
+      "displayName": "MuTu",
+      "avatar": "https://avatars.githubusercontent.com/u/59136159?v=4",
+      "homepage": "https://github.com/githubdulong/Script",
+      "sources": [
+        "githubdulong-script"
+      ]
+    },
+    "gsons": {
+      "github": "gsons",
+      "displayName": "gsonhub",
+      "avatar": "https://avatars.githubusercontent.com/u/15610655?v=4",
+      "homepage": "https://github.com/gsons/boxjs",
+      "sources": [
+        "gsons"
+      ]
+    },
+    "gys619": {
+      "github": "gys619",
+      "displayName": "gys619",
+      "avatar": "https://avatars.githubusercontent.com/u/59304891?v=4",
+      "homepage": "https://github.com/gys619/surge-tools",
+      "sources": [
+        "gys619"
+      ]
+    },
+    "hey-sayiwanna": {
+      "github": "Hey-sayiwanna",
+      "displayName": "Hey-sayiwanna",
+      "avatar": "https://avatars.githubusercontent.com/u/188036649?v=4",
+      "homepage": "https://hey-sayiwanna.github.io/Surge-Modules/",
+      "sources": [
+        "hey-sayiwanna"
+      ]
+    },
+    "ibl3nd": {
+      "github": "IBL3ND",
+      "displayName": "iBL3ND",
+      "avatar": "https://avatars.githubusercontent.com/u/48933084?v=4",
+      "homepage": "https://github.com/IBL3ND/module",
+      "sources": [
+        "ibl3nd"
+      ]
+    },
+    "justyura": {
+      "github": "justyura",
+      "displayName": "TheYura",
+      "avatar": "https://avatars.githubusercontent.com/u/261328692?v=4",
+      "homepage": "https://github.com/justyura/surge-modules",
+      "sources": [
+        "justyura-surge-modules"
+      ]
+    },
+    "kianuni": {
+      "github": "Kianuni",
+      "displayName": "Kianuni",
+      "avatar": "https://avatars.githubusercontent.com/u/354704145?v=4",
+      "homepage": "https://github.com/Kianuni/AppleFlow",
+      "sources": [
+        "kianuni-appleflow"
+      ]
+    },
+    "limbopro": {
+      "github": "limbopro",
+      "displayName": "毒奶博主  🌈🌝🐳🏳️‍🌈",
+      "avatar": "https://avatars.githubusercontent.com/u/53378607?v=4",
+      "homepage": "https://github.com/limbopro/Adblock4limbo",
+      "sources": [
+        "limbopro-adblock"
+      ]
+    },
+    "lucalin233": {
+      "github": "LucaLin233",
+      "displayName": "LucaLin",
+      "avatar": "https://avatars.githubusercontent.com/u/78164141?v=4",
+      "homepage": "https://github.com/LucaLin233/Proxy",
+      "sources": [
+        "lucalin233-proxy"
+      ]
+    },
+    "maasea": {
+      "github": "Maasea",
+      "displayName": "Maasea",
+      "avatar": "https://avatars.githubusercontent.com/u/41108003?v=4",
+      "homepage": "https://github.com/Maasea/sgmodule",
+      "sources": [
+        "maasea"
+      ]
+    },
+    "mechencc": {
+      "github": "MeChenCC",
+      "displayName": "Ricardo Chen",
+      "avatar": "https://avatars.githubusercontent.com/u/17671369?v=4",
+      "homepage": "https://github.com/MeChenCC/Surge-sgmodule",
+      "sources": [
+        "mechencc"
+      ]
+    },
+    "mickeu": {
+      "github": "mickeu",
+      "displayName": "mickeu",
+      "avatar": "https://avatars.githubusercontent.com/u/60908864?v=4",
+      "homepage": "https://github.com/mickeu/surge",
+      "sources": [
+        "mickeu"
+      ]
+    },
+    "nekosayax": {
+      "github": "nekosayax",
+      "displayName": "ツキユキサヤ",
+      "avatar": "https://avatars.githubusercontent.com/u/112418478?v=4",
+      "homepage": "https://github.com/nekosayax",
+      "sources": [
+        "nekosayax-simplelive",
+        "nekosayax-tiebalite"
+      ]
+    },
+    "neurogram-r": {
+      "github": "Neurogram-R",
+      "displayName": "Neurogram",
+      "avatar": "https://avatars.githubusercontent.com/u/26738259?v=4",
+      "homepage": "https://github.com/Neurogram-R/Surge",
+      "sources": [
+        "neurogram-r-surge"
+      ]
+    },
+    "nobyda": {
+      "github": "NobyDa",
+      "displayName": "NobyDa",
+      "avatar": "https://avatars.githubusercontent.com/u/53217160?v=4",
+      "homepage": "https://github.com/NobyDa",
+      "sources": [
+        "nobyda"
+      ]
+    },
+    "nsringo": {
+      "github": "NSRingo",
+      "displayName": "iRingo",
+      "avatar": "https://avatars.githubusercontent.com/u/182791244?v=4",
+      "homepage": "https://github.com/NSRingo",
+      "sources": [
+        "nsringo-mapkit",
+        "nsringo-news",
+        "nsringo-siri",
+        "nsringo-tvkit",
+        "nsringo-weatherkit"
+      ]
+    },
+    "nuvora-f44c84": {
+      "github": "nuvora-f44c84",
+      "displayName": "nuvora-f44c84",
+      "avatar": "https://avatars.githubusercontent.com/u/3013056?v=4",
+      "homepage": "https://github.com/nuvora-f44c84/surge-modules",
+      "sources": [
+        "nuvora-f44c84"
+      ]
+    },
+    "ouyubaixibao": {
+      "github": "ouyubaixibao",
+      "displayName": "ouyubaixibao",
+      "avatar": "https://avatars.githubusercontent.com/u/150003710?v=4",
+      "homepage": "https://github.com/ouyubaixibao/Surge",
+      "sources": [
+        "ouyubaixibao-surge"
+      ]
+    },
+    "ppproxy": {
+      "github": "ppproxy",
+      "displayName": "pproxy",
+      "avatar": "https://avatars.githubusercontent.com/u/5180305?v=4",
+      "homepage": "https://github.com/ppproxy/4surge",
+      "sources": [
+        "ppproxy"
+      ]
+    },
+    "rabbit-spec": {
+      "github": "Rabbit-Spec",
+      "displayName": "Rabbit-Spec",
+      "avatar": "https://avatars.githubusercontent.com/u/59154499?v=4",
+      "homepage": "https://github.com/Rabbit-Spec/Surge",
+      "sources": [
+        "rabbit-spec"
+      ]
+    },
+    "script-hub-org": {
+      "github": "Script-Hub-Org",
+      "displayName": "Script-Hub-Org",
+      "avatar": "https://avatars.githubusercontent.com/u/139036743?v=4",
+      "homepage": "https://github.com/Script-Hub-Org/Script-Hub",
+      "sources": [
+        "script-hub"
+      ]
+    },
+    "sirillm": {
+      "github": "SirilLM",
+      "displayName": "SirilLM",
+      "avatar": "https://avatars.githubusercontent.com/u/369719020?v=4",
+      "homepage": "https://github.com/SirilLM/siri-llm",
+      "sources": [
+        "sirillm-siri-llm"
+      ]
+    },
+    "siriusrry": {
+      "github": "Siriusrry",
+      "displayName": "Siriusrry",
+      "avatar": "https://avatars.githubusercontent.com/u/28585220?v=4",
+      "homepage": "https://github.com/Siriusrry/Surge",
+      "sources": [
+        "siriusrry"
+      ]
+    },
+    "sub-store-org": {
+      "github": "sub-store-org",
+      "displayName": "Sub-Store",
+      "avatar": "https://avatars.githubusercontent.com/u/108168464?v=4",
+      "homepage": "https://github.com/sub-store-org/Sub-Store",
+      "sources": [
+        "sub-store"
+      ]
+    },
+    "sukkaw": {
+      "github": "SukkaW",
+      "displayName": "Sukka",
+      "avatar": "https://avatars.githubusercontent.com/u/40715044?v=4",
+      "homepage": "https://ruleset.skk.moe",
+      "sources": [
+        "sukkaw-surge"
+      ]
+    },
+    "tartarus2014": {
+      "github": "Tartarus2014",
+      "displayName": "Tartarus",
+      "avatar": "https://avatars.githubusercontent.com/u/39802246?v=4",
+      "homepage": "https://github.com/Tartarus2014/Surge-Script",
+      "sources": [
+        "tartarus2014"
+      ]
+    },
+    "tickmao": {
+      "github": "tickmao",
+      "displayName": "Tickmao",
+      "avatar": "https://avatars.githubusercontent.com/u/34005734?v=4",
+      "homepage": "https://github.com/tickmao/Rules",
+      "sources": [
+        "tickmao"
+      ]
+    },
+    "turing1988": {
+      "github": "turing1988",
+      "displayName": "nankor",
+      "avatar": "https://avatars.githubusercontent.com/u/1237716?v=4",
+      "homepage": "https://github.com/turing1988/GroupIP",
+      "sources": [
+        "turing1988-groupip"
+      ]
+    },
+    "ty7817": {
+      "github": "ty7817",
+      "displayName": "ty7817",
+      "avatar": "https://avatars.githubusercontent.com/u/119729860?v=4",
+      "homepage": "https://github.com/ty7817/surge-scripts",
+      "sources": [
+        "ty7817"
+      ]
+    },
+    "vaerios": {
+      "github": "Vaerios",
+      "displayName": "Mystic",
+      "avatar": "https://avatars.githubusercontent.com/u/54392045?v=4",
+      "homepage": "https://github.com/Vaerios/Nyora",
+      "sources": [
+        "vaerios-nyora"
+      ]
+    },
+    "vfelix7": {
+      "github": "vfelix7",
+      "displayName": "vfelix7",
+      "avatar": "https://avatars.githubusercontent.com/u/266206809?v=4",
+      "homepage": "https://github.com/vfelix7/rule_module_script",
+      "sources": [
+        "vfelix7"
+      ]
+    },
+    "virgilclyne": {
+      "github": "VirgilClyne",
+      "displayName": "脆薯饼",
+      "avatar": "https://avatars.githubusercontent.com/u/2111377?v=4",
+      "homepage": "https://github.com/VirgilClyne",
+      "sources": [
+        "virgilclyne"
+      ]
+    },
+    "xingjiu29": {
+      "github": "xingjiu29",
+      "displayName": "杏九",
+      "avatar": "https://avatars.githubusercontent.com/u/135184236?v=4",
+      "homepage": "https://xingjiu29.github.io/XinG9/",
+      "telegram": "https://t.me/XinG9102",
+      "sources": [
+        "xingjiu29-atour",
+        "xingjiu29-freshippo",
+        "xingjiu29-h-would-group",
+        "xingjiu29-hilton",
+        "xingjiu29-jin-jiang-hotels",
+        "xingjiu29-kfc",
+        "xingjiu29-luckincoffee",
+        "xingjiu29-maoyan",
+        "xingjiu29-pizzahut",
+        "xingjiu29-taobao",
+        "xingjiu29-youku",
+        "xingjiu29-zhihu"
+      ]
+    },
+    "xream": {
+      "github": "xream",
+      "displayName": "xream",
+      "avatar": "https://avatars.githubusercontent.com/u/1210282?v=4",
+      "homepage": "https://github.com/xream/scripts",
+      "sources": [
+        "xream-scripts"
+      ]
+    },
+    "yxjxx": {
+      "github": "yxjxx",
+      "displayName": "Jing Yang",
+      "avatar": "https://avatars.githubusercontent.com/u/2312081?v=4",
+      "homepage": "https://github.com/yxjxx/Maintaining-Scripts",
+      "sources": [
+        "yxjxx"
+      ]
+    },
+    "zhiaon": {
+      "github": "zhiaon",
+      "displayName": "Zhiaon",
+      "avatar": "https://avatars.githubusercontent.com/u/275466953?v=4",
+      "homepage": "https://zhiaon.top",
+      "sources": [
+        "zhiaon-modules"
+      ]
+    },
+    "zqzess": {
+      "github": "zqzess",
+      "displayName": "zqzess",
+      "avatar": "https://avatars.githubusercontent.com/u/54464797?v=4",
+      "homepage": "https://github.com/zqzess/rule_for_quantumultX",
+      "sources": [
+        "zqzess"
+      ]
+    }
+  }
+}

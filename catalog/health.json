@@ -1,0 +1,786 @@
+{
+  "schemaVersion": 1,
+  "status": {
+    "catalog": {
+      "added": 2,
+      "degradedSources": 0,
+      "fallbackSources": 0,
+      "isolatedSources": 0,
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "removed": 0,
+      "snapshotVersion": "snap-a865a0e62bf1",
+      "totalModules": 1772,
+      "totalSources": 77,
+      "unmappedCount": 0,
+      "updated": 887
+    },
+    "linkCheck": {
+      "dead": 286,
+      "lastSuccessAt": "2026-12-24T00:39:28Z",
+      "note": "链接可达不代表脚本或模块功能有效。",
+      "ok": 1083,
+      "probed": 1413,
+      "unknown": 44
+    },
+    "ruleset": {
+      "lastSuccessAt": "2026-12-23T13:04:08Z",
+      "okCount": 46,
+      "totalRulesets": 46,
+      "totalSources": 4
+    },
+    "schemaVersion": 1
+  },
+  "sourceHealth": {
+    "aioneas-surge": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "a9cd0c2256daed90880b7638d724e9e60b15c7f4",
+      "status": "ok"
+    },
+    "androidcn": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "0eaae0f1379a89c8c966d272db82b974ec91d40e",
+      "status": "ok"
+    },
+    "anyehttp": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "5bf08fcef6bd1232202f79a8686a8404a54f5350",
+      "status": "ok"
+    },
+    "aoang": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "a57dccbf14a0a10f33fa7e95ef5bb3d2af04a6f0",
+      "status": "ok"
+    },
+    "app2smile": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "df6366a7024e0b3f0aa3510c5b791eea6f3cba89",
+      "status": "ok"
+    },
+    "biliverse-adblock": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "b0051916843f269d4b377aaf177f0d9e7b12e393",
+      "status": "ok"
+    },
+    "biliverse-global": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "cf1e8cf92f316c862ef4be732c947f6c4d6df204",
+      "status": "ok"
+    },
+    "bit-kitchen": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "659482302d23ed93684a390f64fd236beee0f9d8",
+      "status": "ok"
+    },
+    "black-magic-lab": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "5ca28b6c0215f2870e5b5ed691099d801b802630",
+      "status": "ok"
+    },
+    "blackspacee": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "eeafb0bc86deb6efc624e81a912f06b43973faff",
+      "status": "ok"
+    },
+    "blankmagic": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "3fe65c8f8855797dfced2032b651905ced09755d",
+      "status": "ok"
+    },
+    "bunizao": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "273d0b8c36aca51dfa76e4ff54dfea575ef5e92d",
+      "status": "ok"
+    },
+    "cc63": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "ea00dac8cd05074f0c4ec1d8413d50ba28383d97",
+      "status": "ok"
+    },
+    "chavyleung-scripts": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "66140b44be9cfbecabfa96e6a24c65d60b88c73a",
+      "status": "ok"
+    },
+    "cyberenchanter": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "a0ea6196568a188b5c5d5e08135ea829eb8e6de3",
+      "status": "ok"
+    },
+    "deezertidal": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "2f1cd861d31201ce6af2d7f06b160ed7228d3250",
+      "status": "ok"
+    },
+    "dualsubs-netflix": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "789e861e2b51bbfe1fd50b983afd0611674df36f",
+      "status": "ok"
+    },
+    "dualsubs-spotify": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "aff5eb7d29f6dbef53fa03f4fcd68aedbf04c8ab",
+      "status": "ok"
+    },
+    "dualsubs-universal": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "4c51b939857ba866253fa9f9a538e3b4af699992",
+      "status": "ok"
+    },
+    "dualsubs-youtube": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "037dce00e0082012df49f89840f9d64feaae38d9",
+      "status": "ok"
+    },
+    "elnfnoosm": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "705e95a0628f6559a413c15d183b8a22b9e43af7",
+      "status": "ok"
+    },
+    "fmz200": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "4eb469822dfe038ce18999ac90df42bb7e0efb6f",
+      "status": "ok"
+    },
+    "fokit": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "ff76c15835319434e8b76c4e17be2519899c15cb",
+      "status": "ok"
+    },
+    "funnyzak": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "d8829e99508ea691449d4b972fc57dbb1fce5e2c",
+      "status": "ok"
+    },
+    "githubdulong-script": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "18d0d42f7ad68c32e4c934f886780602214ca8cb",
+      "status": "ok"
+    },
+    "gsons": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "9505950728238e983a2970a95d0213b973972376",
+      "status": "ok"
+    },
+    "gys619": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "b1055f2f0d94d0b4bfc02b68d7f273ad9721ea24",
+      "status": "ok"
+    },
+    "hey-sayiwanna": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "659e2b6bf14b229a54bdb20324551f2eec9b8eec",
+      "status": "ok"
+    },
+    "ibl3nd": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "aa7587b26c9ef42f8116311d4ee1d39b18bf94f6",
+      "status": "ok"
+    },
+    "justyura-surge-modules": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "7c9d707a97846178e0216562751b026b145d736f",
+      "status": "ok"
+    },
+    "kianuni-appleflow": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "2fd12ea8faa4daa84a15163786d440ede92e67df",
+      "status": "ok"
+    },
+    "limbopro-adblock": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "b19a10d3d39fd6ac936761ee32acedfb2fae4301",
+      "status": "ok"
+    },
+    "lucalin233-proxy": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "847af655bb575ceffc488b6c2c38aadee1225865",
+      "status": "ok"
+    },
+    "maasea": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "65075cdb388fc5e3094afd7e7314c67b243f3525",
+      "status": "ok"
+    },
+    "mechencc": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "ac1243ee009d8d26fb0c5de5956a25e3ff7901fa",
+      "status": "ok"
+    },
+    "mickeu": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "c342c8043b3bf42c222fbf023e7ef3f73bba3233",
+      "status": "ok"
+    },
+    "nekosayax-simplelive": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "cd16e71da5582b3968e0d0269926a7c69973ef36",
+      "status": "ok"
+    },
+    "nekosayax-tiebalite": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "a48f2d1be354f9990754f56bf2837dc57743ca54",
+      "status": "ok"
+    },
+    "neurogram-r-surge": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "5bcaf18a89dab1f88cd817288987eb5e22a8dc4e",
+      "status": "ok"
+    },
+    "nobyda": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "0b8d083d444f4476700cb9d5d059c07b42da85eb",
+      "status": "ok"
+    },
+    "nsringo-mapkit": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "c9af737d97c0b3e26bc2f1083e36564da1b05ba4",
+      "status": "ok"
+    },
+    "nsringo-news": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "4b222f8691decf799d01107ce69935f776b6acaf",
+      "status": "ok"
+    },
+    "nsringo-siri": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "4319874e8f09f3956905ce6bc88c92c8ff89d8ea",
+      "status": "ok"
+    },
+    "nsringo-tvkit": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "084eff98931d7b85392f47e779645ecc10bed7f2",
+      "status": "ok"
+    },
+    "nsringo-weatherkit": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "febf3c753ad518cc61610e6be554e1f51d2f965f",
+      "status": "ok"
+    },
+    "nuvora-f44c84": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "452253dd36d31f7359f1f955d353a47d4e80c8ef",
+      "status": "ok"
+    },
+    "ouyubaixibao-surge": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "bbdc127712dae03c7e75635cae3fb7f3b2d15e0e",
+      "status": "ok"
+    },
+    "ppproxy": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "0bbfce1f27768cb6bc22d0e04cbaf0eb3c7e5f46",
+      "status": "ok"
+    },
+    "rabbit-spec": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "77c7aaf049e745155198c249911d75e2b1b04e45",
+      "status": "ok"
+    },
+    "script-hub": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "a9c513f46a40df5a4e08351d150dbabb73d037a5",
+      "status": "ok"
+    },
+    "sirillm-siri-llm": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "a4e7673438c1e3d085c6305bd7bf123e621667e5",
+      "status": "ok"
+    },
+    "siriusrry": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "4da6f8d7e52ce768cabd9f590f12cd7aa310a740",
+      "status": "ok"
+    },
+    "sub-store": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "db2bea4c84e7b14a73b8af9ab91f8500e4ac2d0b",
+      "status": "ok"
+    },
+    "sukkaw-surge": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "3bc445468a464fa053597723f87e7747972a81dd",
+      "status": "ok"
+    },
+    "tartarus2014": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "79a0bd172924e71bde938f96dd4719609f6d21df",
+      "status": "ok"
+    },
+    "tickmao": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "10d54899d81e4173f6c5c3b337175677b9cd7135",
+      "status": "ok"
+    },
+    "turing1988-groupip": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "b88776338bd0f583cce3ffa3557cfc0836e4e8b6",
+      "status": "ok"
+    },
+    "ty7817": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "5101a3759bfa9aae2dbdc8b3b107ff5d6cad3054",
+      "status": "ok"
+    },
+    "vaerios-nyora": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "bf4df96bc3c19e39aed85cf194dd28afbbca653c",
+      "status": "ok"
+    },
+    "vfelix7": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "f9f18f9b576647aee794a0207d2e343520de6251",
+      "status": "ok"
+    },
+    "virgilclyne": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "b4aa767bcbc4d39bea5b549a3277a00517891d1e",
+      "status": "ok"
+    },
+    "xingjiu29-atour": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "defad752cf660dd4ff2133d538cba519efbdd6bf",
+      "status": "ok"
+    },
+    "xingjiu29-freshippo": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "c03fb2ec116848d5d927b1cda3102283d9833535",
+      "status": "ok"
+    },
+    "xingjiu29-h-would-group": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "4ad2ec4a4d780c6e7f9186fcbb28c9c2c5dd155a",
+      "status": "ok"
+    },
+    "xingjiu29-hilton": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "17f22be894a0cdd623c92f870838b9ccfcb97649",
+      "status": "ok"
+    },
+    "xingjiu29-jin-jiang-hotels": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "18684e04d6f7cfa17b4b917b880247718b755b34",
+      "status": "ok"
+    },
+    "xingjiu29-kfc": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "144e9848c602ac5e7b5fa8ef81581f3ad050e334",
+      "status": "ok"
+    },
+    "xingjiu29-luckincoffee": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "fcff62e6edea3b6270e29bb0405710313a659b80",
+      "status": "ok"
+    },
+    "xingjiu29-maoyan": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "0756e8154f3f995fa463d4e2420a5e4981610da2",
+      "status": "ok"
+    },
+    "xingjiu29-pizzahut": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "d34044709e0a280059394242dc45922b398ae0b2",
+      "status": "ok"
+    },
+    "xingjiu29-taobao": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "e71fa409c4f1f1374a7c29a3c883203f02956e4a",
+      "status": "ok"
+    },
+    "xingjiu29-youku": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "53f135f9978e545e7fe30014e39f2868476ae220",
+      "status": "ok"
+    },
+    "xingjiu29-zhihu": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "13b4d7163fee584c5f25bd73e5e971f46f480b77",
+      "status": "ok"
+    },
+    "xream-scripts": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "49248e431b1ebb3f55b6d384a25582f74cde8207",
+      "status": "ok"
+    },
+    "yxjxx": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "ff9235be2e164d3e2b6a019b5fe62db16b0536a1",
+      "status": "ok"
+    },
+    "zhiaon-modules": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "43ac1c6c18416f343198f4703779ac1a01110a66",
+      "status": "ok"
+    },
+    "zqzess": {
+      "lastCheckedAt": "2026-12-24T17:19:31Z",
+      "lastSuccessAt": "2026-12-24T17:19:31Z",
+      "sourceHead": "97d9aa430ccd8e2c012ad2f12119b61d4afff72a",
+      "status": "ok"
+    }
+  },
+  "deadUrls": [
+    "https://Choler.github.io/Surge/Script/WeChat.js",
+    "https://gist.githubusercontent.com/Sliverkiss/4984f7f34d6df8bcdd1e13ecac4bba51/raw/bwcj.js",
+    "https://gist.githubusercontent.com/Sliverkiss/df5dbbf01bc3acc3bccaf7880acd242b/raw/yht.js",
+    "https://gist.githubusercontent.com/ddgksf2013/f43026707830c7818ee3ba624e383c8d/raw/baiduCloud.adblock.js",
+    "https://github.com/NSRingo/LocationServices/releases/download/v1.0.1/response.bundle.js",
+    "https://github.com/NSRingo/TestFlight/releases/latest/download/request.js",
+    "https://github.com/NSRingo/TestFlight/releases/latest/download/response.js",
+    "https://github.com/ddgksf2013/Scripts/raw/master/xiaohongshu.js",
+    "https://raw.githubusercontent.com/001ProMax/Surge/refs/heads/main/Script/Spotify.Crack.Dev.js",
+    "https://raw.githubusercontent.com/Biliverse/Global/beta/js/BiliIntl.Global.request.beta.js",
+    "https://raw.githubusercontent.com/Biliverse/Global/main/js/BiliIntl.Global.request.js",
+    "https://raw.githubusercontent.com/BlackSpacee/Scripts/main/UnlockVip/AppRaven.js",
+    "https://raw.githubusercontent.com/BlackSpacee/Scripts/main/UnlockVip/Github.js",
+    "https://raw.githubusercontent.com/BlackSpacee/Scripts/main/UnlockVip/adblockpro.js",
+    "https://raw.githubusercontent.com/DualSubs/DualSubs-Netflix/beta/js/DualSubs.Netflix.Manifest.beta.js",
+    "https://raw.githubusercontent.com/DualSubs/DualSubs/beta/js/DualSubs.SUB.TTML.beta.js",
+    "https://raw.githubusercontent.com/DualSubs/DualSubs/beta/js/DualSubs.SUB.WebVTT.beta.js",
+    "https://raw.githubusercontent.com/DualSubs/DualSubs/beta/js/archive/v0.7/DualSubs.HLS.Main.m3u8.beta.js",
+    "https://raw.githubusercontent.com/DualSubs/DualSubs/beta/js/archive/v0.7/DualSubs.HLS.WebVTT.m3u8.beta.js",
+    "https://raw.githubusercontent.com/DualSubs/DualSubs/beta/js/archive/v0.7/DualSubs.JSON.playlist.beta.js",
+    "https://raw.githubusercontent.com/DualSubs/DualSubs/beta/js/archive/v0.7/DualSubs.SUB.SSA.beta.js",
+    "https://raw.githubusercontent.com/DualSubs/DualSubs/beta/js/archive/v0.7/DualSubs.SUB.TTML.beta.js",
+    "https://raw.githubusercontent.com/DualSubs/DualSubs/beta/js/archive/v0.7/DualSubs.SUB.WebVTT.beta.js",
+    "https://raw.githubusercontent.com/DualSubs/DualSubs/main/js/archive/v0.7/DualSubs.HLS.Main.m3u8.js",
+    "https://raw.githubusercontent.com/DualSubs/DualSubs/main/js/archive/v0.7/DualSubs.HLS.WebVTT.m3u8.js",
+    "https://raw.githubusercontent.com/DualSubs/DualSubs/main/js/archive/v0.7/DualSubs.SUB.WebVTT.js",
+    "https://raw.githubusercontent.com/DualSubs/Netflix/beta/js/DualSubs.Netflix.Manifest.response.beta.js",
+    "https://raw.githubusercontent.com/DualSubs/Netflix/beta/js/Netflix.request.beta.js",
+    "https://raw.githubusercontent.com/DualSubs/Netflix/beta/js/Netflix.response.beta.js",
+    "https://raw.githubusercontent.com/DualSubs/Spotify/beta/js/DualSubs.Transcripts.Translate.response.beta.js",
+    "https://raw.githubusercontent.com/DualSubs/Universal/beta/js/Translate.response.beta.js",
+    "https://raw.githubusercontent.com/HotKids/Rules/master/Script/weixin110.js",
+    "https://raw.githubusercontent.com/Keywos/rule/main/script/ping/js/pingt.js",
+    "https://raw.githubusercontent.com/Keywos/rule/main/script/st/js/index.js",
+    "https://raw.githubusercontent.com/Keywos/rule/main/script/wy/js/wyres.js",
+    "https://raw.githubusercontent.com/Keywos/rule/master/script/netisp/js/surge.js",
+    "https://raw.githubusercontent.com/Keywos/rule/master/script/weibo_us/js/index.js",
+    "https://raw.githubusercontent.com/LJJJia/script/master/iklear/iklear_checkin.js",
+    "https://raw.githubusercontent.com/LJJJia/script/master/iklear/iklear_cookie.js",
+    "https://raw.githubusercontent.com/LucaLin233/Luca_Conf/main/Surge/JS/stream-all.js",
+    "https://raw.githubusercontent.com/Maasea/sgmodule/master/Script/Bilibili/bilibili.helper.beta.js",
+    "https://raw.githubusercontent.com/Maasea/sgmodule/master/Script/Bilibili/dist/bilibili.helper.beta.js",
+    "https://raw.githubusercontent.com/Maasea/sgmodule/master/Script/Youtube/dist/youtube.request.preview.js",
+    "https://raw.githubusercontent.com/Maasea/sgmodule/master/Script/Youtube/dist/youtube.response.preview.js",
+    "https://raw.githubusercontent.com/NSRingo/Siri/dev/debug/request.bundle.js",
+    "https://raw.githubusercontent.com/NSRingo/Siri/dev/debug/response.bundle.js",
+    "https://raw.githubusercontent.com/NSRingo/TV/beta/archive/js/Apple_TV.beta.js",
+    "https://raw.githubusercontent.com/NavePnow/Profiles/master/Scripts/weibo/get_cookie_surge.js",
+    "https://raw.githubusercontent.com/Neurogram-R/Surge/master/DisneyPlus-Dualsub.js",
+    "https://raw.githubusercontent.com/NobyDa/Script/master/QuantumultX/File/aimeiju.js",
+    "https://raw.githubusercontent.com/NobyDa/Script/master/QuantumultX/File/dapian.js",
+    "https://raw.githubusercontent.com/NobyDa/Script/master/Surge/52pojieDailyBonus/Get-Cookie.js",
+    "https://raw.githubusercontent.com/NobyDa/Script/master/Surge/JS/Bahamut.js",
+    "https://raw.githubusercontent.com/NobyDa/Script/master/Surge/JS/KuWoMusicDownload.js",
+    "https://raw.githubusercontent.com/NobyDa/Script/master/Surge/JS/yyzs.js",
+    "https://raw.githubusercontent.com/NobyDa/Script/master/Surge/iQIYI-DailyBonus/iQIYI_GetCookie.js",
+    "https://raw.githubusercontent.com/Peng-YM/Sub-Store/master/backend/dist/cron-sync-artifacts.min.js",
+    "https://raw.githubusercontent.com/Peng-YM/Sub-Store/master/backend/sub-store.min.js",
+    "https://raw.githubusercontent.com/Repcz/Tool/X/Surge/Script/licensesCheck.js",
+    "https://raw.githubusercontent.com/Sunert/Scripts/master/Task/dianshijia.js",
+    "https://raw.githubusercontent.com/Sunert/Scripts/master/Task/exchangeRate.js",
+    "https://raw.githubusercontent.com/Sunert/Scripts/master/Task/jddj.js",
+    "https://raw.githubusercontent.com/Sunert/Scripts/master/Task/jingxi.js",
+    "https://raw.githubusercontent.com/Sunert/Scripts/master/Task/kuaishou.js",
+    "https://raw.githubusercontent.com/Sunert/Scripts/master/Task/lkyl.js",
+    "https://raw.githubusercontent.com/Sunert/Scripts/master/Task/mydigit.js",
+    "https://raw.githubusercontent.com/Sunert/Scripts/master/Task/sinanews.js",
+    "https://raw.githubusercontent.com/Sunert/Scripts/master/Task/telecomInfinity.js",
+    "https://raw.githubusercontent.com/Sunert/Scripts/master/Task/trainquery.js",
+    "https://raw.githubusercontent.com/Sunert/Scripts/master/Task/tvpreview.js",
+    "https://raw.githubusercontent.com/Sunert/Scripts/master/Task/txnews.js",
+    "https://raw.githubusercontent.com/Sunert/Scripts/master/Task/weibo.js",
+    "https://raw.githubusercontent.com/Sunert/Scripts/master/Task/youth.js",
+    "https://raw.githubusercontent.com/VirgilClyne/Cloudflare/beta/js/Cloudflare.1.1.1.1.panel.beta.js",
+    "https://raw.githubusercontent.com/VirgilClyne/Cloudflare/main/js/Cloudflare.1.1.1.1.panel.js",
+    "https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/function/URI/URIs.embedded.test.js",
+    "https://raw.githubusercontent.com/VirgilClyne/iRingo/beta/archive/js/Location_Services.beta.js",
+    "https://raw.githubusercontent.com/VirgilClyne/iRingo/beta/archive/js/Siri_Suggestions.js",
+    "https://raw.githubusercontent.com/VirgilClyne/iRingo/main/archive/js/Geo_Services.js",
+    "https://raw.githubusercontent.com/VirgilClyne/iRingo/main/archive/js/Geo_Services_US.js",
+    "https://raw.githubusercontent.com/VirgilClyne/iRingo/main/archive/js/Location_Services.js",
+    "https://raw.githubusercontent.com/VirgilClyne/iRingo/main/archive/js/Siri_Suggestions.js",
+    "https://raw.githubusercontent.com/XidNDD/2020scripts/master/qkylck.js",
+    "https://raw.githubusercontent.com/Yu9191/Rewrite/refs/heads/main/mlxx.js",
+    "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/TB.js",
+    "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/script/bilibili/bilibili_plus.js",
+    "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/script/dingdong/dingdong_checkin.js",
+    "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/script/eleme/eleme_daily.js",
+    "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/script/eleme/eleme_mission.js",
+    "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/script/smzdm/smzdm_daily.js",
+    "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/script/smzdm/smzdm_remove_ads.js",
+    "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/script/zhihu/zhihu_plus.js",
+    "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/source/script/3d0d9ad1242119a64a06d278129a7dc8.js",
+    "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/source/script/468f015d9da1a01bf12975782203e978.js",
+    "https://raw.githubusercontent.com/cc63/Surge/main/Module/Panel/QiYou/Moore/Test-{{{测试序号}}}.js",
+    "https://raw.githubusercontent.com/cc63/Surge/main/Module/Panel/Stream/Moore/Stream-{{{测试序号}}}.js",
+    "https://raw.githubusercontent.com/chavyleung/scripts/master/10086/10086.cookie.js",
+    "https://raw.githubusercontent.com/chavyleung/scripts/master/10086/10086.fee.cookie.js",
+    "https://raw.githubusercontent.com/chavyleung/scripts/master/10086/10086.fee.js",
+    "https://raw.githubusercontent.com/chavyleung/scripts/master/10086/10086.js",
+    "https://raw.githubusercontent.com/chavyleung/scripts/master/bcz/bcz.cookie.js",
+    "https://raw.githubusercontent.com/chavyleung/scripts/master/bcz/bcz.js",
+    "https://raw.githubusercontent.com/chavyleung/scripts/master/bubei/bubei.js",
+    "https://raw.githubusercontent.com/chavyleung/scripts/master/dbsj/dbsj.cookie.js",
+    "https://raw.githubusercontent.com/chavyleung/scripts/master/dbsj/dbsj.js",
+    "https://raw.githubusercontent.com/chavyleung/scripts/master/fenqile/fenqile.cookie.js",
+    "https://raw.githubusercontent.com/chavyleung/scripts/master/fenqile/fenqile.js",
+    "https://raw.githubusercontent.com/chavyleung/scripts/master/midu/midu.cookie.js",
+    "https://raw.githubusercontent.com/chavyleung/scripts/master/midu/miduRead.js",
+    "https://raw.githubusercontent.com/chavyleung/scripts/master/midu/miduSign.js",
+    "https://raw.githubusercontent.com/chavyleung/scripts/master/qtt/qtt.cookie.js",
+    "https://raw.githubusercontent.com/chavyleung/scripts/master/qtt/qtt.js",
+    "https://raw.githubusercontent.com/chavyleung/scripts/master/rrtv/rrtv.cookie.js",
+    "https://raw.githubusercontent.com/chavyleung/scripts/master/rrtv/rrtv.js",
+    "https://raw.githubusercontent.com/chavyleung/scripts/master/wanda/wanda.cookie.js",
+    "https://raw.githubusercontent.com/chavyleung/scripts/master/wanda/wanda.js",
+    "https://raw.githubusercontent.com/chavyleung/scripts/master/zimuzu/zimuzu.cookie.js",
+    "https://raw.githubusercontent.com/chavyleung/scripts/master/zimuzu/zimuzu.js",
+    "https://raw.githubusercontent.com/chouchoui/QuanX/master/Scripts/angelalign/angelalign.cookie.js",
+    "https://raw.githubusercontent.com/chouchoui/QuanX/master/Scripts/angelalign/angelalign.task.js",
+    "https://raw.githubusercontent.com/cpphut/surge-scripts/main/js/camscanner.js",
+    "https://raw.githubusercontent.com/cpphut/surge-scripts/main/js/endel.js",
+    "https://raw.githubusercontent.com/cpphut/surge-scripts/main/js/grammarly.js",
+    "https://raw.githubusercontent.com/cpphut/surge-scripts/main/js/iOS14_AQI.js",
+    "https://raw.githubusercontent.com/cpphut/surge-scripts/main/js/iOS15_AQI.js",
+    "https://raw.githubusercontent.com/cpphut/surge-scripts/main/js/pillow.js",
+    "https://raw.githubusercontent.com/ddgksf2013/Cuttlefish/master/Crack/clarity.js",
+    "https://raw.githubusercontent.com/ddgksf2013/Cuttlefish/master/Crack/cpdq.js",
+    "https://raw.githubusercontent.com/ddgksf2013/Cuttlefish/master/Crack/ddqd.js",
+    "https://raw.githubusercontent.com/ddgksf2013/Cuttlefish/master/Crack/done.js",
+    "https://raw.githubusercontent.com/ddgksf2013/Cuttlefish/master/Crack/dxmx.js",
+    "https://raw.githubusercontent.com/ddgksf2013/Cuttlefish/master/Crack/fantastical.js",
+    "https://raw.githubusercontent.com/ddgksf2013/Cuttlefish/master/Crack/hulu.js",
+    "https://raw.githubusercontent.com/ddgksf2013/Cuttlefish/master/Crack/keep.js",
+    "https://raw.githubusercontent.com/ddgksf2013/Cuttlefish/master/Crack/lensa.js",
+    "https://raw.githubusercontent.com/ddgksf2013/Cuttlefish/master/Crack/lxhealth.js",
+    "https://raw.githubusercontent.com/ddgksf2013/Cuttlefish/master/Crack/meistertask.js",
+    "https://raw.githubusercontent.com/ddgksf2013/Cuttlefish/master/Crack/moo.js",
+    "https://raw.githubusercontent.com/ddgksf2013/Cuttlefish/master/Crack/phoneyjgj.js",
+    "https://raw.githubusercontent.com/ddgksf2013/Cuttlefish/master/Crack/productive.js",
+    "https://raw.githubusercontent.com/ddgksf2013/Cuttlefish/master/Crack/pushover.js",
+    "https://raw.githubusercontent.com/ddgksf2013/Cuttlefish/master/Crack/qzz.js",
+    "https://raw.githubusercontent.com/ddgksf2013/Cuttlefish/master/Crack/wnsm.js",
+    "https://raw.githubusercontent.com/ddgksf2013/Cuttlefish/master/Crack/xcx.js",
+    "https://raw.githubusercontent.com/ddgksf2013/Cuttlefish/master/Crack/xcz.js",
+    "https://raw.githubusercontent.com/ddgksf2013/Cuttlefish/master/Crack/yiyan.js",
+    "https://raw.githubusercontent.com/ddgksf2013/Cuttlefish/master/Script/bilibili_diy.js",
+    "https://raw.githubusercontent.com/ddgksf2013/MoYu/master/ApowersoftProCrack.js",
+    "https://raw.githubusercontent.com/dompling/Script/master/ZXTrians/update.trians.js",
+    "https://raw.githubusercontent.com/dompling/Script/master/birthdayCountDown/index.js",
+    "https://raw.githubusercontent.com/dompling/Script/master/cuuc/cuuc.cookie.js",
+    "https://raw.githubusercontent.com/dompling/Script/master/cuuc/cuuc.js",
+    "https://raw.githubusercontent.com/dompling/Script/master/historyToday/index.js",
+    "https://raw.githubusercontent.com/dompling/Script/master/oneSay/oneSay.js",
+    "https://raw.githubusercontent.com/dompling/Script/master/xiaomiyp/xiaomiyp.cookie.js",
+    "https://raw.githubusercontent.com/dompling/Script/master/xiaomiyp/xiaomiyp.js",
+    "https://raw.githubusercontent.com/dompling/Script/master/ymatou/ymatou.cookie.js",
+    "https://raw.githubusercontent.com/dompling/Script/master/ymatou/ymatou.js",
+    "https://raw.githubusercontent.com/elecV2/QuantumultX-Tools/master/dianx/dianx.js",
+    "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/didi/didi.js",
+    "https://raw.githubusercontent.com/githubdulong/Script/master/Auto_join_TF.js",
+    "https://raw.githubusercontent.com/githubdulong/Script/master/jd_buy_helper.js",
+    "https://raw.githubusercontent.com/githubdulong/Script/master/jdact.js",
+    "https://raw.githubusercontent.com/githubdulong/Script/master/tb_price.js",
+    "https://raw.githubusercontent.com/id77/QuantumultX/master/task/10000.js",
+    "https://raw.githubusercontent.com/id77/QuantumultX/master/task/163GameVip.cookie.js",
+    "https://raw.githubusercontent.com/id77/QuantumultX/master/task/163GameVip.js",
+    "https://raw.githubusercontent.com/id77/QuantumultX/master/task/geekhub.cookie.js",
+    "https://raw.githubusercontent.com/id77/QuantumultX/master/task/geekhub.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/CamScaner.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/Gyroscope.vip.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/Lightroom.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/MuscleBooster.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/Pdfexpert.vip.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/Terminus.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/Textnow.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/Unfold.vip.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/VideoStar.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/beautyplusvip.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/blinkist.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/busuu.vip.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/calm.vip.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/camera360.vip.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/dayone.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/documents.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/draft.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/drops.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/duolingo.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/elevate.vip.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/elsa-response.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/endel.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/grammarly.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/itranslate.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/jibjab.vip.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/kinemaster.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/lingokids.vip.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/memrise.vip.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/mimo.vip.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/mondly.vip.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/monkey.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/musicalm.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/musixmatch.miao.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/nhaccuatui.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/nichi.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/over.vip.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/photoshop.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/picsArt.vip.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/planner5d.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/playerxtreme.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/productive.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/pushover.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/revenuecat.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/sololearn.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/speak&translate.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/splice.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/syn.me.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/ulike.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/verify_receipt.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/videoshow.vip.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/vivavideo.vip.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/vsco.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/workingcopy.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/zingmp3.js",
+    "https://raw.githubusercontent.com/langkhach270389/Scripting/master/zingtvvipv1.js",
+    "https://raw.githubusercontent.com/langkhach270389/Surge-LK/main/scripts/langkhach/old_ipa.js",
+    "https://raw.githubusercontent.com/langkhach270389/Surge-LK/main/scripts/langkhach/revenuecat.js",
+    "https://raw.githubusercontent.com/luestr/ProxyResource/refs/heads/main/Resource/JavaScript/Amap/Amap_remove_ads.js",
+    "https://raw.githubusercontent.com/luestr/ProxyResource/refs/heads/main/Resource/JavaScript/Fileball/Fileball_mount.js",
+    "https://raw.githubusercontent.com/luestr/ProxyResource/refs/heads/main/Resource/JavaScript/Taobao/Taobao_remove_ads.js",
+    "https://raw.githubusercontent.com/lxk0301/jd_scripts/master/backUp/xmly_speed_ccokie.js",
+    "https://raw.githubusercontent.com/lxk0301/jd_scripts/master/jd_joy_help.js",
+    "https://raw.githubusercontent.com/lxk0301/jd_scripts/master/jd_joy_run.js",
+    "https://raw.githubusercontent.com/lxk0301/jd_scripts/master/jd_petTreasureBox.js",
+    "https://raw.githubusercontent.com/mw418/QuantumultX/master/setu.js",
+    "https://raw.githubusercontent.com/nameking77/Qx/main/rewrite/kw.js",
+    "https://raw.githubusercontent.com/nzw9314/QuantumultX/master/Script/china_unicom.js",
+    "https://raw.githubusercontent.com/nzw9314/QuantumultX/master/Script/myxj.js",
+    "https://raw.githubusercontent.com/nzw9314/QuantumultX/master/Script/qyxj.js",
+    "https://raw.githubusercontent.com/nzw9314/QuantumultX/master/Task/360.js",
+    "https://raw.githubusercontent.com/nzw9314/QuantumultX/master/Task/cmbchina.js",
+    "https://raw.githubusercontent.com/nzw9314/QuantumultX/master/Task/ctrip.js",
+    "https://raw.githubusercontent.com/nzw9314/QuantumultX/master/Task/ctrip_cookie.js",
+    "https://raw.githubusercontent.com/nzw9314/QuantumultX/master/Task/icbc_cookie.js",
+    "https://raw.githubusercontent.com/nzw9314/QuantumultX/master/Task/jdczfcookie.js",
+    "https://raw.githubusercontent.com/nzw9314/QuantumultX/master/Task/jddj.js",
+    "https://raw.githubusercontent.com/nzw9314/QuantumultX/master/Task/kuaishou.js",
+    "https://raw.githubusercontent.com/nzw9314/QuantumultX/master/Task/loulancheck.js",
+    "https://raw.githubusercontent.com/nzw9314/QuantumultX/master/Task/nCoVrumors.js",
+    "https://raw.githubusercontent.com/nzw9314/QuantumultX/master/Task/tls_task.js",
+    "https://raw.githubusercontent.com/nzw9314/QuantumultX/master/Task/xmly_wc.js",
+    "https://raw.githubusercontent.com/nzw9314/QuantumultX/master/Task/xmspeed.js",
+    "https://raw.githubusercontent.com/nzw9314/QuantumultX/master/Task/yubaSign.js",
+    "https://raw.githubusercontent.com/nzw9314/QuantumultX/master/yichahucha/cron_daily.js",
+    "https://raw.githubusercontent.com/onewayticket255/Surge-Script/master/surge%20bilibili%20account.js",
+    "https://raw.githubusercontent.com/onewayticket255/Surge-Script/master/surge%20bilibili%20feed.js",
+    "https://raw.githubusercontent.com/onewayticket255/Surge-Script/master/surge%20bilibili%20reply.js",
+    "https://raw.githubusercontent.com/onewayticket255/Surge-Script/master/surge%20bilibili%20tab.js",
+    "https://raw.githubusercontent.com/onewayticket255/Surge-Script/master/surge%20bilibili%20view%20relate.js",
+    "https://raw.githubusercontent.com/onewayticket255/Surge-Script/master/surge%20zhihu%20feed.js",
+    "https://raw.githubusercontent.com/onewayticket255/Surge-Script/master/surge%20zhihu%20recommend.js",
+    "https://raw.githubusercontent.com/primovist/ScriptsForSurge/master/Scripts/Zhihu.js",
+    "https://raw.githubusercontent.com/smartmimi/conf/master/surge/covid19.js",
+    "https://raw.githubusercontent.com/toulanboy/scripts/master/jd_price_detect/jd_price_detect.js",
+    "https://raw.githubusercontent.com/wangdelu2020/hongliyu/master/htt_task_4.js",
+    "https://raw.githubusercontent.com/wangdelu2020/hongliyu/master/liantongnotice.js",
+    "https://raw.githubusercontent.com/wangdelu2020/hongliyu/master/momosign.js",
+    "https://raw.githubusercontent.com/wangdelu2020/hongliyu/master/newsinachaohua.js",
+    "https://raw.githubusercontent.com/wangdelu2020/hongliyu/master/qktx_task3.js",
+    "https://raw.githubusercontent.com/wangdelu2020/hongliyu/master/quwalk2.2.js",
+    "https://raw.githubusercontent.com/whyour/hundun/master/quanx/ddxw.cookie.js",
+    "https://raw.githubusercontent.com/yangtingxiao/QuantumultX/master/scripts/jd/jd_bigWinner.js",
+    "https://raw.githubusercontent.com/yangtingxiao/QuantumultX/master/scripts/jd/jd_timeMachine.js",
+    "https://raw.githubusercontent.com/zZPiglet/Task/master/115/115.js",
+    "https://raw.githubusercontent.com/zZPiglet/Task/master/Blibee/Blibee.js",
+    "https://raw.githubusercontent.com/zZPiglet/Task/master/DiDi/DiDi_new.js",
+    "https://raw.githubusercontent.com/zZPiglet/Task/master/Haidilao/Haidilao.js",
+    "https://raw.githubusercontent.com/zZPiglet/Task/master/Naixue/Naixue.js",
+    "https://raw.githubusercontent.com/zZPiglet/Task/master/ZMTeacher/ZMTeacher.js",
+    "https://raw.githubusercontent.com/zZPiglet/Task/master/elem/elemCheckIn.js",
+    "https://raw.githubusercontent.com/zZPiglet/Task/master/heybox/heybox.js",
+    "https://raw.githubusercontent.com/zZPiglet/Task/master/umetrip/umetrip.js",
+    "https://raw.githubusercontent.com/ziye12/JavaScript/master/Task/qqreads.js",
+    "https://raw.githubusercontent.com/ziye12/JavaScript/master/yydkziye.js",
+    "https://raw.githubusercontent.com/ziye12/JavaScript/master/zqdkziye.js",
+    "https://raw.githubusercontent.com/zqzess/rule_for_quantumultX/master/js/Mine/firewall/WiFi防火墙.js",
+    "https://subweb.oss-cn-hongkong.aliyuncs.com/Script/embyPremiere.js"
+  ]
+}

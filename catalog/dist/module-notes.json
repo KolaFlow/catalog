@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "count": 314,
+  "count": 320,
   "notes": {
     "aioneas-surge:module--adguard.mobile-ads": {
       "bullets": [
@@ -606,6 +606,12 @@
         "2.网关设置成 Mac 的 IP 地址.3.DNS 设置为「198.18.0.2」）时才会有用（https://nssurge.zendesk.com/hc/zh-cn/articles/900000208886-Surge-Mac-路由模式特殊设备兼容说明）"
       ]
     },
+    "blankmagic:module--ipinfo-panel": {
+      "bullets": [
+        "网络 IP 信息面板：首行显示当前 Wi-Fi 名称，下方依次展示本机公网 IP、各策略组的入口 IP 与节点落地 IP，并标注位置与运营商",
+        "兜底组常驻显示，不受参数影响"
+      ]
+    },
     "bunizao:surge--module--all-in-one-2.x": {
       "bullets": [
         "Most Optimized Ad-free Experience presented with automated updates. | 提供最优化无广告体验，自动同步更新",
@@ -1167,10 +1173,26 @@
         "移除特定网站网页广告 —— 搜索引擎（Bing/Google）广告及内容农场结果清除/低端影视/欧乐影院/iyf爱壹帆/哔滴影视/Pornhub/Javbus/Supjav/Jable(支持抓取M3U8链接)/MissAv/91porn(支持视频下载)/hitomi/紳士漫畫/禁漫天堂/等视频\u0026ACG\u0026小说\u0026漫画网站上的弹窗广告\u0026视频广告\u0026Gif图片广告等，保持网页清爽干净无打扰！ P.S. 欢迎提交issue"
       ]
     },
+    "limbopro-adblock:google": {
+      "scopes": [
+        "搜索"
+      ],
+      "bullets": [
+        "Safari 谷歌搜索重定向"
+      ]
+    },
     "limbopro-adblock:nobyda": {
       "bullets": [
         "改写自 NobyDa Script（Quantumult X）",
         "扫描全能王 pro / 去微博应用内广告 / Netflix评分 / VSCO会员解锁等"
+      ]
+    },
+    "limbopro-adblock:sample": {
+      "scopes": [
+        "播放页"
+      ],
+      "bullets": [
+        "移除 Pornhub 上gif/播放页视频广告"
       ]
     },
     "limbopro-adblock:surge--rewrite--adblock4limbo": {
@@ -1191,6 +1213,12 @@
       ],
       "bullets": [
         "Safari 谷歌搜索重定向"
+      ]
+    },
+    "limbopro-adblock:surge--rewrite--nobyda": {
+      "bullets": [
+        "改写自 NobyDa Script（Quantumult X）",
+        "扫描全能王 pro / 去微博应用内广告 / Netflix评分 / VSCO会员解锁等"
       ]
     },
     "limbopro-adblock:surge--rewrite--sample": {
@@ -1636,6 +1664,12 @@
         "纯规则，无需 MITM 或脚本"
       ]
     },
+    "nuvora-f44c84:modules--cf-autorank": {
+      "bullets": [
+        "一键优选 10 个出口地区与 YouTube Premium 检测地区一致的节点，自动同步后台",
+        "默认省流，完成后刷新订阅即可"
+      ]
+    },
     "nuvora-f44c84:modules--cf-autorank-0.1.10": {
       "bullets": [
         "每轮更新官方候选范围，省流默认1280个入口低流量初筛，再选最多320个下载测速、复测前十并加出口国旗",
@@ -1768,6 +1802,12 @@
     "nuvora-f44c84:modules--cf-autorank-0.1.23": {
       "bullets": [
         "一键优选 10 个通过 YouTube Premium 检测的节点，自动同步后台",
+        "默认省流，完成后刷新订阅即可"
+      ]
+    },
+    "nuvora-f44c84:modules--cf-autorank-0.1.24": {
+      "bullets": [
+        "一键优选 10 个出口地区与 YouTube Premium 检测地区一致的节点，自动同步后台",
         "默认省流，完成后刷新订阅即可"
       ]
     },
@@ -2455,6 +2495,13 @@
         "普通推荐、热帖与未知结构原样放行，全广告页为避免分页异常保留原响应"
       ]
     },
+    "zhiaon-modules:dns-split-cn": {
+      "bullets": [
+        "国内外 DNS 分流：公共 DoH 引导地址置顶",
+        "使用 Sukka 规则集与 Loyalsoldier direct 列表将国内域名指向阿里/腾讯 DoH，局域网与联网认证走系统解析，其余海外域名由「海外DNS」参数指定的加密 DNS 解析",
+        "纯 [Host] 映射，无脚本、无 MITM、不改代理规则"
+      ]
+    },
     "zhiaon-modules:domaincollector": {
       "bullets": [
         "本地采集命中域名并生成分流规则候选：按 60 秒合并同一域名的命中次数，提供管理页面查看与导出",
@@ -2547,12 +2594,6 @@
       "bullets": [
         "查询并展示当前网络信息：直连与落地 IP、运营商与位置、代理策略、SSID 与局域网地址",
         "支持通知推送与 Surge 面板定时刷新显示"
-      ]
-    },
-    "zhiaon-modules:nodeseek-checkin": {
-      "bullets": [
-        "自动抓取或手动填写 Cookie，每日定时随机领取 NodeSeek 鸡腿",
-        "无面板，支持自动签到、Cookie 抓取、失败通知及 Telegram Bot 详细推送与 Cookie 到期提醒"
       ]
     },
     "zhiaon-modules:pako-adblock": {
