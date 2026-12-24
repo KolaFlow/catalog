@@ -3,6 +3,60 @@
     {
       "categoryId": "enhance",
       "changeSummary": "新增收录",
+      "commitDate": "2026-12-23T16:09:19Z",
+      "commitMessage": "Update faw-toyota-checkin.sgmodule",
+      "commitUrl": "https://github.com/ouyubaixibao/Surge/commit/8f224db92d3511c4537ec1ec7bbed285fd06e5c1",
+      "detectedAt": "2026-12-24T01:36:36Z",
+      "fieldsChanged": [],
+      "id": "ouyubaixibao-surge:faw-toyota-checkin",
+      "kind": "added",
+      "name": "一汽丰田丰享汇签到",
+      "rawUrl": "https://raw.githubusercontent.com/ouyubaixibao/Surge/main/faw-toyota-checkin.sgmodule",
+      "sourceId": "ouyubaixibao-surge",
+      "sourceName": "ouyubaixibao · Surge",
+      "sourceUrl": "https://github.com/ouyubaixibao/Surge",
+      "updatedAt": "2026-12-23T16:09:19Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-23T16:07:11Z",
+      "commitMessage": "Update genshin-checkin.sgmodule",
+      "commitUrl": "https://github.com/ouyubaixibao/Surge/commit/231522a2422cbb8b2b8d08fd900c8d05e70ca413",
+      "detectedAt": "2026-12-24T01:36:36Z",
+      "fieldsChanged": [],
+      "id": "ouyubaixibao-surge:genshin-checkin",
+      "kind": "added",
+      "name": "米游社原神签到",
+      "rawUrl": "https://raw.githubusercontent.com/ouyubaixibao/Surge/main/genshin-checkin.sgmodule",
+      "sourceId": "ouyubaixibao-surge",
+      "sourceName": "ouyubaixibao · Surge",
+      "sourceUrl": "https://github.com/ouyubaixibao/Surge",
+      "updatedAt": "2026-12-23T16:07:11Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-23T16:35:16Z",
+      "commitMessage": "Create kfc-adblock.sgmodule",
+      "commitUrl": "https://github.com/ouyubaixibao/Surge/commit/8bccc9315244ad07c14a6c4bd339b2ea0e5748e1",
+      "detectedAt": "2026-12-24T01:36:36Z",
+      "fieldsChanged": [],
+      "id": "ouyubaixibao-surge:kfc-adblock",
+      "kind": "added",
+      "name": "肯德基去广告",
+      "rawUrl": "https://raw.githubusercontent.com/ouyubaixibao/Surge/main/kfc-adblock.sgmodule",
+      "sourceId": "ouyubaixibao-surge",
+      "sourceName": "ouyubaixibao · Surge",
+      "sourceUrl": "https://github.com/ouyubaixibao/Surge",
+      "updatedAt": "2026-12-23T16:35:16Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "新增收录",
       "commitDate": "2026-12-23T14:03:57Z",
       "commitMessage": "feat(rules): support both \u003c27.3 and 27.3+ with opt-in Siri AI CH/A module (v1.0.5)",
       "commitUrl": "https://github.com/Kianuni/AppleFlow/commit/2fd12ea8faa4daa84a15163786d440ede92e67df",
@@ -837,6 +891,9 @@
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2022-06-18T02:40:03Z",
+      "commitMessage": "Add files via upload",
+      "commitUrl": "https://github.com/deezertidal/shadowrocket-rules/commit/4c2d3a05c5386c23798865bd7012421c417eebdf",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -849,12 +906,15 @@
       "sourceId": "deezertidal",
       "sourceName": "deezertidal",
       "sourceUrl": "https://github.com/deezertidal/shadowrocket-rules",
-      "updatedAt": "",
+      "updatedAt": "2022-06-18T02:40:03Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2022-06-18T02:50:01Z",
+      "commitMessage": "Add files via upload",
+      "commitUrl": "https://github.com/deezertidal/shadowrocket-rules/commit/b27608942a1e9593959508385440044231791c4c",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -867,12 +927,15 @@
       "sourceId": "deezertidal",
       "sourceName": "deezertidal",
       "sourceUrl": "https://github.com/deezertidal/shadowrocket-rules",
-      "updatedAt": "",
+      "updatedAt": "2022-06-18T02:50:01Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2022-07-17T02:45:09Z",
+      "commitMessage": "Add files via upload",
+      "commitUrl": "https://github.com/deezertidal/shadowrocket-rules/commit/ae14ca2e58935c57251b12228c67453b0baab5a5",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -885,12 +948,15 @@
       "sourceId": "deezertidal",
       "sourceName": "deezertidal",
       "sourceUrl": "https://github.com/deezertidal/shadowrocket-rules",
-      "updatedAt": "",
+      "updatedAt": "2022-07-17T02:45:09Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-05-23T06:55:43Z",
+      "commitMessage": "Update YouTubeAd.sgmodule",
+      "commitUrl": "https://github.com/deezertidal/shadowrocket-rules/commit/56832c9eb82cff6ca1197f90b241312f77738743",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -903,12 +969,15 @@
       "sourceId": "deezertidal",
       "sourceName": "deezertidal",
       "sourceUrl": "https://github.com/deezertidal/shadowrocket-rules",
-      "updatedAt": "",
+      "updatedAt": "2024-05-23T06:55:43Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2022-07-17T02:45:09Z",
+      "commitMessage": "Add files via upload",
+      "commitUrl": "https://github.com/deezertidal/shadowrocket-rules/commit/ae14ca2e58935c57251b12228c67453b0baab5a5",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -921,12 +990,15 @@
       "sourceId": "deezertidal",
       "sourceName": "deezertidal",
       "sourceUrl": "https://github.com/deezertidal/shadowrocket-rules",
-      "updatedAt": "",
+      "updatedAt": "2022-07-17T02:45:09Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2022-07-17T02:45:09Z",
+      "commitMessage": "Add files via upload",
+      "commitUrl": "https://github.com/deezertidal/shadowrocket-rules/commit/ae14ca2e58935c57251b12228c67453b0baab5a5",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -939,12 +1011,15 @@
       "sourceId": "deezertidal",
       "sourceName": "deezertidal",
       "sourceUrl": "https://github.com/deezertidal/shadowrocket-rules",
-      "updatedAt": "",
+      "updatedAt": "2022-07-17T02:45:09Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2020-10-02T13:12:42Z",
+      "commitMessage": "adguard dns",
+      "commitUrl": "https://github.com/funnyzak/network-rules/commit/06eff5c7e6498e5335c333a0ff2d82e46597793a",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -957,12 +1032,15 @@
       "sourceId": "funnyzak",
       "sourceName": "funnyzak",
       "sourceUrl": "https://github.com/funnyzak/network-rules",
-      "updatedAt": "",
+      "updatedAt": "2020-10-02T13:12:42Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-02-25T08:24:51Z",
+      "commitMessage": "Update All-MITM.sgmodule to exclude all hostnames for MitM",
+      "commitUrl": "https://github.com/funnyzak/network-rules/commit/c841d8870e589db39b2f0375e6cc94235ec9b11e",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -975,12 +1053,15 @@
       "sourceId": "funnyzak",
       "sourceName": "funnyzak",
       "sourceUrl": "https://github.com/funnyzak/network-rules",
-      "updatedAt": "",
+      "updatedAt": "2024-02-25T08:24:51Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2020-10-10T03:27:28Z",
+      "commitMessage": "cookie all in one",
+      "commitUrl": "https://github.com/funnyzak/network-rules/commit/20c93562d4f4bde0c8858a81c1c9e9a79858864a",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -993,12 +1074,15 @@
       "sourceId": "funnyzak",
       "sourceName": "funnyzak",
       "sourceUrl": "https://github.com/funnyzak/network-rules",
-      "updatedAt": "",
+      "updatedAt": "2020-10-10T03:27:28Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2020-09-28T10:08:43Z",
+      "commitMessage": "module",
+      "commitUrl": "https://github.com/funnyzak/network-rules/commit/05f3d35e1735413fd7eae9d58e69a47f824b7d6e",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1011,12 +1095,15 @@
       "sourceId": "funnyzak",
       "sourceName": "funnyzak",
       "sourceUrl": "https://github.com/funnyzak/network-rules",
-      "updatedAt": "",
+      "updatedAt": "2020-09-28T10:08:43Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-12-29T17:07:54Z",
+      "commitMessage": "jd",
+      "commitUrl": "https://github.com/funnyzak/network-rules/commit/7b0806df63973eb55edef6acd7f0c2d533c900f0",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1029,12 +1116,15 @@
       "sourceId": "funnyzak",
       "sourceName": "funnyzak",
       "sourceUrl": "https://github.com/funnyzak/network-rules",
-      "updatedAt": "",
+      "updatedAt": "2024-12-29T17:07:54Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2020-09-18T04:22:39Z",
+      "commitMessage": "module",
+      "commitUrl": "https://github.com/funnyzak/network-rules/commit/d204bd2763e8dc5e73429d60666946e29dcd1537",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1047,12 +1137,15 @@
       "sourceId": "funnyzak",
       "sourceName": "funnyzak",
       "sourceUrl": "https://github.com/funnyzak/network-rules",
-      "updatedAt": "",
+      "updatedAt": "2020-09-18T04:22:39Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2020-09-18T04:01:12Z",
+      "commitMessage": "jd dailybonus",
+      "commitUrl": "https://github.com/funnyzak/network-rules/commit/5fd3b73e337c56eb5074054ee53d6cd913bb1871",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1065,12 +1158,15 @@
       "sourceId": "funnyzak",
       "sourceName": "funnyzak",
       "sourceUrl": "https://github.com/funnyzak/network-rules",
-      "updatedAt": "",
+      "updatedAt": "2020-09-18T04:01:12Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2020-09-28T10:00:28Z",
+      "commitMessage": "add surge module",
+      "commitUrl": "https://github.com/funnyzak/network-rules/commit/9d40c092f48b2fb1afdba42360204c3f8102ab4b",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1083,12 +1179,15 @@
       "sourceId": "funnyzak",
       "sourceName": "funnyzak",
       "sourceUrl": "https://github.com/funnyzak/network-rules",
-      "updatedAt": "",
+      "updatedAt": "2020-09-28T10:00:28Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2020-09-28T10:00:28Z",
+      "commitMessage": "add surge module",
+      "commitUrl": "https://github.com/funnyzak/network-rules/commit/9d40c092f48b2fb1afdba42360204c3f8102ab4b",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1101,12 +1200,15 @@
       "sourceId": "funnyzak",
       "sourceName": "funnyzak",
       "sourceUrl": "https://github.com/funnyzak/network-rules",
-      "updatedAt": "",
+      "updatedAt": "2020-09-28T10:00:28Z",
       "version": ""
     },
     {
       "categoryId": "enhance",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2021-01-14T00:32:56Z",
+      "commitMessage": "zhihu add",
+      "commitUrl": "https://github.com/funnyzak/network-rules/commit/0aef59940bab30eb500e1bb0b1d3263846c7df23",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1119,12 +1221,15 @@
       "sourceId": "funnyzak",
       "sourceName": "funnyzak",
       "sourceUrl": "https://github.com/funnyzak/network-rules",
-      "updatedAt": "",
+      "updatedAt": "2021-01-14T00:32:56Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-06-14T08:49:39Z",
+      "commitMessage": "update:平安白云接口",
+      "commitUrl": "https://github.com/gsons/boxjs/commit/d976e95e65d49b3c58af7d58a6bb643ed53d3054",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1137,12 +1242,15 @@
       "sourceId": "gsons",
       "sourceName": "gsons",
       "sourceUrl": "https://github.com/gsons/boxjs",
-      "updatedAt": "",
+      "updatedAt": "2024-06-14T08:49:39Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-06-14T08:49:39Z",
+      "commitMessage": "update:平安白云接口",
+      "commitUrl": "https://github.com/gsons/boxjs/commit/d976e95e65d49b3c58af7d58a6bb643ed53d3054",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1155,12 +1263,15 @@
       "sourceId": "gsons",
       "sourceName": "gsons",
       "sourceUrl": "https://github.com/gsons/boxjs",
-      "updatedAt": "",
+      "updatedAt": "2024-06-14T08:49:39Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-06-14T08:49:39Z",
+      "commitMessage": "update:平安白云接口",
+      "commitUrl": "https://github.com/gsons/boxjs/commit/d976e95e65d49b3c58af7d58a6bb643ed53d3054",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1173,12 +1284,15 @@
       "sourceId": "gsons",
       "sourceName": "gsons",
       "sourceUrl": "https://github.com/gsons/boxjs",
-      "updatedAt": "",
+      "updatedAt": "2024-06-14T08:49:39Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-06-14T08:49:39Z",
+      "commitMessage": "update:平安白云接口",
+      "commitUrl": "https://github.com/gsons/boxjs/commit/d976e95e65d49b3c58af7d58a6bb643ed53d3054",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1191,12 +1305,15 @@
       "sourceId": "gsons",
       "sourceName": "gsons",
       "sourceUrl": "https://github.com/gsons/boxjs",
-      "updatedAt": "",
+      "updatedAt": "2024-06-14T08:49:39Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-06-14T08:49:39Z",
+      "commitMessage": "update:平安白云接口",
+      "commitUrl": "https://github.com/gsons/boxjs/commit/d976e95e65d49b3c58af7d58a6bb643ed53d3054",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1209,12 +1326,15 @@
       "sourceId": "gsons",
       "sourceName": "gsons",
       "sourceUrl": "https://github.com/gsons/boxjs",
-      "updatedAt": "",
+      "updatedAt": "2024-06-14T08:49:39Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2025-12-30T11:10:32Z",
+      "commitMessage": "0",
+      "commitUrl": "https://github.com/gsons/boxjs/commit/9505950728238e983a2970a95d0213b973972376",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1227,12 +1347,15 @@
       "sourceId": "gsons",
       "sourceName": "gsons",
       "sourceUrl": "https://github.com/gsons/boxjs",
-      "updatedAt": "",
+      "updatedAt": "2025-12-30T11:10:32Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-06-14T08:49:39Z",
+      "commitMessage": "update:平安白云接口",
+      "commitUrl": "https://github.com/gsons/boxjs/commit/d976e95e65d49b3c58af7d58a6bb643ed53d3054",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1245,12 +1368,15 @@
       "sourceId": "gsons",
       "sourceName": "gsons",
       "sourceUrl": "https://github.com/gsons/boxjs",
-      "updatedAt": "",
+      "updatedAt": "2024-06-14T08:49:39Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-06-14T08:49:39Z",
+      "commitMessage": "update:平安白云接口",
+      "commitUrl": "https://github.com/gsons/boxjs/commit/d976e95e65d49b3c58af7d58a6bb643ed53d3054",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1263,12 +1389,15 @@
       "sourceId": "gsons",
       "sourceName": "gsons",
       "sourceUrl": "https://github.com/gsons/boxjs",
-      "updatedAt": "",
+      "updatedAt": "2024-06-14T08:49:39Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-06-14T08:49:39Z",
+      "commitMessage": "update:平安白云接口",
+      "commitUrl": "https://github.com/gsons/boxjs/commit/d976e95e65d49b3c58af7d58a6bb643ed53d3054",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1281,12 +1410,15 @@
       "sourceId": "gsons",
       "sourceName": "gsons",
       "sourceUrl": "https://github.com/gsons/boxjs",
-      "updatedAt": "",
+      "updatedAt": "2024-06-14T08:49:39Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-06-14T08:49:39Z",
+      "commitMessage": "update:平安白云接口",
+      "commitUrl": "https://github.com/gsons/boxjs/commit/d976e95e65d49b3c58af7d58a6bb643ed53d3054",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1299,12 +1431,15 @@
       "sourceId": "gsons",
       "sourceName": "gsons",
       "sourceUrl": "https://github.com/gsons/boxjs",
-      "updatedAt": "",
+      "updatedAt": "2024-06-14T08:49:39Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-01-15T01:56:23Z",
+      "commitMessage": "Revert \"m\"",
+      "commitUrl": "https://github.com/gsons/boxjs/commit/024619b812691d060290cd6a1ea4a7bfd979752b",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1317,12 +1452,15 @@
       "sourceId": "gsons",
       "sourceName": "gsons",
       "sourceUrl": "https://github.com/gsons/boxjs",
-      "updatedAt": "",
+      "updatedAt": "2024-01-15T01:56:23Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-06-14T08:49:39Z",
+      "commitMessage": "update:平安白云接口",
+      "commitUrl": "https://github.com/gsons/boxjs/commit/d976e95e65d49b3c58af7d58a6bb643ed53d3054",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1335,12 +1473,15 @@
       "sourceId": "gsons",
       "sourceName": "gsons",
       "sourceUrl": "https://github.com/gsons/boxjs",
-      "updatedAt": "",
+      "updatedAt": "2024-06-14T08:49:39Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-06-14T08:49:39Z",
+      "commitMessage": "update:平安白云接口",
+      "commitUrl": "https://github.com/gsons/boxjs/commit/d976e95e65d49b3c58af7d58a6bb643ed53d3054",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1353,12 +1494,15 @@
       "sourceId": "gsons",
       "sourceName": "gsons",
       "sourceUrl": "https://github.com/gsons/boxjs",
-      "updatedAt": "",
+      "updatedAt": "2024-06-14T08:49:39Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-05-27T08:55:09Z",
+      "commitMessage": "update:tencent",
+      "commitUrl": "https://github.com/gsons/boxjs/commit/e08785ef060948fb386bb38131cd357024f2ff23",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1371,12 +1515,15 @@
       "sourceId": "gsons",
       "sourceName": "gsons",
       "sourceUrl": "https://github.com/gsons/boxjs",
-      "updatedAt": "",
+      "updatedAt": "2024-05-27T08:55:09Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2023-09-11T03:12:11Z",
+      "commitMessage": "u",
+      "commitUrl": "https://github.com/gsons/boxjs/commit/c947c3eab8965170d459cf57e61a806466d597d7",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1389,12 +1536,15 @@
       "sourceId": "gsons",
       "sourceName": "gsons",
       "sourceUrl": "https://github.com/gsons/boxjs",
-      "updatedAt": "",
+      "updatedAt": "2023-09-11T03:12:11Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2023-06-05T07:29:31Z",
+      "commitMessage": "auto",
+      "commitUrl": "https://github.com/gsons/boxjs/commit/0d9ffacefafd30b1e35bdd1909d13dcf4ce43ca4",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1407,12 +1557,15 @@
       "sourceId": "gsons",
       "sourceName": "gsons",
       "sourceUrl": "https://github.com/gsons/boxjs",
-      "updatedAt": "",
+      "updatedAt": "2023-06-05T07:29:31Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2023-09-11T03:59:53Z",
+      "commitMessage": "m",
+      "commitUrl": "https://github.com/gsons/boxjs/commit/c85d18fe38ddbaf7f8272281b1e48480deaafaa3",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1425,12 +1578,15 @@
       "sourceId": "gsons",
       "sourceName": "gsons",
       "sourceUrl": "https://github.com/gsons/boxjs",
-      "updatedAt": "",
+      "updatedAt": "2023-09-11T03:59:53Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2023-06-08T16:48:18Z",
+      "commitMessage": "auto",
+      "commitUrl": "https://github.com/gsons/boxjs/commit/fb45399dbe54d71061a9fec60a95a8f88f651ea9",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1443,12 +1599,15 @@
       "sourceId": "gsons",
       "sourceName": "gsons",
       "sourceUrl": "https://github.com/gsons/boxjs",
-      "updatedAt": "",
+      "updatedAt": "2023-06-08T16:48:18Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2025-12-30T09:06:22Z",
+      "commitMessage": "kkvvsg",
+      "commitUrl": "https://github.com/gsons/boxjs/commit/d1b21e815a261717da16598cbf12543d3b193d90",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1461,12 +1620,15 @@
       "sourceId": "gsons",
       "sourceName": "gsons",
       "sourceUrl": "https://github.com/gsons/boxjs",
-      "updatedAt": "",
+      "updatedAt": "2025-12-30T09:06:22Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-06-14T08:49:39Z",
+      "commitMessage": "update:平安白云接口",
+      "commitUrl": "https://github.com/gsons/boxjs/commit/d976e95e65d49b3c58af7d58a6bb643ed53d3054",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1479,12 +1641,15 @@
       "sourceId": "gsons",
       "sourceName": "gsons",
       "sourceUrl": "https://github.com/gsons/boxjs",
-      "updatedAt": "",
+      "updatedAt": "2024-06-14T08:49:39Z",
       "version": ""
     },
     {
       "categoryId": "utility",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2024-01-08T09:36:39Z",
+      "commitMessage": "feat:资源系统",
+      "commitUrl": "https://github.com/gsons/boxjs/commit/63534d0f23e4c28349055dfca33547d4c0b9d4d8",
       "detectedAt": "2026-12-23T19:11:25Z",
       "fieldsChanged": [
         "categoryId"
@@ -1497,7 +1662,7 @@
       "sourceId": "gsons",
       "sourceName": "gsons",
       "sourceUrl": "https://github.com/gsons/boxjs",
-      "updatedAt": "",
+      "updatedAt": "2024-01-08T09:36:39Z",
       "version": ""
     },
     {
@@ -9548,62 +9713,8 @@
       "sourceUrl": "https://github.com/NSRingo/News",
       "updatedAt": "",
       "version": ""
-    },
-    {
-      "categoryId": "network",
-      "changeSummary": "能力或风险标记变化",
-      "detectedAt": "2026-12-23T11:09:57Z",
-      "fieldsChanged": [
-        "riskFlags"
-      ],
-      "id": "nsringo-news:archive--modules--apple_news_for_apple_blank_icon",
-      "kind": "updated",
-      "name": " Unlock Apple News 🇺🇸US",
-      "prevVersion": "",
-      "rawUrl": "https://raw.githubusercontent.com/NSRingo/News/main/archive/modules/Apple_News_for_Apple_blank_icon.sgmodule",
-      "sourceId": "nsringo-news",
-      "sourceName": "NSRingo · News",
-      "sourceUrl": "https://github.com/NSRingo/News",
-      "updatedAt": "",
-      "version": ""
-    },
-    {
-      "categoryId": "network",
-      "changeSummary": "能力或风险标记变化",
-      "detectedAt": "2026-12-23T11:09:57Z",
-      "fieldsChanged": [
-        "riskFlags"
-      ],
-      "id": "nsringo-news:archive--modules--apple_news_for_apple_icon",
-      "kind": "updated",
-      "name": " Unlock Apple News 🇺🇸US",
-      "prevVersion": "",
-      "rawUrl": "https://raw.githubusercontent.com/NSRingo/News/main/archive/modules/Apple_News_for_Apple_icon.sgmodule",
-      "sourceId": "nsringo-news",
-      "sourceName": "NSRingo · News",
-      "sourceUrl": "https://github.com/NSRingo/News",
-      "updatedAt": "",
-      "version": ""
-    },
-    {
-      "categoryId": "network",
-      "changeSummary": "能力或风险标记变化",
-      "detectedAt": "2026-12-23T11:09:57Z",
-      "fieldsChanged": [
-        "riskFlags"
-      ],
-      "id": "nsringo-news:archive--modules--apple_news_for_apple_news",
-      "kind": "updated",
-      "name": " Unlock Apple News 🇺🇸US",
-      "prevVersion": "",
-      "rawUrl": "https://raw.githubusercontent.com/NSRingo/News/main/archive/modules/Apple_News_for_Apple_News.sgmodule",
-      "sourceId": "nsringo-news",
-      "sourceName": "NSRingo · News",
-      "sourceUrl": "https://github.com/NSRingo/News",
-      "updatedAt": "",
-      "version": ""
     }
   ],
-  "generatedAt": "2026-12-23T19:11:25Z",
+  "generatedAt": "2026-12-24T01:36:36Z",
   "schemaVersion": 1
 }

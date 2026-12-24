@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "count": 312,
+  "count": 314,
   "notes": {
     "aioneas-surge:module--adguard.mobile-ads": {
       "bullets": [
@@ -1975,6 +1975,24 @@
       "bullets": [
         "一键优选 10 个出口地区与 YouTube Premium 检测地区一致的节点，自动同步后台",
         "默认省流，完成后刷新订阅即可"
+      ]
+    },
+    "ouyubaixibao-surge:faw-toyota-checkin": {
+      "bullets": [
+        "自动抓取或手动填写 Authorization/sessionKey（一汽丰田丰享汇微信小程序），每日定时自动签到并尝试查询积分",
+        "无面板，支持可视化参数配置、自动签到、凭证抓取、失败通知与 Token 失效提醒"
+      ]
+    },
+    "ouyubaixibao-surge:kfc-adblock": {
+      "scopes": [
+        "开屏",
+        "弹窗",
+        "首页",
+        "信息流"
+      ],
+      "bullets": [
+        "基于 iOS 肯德基 App v6.41.0 实机抓包构建：拦截开屏、弹窗、信息流、点餐页及促销广告，保留底部导航、首页入口图标与点餐/支付功能",
+        "采用 Map Local 返回空 JSON（200），避免 reject 触发 ordering/ad 无限重试"
       ]
     },
     "rabbit-spec:module--panel--net-lsp-x--moore--net-lsp-x": {

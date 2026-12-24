@@ -1,6 +1,6 @@
 {"fields":["id","sourceId","sourceModuleId","sourceType","sourceName","name","description","author","maintainer","categoryId","rawCategory","tags","sourceUrl","canonicalUrl","rawUrl","avatarOwner","version","updatedAt","fetchedAt","platforms","requirements","capabilities","riskFlags","status","reviewStatus"]
 ,"rows":[
-["nekosayax-simplelive:simplelive","nekosayax-simplelive","simplelive","third_party","nekosayax · SimpleLive","simpleLive","simpleLive！by nekosayax","nekosayax","nekosayax","enhance","ツキユキサヤ",[],"https://github.com/nekosayax/simple_live_web","https://github.com/nekosayax/simple_live_web/blob/main/simplelive.sgmodule","https://raw.githubusercontent.com/nekosayax/simple_live_web/main/simplelive.sgmodule","nekosayax","","","2026-12-23T19:11:25Z",["Surge iOS","Surge macOS"],["需要开启 MITM 并信任 Surge CA","包含脚本执行"],["MITM","Script"],["mitm_decrypt","remote_script","external_source"],"active","approved"]
+["nekosayax-simplelive:simplelive","nekosayax-simplelive","simplelive","third_party","nekosayax · SimpleLive","simpleLive","simpleLive！by nekosayax","nekosayax","nekosayax","enhance","ツキユキサヤ",[],"https://github.com/nekosayax/simple_live_web","https://github.com/nekosayax/simple_live_web/blob/main/simplelive.sgmodule","https://raw.githubusercontent.com/nekosayax/simple_live_web/main/simplelive.sgmodule","nekosayax","","","2026-12-24T01:36:36Z",["Surge iOS","Surge macOS"],["需要开启 MITM 并信任 Surge CA","包含脚本执行"],["MITM","Script"],["mitm_decrypt","remote_script","external_source"],"active","approved"]
 
 ],"sourceId":"nekosayax-simplelive"
 ,"v":1}

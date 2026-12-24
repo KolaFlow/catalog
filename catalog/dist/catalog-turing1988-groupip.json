@@ -1,6 +1,6 @@
 {"fields":["id","sourceId","sourceModuleId","sourceType","sourceName","name","description","author","maintainer","categoryId","rawCategory","tags","sourceUrl","canonicalUrl","rawUrl","avatarOwner","version","updatedAt","fetchedAt","platforms","requirements","capabilities","riskFlags","status","reviewStatus"]
 ,"rows":[
-["turing1988-groupip:groupip","turing1988-groupip","groupip","third_party","turing1988 · GroupIP","策略组入口与落地 · GroupIP","显示各策略组的入口与落地 IP、位置、属性、运营商及落地纯净度。","turing1988","turing1988","network","网络检测",[],"https://github.com/turing1988/GroupIP","https://github.com/turing1988/GroupIP/blob/main/GroupIP.sgmodule","https://raw.githubusercontent.com/turing1988/GroupIP/main/GroupIP.sgmodule","turing1988","2.22.8","","2026-12-23T19:11:25Z",["Surge iOS","Surge macOS"],["包含脚本执行"],["Script","Panel","可配参数"],["remote_script","external_source"],"active","approved"]
+["turing1988-groupip:groupip","turing1988-groupip","groupip","third_party","turing1988 · GroupIP","策略组入口与落地 · GroupIP","显示各策略组的入口与落地 IP、位置、属性、运营商及落地纯净度。","turing1988","turing1988","network","网络检测",[],"https://github.com/turing1988/GroupIP","https://github.com/turing1988/GroupIP/blob/main/GroupIP.sgmodule","https://raw.githubusercontent.com/turing1988/GroupIP/main/GroupIP.sgmodule","turing1988","2.22.8","","2026-12-24T01:36:36Z",["Surge iOS","Surge macOS"],["包含脚本执行"],["Script","Panel","可配参数"],["remote_script","external_source"],"active","approved"]
 
 ],"sourceId":"turing1988-groupip"
 ,"v":1}

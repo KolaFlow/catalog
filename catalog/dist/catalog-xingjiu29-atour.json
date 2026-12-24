@@ -1,6 +1,6 @@
 {"fields":["id","sourceId","sourceModuleId","sourceType","sourceName","name","description","author","maintainer","categoryId","rawCategory","tags","sourceUrl","canonicalUrl","rawUrl","avatarOwner","version","updatedAt","fetchedAt","platforms","requirements","capabilities","riskFlags","status","reviewStatus"]
 ,"rows":[
-["xingjiu29-atour:atour","xingjiu29-atour","atour","third_party","杏九 · 亚朵","亚朵去广告","精简首页 精简搜索页 精简我的页 支持自定义首页/搜索页/我的页","杏九","xingjiu29","adblock","去广告",[],"https://github.com/xingjiu29/Atour","https://github.com/xingjiu29/Atour/blob/main/Atour.sgmodule","https://raw.githubusercontent.com/xingjiu29/Atour/main/Atour.sgmodule","xingjiu29","","","2026-12-23T19:11:25Z",["Surge iOS","Surge macOS"],["需要开启 MITM 并信任 Surge CA","包含脚本执行"],["MITM","Script","可配参数"],["mitm_decrypt","remote_script","external_source"],"active","approved"]
+["xingjiu29-atour:atour","xingjiu29-atour","atour","third_party","杏九 · 亚朵","亚朵去广告","精简首页 精简搜索页 精简我的页 支持自定义首页/搜索页/我的页","杏九","xingjiu29","adblock","去广告",[],"https://github.com/xingjiu29/Atour","https://github.com/xingjiu29/Atour/blob/main/Atour.sgmodule","https://raw.githubusercontent.com/xingjiu29/Atour/main/Atour.sgmodule","xingjiu29","","","2026-12-24T01:36:36Z",["Surge iOS","Surge macOS"],["需要开启 MITM 并信任 Surge CA","包含脚本执行"],["MITM","Script","可配参数"],["mitm_decrypt","remote_script","external_source"],"active","approved"]
 
 ],"sourceId":"xingjiu29-atour"
 ,"v":1}
