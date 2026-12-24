@@ -4,9 +4,14 @@ name: 探针 · GitHub Models 可用性最小实测
 # 验证公开仓 Actions 内 GITHUB_TOKEN + `models: read` 能否调用 GitHub Models
 # （模型清单 + 最小 chat completion）。
 # 仅手动触发；不写任何 secret，不使用真实业务数据，不产出仓库文件。
+# 注：workflow_dispatch 要求 workflow 文件已存在于默认分支，故对探测分支本身
+# 额外挂一个仅匹配 probe/github-models 的 push 触发器，用于不合并 main 的实测。
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - probe/github-models
 
 permissions:
   models: read
