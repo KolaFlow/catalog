@@ -565,17 +565,29 @@ func TrackUpdates(opts TrackOptions) (TrackResult, error) {
 
 	summary, _ := idx["summary"].(map[string]any)
 	fallbacks, _ := summary["fallbackSources"].([]any)
+	isolated, _ := summary["isolatedSources"].([]any)
 	status := make(map[string]any, len(prevStatus)+2)
 	for k, v := range prevStatus {
 		status[k] = v
 	}
 	status["schemaVersion"] = 1
+	// A fallback is a completed check, not proof that every source succeeded.
+	lastSuccess := now
+	if len(fallbacks)+len(isolated) > 0 {
+		lastSuccess = ""
+		if prior, ok := prevStatus["catalog"].(map[string]any); ok {
+			lastSuccess = strVal(prior, "lastSuccessAt")
+		}
+	}
 	status["catalog"] = map[string]any{
-		"lastSuccessAt":   now,
+		"lastCheckedAt":   now,
+		"lastSuccessAt":   lastSuccess,
 		"snapshotVersion": strVal(idx, "snapshotVersion"),
 		"totalSources":    intFromAny(summary["totalSources"]),
 		"totalModules":    intFromAny(summary["totalModules"]),
 		"fallbackSources": len(fallbacks),
+		"isolatedSources": len(isolated),
+		"degradedSources": len(fallbacks) + len(isolated),
 		"unmappedCount":   intFromAny(summary["unmappedCount"]),
 		"added":           res.Added,
 		"updated":         res.Updated,

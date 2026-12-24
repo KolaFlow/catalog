@@ -386,6 +386,16 @@ func catalogSyncRun(args []string) error {
 		fmt.Printf("verified %s (%d modules across %d sources)\n",
 			idx.SnapshotVersion, idx.Summary.TotalModules, idx.Summary.TotalSources)
 		return nil
+	case "semantic-digest":
+		if len(rest) != 3 {
+			return errors.New("usage: feeds catalog-sync semantic-digest <snapshot-dir> <registry> <authors>")
+		}
+		digest, err := catalogsync.SemanticDigest(rest[0], rest[1], rest[2])
+		if err != nil {
+			return err
+		}
+		fmt.Println(digest)
+		return nil
 	case "build":
 		flags := flag.NewFlagSet("catalog-sync build", flag.ExitOnError)
 		taxonomy := flags.String("taxonomy", "catalog/taxonomy.json", "分类配置")

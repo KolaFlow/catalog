@@ -6,6 +6,9 @@ name: 定时任务 · 多源目录索引同步
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [catalog/sources.json, catalog/authors.json, catalog/taxonomy.json]
   schedule:
     - cron: '23 */3 * * *' # 每 3 小时执行一次，避开整点高峰
 
@@ -57,10 +60,10 @@ jobs:
             --verbose
             --out "$OUT"
           )
-          if [ -f "${PREV}/catalog-index.json" ]; then
-            ARGS+=(--previous-dir "$PREV")
-          elif [ -f "catalog/dist/catalog-index.json" ]; then
+          if [ -f "catalog/dist/catalog-index.json" ]; then
             ARGS+=(--previous-dir "catalog/dist")
+          elif [ -f "${PREV}/catalog-index.json" ]; then
+            ARGS+=(--previous-dir "$PREV")
           fi
           /tmp/feeds "${ARGS[@]}"
           /tmp/feeds catalog-sync verify "$OUT"
@@ -70,6 +73,16 @@ jobs:
             PREV_TRACK="catalog/dist"
           elif [ -f "${PREV}/catalog-index.json" ]; then
             PREV_TRACK="$PREV"
+          fi
+          # prevStatus.linkCheck/ruleset come from catalog/dist (latest main checkout, including
+          # link-check.yml commits); lastSuccessAt follows the latest health.json observation so a
+          # business publish between health-only commits cannot resurrect a stale lastSuccessAt.
+          if [ -n "$PREV_TRACK" ] && [ -f "$PREV_TRACK/status.json" ] && [ -f catalog/health.json ]; then
+            rm -rf "$RUNNER_TEMP/tracking-previous"
+            cp -r "$PREV_TRACK" "$RUNNER_TEMP/tracking-previous"
+            PREV_TRACK="$RUNNER_TEMP/tracking-previous"
+            jq --slurpfile health catalog/health.json '.catalog.lastSuccessAt = ($health[0].status.catalog.lastSuccessAt // .catalog.lastSuccessAt)' "$PREV_TRACK/status.json" > "$PREV_TRACK/status.tmp"
+            mv "$PREV_TRACK/status.tmp" "$PREV_TRACK/status.json"
           fi
           TRACK_ARGS=(track-updates --out-dir "$OUT" --enrich-commits --max-commits 40)
           if [ -n "$PREV_TRACK" ]; then
@@ -94,79 +107,97 @@ jobs:
           {
             echo "## 多源目录索引同步（Go 1.27.5）"
             echo
-            jq -r '"- 快照版本：\(.snapshotVersion)\n- 总模块数：\(.summary.totalModules)\n- 总来源数：\(.summary.totalSources)\n- 未映射数：\(.summary.unmappedCount)\n- 回退来源：\(.summary.fallbackSources | if length == 0 then "无" else join(", ") end)"' "${OUT}/catalog-index.json"
+            jq -r '"- 快照版本：\(.snapshotVersion)\n- 总模块数：\(.summary.totalModules)\n- 总来源数：\(.summary.totalSources)\n- 未映射数：\(.summary.unmappedCount)\n- 回退来源：\(.summary.fallbackSources | if length == 0 then "无" else join(", ") end)\n- 隔离来源：\(.summary.isolatedSources | if length == 0 then "无" else join(", ") end)"' "${OUT}/catalog-index.json"
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: 同步分片索引到 catalog/dist/（有变化才提交）
+        id: publish
         run: |
           set -euo pipefail
-          mkdir -p catalog/dist
-          if [ -f catalog/dist/dead-links.json ]; then
-            cp catalog/dist/dead-links.json "${RUNNER_TEMP}/dead-links.json.bak"
+          OUT="${RUNNER_TEMP}/catalog-snapshot"
+          /tmp/feeds catalog-sync semantic-digest "$OUT" catalog/sources.json catalog/authors.json > "$OUT/semantic-digest.txt"
+          BASE="$(git rev-parse HEAD)"
+          # Module notes/changelog and dist status/dead-links are published only with business changes.
+          # Health is a separate mutable monitoring channel, never a business generation.
+          if [ -f catalog/dist/dead-links.json ] && jq -e '.deadUrls | type == "array"' catalog/dist/dead-links.json >/dev/null 2>&1; then
+            cp catalog/dist/dead-links.json "$OUT/dead-links.json"
+          else
+            printf '{"schemaVersion":1,"generatedAt":null,"count":0,"deadUrls":[]}\n' > "$OUT/dead-links.json"
           fi
-          rm -rf catalog/dist
-          mkdir -p catalog/dist
-          cp -r "${RUNNER_TEMP}/catalog-snapshot/." catalog/dist/
-          if [ -f "${RUNNER_TEMP}/dead-links.json.bak" ]; then
-            cp "${RUNNER_TEMP}/dead-links.json.bak" catalog/dist/dead-links.json
+          jq -n --slurpfile status "$OUT/status.json" --slurpfile audit "$OUT/catalog-audit.json" --slurpfile dead "$OUT/dead-links.json" \
+            '{schemaVersion:1,status:$status[0],sourceHealth:($audit[0].sourceHealth // {}),deadUrls:($dead[0].deadUrls // [])}' > catalog/health.json
+          changed=true
+          if [ -f catalog/dist/producer-manifest.json ] && [ -f catalog/dist/semantic-digest.txt ] && jq -e '.files["status.json"] and .files["dead-links.json"]' catalog/dist/producer-manifest.json >/dev/null && cmp -s "$OUT/semantic-digest.txt" catalog/dist/semantic-digest.txt; then
+            changed=false
           fi
-          git add -A catalog/dist
-          if git diff --cached --quiet; then
-            echo "索引无变化，跳过提交"
-            exit 0
-          fi
-
-          SNAP="$(jq -r '.snapshotVersion' catalog/dist/catalog-index.json)"
-          TOTAL="$(jq -r '.summary.totalModules' catalog/dist/catalog-index.json)"
-          SOURCES="$(jq -r '.summary.totalSources' catalog/dist/catalog-index.json)"
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit --quiet -m "chore(catalog): 更新多源目录索引（${SNAP}，${SOURCES} 源 / ${TOTAL} 条）"
-
-          for attempt in 1 2 3; do
-            if git push; then
-              exit 0
-            fi
-            echo "推送失败，拉取最新 main 并用本次已校验产物覆盖 catalog/dist/ 后重试（${attempt}/3）"
-            git fetch origin main
-            git reset --hard origin/main
-            if [ -f catalog/dist/dead-links.json ]; then
-              cp catalog/dist/dead-links.json "${RUNNER_TEMP}/dead-links.json.bak"
-            fi
+          if [ "$changed" = true ]; then
+            # --commit records the input registry commit (registryCommit), not the output commit SHA.
+            python3 scripts/publish_manifest.py --out "$OUT" --registry catalog --commit "$BASE"
             rm -rf catalog/dist
             mkdir -p catalog/dist
-            cp -r "${RUNNER_TEMP}/catalog-snapshot/." catalog/dist/
-            if [ -f "${RUNNER_TEMP}/dead-links.json.bak" ]; then
-              cp "${RUNNER_TEMP}/dead-links.json.bak" catalog/dist/dead-links.json
+            cp -r "$OUT/." catalog/dist/
+            /tmp/feeds catalog-sync verify catalog/dist
+            # script-urls.json stays in dist only as an operational input for link-check.yml; it is
+            # excluded from producer-manifest.json and never read by miniapp-server consumers.
+          fi
+          git add -A catalog/dist catalog/health.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if ! git diff --cached --quiet; then
+            git commit --quiet -m "chore(catalog): reconcile catalog data and health"
+            pushed=false
+            for attempt in 1 2 3; do
+              if git push origin HEAD:main; then
+                pushed=true
+                break
+              fi
+              if [ "$attempt" = 3 ]; then
+                break
+              fi
+              git fetch origin main
+              if ! git diff --quiet "$BASE" origin/main -- catalog internal cmd scripts .github/workflows; then
+                echo "::error::Inputs, health or dist advanced; discard stale build and retry next run"
+                exit 1
+              fi
+              if ! git rebase origin/main; then
+                git rebase --abort || true
+                echo "::error::Rebase onto origin/main failed; aborting publish"
+                exit 1
+              fi
+            done
+            if [ "$pushed" != true ]; then
+              echo "::error::连续三次推送 catalog 更新失败"
+              exit 1
             fi
-            git add -A catalog/dist
-            if git diff --cached --quiet; then
-              echo "与远端最新索引一致，跳过提交"
-              exit 0
-            fi
-            git commit --quiet -m "chore(catalog): 更新多源目录索引（${SNAP}，${SOURCES} 源 / ${TOTAL} 条）"
-          done
-          echo "::error::连续三次推送失败，放弃本次提交"
-          exit 1
+          fi
+          echo "changed=$changed" >> "$GITHUB_OUTPUT"
+          echo "producer_sha=$(git log -1 --format=%H -- catalog/dist/producer-manifest.json)" >> "$GITHUB_OUTPUT"
 
+      # repository_dispatch is only a business-update wake-up. Health-only refreshes are picked up
+      # by miniapp-server's 15-minute cron (which reads latest origin/main health.json independently).
       - name: 通知 miniapp-server 拉取最新索引（需配置 SERVER_DISPATCH_TOKEN）
+        if: steps.publish.outcome == 'success' && steps.publish.outputs.changed == 'true' && steps.publish.outputs.producer_sha != ''
         env:
+          PRODUCER_SHA: ${{ steps.publish.outputs.producer_sha }}
           DISPATCH_TOKEN: ${{ secrets.SERVER_DISPATCH_TOKEN }}
+          DISPATCH_REQUIRED: ${{ vars.SERVER_DISPATCH_REQUIRED }}
         run: |
           set -euo pipefail
           if [ -z "${DISPATCH_TOKEN:-}" ]; then
             echo "::warning title=Catalog dispatch skipped::未配置 SERVER_DISPATCH_TOKEN，跳过跨仓 repository_dispatch 通知；miniapp-server 将不会自动收到更新事件。"
             echo "- 跨仓通知：⚠️ 跳过（未配置 \`SERVER_DISPATCH_TOKEN\`）" >> "$GITHUB_STEP_SUMMARY"
+            if [ "$DISPATCH_REQUIRED" = 1 ]; then exit 1; fi
             exit 0
           fi
           SNAP="$(jq -r '.snapshotVersion' catalog/dist/catalog-index.json)"
           SOURCES="$(jq -r '.summary.totalSources' catalog/dist/catalog-index.json)"
           TOTAL="$(jq -r '.summary.totalModules' catalog/dist/catalog-index.json)"
-          if ! curl -fsS -X POST \
+          MANIFEST_SHA="$(sha256sum catalog/dist/producer-manifest.json | cut -d' ' -f1)"
+          if ! curl -fsS --retry 3 --retry-all-errors --retry-delay 2 -X POST \
             -H "Accept: application/vnd.github+json" \
             -H "Authorization: Bearer ${DISPATCH_TOKEN}" \
             https://api.github.com/repos/KolaFlow/miniapp-server/dispatches \
-            -d "{\"event_type\":\"catalog-updated\",\"client_payload\":{\"snapshotVersion\":\"${SNAP}\",\"sources\":${SOURCES},\"totalModules\":${TOTAL},\"producerSha\":\"${GITHUB_SHA}\"}}"; then
+            -d "{\"event_type\":\"catalog-updated\",\"client_payload\":{\"snapshotVersion\":\"${SNAP}\",\"sources\":${SOURCES},\"totalModules\":${TOTAL},\"producerSha\":\"${PRODUCER_SHA}\",\"manifestSha256\":\"${MANIFEST_SHA}\"}}"; then
             echo "::error title=Catalog dispatch failed::通知 KolaFlow/miniapp-server 失败（snapshotVersion=${SNAP}）。"
             exit 1
           fi
@@ -174,6 +205,7 @@ jobs:
           echo "- 跨仓通知：✅ 已派发 \`catalog-updated\`（\`${SNAP}\`）" >> "$GITHUB_STEP_SUMMARY"
 
       - name: 上传已校验目录索引 artifact
+        if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: catalog-snapshot-${{ github.run_id }}
