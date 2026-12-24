@@ -846,7 +846,9 @@ func BuildSnapshot(opts BuildOptions) (*IndexDoc, error) {
 			}
 			prevMetas, prevRaws := loadPreviousShards(opts.PreviousDir, cfg.SourceID)
 			if len(prevMetas) == 0 {
-				return nil, fmt.Errorf("source %s failed (%s) and no previous shard available", cfg.SourceID, reason)
+				// A previously unseen source is isolated rather than preventing healthy releases.
+				sourceHealth[cfg.SourceID] = map[string]any{"status": "isolated", "lastCheckedAt": now, "reason": reason}
+				continue
 			}
 			if opts.Verbose {
 				fmt.Fprintf(os.Stderr, "[fallback] %s: %s\n", cfg.SourceID, reason)

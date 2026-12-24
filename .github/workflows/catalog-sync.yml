@@ -6,6 +6,9 @@ name: 定时任务 · 多源目录索引同步
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [catalog/sources.json, catalog/authors.json, catalog/taxonomy.json]
   schedule:
     - cron: '23 */3 * * *' # 每 3 小时执行一次，避开整点高峰
 
@@ -104,11 +107,12 @@ jobs:
           OUT="${RUNNER_TEMP}/catalog-snapshot"
           /tmp/feeds catalog-sync semantic-digest "$OUT" catalog/sources.json catalog/authors.json > "$OUT/semantic-digest.txt"
           # Health/audit remain in the run artifact even when no data is published.
-          if [ -f catalog/dist/semantic-digest.txt ] && cmp -s "$OUT/semantic-digest.txt" catalog/dist/semantic-digest.txt; then
+          if [ -f catalog/dist/producer-manifest.json ] && [ -f catalog/dist/semantic-digest.txt ] && cmp -s "$OUT/semantic-digest.txt" catalog/dist/semantic-digest.txt; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
             echo "Business content unchanged; keep published data and record health in artifact."
             exit 0
           fi
+          python3 scripts/publish_manifest.py --out "$OUT" --registry catalog --commit "$(git rev-parse HEAD)"
           mkdir -p catalog/dist
           if [ -f catalog/dist/dead-links.json ]; then
             cp catalog/dist/dead-links.json "${RUNNER_TEMP}/dead-links.json.bak"
@@ -180,11 +184,12 @@ jobs:
           SNAP="$(jq -r '.snapshotVersion' catalog/dist/catalog-index.json)"
           SOURCES="$(jq -r '.summary.totalSources' catalog/dist/catalog-index.json)"
           TOTAL="$(jq -r '.summary.totalModules' catalog/dist/catalog-index.json)"
+          MANIFEST_SHA="$(sha256sum catalog/dist/producer-manifest.json | cut -d' ' -f1)"
           if ! curl -fsS -X POST \
             -H "Accept: application/vnd.github+json" \
             -H "Authorization: Bearer ${DISPATCH_TOKEN}" \
             https://api.github.com/repos/KolaFlow/miniapp-server/dispatches \
-            -d "{\"event_type\":\"catalog-updated\",\"client_payload\":{\"snapshotVersion\":\"${SNAP}\",\"sources\":${SOURCES},\"totalModules\":${TOTAL},\"producerSha\":\"${PRODUCER_SHA}\"}}"; then
+            -d "{\"event_type\":\"catalog-updated\",\"client_payload\":{\"snapshotVersion\":\"${SNAP}\",\"sources\":${SOURCES},\"totalModules\":${TOTAL},\"producerSha\":\"${PRODUCER_SHA}\",\"manifestSha256\":\"${MANIFEST_SHA}\"}}"; then
             echo "::error title=Catalog dispatch failed::通知 KolaFlow/miniapp-server 失败（snapshotVersion=${SNAP}）。"
             exit 1
           fi
