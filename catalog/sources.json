@@ -1161,6 +1161,24 @@
       "minModules": 1,
       "homepage": "https://github.com/ouyubaixibao/Surge",
       "notes": "独立核验公开仓（2026-12-24），含 3 个原生 Surge .sgmodule；未声明 SPDX 协议；仅收录元数据和上游链接，不镜像模块原文。签到模块涉及 Script、MITM 与本机凭证处理，需保留独立风险审核。"
+    },
+    {
+      "sourceId": "52lxcloud-scriptkit",
+      "sourceType": "third_party",
+      "adapter": "github-repo",
+      "name": "凉心 · ScriptKit",
+      "enabled": true,
+      "owner": "52Lxcloud",
+      "repo": "52Lxcloud/ScriptKit",
+      "branch": "main",
+      "paths": [
+        "Surge"
+      ],
+      "license": "MIT",
+      "refreshHours": 12,
+      "minModules": 1,
+      "homepage": "https://github.com/52Lxcloud/ScriptKit/tree/main/Surge",
+      "notes": "独立核验公开仓（2026-12-24），仅收录 Surge/ 目录原生 .sgmodule 的元数据和原始上游链接，不镜像源码。LICENSE 为 MIT；README 同时声明仅供学习交流、下载后 24 小时内删除、禁止商业及非法用途；不将 MIT 登记视作对商业分发的授权。签到涉及账户凭证、Cookie/Token/Headers、本机存储及部分 MITM，实际安全性未经验证。"
     }
   ]
 }
