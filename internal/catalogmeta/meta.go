@@ -21,8 +21,9 @@ import (
 )
 
 const (
-	MaxChangelogEvents = 500
-	linkCheckUA        = "KolaFlow-catalog-link-check/1.0 (+https://github.com/KolaFlow/catalog)"
+	MaxChangelogEvents          = 500
+	MaxMetadataOnlyEventsPerRun = 100
+	linkCheckUA                 = "KolaFlow-catalog-link-check/1.0 (+https://github.com/KolaFlow/catalog)"
 )
 
 var (
@@ -342,10 +343,72 @@ type TrackOptions struct {
 
 // TrackResult summarizes one changelog/status update run.
 type TrackResult struct {
-	Added   int
-	Updated int
-	Removed int
-	Kept    int
+	Added      int
+	Updated    int
+	Removed    int
+	Backfilled int
+	Kept       int
+}
+
+// isBackfillOnlyUpdate suppresses pure parser/schema backfill noise so bulk
+// metadata backfills cannot evict genuine upstream update events from changelog.json.
+func isBackfillOnlyUpdate(prev, curr map[string]any, changed []string, secDiff map[string]SectionDiff) bool {
+	if len(secDiff) > 0 {
+		return false
+	}
+	prevSHA := strVal(prev, "blobSha")
+	currSHA := strVal(curr, "blobSha")
+	if prevSHA != "" && currSHA != "" && prevSHA == currSHA {
+		return true
+	}
+	if len(changed) > 0 {
+		allUpdatedAt := true
+		for _, f := range changed {
+			if f != "updatedAt" {
+				allUpdatedAt = false
+				break
+			}
+		}
+		if allUpdatedAt && strVal(prev, "updatedAt") == "" {
+			return true
+		}
+	}
+	return false
+}
+
+func isHighValueEvent(ev map[string]any) bool {
+	kind := strVal(ev, "kind")
+	if kind == "added" || kind == "removed" {
+		return true
+	}
+	if _, hasSec := ev["sectionDiff"]; hasSec {
+		return true
+	}
+	if fields, ok := ev["fieldsChanged"].([]string); ok {
+		for _, f := range fields {
+			if f == "version" || f == "status" || f == "rawUrl" {
+				return true
+			}
+		}
+	}
+	return false
+}
+
+func sortEventsByDateDescID(events []map[string]any) {
+	sort.Slice(events, func(i, j int) bool {
+		di := strVal(events[i], "updatedAt")
+		dj := strVal(events[j], "updatedAt")
+		if di != dj {
+			if di == "" {
+				return false
+			}
+			if dj == "" {
+				return true
+			}
+			return di > dj
+		}
+		return strVal(events[i], "id") < strVal(events[j], "id")
+	})
 }
 
 // TrackUpdates diffs OutDir against PrevDir (plus optional section hash files)
@@ -510,6 +573,10 @@ func TrackUpdates(opts TrackOptions) (TrackResult, error) {
 			if len(changed) == 0 && len(secDiff) == 0 {
 				continue
 			}
+			if isBackfillOnlyUpdate(pm, cm, changed, secDiff) {
+				res.Backfilled++
+				continue
+			}
 			res.Updated++
 			summaryText := summarizeChange(pm, cm, changed)
 			if len(secDiff) > 0 {
@@ -546,8 +613,34 @@ func TrackUpdates(opts TrackOptions) (TrackResult, error) {
 		}
 	}
 
-	merged := make([]any, 0, min(len(newEvents)+len(prevEvents), MaxChangelogEvents))
-	merged = append(merged, newEvents...)
+	var tier0New, tier1New []map[string]any
+	for _, rawEv := range newEvents {
+		ev, ok := rawEv.(map[string]any)
+		if !ok {
+			continue
+		}
+		if isHighValueEvent(ev) {
+			tier0New = append(tier0New, ev)
+		} else {
+			tier1New = append(tier1New, ev)
+		}
+	}
+	sortEventsByDateDescID(tier0New)
+	sortEventsByDateDescID(tier1New)
+	if len(tier1New) > MaxMetadataOnlyEventsPerRun {
+		tier1New = tier1New[:MaxMetadataOnlyEventsPerRun]
+	}
+
+	orderedNew := make([]any, 0, len(tier0New)+len(tier1New))
+	for _, ev := range tier0New {
+		orderedNew = append(orderedNew, ev)
+	}
+	for _, ev := range tier1New {
+		orderedNew = append(orderedNew, ev)
+	}
+
+	merged := make([]any, 0, min(len(orderedNew)+len(prevEvents), MaxChangelogEvents))
+	merged = append(merged, orderedNew...)
 	merged = append(merged, prevEvents...)
 	if len(merged) > MaxChangelogEvents {
 		merged = merged[:MaxChangelogEvents]
