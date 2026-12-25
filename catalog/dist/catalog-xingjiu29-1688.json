@@ -1,0 +1,6 @@
+{"fields":["id","sourceId","sourceModuleId","sourceType","sourceName","name","description","author","maintainer","categoryId","rawCategory","tags","sourceUrl","canonicalUrl","rawUrl","avatarOwner","version","updatedAt","sourceCommittedAt","blobSha","fetchedAt","platforms","requirements","capabilities","riskFlags","status","reviewStatus"]
+,"rows":[
+["xingjiu29-1688:1688","xingjiu29-1688","1688","third_party","杏九 · 阿里巴巴","阿里巴巴去广告","移除开屏广告、弹窗广告、首页与搜索P4P推广广告、大促横幅广告、埋点上报以及消息/采购车/商详看了又看/订单/我的页全部底部推荐瀑布流 支持自定义首页顶栏与分类频道、新人专享卡片、信息流你可能喜欢的、搜索框热词/发现/热搜榜、我的页限时福利及找工厂/工业品顶部卡片","杏九","xingjiu29","adblock","",[],"https://github.com/xingjiu29/1688","https://github.com/xingjiu29/1688/blob/main/1688.sgmodule","https://raw.githubusercontent.com/xingjiu29/1688/main/1688.sgmodule","xingjiu29","","","2026-12-25","c77b1dd40f663529ce1665cdd32013bc92c95a51","2026-12-25T17:59:28Z",["Surge iOS","Surge macOS"],["需要开启 MITM 并信任 Surge CA","包含脚本执行"],["MITM","Script","Rule","URL Rewrite","可配参数"],["mitm_decrypt","remote_script","external_source"],"active","approved"]
+
+],"sourceId":"xingjiu29-1688"
+,"v":1}

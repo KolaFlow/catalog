@@ -43,7 +43,7 @@
       "order": 6
     }
   ],
-  "generatedAt": "2026-12-25T17:55:20Z",
+  "generatedAt": "2026-12-25T17:59:28Z",
   "inputs": {
     "52lxcloud-scriptkit": "ad5df96b198281a5405c832a20cc6f04c7bda572",
     "aioneas-surge": "24f9d4c288f58d9e354bdea3c1044fbc73a415ee",
@@ -56,7 +56,7 @@
     "bit-kitchen": "659482302d23ed93684a390f64fd236beee0f9d8",
     "black-magic-lab": "5ca28b6c0215f2870e5b5ed691099d801b802630",
     "blackspacee": "a1ae4574dc6d35973fdd003a7db834d6f6e068b1",
-    "blankmagic": "5d2071cd32fc3a58dfb297e6a9b25c365fa891fd",
+    "blankmagic": "16f59b5fce867a7028fa00ae34651ab09a9f3a44",
     "bunizao": "c19b5633588049a3657bbaf66dc74cb4e5947e54",
     "cc63": "ea00dac8cd05074f0c4ec1d8413d50ba28383d97",
     "chavyleung-scripts": "66140b44be9cfbecabfa96e6a24c65d60b88c73a",
@@ -107,6 +107,7 @@
     "vaerios-nyora": "543dda7766cbf6454dc004e4489b6335a21a4ca4",
     "vfelix7": "f9f18f9b576647aee794a0207d2e343520de6251",
     "virgilclyne": "b4aa767bcbc4d39bea5b549a3277a00517891d1e",
+    "xingjiu29-1688": "133d3ec0c3a1429f9aa2ae4d75cdd23f3b392eda",
     "xingjiu29-atour": "defad752cf660dd4ff2133d538cba519efbdd6bf",
     "xingjiu29-freshippo": "c03fb2ec116848d5d927b1cda3102283d9833535",
     "xingjiu29-h-would-group": "4ad2ec4a4d780c6e7f9186fcbb28c9c2c5dd155a",
@@ -677,7 +678,7 @@
       "name": "blankmagic",
       "sha256": "31d74164bf4b8b3180c418ca12f3f8ff2fda84d7141e1a6fbd4a98e6eae89ae4",
       "sourceId": "blankmagic",
-      "sourceRef": "5d2071cd32fc3a58dfb297e6a9b25c365fa891fd",
+      "sourceRef": "16f59b5fce867a7028fa00ae34651ab09a9f3a44",
       "sourceType": "third_party"
     },
     {
@@ -978,6 +979,17 @@
       "sourceType": "third_party"
     },
     {
+      "bytes": 1391,
+      "count": 1,
+      "fallbackUsed": false,
+      "file": "catalog-xingjiu29-1688.json",
+      "name": "杏九 · 阿里巴巴",
+      "sha256": "943d9b0d6928300cf1e5db76bb980155a1b94d0bde8cf1afbacd98de6d605d44",
+      "sourceId": "xingjiu29-1688",
+      "sourceRef": "133d3ec0c3a1429f9aa2ae4d75cdd23f3b392eda",
+      "sourceType": "third_party"
+    },
+    {
       "bytes": 4094,
       "count": 4,
       "fallbackUsed": false,
@@ -1000,7 +1012,7 @@
       "sourceType": "third_party"
     }
   ],
-  "snapshotVersion": "snap-e7f0610b8363",
+  "snapshotVersion": "snap-fb4ab791f602",
   "sourceTypes": [
     {
       "badge": "自研",
@@ -1022,8 +1034,8 @@
     "excludedByReview": 0,
     "fallbackSources": [],
     "isolatedSources": [],
-    "totalModules": 1779,
-    "totalSources": 78,
+    "totalModules": 1780,
+    "totalSources": 79,
     "unmappedCount": 1
   },
   "taxonomySha256": "17cffa76dc513e48767f35ad817c3e8e1ae107ef2cc1eddc9d79cbdc0d527681",

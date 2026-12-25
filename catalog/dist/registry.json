@@ -1148,6 +1148,21 @@
       "notes": "独立核验公开仓（2026-12-23），含原生 Surge .sgmodule；未声明 SPDX 协议；原作者声明请勿在中国大陆境内传播，详见 https://t.me/XinG9102/72；仅收录元数据和上游链接，不镜像模块原文。"
     },
     {
+      "sourceId": "xingjiu29-1688",
+      "sourceType": "third_party",
+      "adapter": "github-repo",
+      "name": "杏九 · 阿里巴巴",
+      "enabled": true,
+      "owner": "xingjiu29",
+      "repo": "xingjiu29/1688",
+      "branch": "main",
+      "license": "NONE",
+      "refreshHours": 12,
+      "minModules": 1,
+      "homepage": "https://github.com/xingjiu29/1688",
+      "notes": "独立核验公开仓（2026-12-25），含原生 Surge 1688.sgmodule；未声明 SPDX 协议；原作者声明请勿在中国大陆境内传播；仅收录元数据和上游原始链接，不镜像模块原文。"
+    },
+    {
       "sourceId": "ouyubaixibao-surge",
       "sourceType": "third_party",
       "adapter": "github-repo",
