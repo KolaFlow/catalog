@@ -130,7 +130,13 @@
       "kolaflow:adalliance": "adblock",
       "kolaflow:httpdns": "privacy",
       "ouyubaixibao-surge:faw-toyota-checkin": "enhance",
-      "ouyubaixibao-surge:genshin-checkin": "enhance"
+      "ouyubaixibao-surge:genshin-checkin": "enhance",
+      "52lxcloud-scriptkit:surge--akile": "enhance",
+      "52lxcloud-scriptkit:surge--flarum": "enhance",
+      "52lxcloud-scriptkit:surge--ninebot": "enhance",
+      "52lxcloud-scriptkit:surge--nodeseek": "enhance",
+      "52lxcloud-scriptkit:surge--v2ex": "enhance",
+      "52lxcloud-scriptkit:surge--zeeho": "enhance"
     },
     "sourceDefaults": {
       "fmz200": "adblock",
