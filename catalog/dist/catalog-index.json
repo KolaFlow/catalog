@@ -43,8 +43,9 @@
       "order": 6
     }
   ],
-  "generatedAt": "2026-12-25T17:01:03Z",
+  "generatedAt": "2026-12-25T17:55:20Z",
   "inputs": {
+    "52lxcloud-scriptkit": "ad5df96b198281a5405c832a20cc6f04c7bda572",
     "aioneas-surge": "24f9d4c288f58d9e354bdea3c1044fbc73a415ee",
     "androidcn": "0eaae0f1379a89c8c966d272db82b974ec91d40e",
     "anyehttp": "5bf08fcef6bd1232202f79a8686a8404a54f5350",
@@ -55,7 +56,7 @@
     "bit-kitchen": "659482302d23ed93684a390f64fd236beee0f9d8",
     "black-magic-lab": "5ca28b6c0215f2870e5b5ed691099d801b802630",
     "blackspacee": "a1ae4574dc6d35973fdd003a7db834d6f6e068b1",
-    "blankmagic": "4958ca084fc952f0852bd3a230b475d3bcd01b5b",
+    "blankmagic": "5d2071cd32fc3a58dfb297e6a9b25c365fa891fd",
     "bunizao": "c19b5633588049a3657bbaf66dc74cb4e5947e54",
     "cc63": "ea00dac8cd05074f0c4ec1d8413d50ba28383d97",
     "chavyleung-scripts": "66140b44be9cfbecabfa96e6a24c65d60b88c73a",
@@ -72,12 +73,12 @@
     "githubdulong-script": "18d0d42f7ad68c32e4c934f886780602214ca8cb",
     "gsons": "9505950728238e983a2970a95d0213b973972376",
     "gys619": "b1055f2f0d94d0b4bfc02b68d7f273ad9721ea24",
-    "hey-sayiwanna": "a1d40e5c1b1246af2010e8473af657026cee91a2",
+    "hey-sayiwanna": "551b161d5cafe918bc8c70ed55a58dc017fc64ac",
     "ibl3nd": "c691dbc823119b2ea857f37080d258f40e5abe90",
     "justyura-surge-modules": "d9f8d751abb585ecdef59985517f0649e29050c2",
     "kianuni-appleflow": "2fd12ea8faa4daa84a15163786d440ede92e67df",
     "limbopro-adblock": "b19a10d3d39fd6ac936761ee32acedfb2fae4301",
-    "lucalin233-proxy": "5de366e933aedf86ba7c0fc2cfb42d3a8e61ee55",
+    "lucalin233-proxy": "b18c83c66066d0227af1a09e6cb4b4fb46d90e52",
     "maasea": "65075cdb388fc5e3094afd7e7314c67b243f3525",
     "mechencc": "ac1243ee009d8d26fb0c5de5956a25e3ff7901fa",
     "mickeu": "c342c8043b3bf42c222fbf023e7ef3f73bba3233",
@@ -269,7 +270,7 @@
       "name": "Hey-sayiwanna",
       "sha256": "cac3475925d0b97a034633e5b8b6d7753349f079abb183092f7f6c08db946d10",
       "sourceId": "hey-sayiwanna",
-      "sourceRef": "a1d40e5c1b1246af2010e8473af657026cee91a2",
+      "sourceRef": "551b161d5cafe918bc8c70ed55a58dc017fc64ac",
       "sourceType": "third_party"
     },
     {
@@ -401,7 +402,7 @@
       "name": "LucaLin233",
       "sha256": "6500fef2b1807aa21aeb58248fc7811a7a73b70be4a6acf12a8d48a8739f35d7",
       "sourceId": "lucalin233-proxy",
-      "sourceRef": "5de366e933aedf86ba7c0fc2cfb42d3a8e61ee55",
+      "sourceRef": "b18c83c66066d0227af1a09e6cb4b4fb46d90e52",
       "sourceType": "third_party"
     },
     {
@@ -676,7 +677,7 @@
       "name": "blankmagic",
       "sha256": "31d74164bf4b8b3180c418ca12f3f8ff2fda84d7141e1a6fbd4a98e6eae89ae4",
       "sourceId": "blankmagic",
-      "sourceRef": "4958ca084fc952f0852bd3a230b475d3bcd01b5b",
+      "sourceRef": "5d2071cd32fc3a58dfb297e6a9b25c365fa891fd",
       "sourceType": "third_party"
     },
     {
@@ -986,9 +987,20 @@
       "sourceId": "ouyubaixibao-surge",
       "sourceRef": "8871f1d5ee0491d9e73cca51f63ed7db4f005f08",
       "sourceType": "third_party"
+    },
+    {
+      "bytes": 4702,
+      "count": 6,
+      "fallbackUsed": false,
+      "file": "catalog-52lxcloud-scriptkit.json",
+      "name": "凉心 · ScriptKit",
+      "sha256": "16f954ce8579bce60c048b92d941032ddf4df2c40b9189f7b8f3cf800b866826",
+      "sourceId": "52lxcloud-scriptkit",
+      "sourceRef": "ad5df96b198281a5405c832a20cc6f04c7bda572",
+      "sourceType": "third_party"
     }
   ],
-  "snapshotVersion": "snap-a72d54cdece4",
+  "snapshotVersion": "snap-e7f0610b8363",
   "sourceTypes": [
     {
       "badge": "自研",
@@ -1010,10 +1022,10 @@
     "excludedByReview": 0,
     "fallbackSources": [],
     "isolatedSources": [],
-    "totalModules": 1773,
-    "totalSources": 77,
+    "totalModules": 1779,
+    "totalSources": 78,
     "unmappedCount": 1
   },
-  "taxonomySha256": "64fc3fc4c4277818bf542d3fed29819270296a57ae28775482dfcea02dc6a018",
+  "taxonomySha256": "17cffa76dc513e48767f35ad817c3e8e1ae107ef2cc1eddc9d79cbdc0d527681",
   "taxonomyVersion": "1.0.0"
 }
