@@ -1,6 +1,3 @@
-{"fields":["id","sourceId","sourceModuleId","sourceType","sourceName","name","description","author","maintainer","categoryId","rawCategory","tags","sourceUrl","canonicalUrl","rawUrl","avatarOwner","version","updatedAt","fetchedAt","platforms","requirements","capabilities","riskFlags","status","reviewStatus"]
-,"rows":[
-["xingjiu29-maoyan:maoyan","xingjiu29-maoyan","maoyan","third_party","杏九 · 猫眼","猫眼去广告","精简首页及各分页/演出页及各分页/搜索页/我的页 支持自定义首页/搜索页/演出页/我的页","杏九","xingjiu29","adblock","",[],"https://github.com/xingjiu29/Maoyan","https://github.com/xingjiu29/Maoyan/blob/main/Maoyan.sgmodule","https://raw.githubusercontent.com/xingjiu29/Maoyan/main/Maoyan.sgmodule","xingjiu29","","","2026-12-24T10:43:47Z",["Surge iOS","Surge macOS"],["需要开启 MITM 并信任 Surge CA","包含脚本执行"],["MITM","Script","Rule","可配参数"],["mitm_decrypt","remote_script","external_source"],"active","approved"]
-
-],"sourceId":"xingjiu29-maoyan"
-,"v":1}
+{"fields":["id","sourceId","sourceModuleId","sourceType","sourceName","name","description","author","maintainer","categoryId","rawCategory","tags","sourceUrl","canonicalUrl","rawUrl","avatarOwner","version","updatedAt","sourceCommittedAt","blobSha","fetchedAt","platforms","requirements","capabilities","riskFlags","status","reviewStatus"],"rows":[
+["xingjiu29-maoyan:maoyan","xingjiu29-maoyan","maoyan","third_party","杏九 · 猫眼","猫眼去广告","精简首页及各分页/演出页及各分页/搜索页/我的页 支持自定义首页/搜索页/演出页/我的页","杏九","xingjiu29","adblock","",[],"https://github.com/xingjiu29/Maoyan","https://github.com/xingjiu29/Maoyan/blob/main/Maoyan.sgmodule","https://raw.githubusercontent.com/xingjiu29/Maoyan/main/Maoyan.sgmodule","xingjiu29","","","","61eb36d6e7f1c6d1daaaf755ccda99b95ae553ca","2026-12-24T10:43:47Z",["Surge iOS","Surge macOS"],["需要开启 MITM 并信任 Surge CA","包含脚本执行"],["MITM","Script","Rule","可配参数"],["mitm_decrypt","remote_script","external_source"],"active","approved"]
+],"sourceId":"xingjiu29-maoyan","v":1}

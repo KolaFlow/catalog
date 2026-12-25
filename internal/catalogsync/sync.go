@@ -23,12 +23,14 @@ import (
 	"strings"
 	"sync"
 	"time"
+	"unicode"
+	"unicode/utf8"
 
 	"github.com/KolaFlow/catalog/internal/catalogmeta"
 )
 
 const (
-	blobCacheVersion = 2 // bump on changes to parsed metadata semantics
+	blobCacheVersion = 5 // bump on changes to parsed metadata semantics
 	MaxShardBytes    = 512 * 1024
 	MaxJSONBytes     = 4 << 20
 	githubAPIUA      = "KolaFlow-catalog-sync/2.0 (+https://github.com/KolaFlow/catalog)"
@@ -54,6 +56,8 @@ var ShardFields = []string{
 	"avatarOwner",
 	"version",
 	"updatedAt",
+	"sourceCommittedAt",
+	"blobSha",
 	"fetchedAt",
 	"platforms",
 	"requirements",
@@ -68,6 +72,15 @@ var (
 	sectionRe        = regexp.MustCompile(`^\[([^\]]+)\]\s*$`)
 	safeSlugRe       = regexp.MustCompile(`[^a-z0-9._-]+`)
 	dateISOExtractRe = regexp.MustCompile(`\b(20\d{2})[-/.](0?[1-9]|1[0-2])[-/.](0?[1-9]|[12]\d|3[01])\b`)
+	commentVersionRe = regexp.MustCompile(`(?i)^#\s*(?:版本|version)\s*[:：=]\s*([vV]?\d+\.\d+(?:\.\d+){0,2}(?:-[0-9A-Za-z.]+)?)\s*$`)
+	commentDateRe    = regexp.MustCompile(`(?i)^#\s*(?:更新日期|最后更新|更新|日期|date|updated)\s*[:：=]\s*(.+?)\s*$`)
+	mdLinkRe         = regexp.MustCompile(`\[([^\[\]]+)\]\([^)]*\)`)
+	bracketURLRe     = regexp.MustCompile(`(?i)\[(?:https?://[^\]]*)\]`)
+	bareURLRe        = regexp.MustCompile(`(?i)https?://\S+`)
+	bareDomainRe     = regexp.MustCompile(`(?i)\b(?:github\.com|raw\.githubusercontent\.com|t\.me)/\S+`)
+	minisNoteRe      = regexp.MustCompile(`(?i)[（(]\s*minis\s*转换\s*[)）]`)
+	roleNoteRe       = regexp.MustCompile(`(?i)[（(][^（）()]*(?:移植|原版|转换|优化|原作者|自托管|optimized\s+by|converted\s+by|modified\s+by|adapted\s+from|ported\s+from)[^（）()]*[)）]`)
+	authorSplitRe    = regexp.MustCompile(`[,，、;；|｜]+|\s+&\s+|\s+/\s+|\s+\+\s+|@+`)
 	tagSplitRe       = regexp.MustCompile(`[,，]`)
 	sha256HexRe      = regexp.MustCompile(`^[0-9a-f]{64}$`)
 	riskCookieRe     = regexp.MustCompile(`(?i)(?:cookie\s*(?:抓取|捕获|获取)|(?:抓取|获取|捕获)\s*(?:cookie|token|令牌|凭据)|boxjs|token\s*(?:抓取|捕获)|cookie_capture)`)
@@ -260,27 +273,100 @@ func normalizeDate(raw string) string {
 	return y + "-" + mo + "-" + d
 }
 
+var authorPlaceholders = map[string]bool{
+	"unknown": true, "n/a": true, "none": true, "-": true, "null": true,
+	"无": true, "未提供": true, "未注明": true, "未注明作者": true,
+	"未知": true, "未知作者": true, "暂无": true, "佚名": true,
+	"everyone in the community": true, "everyone": true,
+}
+
 func cleanAuthor(raw, fallback string) string {
 	s := strings.Join(strings.Fields(raw), " ")
-	s = strings.TrimLeft(s, "@ ")
+	fb := strings.TrimSpace(fallback)
 	if s == "" {
-		return strings.TrimSpace(fallback)
+		return fb
 	}
-	lower := strings.ToLower(s)
-	if lower == "unknown" || lower == "n/a" || lower == "-" || lower == "none" {
-		return strings.TrimSpace(fallback)
+	s = mdLinkRe.ReplaceAllString(s, "${1}")
+	s = bracketURLRe.ReplaceAllString(s, " ")
+	s = bareURLRe.ReplaceAllString(s, " ")
+	s = bareDomainRe.ReplaceAllString(s, " ")
+	s = minisNoteRe.ReplaceAllString(s, " ")
+	s = roleNoteRe.ReplaceAllString(s, " ")
+	s = strings.Join(strings.Fields(s), " ")
+	cleaned := make([]string, 0, 5)
+	seen := make(map[string]bool)
+	for _, part := range authorSplitRe.Split(s, -1) {
+		tok := strings.Trim(part, " @·，,、:：-\t\n")
+		if tok == "" || authorPlaceholders[strings.ToLower(tok)] {
+			continue
+		}
+		if strings.IndexFunc(tok, func(r rune) bool { return unicode.IsLetter(r) || unicode.IsDigit(r) }) < 0 {
+			continue
+		}
+		low := strings.ToLower(tok)
+		if !seen[low] {
+			seen[low] = true
+			cleaned = append(cleaned, tok)
+		}
 	}
-	return s
+	if len(cleaned) > 1 {
+		nonTG := make([]string, 0, len(cleaned))
+		for _, t := range cleaned {
+			if strings.ToLower(t) != "tg" {
+				nonTG = append(nonTG, t)
+			}
+		}
+		if len(nonTG) > 0 {
+			cleaned = nonTG
+		}
+	}
+	keep := make([]string, 0, 5)
+	curLen := 0
+	for _, tok := range cleaned {
+		if len(keep) >= 5 {
+			break
+		}
+		add := utf8.RuneCountInString(tok)
+		if len(keep) > 0 {
+			add += 2
+		}
+		if curLen+add > 80 {
+			break
+		}
+		keep = append(keep, tok)
+		curLen += add
+	}
+	if len(keep) == 0 {
+		return fb
+	}
+	return strings.Join(keep, ", ")
 }
 
 func ParseSGModule(text, relPath string, cfg SourceConfig, fetchedAt, blobSHA string) map[string]any {
 	headers := make(map[string]string)
 	seenSections := make(map[string]bool)
+	inHeader := true
+	commentVersion := ""
+	commentDate := ""
 
 	for rawLine := range strings.SplitSeq(strings.ReplaceAll(text, "\r\n", "\n"), "\n") {
 		line := strings.TrimSpace(rawLine)
 		if line == "" {
 			continue
+		}
+		if inHeader && sectionRe.MatchString(line) {
+			inHeader = false
+		} else if inHeader && strings.HasPrefix(line, "#") && !strings.HasPrefix(line, "#!") {
+			if commentVersion == "" {
+				if vm := commentVersionRe.FindStringSubmatch(line); vm != nil {
+					commentVersion = vm[1]
+				}
+			}
+			if commentDate == "" {
+				if dm := commentDateRe.FindStringSubmatch(line); dm != nil {
+					commentDate = normalizeDate(dm[1])
+				}
+			}
 		}
 		if hm := headerRe.FindStringSubmatch(line); hm != nil {
 			key := strings.ToLower(strings.TrimSpace(hm[1]))
@@ -387,31 +473,33 @@ func ParseSGModule(text, relPath string, cfg SourceConfig, fetchedAt, blobSHA st
 	}
 
 	return map[string]any{
-		"id":             modID,
-		"sourceId":       cfg.SourceID,
-		"sourceModuleId": smid,
-		"sourceType":     cfg.SourceType,
-		"sourceName":     cfg.Name,
-		"name":           name,
-		"description":    headers["desc"],
-		"author":         cleanAuthor(headers["author"], owner),
-		"maintainer":     owner,
-		"rawCategory":    headers["category"],
-		"tags":           tags,
-		"sourceUrl":      sourceURL,
-		"canonicalUrl":   fmt.Sprintf("https://github.com/%s/blob/%s/%s", cfg.Repo, quotedBranch, quotedPath),
-		"rawUrl":         fmt.Sprintf("https://raw.githubusercontent.com/%s/%s/%s", cfg.Repo, quotedBranch, quotedPath),
-		"avatarOwner":    owner,
-		"version":        normalizeVersion(firstNonEmpty(headers["version"], headers["ver"])),
-		"updatedAt":      normalizeDate(firstNonEmpty(headers["date"], firstNonEmpty(headers["updated"], headers["update"]))),
-		"fetchedAt":      fetchedAt,
-		"platforms":      platforms,
-		"requirements":   requirements,
-		"capabilities":   capabilities,
-		"riskFlags":      riskFlags,
-		"status":         "active",
-		"reviewStatus":   "approved",
-		"_blobSha":       blobSHA,
+		"id":                modID,
+		"sourceId":          cfg.SourceID,
+		"sourceModuleId":    smid,
+		"sourceType":        cfg.SourceType,
+		"sourceName":        cfg.Name,
+		"name":              name,
+		"description":       headers["desc"],
+		"author":            cleanAuthor(headers["author"], owner),
+		"maintainer":        owner,
+		"rawCategory":       headers["category"],
+		"tags":              tags,
+		"sourceUrl":         sourceURL,
+		"canonicalUrl":      fmt.Sprintf("https://github.com/%s/blob/%s/%s", cfg.Repo, quotedBranch, quotedPath),
+		"rawUrl":            fmt.Sprintf("https://raw.githubusercontent.com/%s/%s/%s", cfg.Repo, quotedBranch, quotedPath),
+		"avatarOwner":       owner,
+		"version":           firstNonEmpty(normalizeVersion(firstNonEmpty(headers["version"], headers["ver"])), normalizeVersion(commentVersion)),
+		"updatedAt":         firstNonEmpty(normalizeDate(firstNonEmpty(headers["date"], firstNonEmpty(headers["updated"], headers["update"]))), commentDate),
+		"sourceCommittedAt": "",
+		"blobSha":           blobSHA,
+		"fetchedAt":         fetchedAt,
+		"platforms":         platforms,
+		"requirements":      requirements,
+		"capabilities":      capabilities,
+		"riskFlags":         riskFlags,
+		"status":            "active",
+		"reviewStatus":      "approved",
+		"_blobSha":          blobSHA,
 	}
 }
 
@@ -535,8 +623,9 @@ func globMatch(pattern, name string) bool {
 
 // GitHubClient fetches repository trees and blobs with retry.
 type GitHubClient struct {
-	Token  string
-	Client *http.Client
+	Token      string
+	Client     *http.Client
+	GraphQLURL string
 }
 
 func (g *GitHubClient) getJSON(endpoint string) (map[string]any, error) {
@@ -615,6 +704,7 @@ type BuildOptions struct {
 	CacheFile    string
 	MetaOut      string
 	Token        string
+	GraphQLURL   string
 	Workers      int
 	Verbose      bool
 	Client       *http.Client
@@ -750,6 +840,12 @@ func loadPreviousShards(prevDir, sourceID string) ([]IndexShard, [][]byte) {
 		if err != nil || len(raw) != s.Bytes || sha256Hex(raw) != s.SHA256 || len(raw) > MaxShardBytes {
 			return nil, nil
 		}
+		var schemaProbe struct {
+			Fields []string `json:"fields"`
+		}
+		if json.Unmarshal(raw, &schemaProbe) != nil || strings.Join(schemaProbe.Fields, "\x00") != strings.Join(ShardFields, "\x00") {
+			return nil, nil
+		}
 		metas = append(metas, s)
 		raws = append(raws, raw)
 	}
@@ -811,7 +907,11 @@ func BuildSnapshot(opts BuildOptions) (*IndexDoc, error) {
 	if workers <= 0 {
 		workers = 12
 	}
-	gh := &GitHubClient{Token: opts.Token, Client: opts.Client}
+	graphqlURL := opts.GraphQLURL
+	if graphqlURL == "" && opts.Token != "" {
+		graphqlURL = "https://api.github.com/graphql"
+	}
+	gh := &GitHubClient{Token: opts.Token, Client: opts.Client, GraphQLURL: graphqlURL}
 	now := time.Now().UTC().Format("2006-01-02T15:04:05Z")
 
 	inputs := make(map[string]string)
@@ -832,6 +932,8 @@ func BuildSnapshot(opts BuildOptions) (*IndexDoc, error) {
 	withVersionCount := 0
 	withDateCount := 0
 	withAuthorCount := 0
+	withCommittedAtCount := 0
+	withContentHintCount := 0
 	seenIDs := make(map[string]bool)
 	metaByID := make(map[string]map[string][]string)
 	urlSet := make(map[string]struct{})
@@ -903,6 +1005,16 @@ func BuildSnapshot(opts BuildOptions) (*IndexDoc, error) {
 			}
 			if a, _ := rec["author"].(string); strings.TrimSpace(a) != "" {
 				withAuthorCount++
+			}
+			cd, _ := rec["sourceCommittedAt"].(string)
+			if strings.TrimSpace(cd) != "" {
+				withCommittedAtCount++
+			}
+			hasVer := strings.TrimSpace(fmt.Sprint(rec["version"])) != ""
+			hasDate := strings.TrimSpace(fmt.Sprint(rec["updatedAt"])) != ""
+			hasHash := strings.TrimSpace(fmt.Sprint(rec["blobSha"])) != ""
+			if hasVer || hasDate || strings.TrimSpace(cd) != "" || hasHash {
+				withContentHintCount++
 			}
 			clean = append(clean, rec)
 		}
@@ -1029,12 +1141,16 @@ func BuildSnapshot(opts BuildOptions) (*IndexDoc, error) {
 		"totalModules":    totalModules,
 		"totalSources":    len(inputs),
 		"quality": map[string]any{
-			"withVersion":        withVersionCount,
-			"withDate":           withDateCount,
-			"withAuthor":         withAuthorCount,
-			"versionCoveragePct": pct(withVersionCount, totalModules),
-			"dateCoveragePct":    pct(withDateCount, totalModules),
-			"authorCoveragePct":  pct(withAuthorCount, totalModules),
+			"withVersion":            withVersionCount,
+			"withDate":               withDateCount,
+			"withAuthor":             withAuthorCount,
+			"versionCoveragePct":     pct(withVersionCount, totalModules),
+			"dateCoveragePct":        pct(withDateCount, totalModules),
+			"authorCoveragePct":      pct(withAuthorCount, totalModules),
+			"withCommittedAt":        withCommittedAtCount,
+			"committedAtCoveragePct": pct(withCommittedAtCount, totalModules),
+			"withContentHint":        withContentHintCount,
+			"contentHintCoveragePct": pct(withContentHintCount, totalModules),
 		},
 	}, false)
 	if err != nil {
@@ -1093,6 +1209,12 @@ func blobCacheKey(cfg SourceConfig, path, sha string) string {
 	return sha256Hex(raw)
 }
 
+type commitDateTarget struct {
+	rec      map[string]any
+	relPath  string
+	cacheKey string
+}
+
 func fetchSource(gh *GitHubClient, cfg SourceConfig, fetchedAt string, cache BlobCache, workers int) ([]map[string]any, string, error) {
 	treeDoc, err := gh.getTree(cfg.Repo, cfg.Branch)
 	if err != nil {
@@ -1118,6 +1240,7 @@ func fetchSource(gh *GitHubClient, cfg SourceConfig, fetchedAt string, cache Blo
 		sha  string
 	}
 	var records []map[string]any
+	var targets []commitDateTarget
 	var todo []blobJob
 
 	for _, rawItem := range rawTree {
@@ -1138,7 +1261,16 @@ func fetchSource(gh *GitHubClient, cfg SourceConfig, fetchedAt string, cache Blo
 			}
 			rec["_blobSha"] = sha
 			rec["_cacheKey"] = key
+			if _, ok := rec["sourceCommittedAt"]; !ok {
+				rec["sourceCommittedAt"] = ""
+			}
+			if _, ok := rec["blobSha"]; !ok {
+				rec["blobSha"] = sha
+			}
 			records = append(records, rec)
+			if strings.TrimSpace(fmt.Sprint(rec["sourceCommittedAt"])) == "" {
+				targets = append(targets, commitDateTarget{rec: rec, relPath: relPath, cacheKey: key})
+			}
 			continue
 		}
 		todo = append(todo, blobJob{path: relPath, sha: sha})
@@ -1148,6 +1280,7 @@ func fetchSource(gh *GitHubClient, cfg SourceConfig, fetchedAt string, cache Blo
 		type blobResult struct {
 			sha   string
 			key   string
+			path  string
 			entry BlobCacheEntry
 			err   error
 		}
@@ -1166,7 +1299,7 @@ func fetchSource(gh *GitHubClient, cfg SourceConfig, fetchedAt string, cache Blo
 			wg.Go(func() {
 				for j := range jobs {
 					text, err := gh.getBlobText(cfg.Repo, j.sha)
-					res := blobResult{sha: j.sha, key: blobCacheKey(cfg, j.path, j.sha), err: err}
+					res := blobResult{sha: j.sha, key: blobCacheKey(cfg, j.path, j.sha), path: j.path, err: err}
 					if err == nil {
 						rec := ParseSGModule(text, j.path, cfg, fetchedAt, j.sha)
 						rec["_cacheKey"] = res.key
@@ -1195,7 +1328,21 @@ func fetchSource(gh *GitHubClient, cfg SourceConfig, fetchedAt string, cache Blo
 			if r.sha != "" {
 				bucket[r.key] = r.entry
 			}
-			records = append(records, cloneMap(r.entry.Record))
+			clone := cloneMap(r.entry.Record)
+			records = append(records, clone)
+			if strings.TrimSpace(fmt.Sprint(clone["sourceCommittedAt"])) == "" {
+				targets = append(targets, commitDateTarget{rec: clone, relPath: r.path, cacheKey: r.key})
+			}
+		}
+	}
+	if len(targets) > 0 && gh.GraphQLURL != "" {
+		enrichSourceCommittedDates(gh, cfg, targets)
+		for _, t := range targets {
+			if strings.TrimSpace(fmt.Sprint(t.rec["sourceCommittedAt"])) != "" {
+				if entry, ok := bucket[t.cacheKey]; ok && entry.Record != nil {
+					entry.Record["sourceCommittedAt"] = t.rec["sourceCommittedAt"]
+				}
+			}
 		}
 	}
 	sort.Slice(records, func(i, j int) bool {
