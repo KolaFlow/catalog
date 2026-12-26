@@ -206,7 +206,8 @@ jobs:
           }
           send_tg_alert() {
             local alert_text="$1"
-            if [ -z "${TG_CHANNEL_BOT_TOKEN:-}" ] || [ -z "${TG_ALERT_CHAT_ID:-}" ]; then
+            if [ -z "${TG_CHANNEL_BOT_TOKEN:-}" ] || [ -z "${TG_CHANNEL_BOT_TOKEN//[[:space:]]/}" ] \
+              || [ -z "${TG_ALERT_CHAT_ID:-}" ] || [ -z "${TG_ALERT_CHAT_ID//[[:space:]]/}" ]; then
               return 0
             fi
             local tg_status=""
@@ -252,6 +253,7 @@ jobs:
             --arg manifest_sha "$MANIFEST_SHA" \
             '{event_type:"catalog-updated",client_payload:{snapshotVersion:$snap,sources:$sources,totalModules:$total,producerSha:$producer_sha,manifestSha256:$manifest_sha}}')"
           DISPATCH_HTTP_CODE=""
+          DISPATCH_CURL_OK=true
           if ! DISPATCH_HTTP_CODE="$(curl -fsS --retry 3 --retry-all-errors --retry-delay 2 \
             -o /dev/null -w '%{http_code}' \
             -X POST \
@@ -259,7 +261,10 @@ jobs:
             -H "Authorization: Bearer ${DISPATCH_TOKEN}" \
             https://api.github.com/repos/KolaFlow/miniapp-server/dispatches \
             -d "${PAYLOAD}")"; then
-            DISPATCH_HTTP_CODE="${DISPATCH_HTTP_CODE:-unknown}"
+            DISPATCH_CURL_OK=false
+          fi
+          DISPATCH_HTTP_CODE="${DISPATCH_HTTP_CODE:-unknown}"
+          if [ "${DISPATCH_CURL_OK}" != true ] || [[ ! "${DISPATCH_HTTP_CODE}" =~ ^2[0-9]{2}$ ]]; then
             echo "::error title=Catalog dispatch failed::通知 KolaFlow/miniapp-server 失败（HTTP ${DISPATCH_HTTP_CODE}, snapshotVersion=${SNAP}, producerSha=${PRODUCER_SHA}）。"
             write_dispatch_summary "❌ 失败" "调用 \`repository_dispatch\` 失败" "$DISPATCH_HTTP_CODE" "$SNAP"
             send_tg_alert "[catalog-sync] 跨仓 dispatch 失败：HTTP ${DISPATCH_HTTP_CODE}
@@ -270,7 +275,7 @@ jobs:
             exit 1
           fi
           echo "已通知 KolaFlow/miniapp-server 更新快照 ${SNAP}"
-          write_dispatch_summary "✅ 已派发" "已发送 \`catalog-updated\` 事件" "${DISPATCH_HTTP_CODE:-204}" "$SNAP"
+          write_dispatch_summary "✅ 已派发" "已发送 \`catalog-updated\` 事件" "${DISPATCH_HTTP_CODE}" "$SNAP"
 
       - name: 上传已校验目录索引 artifact
         if: always()

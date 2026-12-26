@@ -99,10 +99,8 @@ class CatalogSyncWorkflowTests(unittest.TestCase):
     def test_telegram_alert_gated_on_both_secrets(self) -> None:
         self.assertIn("TG_CHANNEL_BOT_TOKEN: ${{ secrets.TG_CHANNEL_BOT_TOKEN }}", self.step_yaml)
         self.assertIn("TG_ALERT_CHAT_ID: ${{ secrets.TG_ALERT_CHAT_ID }}", self.step_yaml)
-        self.assertIn(
-            'if [ -z "${TG_CHANNEL_BOT_TOKEN:-}" ] || [ -z "${TG_ALERT_CHAT_ID:-}" ]; then',
-            self.dispatch_script,
-        )
+        self.assertIn('if [ -z "${TG_CHANNEL_BOT_TOKEN:-}" ] || [ -z "${TG_CHANNEL_BOT_TOKEN//[[:space:]]/}" ]', self.dispatch_script)
+        self.assertIn('|| [ -z "${TG_ALERT_CHAT_ID:-}" ] || [ -z "${TG_ALERT_CHAT_ID//[[:space:]]/}" ]; then', self.dispatch_script)
         # Ensure stderr from Telegram curl is suppressed so bot token URL cannot leak.
         self.assertIn("2>/dev/null || true", self.dispatch_script)
 
@@ -274,6 +272,61 @@ sys.exit(int(os.environ["MOCK_DISPATCH_EXIT"]))
         combined = proc.stdout + proc.stderr + summary
         self.assertNotIn(dispatch_token, combined)
         self.assertNotIn(tg_token, combined)
+
+    def test_dispatch_non_2xx_redirect_fails_with_alert(self) -> None:
+        dispatch_token = "ghp_super_secret_dispatch_token_301"
+        tg_token = "tg_super_secret_bot_token_301"
+        proc, summary, calls = self._run_dispatch(
+            dispatch_token=dispatch_token,
+            dispatch_required="1",
+            tg_token=tg_token,
+            tg_chat_id="-100301301",
+            dispatch_http="301",
+            dispatch_exit=0,
+            tg_http="200",
+            tg_exit=0,
+        )
+        self.assertEqual(proc.returncode, 1)
+        self.assertIn("::error title=Catalog dispatch failed::", proc.stdout)
+        self.assertIn("HTTP 301", proc.stdout)
+        self.assertIn("### 跨仓通知", summary)
+        self.assertIn("`301`", summary)
+        self.assertEqual([c["target"] for c in calls], ["github_dispatch", "telegram"])
+        combined = proc.stdout + proc.stderr + summary
+        self.assertNotIn(dispatch_token, combined)
+        self.assertNotIn(tg_token, combined)
+
+    def test_missing_token_unset_required_warns_and_exits_zero(self) -> None:
+        proc, summary, calls = self._run_dispatch(
+            dispatch_token="",
+            dispatch_required="",
+            tg_token="tg-bot-secret-99999",
+            tg_chat_id="-1001234567890",
+        )
+        self.assertEqual(proc.returncode, 0)
+        self.assertIn("::warning title=Catalog dispatch skipped::", proc.stdout)
+        self.assertIn("跳过", summary)
+        self.assertEqual(calls, [])
+
+    def test_partial_or_whitespace_tg_secrets_skip_alert(self) -> None:
+        cases = (
+            ("tg-only-token", ""),
+            ("", "-100123456"),
+            ("   ", "-100123456"),
+            ("tg-only-token", "   "),
+        )
+        for tg_token, tg_chat_id in cases:
+            with self.subTest(tg_token=bool(tg_token.strip()), tg_chat_id=bool(tg_chat_id.strip())):
+                proc, summary, calls = self._run_dispatch(
+                    dispatch_token="",
+                    dispatch_required="1",
+                    tg_token=tg_token,
+                    tg_chat_id=tg_chat_id,
+                )
+                self.assertEqual(proc.returncode, 1)
+                self.assertIn("::error title=Catalog dispatch failed::", proc.stdout)
+                self.assertIn("### 跨仓通知", summary)
+                self.assertEqual(calls, [])
 
     def test_dispatch_success_writes_summary_without_tg(self) -> None:
         dispatch_token = "ghp_super_secret_dispatch_token_789"
