@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "baseline": {
+    "baselineCommit": "b92ec8994c6b4efdbdabc7d6ed42dce82bbbf6e1ab414e21d124580ed2723702",
+    "sourceCount": 79,
+    "displayModuleCount": 1779,
+    "uniqueBlobCount": 1762,
+    "exactDuplicateGroupCount": 12,
+    "foldedAliasCount": 17,
+    "postFoldCount": 1762
+  },
+  "notes": {
+    "tombstones": "撤销语义：任何写入 tombstones 的 moduleId 均视为永久撤销（noResurrect=true），回滚或历史快照不得将其重新恢复为可用模块，且任何 active 别名不得指向或复用已撤销 ID。",
+    "sourceRetirements": "仅记录待退役候选，当前未执行源删除：elnfnoosm（5/5 条均为精确重复）与 tickmao（BoxJs 条目与 chavyleung-scripts 精确重复）须待 KolaFlow/miniapp-server#145（B5-A7）别名消费落地后再评估退役。",
+    "normalizedCandidates": "预留 11 组标准化内容重复候选；合并前每条记录必须补齐 candidateGroupId、moduleIds、semanticDiff、decision、reviewedBy、reviewedAt 等经核验的语义差异字段，当前禁止伪造或提前折叠。",
+    "consumerNote": "本 PR 仅新增别名 Schema 与精确重复校验，不删除 sources.json 或分片中的任何条目；消费端折叠在 B5-A7（KolaFlow/miniapp-server#145）实施。"
+  },
+  "groups": [
+    {
+      "blobSha": "0afa0dfbbdcdd9d4f19be7fcfe070e28a86be51e",
+      "canonicalId": "limbopro-adblock:nobyda",
+      "aliases": [
+        "elnfnoosm:surge--module--nobyda",
+        "limbopro-adblock:surge--rewrite--nobyda"
+      ],
+      "reason": "保留原作者仓 limbopro-adblock 根目录直连模块；折叠同仓旧路径副本与集合仓 elnfnoosm 镜像。"
+    },
+    {
+      "blobSha": "4e3760ba91d668005ff3e31229092c4d6ee2297c",
+      "canonicalId": "limbopro-adblock:youtubeads",
+      "aliases": [
+        "elnfnoosm:surge--module--youtubeads",
+        "limbopro-adblock:surge--rewrite--youtubeads"
+      ],
+      "reason": "保留原作者仓 limbopro-adblock 根目录直连模块；折叠同仓旧路径副本与集合仓 elnfnoosm 镜像。"
+    },
+    {
+      "blobSha": "a467bdf139fcfb1d0ee08163ffc506b5e047da14",
+      "canonicalId": "limbopro-adblock:google",
+      "aliases": [
+        "elnfnoosm:surge--module--google",
+        "limbopro-adblock:surge--rewrite--google"
+      ],
+      "reason": "保留原作者仓 limbopro-adblock 根目录直连模块；折叠同仓旧路径副本与集合仓 elnfnoosm 镜像。"
+    },
+    {
+      "blobSha": "b4d0c6c98165a855aa766c110a3cd7dbba817cb0",
+      "canonicalId": "chavyleung-scripts:box--rewrite--boxjs.rewrite.surge",
+      "aliases": [
+        "chavyleung-scripts:box--rewrite--boxjs.rewrite.surge.tf",
+        "tickmao:surge--module--boxjs"
+      ],
+      "reason": "保留 BoxJs 官方第一方仓 chavyleung-scripts 正式版重写模块；折叠同仓 TestFlight 副本与聚合仓 tickmao 镜像。"
+    },
+    {
+      "blobSha": "fa6e589bd57b4291bdfde5201421b8621c7dc1e6",
+      "canonicalId": "nuvora-f44c84:modules--cf-autorank",
+      "aliases": [
+        "nuvora-f44c84:modules--cf-autorank-0.1.24",
+        "nuvora-f44c84:src--cf-autorank--module"
+      ],
+      "reason": "保留 nuvora-f44c84 仓内稳定无版本号发布路径 modules/CF-AutoRank.sgmodule；折叠带版本号副本与 src 源码副本。"
+    },
+    {
+      "blobSha": "21a5073500f0ff2b7eba4426f4aacb68df574cbb",
+      "canonicalId": "script-hub:modules--script-hub.surge",
+      "aliases": [
+        "elnfnoosm:surge--module--script-hub.surge"
+      ],
+      "reason": "保留 Script-Hub 官方组织仓第一方模块；折叠集合仓 elnfnoosm 镜像。"
+    },
+    {
+      "blobSha": "2f665b5c6141a9111338a37e90d052a32e51ab0c",
+      "canonicalId": "limbopro-adblock:sample",
+      "aliases": [
+        "limbopro-adblock:surge--rewrite--sample"
+      ],
+      "reason": "保留原作者仓 limbopro-adblock 根目录直连模块；折叠同仓 Surge/rewrite 路径重复副本。"
+    },
+    {
+      "blobSha": "4927c2b34c36f7cae12faab78382ec3fd5eb147b",
+      "canonicalId": "xream-scripts:surge--modules--kill-active-requests--index",
+      "aliases": [
+        "blackspacee:panel--kill_active"
+      ],
+      "reason": "保留原作者官方仓 xream-scripts 直连模块；折叠聚合仓 blackspacee 镜像。"
+    },
+    {
+      "blobSha": "71939dbe058efdfb3be0cb1dcfb44d58ac17d716",
+      "canonicalId": "ty7817:panel-v3",
+      "aliases": [
+        "ty7817:v3-2e89eef6"
+      ],
+      "reason": "保留 ty7817 仓内语义化 ASCII 稳定路径 panel-v3.sgmodule；折叠同内容哈希化中文文件名副本。"
+    },
+    {
+      "blobSha": "bbc83270818880811578374f381388cfad9bdf86",
+      "canonicalId": "xream-scripts:surge--modules--network-speed--network-speed",
+      "aliases": [
+        "blackspacee:panel--network-speed"
+      ],
+      "reason": "保留原作者官方仓 xream-scripts 直连模块；折叠聚合仓 blackspacee 镜像。"
+    },
+    {
+      "blobSha": "c5ffe704e3e97a8b08a34171663d386db1372755",
+      "canonicalId": "xream-scripts:surge--modules--network-info--ip-info",
+      "aliases": [
+        "blackspacee:panel--ipinfo_xream"
+      ],
+      "reason": "保留原作者官方仓 xream-scripts 直连模块；折叠聚合仓 blackspacee 镜像。"
+    },
+    {
+      "blobSha": "e58e6f7a70f9621c4048c79e5a93500f43c82f6b",
+      "canonicalId": "limbopro-adblock:adblock4limbo",
+      "aliases": [
+        "elnfnoosm:surge--module--adblock4limbo"
+      ],
+      "reason": "保留原作者仓 limbopro-adblock 根目录直连模块；折叠集合仓 elnfnoosm 镜像。"
+    }
+  ],
+  "aliases": [
+    {
+      "oldId": "elnfnoosm:surge--module--nobyda",
+      "canonicalId": "limbopro-adblock:nobyda",
+      "blobSha": "0afa0dfbbdcdd9d4f19be7fcfe070e28a86be51e",
+      "reason": "与原作者仓 limbopro-adblock:nobyda blob 完全一致（集合仓 elnfnoosm 镜像）。",
+      "status": "active"
+    },
+    {
+      "oldId": "limbopro-adblock:surge--rewrite--nobyda",
+      "canonicalId": "limbopro-adblock:nobyda",
+      "blobSha": "0afa0dfbbdcdd9d4f19be7fcfe070e28a86be51e",
+      "reason": "与同仓根目录 limbopro-adblock:nobyda blob 完全一致。",
+      "status": "active"
+    },
+    {
+      "oldId": "elnfnoosm:surge--module--youtubeads",
+      "canonicalId": "limbopro-adblock:youtubeads",
+      "blobSha": "4e3760ba91d668005ff3e31229092c4d6ee2297c",
+      "reason": "与原作者仓 limbopro-adblock:youtubeads blob 完全一致（集合仓 elnfnoosm 镜像）。",
+      "status": "active"
+    },
+    {
+      "oldId": "limbopro-adblock:surge--rewrite--youtubeads",
+      "canonicalId": "limbopro-adblock:youtubeads",
+      "blobSha": "4e3760ba91d668005ff3e31229092c4d6ee2297c",
+      "reason": "与同仓根目录 limbopro-adblock:youtubeads blob 完全一致。",
+      "status": "active"
+    },
+    {
+      "oldId": "elnfnoosm:surge--module--google",
+      "canonicalId": "limbopro-adblock:google",
+      "blobSha": "a467bdf139fcfb1d0ee08163ffc506b5e047da14",
+      "reason": "与原作者仓 limbopro-adblock:google blob 完全一致（集合仓 elnfnoosm 镜像）。",
+      "status": "active"
+    },
+    {
+      "oldId": "limbopro-adblock:surge--rewrite--google",
+      "canonicalId": "limbopro-adblock:google",
+      "blobSha": "a467bdf139fcfb1d0ee08163ffc506b5e047da14",
+      "reason": "与同仓根目录 limbopro-adblock:google blob 完全一致。",
+      "status": "active"
+    },
+    {
+      "oldId": "chavyleung-scripts:box--rewrite--boxjs.rewrite.surge.tf",
+      "canonicalId": "chavyleung-scripts:box--rewrite--boxjs.rewrite.surge",
+      "blobSha": "b4d0c6c98165a855aa766c110a3cd7dbba817cb0",
+      "reason": "与官方第一方正式版 chavyleung-scripts:box--rewrite--boxjs.rewrite.surge blob 完全一致。",
+      "status": "active"
+    },
+    {
+      "oldId": "tickmao:surge--module--boxjs",
+      "canonicalId": "chavyleung-scripts:box--rewrite--boxjs.rewrite.surge",
+      "blobSha": "b4d0c6c98165a855aa766c110a3cd7dbba817cb0",
+      "reason": "与官方第一方仓 chavyleung-scripts:box--rewrite--boxjs.rewrite.surge blob 完全一致（聚合仓 tickmao 镜像）。",
+      "status": "active"
+    },
+    {
+      "oldId": "nuvora-f44c84:modules--cf-autorank-0.1.24",
+      "canonicalId": "nuvora-f44c84:modules--cf-autorank",
+      "blobSha": "fa6e589bd57b4291bdfde5201421b8621c7dc1e6",
+      "reason": "与同仓无版本号发布路径 nuvora-f44c84:modules--cf-autorank blob 完全一致。",
+      "status": "active"
+    },
+    {
+      "oldId": "nuvora-f44c84:src--cf-autorank--module",
+      "canonicalId": "nuvora-f44c84:modules--cf-autorank",
+      "blobSha": "fa6e589bd57b4291bdfde5201421b8621c7dc1e6",
+      "reason": "与同仓发布路径 nuvora-f44c84:modules--cf-autorank blob 完全一致（src 源码副本）。",
+      "status": "active"
+    },
+    {
+      "oldId": "elnfnoosm:surge--module--script-hub.surge",
+      "canonicalId": "script-hub:modules--script-hub.surge",
+      "blobSha": "21a5073500f0ff2b7eba4426f4aacb68df574cbb",
+      "reason": "与官方组织仓 script-hub:modules--script-hub.surge blob 完全一致（集合仓 elnfnoosm 镜像）。",
+      "status": "active"
+    },
+    {
+      "oldId": "limbopro-adblock:surge--rewrite--sample",
+      "canonicalId": "limbopro-adblock:sample",
+      "blobSha": "2f665b5c6141a9111338a37e90d052a32e51ab0c",
+      "reason": "与同仓根目录 limbopro-adblock:sample blob 完全一致。",
+      "status": "active"
+    },
+    {
+      "oldId": "blackspacee:panel--kill_active",
+      "canonicalId": "xream-scripts:surge--modules--kill-active-requests--index",
+      "blobSha": "4927c2b34c36f7cae12faab78382ec3fd5eb147b",
+      "reason": "与原作者官方仓 xream-scripts:surge--modules--kill-active-requests--index blob 完全一致（聚合仓 blackspacee 镜像）。",
+      "status": "active"
+    },
+    {
+      "oldId": "ty7817:v3-2e89eef6",
+      "canonicalId": "ty7817:panel-v3",
+      "blobSha": "71939dbe058efdfb3be0cb1dcfb44d58ac17d716",
+      "reason": "与同仓稳定 ASCII 路径 ty7817:panel-v3 blob 完全一致。",
+      "status": "active"
+    },
+    {
+      "oldId": "blackspacee:panel--network-speed",
+      "canonicalId": "xream-scripts:surge--modules--network-speed--network-speed",
+      "blobSha": "bbc83270818880811578374f381388cfad9bdf86",
+      "reason": "与原作者官方仓 xream-scripts:surge--modules--network-speed--network-speed blob 完全一致（聚合仓 blackspacee 镜像）。",
+      "status": "active"
+    },
+    {
+      "oldId": "blackspacee:panel--ipinfo_xream",
+      "canonicalId": "xream-scripts:surge--modules--network-info--ip-info",
+      "blobSha": "c5ffe704e3e97a8b08a34171663d386db1372755",
+      "reason": "与原作者官方仓 xream-scripts:surge--modules--network-info--ip-info blob 完全一致（聚合仓 blackspacee 镜像）。",
+      "status": "active"
+    },
+    {
+      "oldId": "elnfnoosm:surge--module--adblock4limbo",
+      "canonicalId": "limbopro-adblock:adblock4limbo",
+      "blobSha": "e58e6f7a70f9621c4048c79e5a93500f43c82f6b",
+      "reason": "与原作者仓 limbopro-adblock:adblock4limbo blob 完全一致（集合仓 elnfnoosm 镜像）。",
+      "status": "active"
+    }
+  ],
+  "tombstones": [],
+  "sourceRetirements": [],
+  "normalizedCandidates": []
+}
