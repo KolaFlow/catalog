@@ -93,6 +93,58 @@ func TestSemanticNoopColdWarmThreeCyclesAndRealChanges(t *testing.T) {
 			t.Fatalf("cold/warm bytes drift %d", i)
 		}
 	}
+	t.Run("policy-only updates", func(t *testing.T) {
+		check := func() string {
+			t.Helper()
+			got, err := SemanticDigest(base, registry, authors)
+			if err != nil {
+				t.Fatal(err)
+			}
+			return got
+		}
+		write(filepath.Join(dir, "health.json"), map[string]any{"lastCheckedAt": "later"})
+		if check() != digest {
+			t.Fatal("health changed business digest")
+		}
+		for _, name := range []string{"aliases.json", "provenance.json"} {
+			path := filepath.Join(dir, name)
+			put := func(raw string) {
+				t.Helper()
+				if err := os.WriteFile(path, []byte(raw), 0600); err != nil {
+					t.Fatal(err)
+				}
+			}
+			put(`{"schemaVersion":1,"aliases":[],"sources":{}}`)
+			first := check()
+			if first == digest {
+				t.Fatalf("adding %s did not change digest", name)
+			}
+			put(`{ "sources": {}, "aliases": [], "schemaVersion": 1 }`)
+			if check() != first {
+				t.Fatalf("formatting %s changed digest", name)
+			}
+			if name == "aliases.json" {
+				put(`{"schemaVersion":1,"aliases":[],"sources":{},"tombstones":[{"moduleId":"demo:a"}]}`)
+			} else {
+				put(`{"schemaVersion":1,"aliases":[],"sources":{"demo":{"provenanceStatus":"converted-hold"}}}`)
+			}
+			if check() == first {
+				t.Fatalf("editing %s did not change digest", name)
+			}
+			for _, bad := range []string{"{", "null", `{"schemaVersion":2}`} {
+				put(bad)
+				if _, err := SemanticDigest(base, registry, authors); err == nil {
+					t.Fatalf("accepted bad %s", name)
+				}
+			}
+			if err := os.Remove(path); err != nil {
+				t.Fatal(err)
+			}
+			if check() != digest {
+				t.Fatalf("removing %s did not restore digest", name)
+			}
+		}
+	})
 	// Script-only content update must publish even with identical metadata.
 	tr.tree[0]["sha"] = "changed"
 	_, next, _ := build("script-changed", base, cache)

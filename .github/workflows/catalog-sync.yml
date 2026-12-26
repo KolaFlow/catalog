@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [catalog/sources.json, catalog/authors.json, catalog/taxonomy.json]
+    paths: [catalog/sources.json, catalog/authors.json, catalog/taxonomy.json, catalog/aliases.json, catalog/provenance.json]
   schedule:
     - cron: '23 */3 * * *' # 每 3 小时执行一次，避开整点高峰
 

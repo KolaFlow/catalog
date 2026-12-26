@@ -33,11 +33,13 @@ KolaFlow 开源上游同步仓库：集中维护需要定期拉取上游更新�
 
 | 工作流 | 频率 | 产出 / 作用 |
 | --- | --- | --- |
-| `catalog-sync.yml` | 每 6 小时 `23 */6 * * *` (UTC) | 抓取 `catalog/sources.json` 中 62 个第三方公开仓库元数据，生成分片索引至 `catalog/dist/`（不含原文） |
+| `catalog-sync.yml` | 每 3 小时 `23 */3 * * *` (UTC) 及目录输入变更时 | 抓取 `catalog/sources.json` 登记的第三方公开仓库元数据，生成分片索引至 `catalog/dist/`（不含原文） |
 | `mtproto-dc-publish.yml` | 每日 `17 19 * * *` (UTC) | 抓取并规整 Telegram MTProto DC 表至 `dc/mtproto-dc-config.json` 与 `dc/meta.json` |
 | `surge-beta.yml` | 每日 `10 1 * * *` (UTC) | 同步 `@SurgeTestFlightFeed` 增量至 `surge-logs/beta.md` |
 | `ruleset-health.yml` | 每月 1/15 日 `30 1 1,15 * *` (UTC) | 检查 `rulesets/baseline.json` 中的规则集与 3 个公开 DC 源可用性 |
 | `upstream-watch.yml` | 每周一 `0 2 * * 1` (UTC) | 监测上游模块内容指纹与仓库提交变更，汇总到本仓 Issue |
+
+目录同步将 `catalog/aliases.json` 和 `catalog/provenance.json` 与来源、作者及分类一起作为业务输入。即使上游分片没变，仅修改别名、墓碑或出处状态也会更新业务摘要并发布新 manifest，供消费端按同一提交读取。只调整 JSON 空白或对象键顺序不会触发业务发布。`catalog/health.json` 仍走独立健康通道。
 
 ## 本地运行
 
