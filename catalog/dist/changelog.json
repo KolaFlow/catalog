@@ -2,6 +2,133 @@
   "events": [
     {
       "categoryId": "adblock",
+      "changeSummary": "版本 8 → 9（规则 +1 -0 · 脚本 +2 -2）",
+      "commitDate": "2026-12-26T01:57:18Z",
+      "commitMessage": "fix(Xianyu): Hey闲鱼！v9，封堵设置页域名私有协议并加防缓存时间戳修复跳 404",
+      "commitUrl": "https://github.com/Hey-sayiwanna/Surge-Modules/commit/dbf82cc5b39cf30209567037848068497d882ea4",
+      "detectedAt": "2026-12-26T10:23:39Z",
+      "fieldsChanged": [
+        "description",
+        "version",
+        "updatedAt"
+      ],
+      "id": "hey-sayiwanna:xianyu--xianyupure",
+      "kind": "updated",
+      "name": "Hey闲鱼！",
+      "prevVersion": "8",
+      "rawUrl": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/Xianyu/XianyuPure.sgmodule",
+      "sectionDiff": {
+        "Rule": {
+          "added": 1,
+          "removed": 0
+        },
+        "Script": {
+          "added": 2,
+          "removed": 2
+        }
+      },
+      "sourceId": "hey-sayiwanna",
+      "sourceName": "Hey-sayiwanna",
+      "sourceUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
+      "updatedAt": "2026-12-26",
+      "version": "9"
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "版本 13 → 16（脚本 +1 -1）",
+      "commitDate": "2026-12-26T07:50:44Z",
+      "commitMessage": "fix(Xiaocan): v16，底栏「购物返利」进去过再离开后图标不再消失",
+      "commitUrl": "https://github.com/Hey-sayiwanna/Surge-Modules/commit/d19d296b8440d337d6b010268e6f846cd5922d06",
+      "detectedAt": "2026-12-26T10:23:39Z",
+      "fieldsChanged": [
+        "description",
+        "version"
+      ],
+      "id": "hey-sayiwanna:xiaocan--xiaocanpure",
+      "kind": "updated",
+      "name": "Hey小蚕霸王餐！",
+      "prevVersion": "13",
+      "rawUrl": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/Xiaocan/XiaocanPure.sgmodule",
+      "sectionDiff": {
+        "Script": {
+          "added": 1,
+          "removed": 1
+        }
+      },
+      "sourceId": "hey-sayiwanna",
+      "sourceName": "Hey-sayiwanna",
+      "sourceUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
+      "updatedAt": "2026-12-26",
+      "version": "16"
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "上游已移除",
+      "detectedAt": "2026-12-26T10:23:39Z",
+      "fieldsChanged": [],
+      "id": "blankmagic:module--block--advertisingplus",
+      "kind": "removed",
+      "name": "Block Advertising Plus",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/blankmagic/Surge/main/module/block/AdvertisingPlus.sgmodule",
+      "sourceId": "blankmagic",
+      "sourceName": "blankmagic",
+      "sourceUrl": "https://github.com/blankmagic/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "重写 +1 -0",
+      "commitDate": "2026-12-26T07:55:38Z",
+      "commitMessage": "更新 Google Rewrite.sgmodule",
+      "commitUrl": "https://github.com/Vaerios/Nyora/commit/b32278723e9d9e13306c50a8b8dc4d9ed7e4c034",
+      "detectedAt": "2026-12-26T10:23:39Z",
+      "fieldsChanged": [],
+      "id": "vaerios-nyora:module--google-rewrite-4358a84a",
+      "kind": "updated",
+      "name": "Google Rewrite",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Vaerios/Nyora/Surge/Module/Google%20Rewrite.sgmodule",
+      "sectionDiff": {
+        "URL Rewrite": {
+          "added": 1,
+          "removed": 0
+        }
+      },
+      "sourceId": "vaerios-nyora",
+      "sourceName": "Vaerios · Nyora",
+      "sourceUrl": "https://github.com/Vaerios/Nyora",
+      "updatedAt": "2026-12-26T07:55:38Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "脚本 +4 -7",
+      "commitDate": "2026-12-26T04:47:36Z",
+      "commitMessage": "Update Taobao.sgmodule",
+      "commitUrl": "https://github.com/xingjiu29/Taobao/commit/30226300662d820acf6ffe1f82534d8de9255844",
+      "detectedAt": "2026-12-26T10:23:39Z",
+      "fieldsChanged": [],
+      "id": "xingjiu29-taobao:taobao",
+      "kind": "updated",
+      "name": "淘宝去广告",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/xingjiu29/Taobao/main/Taobao.sgmodule",
+      "sectionDiff": {
+        "Script": {
+          "added": 4,
+          "removed": 7
+        }
+      },
+      "sourceId": "xingjiu29-taobao",
+      "sourceName": "杏九 · 淘宝",
+      "sourceUrl": "https://github.com/xingjiu29/Taobao",
+      "updatedAt": "2026-12-26T04:47:36Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
       "changeSummary": "能力或风险标记变化（规则 +5 -0 · 映射 +121 -0 · 脚本 +40 -0 · MITM +3 -0）",
       "commitDate": "2026-12-25T20:45:35Z",
       "commitMessage": "⟳💡Sync updated from upstream",
@@ -6787,6 +6914,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -6805,6 +6935,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -6823,6 +6956,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -6841,6 +6977,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -6859,6 +6998,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -6877,6 +7019,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -6895,6 +7040,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -6913,6 +7061,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -6931,6 +7082,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -6949,6 +7103,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -6967,6 +7124,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -6985,6 +7145,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -7003,6 +7166,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -7021,6 +7187,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -7039,6 +7208,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -7057,6 +7229,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -7075,6 +7250,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -7093,6 +7271,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -7111,6 +7292,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -7129,6 +7313,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -7147,6 +7334,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -7165,6 +7355,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -7183,6 +7376,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -7201,6 +7397,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -7219,6 +7418,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -7237,6 +7439,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -7255,6 +7460,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -7273,6 +7481,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -7291,6 +7502,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -7309,6 +7523,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -7327,6 +7544,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -7345,6 +7565,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -7363,6 +7586,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -7381,6 +7607,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -7399,6 +7628,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -7417,6 +7649,9 @@
     {
       "categoryId": "adblock",
       "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-09T08:48:42Z",
+      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
       "detectedAt": "2026-12-24T17:19:31Z",
       "fieldsChanged": [
         "updatedAt"
@@ -9933,98 +10168,8 @@
       "sourceUrl": "https://github.com/fmz200/wool_scripts",
       "updatedAt": "2026-11-11",
       "version": ""
-    },
-    {
-      "categoryId": "adblock",
-      "changeSummary": "仅说明信息变化",
-      "detectedAt": "2026-12-24T17:19:31Z",
-      "fieldsChanged": [
-        "updatedAt"
-      ],
-      "id": "fmz200:surge--module--split--partq--quannengbrowser",
-      "kind": "updated",
-      "name": "全能浏览器",
-      "prevVersion": "",
-      "rawUrl": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Surge/module/split/partQ/QuanNengBrowser.sgmodule",
-      "sourceId": "fmz200",
-      "sourceName": "fmz200",
-      "sourceUrl": "https://github.com/fmz200/wool_scripts",
-      "updatedAt": "2026-11-11",
-      "version": ""
-    },
-    {
-      "categoryId": "adblock",
-      "changeSummary": "仅说明信息变化",
-      "detectedAt": "2026-12-24T17:19:31Z",
-      "fieldsChanged": [
-        "updatedAt"
-      ],
-      "id": "fmz200:surge--module--split--partq--quda",
-      "kind": "updated",
-      "name": "去哒",
-      "prevVersion": "",
-      "rawUrl": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Surge/module/split/partQ/QuDa.sgmodule",
-      "sourceId": "fmz200",
-      "sourceName": "fmz200",
-      "sourceUrl": "https://github.com/fmz200/wool_scripts",
-      "updatedAt": "2026-11-11",
-      "version": ""
-    },
-    {
-      "categoryId": "adblock",
-      "changeSummary": "仅说明信息变化",
-      "detectedAt": "2026-12-24T17:19:31Z",
-      "fieldsChanged": [
-        "updatedAt"
-      ],
-      "id": "fmz200:surge--module--split--partq--qunar",
-      "kind": "updated",
-      "name": "去哪儿",
-      "prevVersion": "",
-      "rawUrl": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Surge/module/split/partQ/Qunar.sgmodule",
-      "sourceId": "fmz200",
-      "sourceName": "fmz200",
-      "sourceUrl": "https://github.com/fmz200/wool_scripts",
-      "updatedAt": "2026-11-11",
-      "version": ""
-    },
-    {
-      "categoryId": "adblock",
-      "changeSummary": "仅说明信息变化",
-      "detectedAt": "2026-12-24T17:19:31Z",
-      "fieldsChanged": [
-        "updatedAt"
-      ],
-      "id": "fmz200:surge--module--split--partr--luckincoffee",
-      "kind": "updated",
-      "name": "瑞幸咖啡",
-      "prevVersion": "",
-      "rawUrl": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Surge/module/split/partR/LuckinCoffee.sgmodule",
-      "sourceId": "fmz200",
-      "sourceName": "fmz200",
-      "sourceUrl": "https://github.com/fmz200/wool_scripts",
-      "updatedAt": "2026-11-11",
-      "version": ""
-    },
-    {
-      "categoryId": "adblock",
-      "changeSummary": "仅说明信息变化",
-      "detectedAt": "2026-12-24T17:19:31Z",
-      "fieldsChanged": [
-        "updatedAt"
-      ],
-      "id": "fmz200:surge--module--split--partr--nissanintelligentconnect",
-      "kind": "updated",
-      "name": "日产智联",
-      "prevVersion": "",
-      "rawUrl": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Surge/module/split/partR/NissanIntelligentConnect.sgmodule",
-      "sourceId": "fmz200",
-      "sourceName": "fmz200",
-      "sourceUrl": "https://github.com/fmz200/wool_scripts",
-      "updatedAt": "2026-11-11",
-      "version": ""
     }
   ],
-  "generatedAt": "2026-12-26T01:25:28Z",
+  "generatedAt": "2026-12-26T10:23:39Z",
   "schemaVersion": 1
 }
