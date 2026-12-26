@@ -175,34 +175,107 @@ jobs:
 
       # repository_dispatch is only a business-update wake-up. Health-only refreshes are picked up
       # independently by miniapp-server's Worker cron (<=1h) without triggering candidate rebuilds.
+      # No duplicate retry/compensation loops here; C2a online compare handles drift compensation.
       - name: 通知 miniapp-server 拉取最新索引（需配置 SERVER_DISPATCH_TOKEN）
         if: steps.publish.outcome == 'success' && steps.publish.outputs.changed == 'true' && steps.publish.outputs.producer_sha != ''
         env:
           PRODUCER_SHA: ${{ steps.publish.outputs.producer_sha }}
           DISPATCH_TOKEN: ${{ secrets.SERVER_DISPATCH_TOKEN }}
           DISPATCH_REQUIRED: ${{ vars.SERVER_DISPATCH_REQUIRED }}
+          TG_CHANNEL_BOT_TOKEN: ${{ secrets.TG_CHANNEL_BOT_TOKEN }}
+          TG_ALERT_CHAT_ID: ${{ secrets.TG_ALERT_CHAT_ID }}
+          WORKFLOW_RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          REPOSITORY: ${{ github.repository }}
         run: |
           set -euo pipefail
-          if [ -z "${DISPATCH_TOKEN:-}" ]; then
+          write_dispatch_summary() {
+            local status="$1"
+            local reason="$2"
+            local http_code="${3:-N/A}"
+            local snap="${4:-unknown}"
+            {
+              echo "### 跨仓通知（\`repository_dispatch\`）"
+              echo
+              echo "- 状态：${status}"
+              echo "- 原因：${reason}"
+              echo "- \`SERVER_DISPATCH_REQUIRED\`：\`${DISPATCH_REQUIRED:-0}\`"
+              echo "- HTTP 状态：\`${http_code}\`"
+              echo "- \`snapshotVersion\`：\`${snap}\`"
+              echo "- \`producerSha\`：\`${PRODUCER_SHA}\`"
+            } >> "$GITHUB_STEP_SUMMARY"
+          }
+          send_tg_alert() {
+            local alert_text="$1"
+            if [ -z "${TG_CHANNEL_BOT_TOKEN:-}" ] || [ -z "${TG_CHANNEL_BOT_TOKEN//[[:space:]]/}" ] \
+              || [ -z "${TG_ALERT_CHAT_ID:-}" ] || [ -z "${TG_ALERT_CHAT_ID//[[:space:]]/}" ]; then
+              return 0
+            fi
+            local tg_status=""
+            tg_status="$(curl -sS --max-time 10 -o /dev/null -w '%{http_code}' \
+              -X POST \
+              --data-urlencode "chat_id=${TG_ALERT_CHAT_ID}" \
+              --data-urlencode "text=${alert_text}" \
+              "https://api.telegram.org/bot${TG_CHANNEL_BOT_TOKEN}/sendMessage" 2>/dev/null || true)"
+            if [[ ! "${tg_status}" =~ ^2[0-9]{2}$ ]]; then
+              echo "::warning title=Telegram alert failed::Telegram 告警发送失败（HTTP ${tg_status:-unknown}），不影响主失败结论。"
+            fi
+          }
+
+          SNAP="unknown"
+          if [ -f catalog/dist/catalog-index.json ]; then
+            SNAP="$(jq -r '.snapshotVersion // "unknown"' catalog/dist/catalog-index.json)"
+          fi
+
+          if [ -z "${DISPATCH_TOKEN:-}" ] || [ -z "${DISPATCH_TOKEN//[[:space:]]/}" ]; then
+            if [ "${DISPATCH_REQUIRED:-0}" = "1" ]; then
+              echo "::error title=Catalog dispatch failed::SERVER_DISPATCH_REQUIRED=1 但 SERVER_DISPATCH_TOKEN 缺失或为空（snapshotVersion=${SNAP}, producerSha=${PRODUCER_SHA}）。"
+              write_dispatch_summary "❌ 失败" "未配置 \`SERVER_DISPATCH_TOKEN\` 或为空（\`SERVER_DISPATCH_REQUIRED=1\`）" "N/A" "$SNAP"
+              send_tg_alert "[catalog-sync] 跨仓 dispatch 失败：SERVER_DISPATCH_REQUIRED=1 但 SERVER_DISPATCH_TOKEN 缺失或为空
+          repo=${REPOSITORY:-KolaFlow/catalog}
+          snapshotVersion=${SNAP}
+          producerSha=${PRODUCER_SHA}
+          run=${WORKFLOW_RUN_URL:-unknown}"
+              exit 1
+            fi
             echo "::warning title=Catalog dispatch skipped::未配置 SERVER_DISPATCH_TOKEN，跳过跨仓 repository_dispatch 通知；miniapp-server 将不会自动收到更新事件。"
-            echo "- 跨仓通知：⚠️ 跳过（未配置 \`SERVER_DISPATCH_TOKEN\`）" >> "$GITHUB_STEP_SUMMARY"
-            if [ "$DISPATCH_REQUIRED" = 1 ]; then exit 1; fi
+            write_dispatch_summary "⚠️ 跳过" "未配置 \`SERVER_DISPATCH_TOKEN\`（\`SERVER_DISPATCH_REQUIRED!=1\`）" "N/A" "$SNAP"
             exit 0
           fi
-          SNAP="$(jq -r '.snapshotVersion' catalog/dist/catalog-index.json)"
+
           SOURCES="$(jq -r '.summary.totalSources' catalog/dist/catalog-index.json)"
           TOTAL="$(jq -r '.summary.totalModules' catalog/dist/catalog-index.json)"
           MANIFEST_SHA="$(sha256sum catalog/dist/producer-manifest.json | cut -d' ' -f1)"
-          if ! curl -fsS --retry 3 --retry-all-errors --retry-delay 2 -X POST \
+          PAYLOAD="$(jq -n \
+            --arg snap "$SNAP" \
+            --argjson sources "$SOURCES" \
+            --argjson total "$TOTAL" \
+            --arg producer_sha "$PRODUCER_SHA" \
+            --arg manifest_sha "$MANIFEST_SHA" \
+            '{event_type:"catalog-updated",client_payload:{snapshotVersion:$snap,sources:$sources,totalModules:$total,producerSha:$producer_sha,manifestSha256:$manifest_sha}}')"
+          DISPATCH_HTTP_CODE=""
+          DISPATCH_CURL_OK=true
+          if ! DISPATCH_HTTP_CODE="$(curl -fsS --retry 3 --retry-all-errors --retry-delay 2 \
+            -o /dev/null -w '%{http_code}' \
+            -X POST \
             -H "Accept: application/vnd.github+json" \
             -H "Authorization: Bearer ${DISPATCH_TOKEN}" \
             https://api.github.com/repos/KolaFlow/miniapp-server/dispatches \
-            -d "{\"event_type\":\"catalog-updated\",\"client_payload\":{\"snapshotVersion\":\"${SNAP}\",\"sources\":${SOURCES},\"totalModules\":${TOTAL},\"producerSha\":\"${PRODUCER_SHA}\",\"manifestSha256\":\"${MANIFEST_SHA}\"}}"; then
-            echo "::error title=Catalog dispatch failed::通知 KolaFlow/miniapp-server 失败（snapshotVersion=${SNAP}）。"
+            -d "${PAYLOAD}")"; then
+            DISPATCH_CURL_OK=false
+          fi
+          DISPATCH_HTTP_CODE="${DISPATCH_HTTP_CODE:-unknown}"
+          if [ "${DISPATCH_CURL_OK}" != true ] || [[ ! "${DISPATCH_HTTP_CODE}" =~ ^2[0-9]{2}$ ]]; then
+            echo "::error title=Catalog dispatch failed::通知 KolaFlow/miniapp-server 失败（HTTP ${DISPATCH_HTTP_CODE}, snapshotVersion=${SNAP}, producerSha=${PRODUCER_SHA}）。"
+            write_dispatch_summary "❌ 失败" "调用 \`repository_dispatch\` 失败" "$DISPATCH_HTTP_CODE" "$SNAP"
+            send_tg_alert "[catalog-sync] 跨仓 dispatch 失败：HTTP ${DISPATCH_HTTP_CODE}
+          repo=${REPOSITORY:-KolaFlow/catalog}
+          snapshotVersion=${SNAP}
+          producerSha=${PRODUCER_SHA}
+          run=${WORKFLOW_RUN_URL:-unknown}"
             exit 1
           fi
           echo "已通知 KolaFlow/miniapp-server 更新快照 ${SNAP}"
-          echo "- 跨仓通知：✅ 已派发 \`catalog-updated\`（\`${SNAP}\`）" >> "$GITHUB_STEP_SUMMARY"
+          write_dispatch_summary "✅ 已派发" "已发送 \`catalog-updated\` 事件" "${DISPATCH_HTTP_CODE}" "$SNAP"
 
       - name: 上传已校验目录索引 artifact
         if: always()
