@@ -6,21 +6,21 @@
       "degradedSources": 0,
       "fallbackSources": 0,
       "isolatedSources": 0,
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "removed": 0,
-      "snapshotVersion": "snap-fb4ab791f602",
+      "snapshotVersion": "snap-1fe08681f818",
       "totalModules": 1780,
       "totalSources": 79,
-      "unmappedCount": 1,
-      "updated": 0
+      "unmappedCount": 0,
+      "updated": 1
     },
     "linkCheck": {
       "dead": 286,
-      "lastSuccessAt": "2026-12-25T00:32:54Z",
+      "lastSuccessAt": "2026-12-26T00:24:04Z",
       "note": "链接可达不代表脚本或模块功能有效。",
-      "ok": 1087,
-      "probed": 1417,
+      "ok": 1086,
+      "probed": 1416,
       "unknown": 44
     },
     "ruleset": {
@@ -33,476 +33,476 @@
   },
   "sourceHealth": {
     "52lxcloud-scriptkit": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "ad5df96b198281a5405c832a20cc6f04c7bda572",
       "status": "ok"
     },
     "aioneas-surge": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "24f9d4c288f58d9e354bdea3c1044fbc73a415ee",
       "status": "ok"
     },
     "androidcn": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "0eaae0f1379a89c8c966d272db82b974ec91d40e",
       "status": "ok"
     },
     "anyehttp": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "5bf08fcef6bd1232202f79a8686a8404a54f5350",
       "status": "ok"
     },
     "aoang": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "a57dccbf14a0a10f33fa7e95ef5bb3d2af04a6f0",
       "status": "ok"
     },
     "app2smile": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "df6366a7024e0b3f0aa3510c5b791eea6f3cba89",
       "status": "ok"
     },
     "biliverse-adblock": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "b0051916843f269d4b377aaf177f0d9e7b12e393",
       "status": "ok"
     },
     "biliverse-global": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "cf1e8cf92f316c862ef4be732c947f6c4d6df204",
       "status": "ok"
     },
     "bit-kitchen": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "659482302d23ed93684a390f64fd236beee0f9d8",
       "status": "ok"
     },
     "black-magic-lab": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "5ca28b6c0215f2870e5b5ed691099d801b802630",
       "status": "ok"
     },
     "blackspacee": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
-      "sourceHead": "a1ae4574dc6d35973fdd003a7db834d6f6e068b1",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
+      "sourceHead": "cf8ee27c1d294191e8fe4c28c52a42dfa7313c5f",
       "status": "ok"
     },
     "blankmagic": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "321e9a11b9f2b90b501daa618ade40945989cb9c",
       "status": "ok"
     },
     "bunizao": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
-      "sourceHead": "c19b5633588049a3657bbaf66dc74cb4e5947e54",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
+      "sourceHead": "27c42838e1683d9e3eb129ad81d3eb42032dcdb6",
       "status": "ok"
     },
     "cc63": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "ea00dac8cd05074f0c4ec1d8413d50ba28383d97",
       "status": "ok"
     },
     "chavyleung-scripts": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "66140b44be9cfbecabfa96e6a24c65d60b88c73a",
       "status": "ok"
     },
     "cyberenchanter": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "a0ea6196568a188b5c5d5e08135ea829eb8e6de3",
       "status": "ok"
     },
     "deezertidal": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
-      "sourceHead": "59c2dd54088b576da9d0935562a82e2b9feb07e8",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
+      "sourceHead": "e80ccc3d0e46dd90d49351d43bcae20201cc5336",
       "status": "ok"
     },
     "dualsubs-netflix": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "789e861e2b51bbfe1fd50b983afd0611674df36f",
       "status": "ok"
     },
     "dualsubs-spotify": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "aff5eb7d29f6dbef53fa03f4fcd68aedbf04c8ab",
       "status": "ok"
     },
     "dualsubs-universal": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "4c51b939857ba866253fa9f9a538e3b4af699992",
       "status": "ok"
     },
     "dualsubs-youtube": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "037dce00e0082012df49f89840f9d64feaae38d9",
       "status": "ok"
     },
     "elnfnoosm": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
-      "sourceHead": "db5b9397da22fa9d343129f5f6516643cc3c140e",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
+      "sourceHead": "6ba9d0ebf135e16e803090dd0a6d2f032816d263",
       "status": "ok"
     },
     "fmz200": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "4eb469822dfe038ce18999ac90df42bb7e0efb6f",
       "status": "ok"
     },
     "fokit": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "ff76c15835319434e8b76c4e17be2519899c15cb",
       "status": "ok"
     },
     "funnyzak": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "d8829e99508ea691449d4b972fc57dbb1fce5e2c",
       "status": "ok"
     },
     "githubdulong-script": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "18d0d42f7ad68c32e4c934f886780602214ca8cb",
       "status": "ok"
     },
     "gsons": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "9505950728238e983a2970a95d0213b973972376",
       "status": "ok"
     },
     "gys619": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "b1055f2f0d94d0b4bfc02b68d7f273ad9721ea24",
       "status": "ok"
     },
     "hey-sayiwanna": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "551b161d5cafe918bc8c70ed55a58dc017fc64ac",
       "status": "ok"
     },
     "ibl3nd": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "c691dbc823119b2ea857f37080d258f40e5abe90",
       "status": "ok"
     },
     "justyura-surge-modules": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
-      "sourceHead": "d9f8d751abb585ecdef59985517f0649e29050c2",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
+      "sourceHead": "e420c3bee6d963ceb0fe7b9fa2bafb844a5f5071",
       "status": "ok"
     },
     "kianuni-appleflow": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "2fd12ea8faa4daa84a15163786d440ede92e67df",
       "status": "ok"
     },
     "limbopro-adblock": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "b19a10d3d39fd6ac936761ee32acedfb2fae4301",
       "status": "ok"
     },
     "lucalin233-proxy": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "b18c83c66066d0227af1a09e6cb4b4fb46d90e52",
       "status": "ok"
     },
     "maasea": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "65075cdb388fc5e3094afd7e7314c67b243f3525",
       "status": "ok"
     },
     "mechencc": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "ac1243ee009d8d26fb0c5de5956a25e3ff7901fa",
       "status": "ok"
     },
     "mickeu": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "c342c8043b3bf42c222fbf023e7ef3f73bba3233",
       "status": "ok"
     },
     "nekosayax-simplelive": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "f1fecfcb0696e721a38bb24ff84023cdc99cd110",
       "status": "ok"
     },
     "nekosayax-tiebalite": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "8c9974802c56229c8c9e504dd9eb1fad561b0ead",
       "status": "ok"
     },
     "neurogram-r-surge": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "5bcaf18a89dab1f88cd817288987eb5e22a8dc4e",
       "status": "ok"
     },
     "nobyda": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "0b8d083d444f4476700cb9d5d059c07b42da85eb",
       "status": "ok"
     },
     "nsringo-mapkit": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "c9af737d97c0b3e26bc2f1083e36564da1b05ba4",
       "status": "ok"
     },
     "nsringo-news": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "4b222f8691decf799d01107ce69935f776b6acaf",
       "status": "ok"
     },
     "nsringo-siri": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "4319874e8f09f3956905ce6bc88c92c8ff89d8ea",
       "status": "ok"
     },
     "nsringo-tvkit": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "084eff98931d7b85392f47e779645ecc10bed7f2",
       "status": "ok"
     },
     "nsringo-weatherkit": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "febf3c753ad518cc61610e6be554e1f51d2f965f",
       "status": "ok"
     },
     "nuvora-f44c84": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "452253dd36d31f7359f1f955d353a47d4e80c8ef",
       "status": "ok"
     },
     "ouyubaixibao-surge": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "8871f1d5ee0491d9e73cca51f63ed7db4f005f08",
       "status": "ok"
     },
     "ppproxy": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "0bbfce1f27768cb6bc22d0e04cbaf0eb3c7e5f46",
       "status": "ok"
     },
     "rabbit-spec": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
-      "sourceHead": "957f443e3200c96267704a850299903dee1780be",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
+      "sourceHead": "f239ffddc5aedb9e8a6b81600a41e49ce57ac7ca",
       "status": "ok"
     },
     "script-hub": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "a9c513f46a40df5a4e08351d150dbabb73d037a5",
       "status": "ok"
     },
     "sirillm-siri-llm": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "a4e7673438c1e3d085c6305bd7bf123e621667e5",
       "status": "ok"
     },
     "siriusrry": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "4da6f8d7e52ce768cabd9f590f12cd7aa310a740",
       "status": "ok"
     },
     "sub-store": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "3368db646f8a07dc44bb01788de13cfb01833fe8",
       "status": "ok"
     },
     "sukkaw-surge": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "3bc445468a464fa053597723f87e7747972a81dd",
       "status": "ok"
     },
     "tartarus2014": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "79a0bd172924e71bde938f96dd4719609f6d21df",
       "status": "ok"
     },
     "tickmao": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "1170b7af5aee349b8ecec9bf63ab56ebedbc3097",
       "status": "ok"
     },
     "turing1988-groupip": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "b88776338bd0f583cce3ffa3557cfc0836e4e8b6",
       "status": "ok"
     },
     "ty7817": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "5101a3759bfa9aae2dbdc8b3b107ff5d6cad3054",
       "status": "ok"
     },
     "vaerios-nyora": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "543dda7766cbf6454dc004e4489b6335a21a4ca4",
       "status": "ok"
     },
     "vfelix7": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "f9f18f9b576647aee794a0207d2e343520de6251",
       "status": "ok"
     },
     "virgilclyne": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "b4aa767bcbc4d39bea5b549a3277a00517891d1e",
       "status": "ok"
     },
     "xingjiu29-1688": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "133d3ec0c3a1429f9aa2ae4d75cdd23f3b392eda",
       "status": "ok"
     },
     "xingjiu29-atour": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "defad752cf660dd4ff2133d538cba519efbdd6bf",
       "status": "ok"
     },
     "xingjiu29-freshippo": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "c03fb2ec116848d5d927b1cda3102283d9833535",
       "status": "ok"
     },
     "xingjiu29-h-would-group": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "4ad2ec4a4d780c6e7f9186fcbb28c9c2c5dd155a",
       "status": "ok"
     },
     "xingjiu29-hilton": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "17f22be894a0cdd623c92f870838b9ccfcb97649",
       "status": "ok"
     },
     "xingjiu29-jin-jiang-hotels": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "18684e04d6f7cfa17b4b917b880247718b755b34",
       "status": "ok"
     },
     "xingjiu29-kfc": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "144e9848c602ac5e7b5fa8ef81581f3ad050e334",
       "status": "ok"
     },
     "xingjiu29-luckincoffee": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "fcff62e6edea3b6270e29bb0405710313a659b80",
       "status": "ok"
     },
     "xingjiu29-maoyan": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "0756e8154f3f995fa463d4e2420a5e4981610da2",
       "status": "ok"
     },
     "xingjiu29-pizzahut": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "d34044709e0a280059394242dc45922b398ae0b2",
       "status": "ok"
     },
     "xingjiu29-taobao": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "e71fa409c4f1f1374a7c29a3c883203f02956e4a",
       "status": "ok"
     },
     "xingjiu29-youku": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "95b71c702b9e36e782779391abee942419f2da85",
       "status": "ok"
     },
     "xingjiu29-zhihu": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "13b4d7163fee584c5f25bd73e5e971f46f480b77",
       "status": "ok"
     },
     "xream-scripts": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "49248e431b1ebb3f55b6d384a25582f74cde8207",
       "status": "ok"
     },
     "yxjxx": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "ff9235be2e164d3e2b6a019b5fe62db16b0536a1",
       "status": "ok"
     },
     "zhiaon-modules": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "e1b0c5f6a668b227df2a529b611eea2ded6efa38",
       "status": "ok"
     },
     "zqzess": {
-      "lastCheckedAt": "2026-12-25T18:52:39Z",
-      "lastSuccessAt": "2026-12-25T18:52:39Z",
+      "lastCheckedAt": "2026-12-26T01:25:28Z",
+      "lastSuccessAt": "2026-12-26T01:25:28Z",
       "sourceHead": "97d9aa430ccd8e2c012ad2f12119b61d4afff72a",
       "status": "ok"
     }
