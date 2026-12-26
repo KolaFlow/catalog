@@ -1,6 +1,6 @@
 name: 定时任务 · 多源目录索引同步
 
-# 每 6 小时抓取 catalog/sources.json 中登记的第三方公开仓库元数据，
+# 每 3 小时抓取 catalog/sources.json 中登记的第三方公开仓库元数据，
 # 使用纯 Go 1.27.5 单二进制生成分片索引 catalog/dist/（零 Python 依赖，不镜像原文）。
 # 无需任何外部 secret，仅使用默认 GITHUB_TOKEN。
 
@@ -174,7 +174,7 @@ jobs:
           echo "producer_sha=$(git log -1 --format=%H -- catalog/dist/producer-manifest.json)" >> "$GITHUB_OUTPUT"
 
       # repository_dispatch is only a business-update wake-up. Health-only refreshes are picked up
-      # by miniapp-server's 15-minute cron (which reads latest origin/main health.json independently).
+      # independently by miniapp-server's Worker cron (<=1h) without triggering candidate rebuilds.
       - name: 通知 miniapp-server 拉取最新索引（需配置 SERVER_DISPATCH_TOKEN）
         if: steps.publish.outcome == 'success' && steps.publish.outputs.changed == 'true' && steps.publish.outputs.producer_sha != ''
         env:
