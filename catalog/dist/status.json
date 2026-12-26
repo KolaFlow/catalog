@@ -15,10 +15,10 @@
   },
   "linkCheck": {
     "dead": 286,
-    "lastSuccessAt": "2026-12-26T00:24:04Z",
+    "lastSuccessAt": "2026-12-26T23:53:23Z",
     "note": "链接可达不代表脚本或模块功能有效。",
-    "ok": 1086,
-    "probed": 1416,
+    "ok": 1092,
+    "probed": 1422,
     "unknown": 44
   },
   "ruleset": {
