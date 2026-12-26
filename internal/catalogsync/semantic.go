@@ -95,11 +95,32 @@ func SemanticDigest(dir, registry, authors string) (string, error) {
 			return "", err
 		}
 	}
-	raw, err := canonicalJSONBytes(map[string]any{
+	inputs := map[string]any{
 		"taxonomySha256": idx.TaxonomySHA256,
 		"registry":       registryDoc, "authors": authorsDoc, "sources": sourceRows,
 		"moduleBlobs": blobHeads, "parserVersion": blobCacheVersion,
-	}, true)
+	}
+	// Consumers pin the commit that last changed producer-manifest.json. Policy
+	// changes must advance that pin even when the upstream shards are identical.
+	// Omit missing keys to preserve the digest of pre-policy snapshots.
+	for _, name := range []string{"aliases.json", "provenance.json"} {
+		data, err := os.ReadFile(filepath.Join(filepath.Dir(registry), name))
+		if os.IsNotExist(err) {
+			continue
+		}
+		if err != nil {
+			return "", err
+		}
+		var doc map[string]any
+		if err := json.Unmarshal(data, &doc); err != nil {
+			return "", fmt.Errorf("%s: %w", name, err)
+		}
+		if doc["schemaVersion"] != float64(1) {
+			return "", fmt.Errorf("%s: expected schemaVersion 1", name)
+		}
+		inputs[name] = doc
+	}
+	raw, err := canonicalJSONBytes(inputs, true)
 	if err != nil {
 		return "", err
 	}
