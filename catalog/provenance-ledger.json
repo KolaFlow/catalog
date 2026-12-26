@@ -124,19 +124,19 @@
       "modulePct": 18.55
     },
     "converted-hold": {
-      "sources": 2,
-      "sourcePct": 2.53,
-      "modules": 62,
-      "modulePct": 3.49
+      "sources": 0,
+      "sourcePct": 0.0,
+      "modules": 0,
+      "modulePct": 0.0
     },
     "aggregate": {
-      "sources": 18,
-      "sourcePct": 22.78,
-      "modules": 1164,
-      "modulePct": 65.43
+      "sources": 20,
+      "sourcePct": 25.32,
+      "modules": 1226,
+      "modulePct": 68.92
     }
   },
-  "convertedHoldCount": 62,
+  "convertedHoldCount": 0,
   "staleSourcesCount": 22,
   "modules": [
     {
@@ -900,7 +900,7 @@
       "moduleId": "anyehttp:beta--ghs-surge",
       "path": "anyehttp/quantumult-x/main/beta/ghs-surge.sgmodule",
       "blobSha": "ff65322d905fbd25ca9becbe30f585a29cedf9c7",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -913,14 +913,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 仓（quantumult-x），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "anyehttp",
       "moduleId": "anyehttp:crack-script--blued",
       "path": "anyehttp/quantumult-x/main/Crack-Script/blued.sgmodule",
       "blobSha": "ff0a490a02cc6a8a9c0f95640e323354daf7de05",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -933,14 +933,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 仓（quantumult-x），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "anyehttp",
       "moduleId": "anyehttp:crack-script--filmix",
       "path": "anyehttp/quantumult-x/main/Crack-Script/Filmix.sgmodule",
       "blobSha": "19dc391928620ae5dd9db25a8c4c5383c20ea396",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -953,14 +953,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 仓（quantumult-x），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "anyehttp",
       "moduleId": "anyehttp:crack-script--vidhub-user-agent",
       "path": "anyehttp/quantumult-x/main/Crack-Script/vidhub-user-agent.sgmodule",
       "blobSha": "85c0d9103a5125eb452813d4af661f009a59b703",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -973,14 +973,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 仓（quantumult-x），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "anyehttp",
       "moduleId": "anyehttp:h5--ipatool",
       "path": "anyehttp/quantumult-x/main/h5/ipatool.sgmodule",
       "blobSha": "f1c225332e067d76e1b42570ed5c3d9d39bbbc44",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -993,14 +993,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 仓（quantumult-x），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "anyehttp",
       "moduleId": "anyehttp:headers--wyy-surge",
       "path": "anyehttp/quantumult-x/main/headers/wyy-surge.sgmodule",
       "blobSha": "cc09f5f8c04f99de593f63140074af2d62624f91",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -1013,14 +1013,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 仓（quantumult-x），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "anyehttp",
       "moduleId": "anyehttp:task--10010-surge",
       "path": "anyehttp/quantumult-x/main/task/10010-surge.sgmodule",
       "blobSha": "1af14b52635ae0e50aedee9e78fd1a35678cc4bc",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -1033,14 +1033,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 仓（quantumult-x），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "anyehttp",
       "moduleId": "anyehttp:task--appstore",
       "path": "anyehttp/quantumult-x/main/task/AppStore.sgmodule",
       "blobSha": "35e7b572ed4fb94a0b9c71afcf359f1ab47ce415",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -1053,14 +1053,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 仓（quantumult-x），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "anyehttp",
       "moduleId": "anyehttp:task--asai-surge",
       "path": "anyehttp/quantumult-x/main/task/asai-surge.sgmodule",
       "blobSha": "2dccf29fbc30739d9439d4028f8d0ae80f36c7e2",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -1073,14 +1073,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 仓（quantumult-x），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "anyehttp",
       "moduleId": "anyehttp:task--hlyl-surge",
       "path": "anyehttp/quantumult-x/main/task/hlyl-surge.sgmodule",
       "blobSha": "2c2a340df2d517ad26b5dd8836b61cf3d4b1fc63",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -1093,14 +1093,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 仓（quantumult-x），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "anyehttp",
       "moduleId": "anyehttp:task--lccd-surge",
       "path": "anyehttp/quantumult-x/main/task/lccd-surge.sgmodule",
       "blobSha": "bff6d812388ab6f1d315a9f929676ed3fa16fab4",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -1113,14 +1113,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 仓（quantumult-x），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "anyehttp",
       "moduleId": "anyehttp:task--oly-surge",
       "path": "anyehttp/quantumult-x/main/task/oly-surge.sgmodule",
       "blobSha": "4074cdd76bfb2817e22d8f17657825daf80c6330",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -1133,14 +1133,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 仓（quantumult-x），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "anyehttp",
       "moduleId": "anyehttp:task--steampy-surge",
       "path": "anyehttp/quantumult-x/main/task/Steampy-surge.sgmodule",
       "blobSha": "ec838dbe531890c7f697a08fa51dcda74a489d3d",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -1153,14 +1153,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 仓（quantumult-x），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "anyehttp",
       "moduleId": "anyehttp:task--v2ex-surge",
       "path": "anyehttp/quantumult-x/main/task/v2ex-surge.sgmodule",
       "blobSha": "9a0048c7d05b251d782f9b935e2668ca1e052f2a",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -1173,14 +1173,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 仓（quantumult-x），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "anyehttp",
       "moduleId": "anyehttp:task--wgttd-surge",
       "path": "anyehttp/quantumult-x/main/task/wgttd-surge.sgmodule",
       "blobSha": "2e5104e36acb3e487af8eb6e61bc4b133c16a9cf",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -1193,14 +1193,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 仓（quantumult-x），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "anyehttp",
       "moduleId": "anyehttp:task--xpnc-surge",
       "path": "anyehttp/quantumult-x/main/task/xpnc-surge.sgmodule",
       "blobSha": "9ab7d9fb1e177083cec0a73d94a3e95ff9cfbe8c",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -1213,14 +1213,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 仓（quantumult-x），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "anyehttp",
       "moduleId": "anyehttp:task--ziwi-surge",
       "path": "anyehttp/quantumult-x/main/task/ziwi-surge.sgmodule",
       "blobSha": "68df0c7757a2f68300483c26a773fd10a3c02076",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -1233,7 +1233,7 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 仓（quantumult-x），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "aoang",
@@ -7086,7 +7086,7 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "集合仓（5 条），与 limbopro-adblock、script-hub 存在 4 组精确重复"
+      "decisionBasis": "集合仓（5 条），与 limbopro-adblock（4 组：nobyda、youtubeads、google、adblock4limbo）、script-hub（1 组：script-hub.surge）共存在 5 组精确重复"
     },
     {
       "sourceId": "elnfnoosm",
@@ -7105,7 +7105,7 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "集合仓（5 条），与 limbopro-adblock、script-hub 存在 4 组精确重复"
+      "decisionBasis": "集合仓（5 条），与 limbopro-adblock（4 组：nobyda、youtubeads、google、adblock4limbo）、script-hub（1 组：script-hub.surge）共存在 5 组精确重复"
     },
     {
       "sourceId": "elnfnoosm",
@@ -7124,7 +7124,7 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "集合仓（5 条），与 limbopro-adblock、script-hub 存在 4 组精确重复"
+      "decisionBasis": "集合仓（5 条），与 limbopro-adblock（4 组：nobyda、youtubeads、google、adblock4limbo）、script-hub（1 组：script-hub.surge）共存在 5 组精确重复"
     },
     {
       "sourceId": "elnfnoosm",
@@ -7143,7 +7143,7 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "集合仓（5 条），与 limbopro-adblock、script-hub 存在 4 组精确重复"
+      "decisionBasis": "集合仓（5 条），与 limbopro-adblock（4 组：nobyda、youtubeads、google、adblock4limbo）、script-hub（1 组：script-hub.surge）共存在 5 组精确重复"
     },
     {
       "sourceId": "elnfnoosm",
@@ -7162,7 +7162,7 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "集合仓（5 条），与 limbopro-adblock、script-hub 存在 4 组精确重复"
+      "decisionBasis": "集合仓（5 条），与 limbopro-adblock（4 组：nobyda、youtubeads、google、adblock4limbo）、script-hub（1 组：script-hub.surge）共存在 5 组精确重复"
     },
     {
       "sourceId": "fmz200",
@@ -32311,7 +32311,7 @@
       "moduleId": "zqzess:js--debug--adrivecheckin--adrivecheckin_test",
       "path": "zqzess/rule_for_quantumultX/master/js/debug/aDriveCheckIn/aDriveCheckIn_test.sgmodule",
       "blobSha": "c22fe141b835311c5eb0ef18a65ae8ad0e50579d",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -32325,14 +32325,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:js--debug--adrivecheckin--adrivecheckin_token_test",
       "path": "zqzess/rule_for_quantumultX/master/js/debug/aDriveCheckIn/aDriveCheckIn_token_test.sgmodule",
       "blobSha": "b07afcf10546abd6e60ad9745c21e729d26ae885",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -32346,14 +32346,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:js--debug--adrivecrack--adrivecrack_test",
       "path": "zqzess/rule_for_quantumultX/master/js/debug/aDriveCrack/aDriveCrack_test.sgmodule",
       "blobSha": "0b0a0224e0ab3c6f73bf54a6bdf3a4c7e485dc44",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -32367,14 +32367,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:js--mine--adrivecheckin--adrivecheckin",
       "path": "zqzess/rule_for_quantumultX/master/js/Mine/aDriveCheckIn/aDriveCheckIn.sgmodule",
       "blobSha": "e9625357bcda71b76ec41c6d0470cd66ffd5aea0",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -32388,14 +32388,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:js--mine--adrivecheckin--adrivecheckin_token",
       "path": "zqzess/rule_for_quantumultX/master/js/Mine/aDriveCheckIn/aDriveCheckIn_token.sgmodule",
       "blobSha": "1e2a22982050ed42193ea68995b80281561b138b",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -32409,14 +32409,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:js--mine--gasoline--gasolineprice",
       "path": "zqzess/rule_for_quantumultX/master/js/Mine/gasoline/gasolinePrice.sgmodule",
       "blobSha": "8bfe603f344a11119139511266df0f17b9b62016",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -32430,14 +32430,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:js--mine--gasoline--gasolinepricepanel",
       "path": "zqzess/rule_for_quantumultX/master/js/Mine/gasoline/gasolinePricePanel.sgmodule",
       "blobSha": "df96e106619abf665313bf93c76b55c15085fc9d",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -32451,14 +32451,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:js--mine--switchpricemonitor--switchgamepricemonitor",
       "path": "zqzess/rule_for_quantumultX/master/js/Mine/switchPriceMonitor/SwitchGamePriceMonitor.sgmodule",
       "blobSha": "8f17f689d55d70b957db33c35612e2214c7009fc",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -32472,14 +32472,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:js--mine--v2freecheckin--v2freecheckin",
       "path": "zqzess/rule_for_quantumultX/master/js/Mine/v2freeCheckIn/v2freeCheckIn.sgmodule",
       "blobSha": "ebaa98cd0342b78521f0c69f91e6b4ab0b9afdc7",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -32493,14 +32493,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:js--mine--v2freecheckin--v2freecheckin_cookie",
       "path": "zqzess/rule_for_quantumultX/master/js/Mine/v2freeCheckIn/v2freeCheckIn_cookie.sgmodule",
       "blobSha": "dea2cfb94b490cfe87f1ebf342f7b807fb1d624c",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -32514,14 +32514,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:surge--module--adblock",
       "path": "zqzess/rule_for_quantumultX/master/Surge/Module/AdBlock.sgmodule",
       "blobSha": "cb440146f585ff8230dd2ae6c2b297ffba883b05",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -32535,14 +32535,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:surge--module--adblock_lite",
       "path": "zqzess/rule_for_quantumultX/master/Surge/Module/AdBlock_lite.sgmodule",
       "blobSha": "153c771617a5695467b945e54b3f878af61c1d12",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -32556,14 +32556,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:surge--module--baiduadblock",
       "path": "zqzess/rule_for_quantumultX/master/Surge/Module/BaiduAdBlock.sgmodule",
       "blobSha": "14f12c32b6ab9c9c397a989b7ca2bf6ac6cfe19b",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -32577,14 +32577,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:surge--module--bilibili",
       "path": "zqzess/rule_for_quantumultX/master/Surge/Module/bilibili.sgmodule",
       "blobSha": "db15db09d0dbb752f88e1403d0278694b3119877",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -32598,14 +32598,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:surge--module--bilibili_adblock",
       "path": "zqzess/rule_for_quantumultX/master/Surge/Module/bilibili_adBlock.sgmodule",
       "blobSha": "309c66bca21cef9be87fc8f521b14f22ace9178e",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -32619,14 +32619,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:surge--module--bilibili_lite",
       "path": "zqzess/rule_for_quantumultX/master/Surge/Module/bilibili_lite.sgmodule",
       "blobSha": "48c56762c61a0fda9ae59b8ee403bc8cebae1b93",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -32640,14 +32640,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:surge--module--bodianmusic",
       "path": "zqzess/rule_for_quantumultX/master/Surge/Module/bodianMusic.sgmodule",
       "blobSha": "8cb027530c32dc0ab0a68432f7f7e00dc072dcc4",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -32661,14 +32661,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:surge--module--covid19",
       "path": "zqzess/rule_for_quantumultX/master/Surge/Module/COVID19.sgmodule",
       "blobSha": "4214492ce04e89405f616188f2e7b224edd4e4c8",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -32682,14 +32682,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:surge--module--daysmatter",
       "path": "zqzess/rule_for_quantumultX/master/Surge/Module/DaysMatter.sgmodule",
       "blobSha": "ed9acb0a9d0be415693974f6f025e8d21b206468",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -32703,14 +32703,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:surge--module--fanqienovel",
       "path": "zqzess/rule_for_quantumultX/master/Surge/Module/FanQieNovel.sgmodule",
       "blobSha": "d9c46cd0fd9c6482e1c5053bc1507f350dba327d",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -32724,14 +32724,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:surge--module--firewall",
       "path": "zqzess/rule_for_quantumultX/master/Surge/Module/FireWall.sgmodule",
       "blobSha": "afcd5c0ca2d4288c83214871634ec8493485e215",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -32745,14 +32745,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:surge--module--grouppanel",
       "path": "zqzess/rule_for_quantumultX/master/Surge/Module/groupPanel.sgmodule",
       "blobSha": "d2ae6b75e4736c7e4fbe794f8e2f418239380cee",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -32766,14 +32766,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:surge--module--kuwo",
       "path": "zqzess/rule_for_quantumultX/master/Surge/Module/kuwo.sgmodule",
       "blobSha": "abc90ec7dc42a5e7fc6dddc1a8460b31b747a00b",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -32787,14 +32787,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:surge--module--mycookie",
       "path": "zqzess/rule_for_quantumultX/master/Surge/Module/MyCookie.sgmodule",
       "blobSha": "2570bd3c049fe14a361a93703f8bcf43d9de7788",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -32808,14 +32808,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:surge--module--myjs",
       "path": "zqzess/rule_for_quantumultX/master/Surge/Module/Myjs.sgmodule",
       "blobSha": "147ea7918ae0141d39abee5a4827a0dc6c461b9e",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -32829,14 +32829,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:surge--module--mywebuse",
       "path": "zqzess/rule_for_quantumultX/master/Surge/Module/MyWebUse.sgmodule",
       "blobSha": "be1b11184280bfffd7b03783b26c44760c3e20e6",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -32850,14 +32850,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:surge--module--njtechautologin",
       "path": "zqzess/rule_for_quantumultX/master/Surge/Module/NjtechAutoLogin.sgmodule",
       "blobSha": "9864558fedf05c1ef19d24d32b8fa24aa17d1eb8",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -32871,14 +32871,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:surge--module--proxyonly",
       "path": "zqzess/rule_for_quantumultX/master/Surge/Module/ProxyOnly.sgmodule",
       "blobSha": "ca2a12710356cc8c6d65d2671b83a61e8281e9fc",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -32892,14 +32892,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:surge--module--qmusicad",
       "path": "zqzess/rule_for_quantumultX/master/Surge/Module/QMusicAd.sgmodule",
       "blobSha": "871c5387adf73ce48ed3911606bc5f620dcd13e9",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -32913,14 +32913,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:surge--module--qsearch",
       "path": "zqzess/rule_for_quantumultX/master/Surge/Module/Qsearch.sgmodule",
       "blobSha": "55689657919a38a776db7261e4a636ce6e88cca2",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -32934,14 +32934,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:surge--module--qsearchddg",
       "path": "zqzess/rule_for_quantumultX/master/Surge/Module/Qsearchddg.sgmodule",
       "blobSha": "8bc376536548cf3a8ef442203315c4afbaf017a1",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -32955,14 +32955,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:surge--module--qsearchmac",
       "path": "zqzess/rule_for_quantumultX/master/Surge/Module/QsearchMac.sgmodule",
       "blobSha": "962035ea1641eeffc059d55286ce4e588ce60d52",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -32976,14 +32976,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:surge--module--qzoneadblock",
       "path": "zqzess/rule_for_quantumultX/master/Surge/Module/QzoneAdBlock.sgmodule",
       "blobSha": "2e2b10c8e0bfb32875422a3557f7d9d46477cb5c",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -32997,14 +32997,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:surge--module--refix",
       "path": "zqzess/rule_for_quantumultX/master/Surge/Module/ReFix.sgmodule",
       "blobSha": "a0db28b748a63db67b83cd29d837bd1afc2eda54",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -33018,14 +33018,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:surge--module--rewrite",
       "path": "zqzess/rule_for_quantumultX/master/Surge/Module/Rewrite.sgmodule",
       "blobSha": "3e12b9bdf85677e51868f8185cbebdf41754c0a9",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -33039,14 +33039,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:surge--module--sevencat",
       "path": "zqzess/rule_for_quantumultX/master/Surge/Module/SevenCat.sgmodule",
       "blobSha": "4b1c6d81eac4fac183d7258745d57de3577cc708",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -33060,14 +33060,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:surge--module--skip-proxy",
       "path": "zqzess/rule_for_quantumultX/master/Surge/Module/skip-proxy.sgmodule",
       "blobSha": "77fa9ba0277b372cfe17de6f0ec9ce4f26f978a8",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -33081,14 +33081,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:surge--module--surgepro",
       "path": "zqzess/rule_for_quantumultX/master/Surge/Module/SurgePro.sgmodule",
       "blobSha": "b3c53a0c514f51d51ff7dc95d03016e269e3e7c5",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -33102,14 +33102,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:surge--module--timecard",
       "path": "zqzess/rule_for_quantumultX/master/Surge/Module/TimeCard.sgmodule",
       "blobSha": "a0b5a8a17da428fe13f24d94a97307ca0d98246c",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -33123,14 +33123,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:surge--module--trafficstatistics",
       "path": "zqzess/rule_for_quantumultX/master/Surge/Module/trafficstatistics.sgmodule",
       "blobSha": "d71626cb43beb261e135886776fdfa0752bbfe68",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -33144,14 +33144,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:surge--module--tunonly",
       "path": "zqzess/rule_for_quantumultX/master/Surge/Module/TunOnly.sgmodule",
       "blobSha": "e219a78468e30229c2849548bb1a167287479625",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -33165,14 +33165,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:surge--module--wncalendar",
       "path": "zqzess/rule_for_quantumultX/master/Surge/Module/wnCalendar.sgmodule",
       "blobSha": "af2cbcf506ae737229d607505f1d18e4440ab1e3",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -33186,14 +33186,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:surge--module--youtubead",
       "path": "zqzess/rule_for_quantumultX/master/Surge/Module/YouTubeAd.sgmodule",
       "blobSha": "f51b59bb54d554b87e36130ddaf7ae490747337c",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -33207,14 +33207,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:surge--module--zhihu",
       "path": "zqzess/rule_for_quantumultX/master/Surge/Module/zhihu.sgmodule",
       "blobSha": "086fce4324be27ae9ace2f95587d8ef8ac3025a0",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -33228,14 +33228,14 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     {
       "sourceId": "zqzess",
       "moduleId": "zqzess:surge--module--zhihu_lite",
       "path": "zqzess/rule_for_quantumultX/master/Surge/Module/zhihu_lite.sgmodule",
       "blobSha": "45fd8caf844e7c5fd2eb8f3bd537577b2e52dbc3",
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -33249,7 +33249,7 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     }
   ]
 }

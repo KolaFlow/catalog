@@ -188,7 +188,7 @@
       "decisionBasis": "多作者混合仓（BlackSpacee:29, chxm1023:7, ddgksf2013:5, RuCu6:5 等），与 xream-scripts 存在精确重复"
     },
     "zqzess": {
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -202,7 +202,7 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     "ty7817": {
       "provenanceStatus": "aggregate",
@@ -664,7 +664,7 @@
       "decisionBasis": "多作者混合仓（androidcn:12, Fokit:4, Sliverkiss:2, suiyuran:2 等）"
     },
     "anyehttp": {
-      "provenanceStatus": "converted-hold",
+      "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
@@ -677,7 +677,7 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "上游仓名为 Quantumult X 仓（quantumult-x），含 .sgmodule 但未核验原生来源"
+      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
     },
     "bit-kitchen": {
       "provenanceStatus": "unknown",
@@ -767,7 +767,7 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "集合仓（5 条），与 limbopro-adblock、script-hub 存在 4 组精确重复"
+      "decisionBasis": "集合仓（5 条），与 limbopro-adblock（4 组：nobyda、youtubeads、google、adblock4limbo）、script-hub（1 组：script-hub.surge）共存在 5 组精确重复"
     },
     "funnyzak": {
       "provenanceStatus": "unknown",
