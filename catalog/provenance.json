@@ -1,0 +1,1151 @@
+{
+  "schemaVersion": 1,
+  "sources": {
+    "fmz200": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/fmz200/wool_scripts",
+        "note": "上游仓库声明 GPL-3.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "大型脚本/模块汇总仓（728 条），未逐条核验原始作者与格式来源"
+    },
+    "app2smile": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "MIT",
+        "source": "https://github.com/app2smile/rules",
+        "note": "上游仓库声明 MIT 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "单作者公开仓（app2smile:14），声明 MIT 许可，原生 Surge 模块"
+    },
+    "virgilclyne": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/VirgilClyne/GetSomeFries",
+        "note": "上游仓库声明 GPL-3.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script",
+        "unlock"
+      ],
+      "decisionBasis": "原作者官方公开仓（VirgilClyne:18，含 1 项联合署名），声明 GPL-3.0 许可"
+    },
+    "nsringo-weatherkit": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "Apache-2.0",
+        "source": "https://github.com/NSRingo/WeatherKit",
+        "note": "上游仓库声明 Apache-2.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "unlock"
+      ],
+      "decisionBasis": "NSRingo 官方组织仓，声明 Apache-2.0 许可，原生 Surge 模块"
+    },
+    "nsringo-tvkit": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "Apache-2.0",
+        "source": "https://github.com/NSRingo/TVKit",
+        "note": "上游仓库声明 Apache-2.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script",
+        "unlock"
+      ],
+      "decisionBasis": "NSRingo 官方组织仓（NSRingo:3），声明 Apache-2.0 许可，原生 Surge 模块"
+    },
+    "nsringo-siri": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "Apache-2.0",
+        "source": "https://github.com/NSRingo/Siri",
+        "note": "上游仓库声明 Apache-2.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "NSRingo 官方组织仓（NSRingo:12, VirgilClyne:4），声明 Apache-2.0 许可，原生 Surge 模块"
+    },
+    "dualsubs-universal": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "Apache-2.0",
+        "source": "https://github.com/DualSubs/Universal",
+        "note": "上游仓库声明 Apache-2.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "DualSubs 官方组织仓（VirgilClyne:6），声明 Apache-2.0 许可，原生 Surge 模块"
+    },
+    "dualsubs-youtube": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "Apache-2.0",
+        "source": "https://github.com/DualSubs/YouTube",
+        "note": "上游仓库声明 Apache-2.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm"
+      ],
+      "decisionBasis": "DualSubs 官方组织仓（VirgilClyne:1），声明 Apache-2.0 许可，原生 Surge 模块"
+    },
+    "dualsubs-spotify": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "Apache-2.0",
+        "source": "https://github.com/DualSubs/Spotify",
+        "note": "上游仓库声明 Apache-2.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "DualSubs 官方组织仓（VirgilClyne:2），声明 Apache-2.0 许可，原生 Surge 模块"
+    },
+    "dualsubs-netflix": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "Apache-2.0",
+        "source": "https://github.com/DualSubs/Netflix",
+        "note": "上游仓库声明 Apache-2.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "DualSubs 官方组织仓（VirgilClyne:4），声明 Apache-2.0 许可，原生 Surge 模块"
+    },
+    "rabbit-spec": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/Rabbit-Spec/Surge",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script",
+        "unlock"
+      ],
+      "decisionBasis": "多作者混合仓（Rabbit-Spec:34, xream:2, NobyDa:2, baby:1）"
+    },
+    "hey-sayiwanna": {
+      "provenanceStatus": "unknown",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/Hey-sayiwanna/Surge-Modules",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "单一署名（Hey-sayiwanna:13）但未声明开源许可且未完成独立原创性核验"
+    },
+    "blackspacee": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/BlackSpacee/Surge",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "cookie",
+        "mitm",
+        "script",
+        "unlock"
+      ],
+      "decisionBasis": "多作者混合仓（BlackSpacee:29, chxm1023:7, ddgksf2013:5, RuCu6:5 等），与 xream-scripts 存在精确重复"
+    },
+    "zqzess": {
+      "provenanceStatus": "converted-hold",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/zqzess/rule_for_quantumultX",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "cookie",
+        "credential",
+        "mitm",
+        "script",
+        "unlock"
+      ],
+      "decisionBasis": "上游仓名为 Quantumult X 规则仓（rule_for_quantumultX），含 .sgmodule 但未核验原生来源"
+    },
+    "ty7817": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/ty7817/surge-scripts",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "含多定制版本与仓内重复 blob（ty7817:12 及多条优化定制版署名）"
+    },
+    "sub-store": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "AGPL-3.0",
+        "source": "https://github.com/sub-store-org/Sub-Store",
+        "note": "上游仓库声明 AGPL-3.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "Sub-Store 官方组织仓（sub-store-org:4），声明 AGPL-3.0 许可，原生 Surge 模块"
+    },
+    "chavyleung-scripts": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/chavyleung/scripts",
+        "note": "上游仓库声明 GPL-3.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "cookie",
+        "mitm",
+        "script",
+        "unlock"
+      ],
+      "decisionBasis": "BoxJs 官方第一方仓（chavyleung:10），声明 GPL-3.0 许可"
+    },
+    "sukkaw-surge": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "AGPL-3.0",
+        "source": "https://github.com/SukkaW/Surge",
+        "note": "上游仓库声明 AGPL-3.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm"
+      ],
+      "decisionBasis": "单作者官方仓（SukkaW:5），声明 AGPL-3.0 许可，原生 Surge 模块"
+    },
+    "limbopro-adblock": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "MIT",
+        "source": "https://github.com/limbopro/Adblock4limbo",
+        "note": "上游仓库声明 MIT 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script",
+        "unlock"
+      ],
+      "decisionBasis": "单作者原创公开仓（limbopro:10），声明 MIT 许可"
+    },
+    "script-hub": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/Script-Hub-Org/Script-Hub",
+        "note": "上游仓库声明 GPL-3.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "Script-Hub 官方组织仓（重写与规则集转换工具第一方模块），声明 GPL-3.0 许可"
+    },
+    "sirillm-siri-llm": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "MIT",
+        "source": "https://github.com/SirilLM/siri-llm",
+        "note": "上游仓库声明 MIT 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "SirilLM 第一方原仓（sources.json 核验），声明 MIT 许可"
+    },
+    "xream-scripts": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/xream/scripts",
+        "note": "上游仓库声明 GPL-3.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "原作者官方仓（xream:23，含 2 项联合署名），声明 GPL-3.0 许可"
+    },
+    "kianuni-appleflow": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "MIT",
+        "source": "https://github.com/Kianuni/AppleFlow",
+        "note": "上游仓库声明 MIT 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [],
+      "decisionBasis": "单作者公开仓（Kianuni:3），零 MITM 原生 Surge 分流模块，声明 MIT 许可"
+    },
+    "lucalin233-proxy": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "MIT",
+        "source": "https://github.com/LucaLin233/Proxy",
+        "note": "上游仓库声明 MIT 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "单作者活跃公开仓（LucaLin233:9），声明 MIT 许可"
+    },
+    "justyura-surge-modules": {
+      "provenanceStatus": "unknown",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/justyura/surge-modules",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "单一署名（justyura:24）但未声明开源许可且未完成独立原创性核验"
+    },
+    "vaerios-nyora": {
+      "provenanceStatus": "unknown",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/Vaerios/Nyora",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "仓主（Vaerios）与主要署名作者（Acher:10）不一致，待核验授权与来源"
+    },
+    "aioneas-surge": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/Aioneas/Surge",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "多作者/联合署名混合仓（Aioneas 与 EasyList、caixinshop、AdGuard Team 等）"
+    },
+    "neurogram-r-surge": {
+      "provenanceStatus": "unknown",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/Neurogram-R/Surge",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "单一署名（Neurogram-R/Neurogram:11）但未声明开源许可且未完成独立原创性核验"
+    },
+    "githubdulong-script": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/githubdulong/Script",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script",
+        "unlock"
+      ],
+      "decisionBasis": "多作者混合仓（githubdulong:40, baby:1, MuTu:1, VirgilClyne:1），含备份目录"
+    },
+    "zhiaon-modules": {
+      "provenanceStatus": "unknown",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/zhiaon/Modules",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "cookie",
+        "credential",
+        "mitm",
+        "script",
+        "unlock"
+      ],
+      "decisionBasis": "作者个人模块仓（sources.json 核验），未声明开源许可，暂标 unknown"
+    },
+    "turing1988-groupip": {
+      "provenanceStatus": "unknown",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/turing1988/GroupIP",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "script"
+      ],
+      "decisionBasis": "单模块 Surge 策略组面板仓，未声明开源许可，暂标 unknown"
+    },
+    "aoang": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "MIT",
+        "source": "https://github.com/Aoang/Surge",
+        "note": "上游仓库声明 MIT 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "单作者公开仓（Aoang:11），声明 MIT 许可"
+    },
+    "biliverse-adblock": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "Apache-2.0",
+        "source": "https://github.com/Biliverse/ADBlock",
+        "note": "上游仓库声明 Apache-2.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm"
+      ],
+      "decisionBasis": "Biliverse 官方组织仓（原 BiliUniverse/ADBlock），声明 Apache-2.0 许可"
+    },
+    "biliverse-global": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "Apache-2.0",
+        "source": "https://github.com/Biliverse/Global",
+        "note": "上游仓库声明 Apache-2.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "Biliverse 官方组织仓（原 BiliUniverse/Global，VirgilClyne:2），声明 Apache-2.0 许可"
+    },
+    "black-magic-lab": {
+      "provenanceStatus": "unknown",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "MIT",
+        "source": "https://github.com/Black-Magic-Lab/Surge",
+        "note": "上游仓库声明 MIT 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "credential",
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "较大模块仓（36 条，MIT 许可），暂保守标为 unknown 待逐条核验"
+    },
+    "cyberenchanter": {
+      "provenanceStatus": "unknown",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/Cyberenchanter/surge-scripts",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script",
+        "unlock"
+      ],
+      "decisionBasis": "单一署名（Cyberenchanter:17）但未声明开源许可且未完成独立原创性核验"
+    },
+    "fokit": {
+      "provenanceStatus": "unknown",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/FoKit/Scripts",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "单一署名（FoKit:4）但未声明开源许可且未完成独立原创性核验"
+    },
+    "ibl3nd": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/IBL3ND/module",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "多作者混合仓（IBL3ND:9, keywos wuhu_zz 整点猫咪:1, ddm1023:1）"
+    },
+    "maasea": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "Apache-2.0",
+        "source": "https://github.com/Maasea/sgmodule",
+        "note": "上游仓库声明 Apache-2.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "单作者官方公开仓（Maasea:7），声明 Apache-2.0 许可，原生 Surge 模块"
+    },
+    "mechencc": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/MeChenCC/Surge-sgmodule",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script",
+        "unlock"
+      ],
+      "decisionBasis": "多作者混合仓（MeChenCC:17, 可莉🅥:5, VirgilClyne:2, ZenmoFeiShi:1 等）"
+    },
+    "nsringo-mapkit": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "Apache-2.0",
+        "source": "https://github.com/NSRingo/MapKit",
+        "note": "上游仓库声明 Apache-2.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "NSRingo 官方组织仓（原 GeoServices），声明 Apache-2.0 许可，原生 Surge 模块"
+    },
+    "nsringo-news": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "Apache-2.0",
+        "source": "https://github.com/NSRingo/News",
+        "note": "上游仓库声明 Apache-2.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script",
+        "unlock"
+      ],
+      "decisionBasis": "NSRingo 官方组织仓（NSRingo:13），声明 Apache-2.0 许可，原生 Surge 模块"
+    },
+    "nobyda": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/NobyDa/Script",
+        "note": "上游仓库声明 GPL-3.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "cookie",
+        "credential",
+        "mitm",
+        "script",
+        "unlock"
+      ],
+      "decisionBasis": "单作者官方公开仓（NobyDa:17），声明 GPL-3.0 许可"
+    },
+    "siriusrry": {
+      "provenanceStatus": "unknown",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/Siriusrry/Surge",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script",
+        "unlock"
+      ],
+      "decisionBasis": "单一署名（Siriusrry:13）但未声明开源许可且未完成独立原创性核验"
+    },
+    "tartarus2014": {
+      "provenanceStatus": "unknown",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/Tartarus2014/Surge-Script",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script",
+        "unlock"
+      ],
+      "decisionBasis": "单一署名（Tartarus2014:16），2023-04 后无更新且未声明开源许可"
+    },
+    "androidcn": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/androidcn/userscripts",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script",
+        "unlock"
+      ],
+      "decisionBasis": "多作者混合仓（androidcn:12, Fokit:4, Sliverkiss:2, suiyuran:2 等）"
+    },
+    "anyehttp": {
+      "provenanceStatus": "converted-hold",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/anyehttp/quantumult-x",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "cookie",
+        "mitm",
+        "script",
+        "unlock"
+      ],
+      "decisionBasis": "上游仓名为 Quantumult X 仓（quantumult-x），含 .sgmodule 但未核验原生来源"
+    },
+    "bit-kitchen": {
+      "provenanceStatus": "unknown",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/bit-kitchen/sgmodule",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "较大模块仓（53 条），未声明开源许可，暂保守标为 unknown"
+    },
+    "blankmagic": {
+      "provenanceStatus": "unknown",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/blankmagic/Surge",
+        "note": "上游仓库声明 GPL-3.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script",
+        "unlock"
+      ],
+      "decisionBasis": "含副作者署名（blankmagic:13, 许舟:1），声明 GPL-3.0，暂保守标为 unknown"
+    },
+    "bunizao": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/bunizao/TutuBetterRules",
+        "note": "上游仓库声明 GPL-3.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script",
+        "unlock"
+      ],
+      "decisionBasis": "多作者混合仓（bunizao:10, hututu0:4, app2smile:1）"
+    },
+    "cc63": {
+      "provenanceStatus": "unknown",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/cc63/Surge",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script",
+        "unlock"
+      ],
+      "decisionBasis": "单一署名（cc63:14），未声明开源许可且未完成独立原创性核验"
+    },
+    "deezertidal": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/deezertidal/shadowrocket-rules",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "cookie",
+        "mitm",
+        "script",
+        "unlock"
+      ],
+      "decisionBasis": "Shadowrocket 规则名仓库，多作者混合（deezertidal:9, NobyDa:3, 89996462:1, Tartarus2014:1）"
+    },
+    "elnfnoosm": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/elnfnoosm/iOS_network",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script",
+        "unlock"
+      ],
+      "decisionBasis": "集合仓（5 条），与 limbopro-adblock、script-hub 存在 4 组精确重复"
+    },
+    "funnyzak": {
+      "provenanceStatus": "unknown",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/funnyzak/network-rules",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "cookie",
+        "mitm",
+        "script",
+        "unlock"
+      ],
+      "decisionBasis": "单一署名（funnyzak:17），main 为历史分支且未声明开源许可"
+    },
+    "gsons": {
+      "provenanceStatus": "unknown",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/gsons/boxjs",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "单一署名（gsons:26），未声明开源许可且未完成独立原创性核验"
+    },
+    "gys619": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "MIT",
+        "source": "https://github.com/gys619/surge-tools",
+        "note": "上游仓库声明 MIT 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "多作者混合仓（gys619:11, 可莉🅥:6, 奶思:1）"
+    },
+    "mickeu": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/mickeu/surge",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "cookie",
+        "credential",
+        "mitm",
+        "script",
+        "unlock"
+      ],
+      "decisionBasis": "多作者混合仓（mickeu:21, VirgilClyne:1, keywos/xream:1, Salem:1）"
+    },
+    "nuvora-f44c84": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/nuvora-f44c84/surge-modules",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script",
+        "unlock"
+      ],
+      "decisionBasis": "多作者混合仓（nuvora-f44c84:35, VirgilClyne:4, 杏九:1），仓内存在重复 blob"
+    },
+    "ppproxy": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "MIT",
+        "source": "https://github.com/ppproxy/4surge",
+        "note": "上游仓库声明 MIT 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script",
+        "unlock"
+      ],
+      "decisionBasis": "多作者混合仓（ppproxy:19, blackmatrix7:1）"
+    },
+    "tickmao": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/tickmao/Rules",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "cookie",
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "混合仓（ChavyLeung:1, tickmao:1），与 chavyleung-scripts 存在精确重复"
+    },
+    "vfelix7": {
+      "provenanceStatus": "unknown",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/vfelix7/rule_module_script",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "credential",
+        "script",
+        "unlock"
+      ],
+      "decisionBasis": "含多作者署名（vfelix7:6, reallinzc:1），未声明开源许可，暂标 unknown"
+    },
+    "yxjxx": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "MIT",
+        "source": "https://github.com/yxjxx/Maintaining-Scripts",
+        "note": "上游仓库声明 MIT 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "多作者混合仓（yxjxx:22, NobyDa:2）"
+    },
+    "nekosayax-tiebalite": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "AGPL-3.0",
+        "source": "https://github.com/nekosayax/TiebaLite",
+        "note": "上游仓库声明 AGPL-3.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "单作者公开仓（nekosayax:1），声明 AGPL-3.0 许可"
+    },
+    "nekosayax-simplelive": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "AGPL-3.0",
+        "source": "https://github.com/nekosayax/simple_live_web",
+        "note": "上游仓库声明 AGPL-3.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "单作者公开仓（nekosayax:1），声明 AGPL-3.0 许可"
+    },
+    "xingjiu29-taobao": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/xingjiu29/Taobao",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "单作者公开仓（杏九:1），含原生 Surge .sgmodule"
+    },
+    "xingjiu29-freshippo": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/xingjiu29/Freshippo",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "单作者公开仓（杏九:1），含原生 Surge .sgmodule"
+    },
+    "xingjiu29-kfc": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/xingjiu29/KFC",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "单作者公开仓（杏九:1），含原生 Surge .sgmodule"
+    },
+    "xingjiu29-luckincoffee": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/xingjiu29/LuckinCoffee",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "单作者公开仓（杏九:1），含原生 Surge .sgmodule"
+    },
+    "xingjiu29-zhihu": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/xingjiu29/Zhihu",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "单作者公开仓（杏九:1），含原生 Surge .sgmodule"
+    },
+    "xingjiu29-maoyan": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/xingjiu29/Maoyan",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "单作者公开仓（杏九:1），含原生 Surge .sgmodule"
+    },
+    "xingjiu29-youku": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/xingjiu29/Youku",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "单作者公开仓（杏九:1），含原生 Surge .sgmodule"
+    },
+    "xingjiu29-hilton": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/xingjiu29/Hilton",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "单作者公开仓（杏九:1），含原生 Surge .sgmodule"
+    },
+    "xingjiu29-jin-jiang-hotels": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/xingjiu29/Jin-Jiang-Hotels",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "单作者公开仓（杏九:1），含原生 Surge .sgmodule"
+    },
+    "xingjiu29-atour": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/xingjiu29/Atour",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "单作者公开仓（杏九:1），含原生 Surge .sgmodule"
+    },
+    "xingjiu29-h-would-group": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/xingjiu29/H-Would-Group",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "单作者公开仓（杏九:1），含原生 Surge .sgmodule"
+    },
+    "xingjiu29-pizzahut": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/xingjiu29/PizzaHut",
+        "note": "未声明开源许可；原作者声明请勿在中国大陆境内传播（详见 https://t.me/XinG9102/72）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "单作者公开仓（杏九:1），含原生 Surge .sgmodule"
+    },
+    "xingjiu29-1688": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/xingjiu29/1688",
+        "note": "未声明开源许可；原作者声明请勿在中国大陆境内传播；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "单作者公开仓（杏九:1），含原生 Surge 1688.sgmodule"
+    },
+    "ouyubaixibao-surge": {
+      "provenanceStatus": "unknown",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/ouyubaixibao/Surge",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "cookie",
+        "credential",
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "单作者仓（ouyubaixibao:4），含原生 Surge .sgmodule，未声明开源许可"
+    },
+    "52lxcloud-scriptkit": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "MIT",
+        "source": "https://github.com/52Lxcloud/ScriptKit/tree/main/Surge",
+        "note": "LICENSE 为 MIT；README 另声明仅供学习交流、禁止商业及非法用途（按 2026-12-26 决议仅标注不作门槛）"
+      },
+      "riskTags": [
+        "cookie",
+        "credential",
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "单作者公开仓（凉心:6），仅收录 Surge/ 目录原生 .sgmodule；LICENSE 为 MIT"
+    }
+  },
+  "moduleOverrides": {}
+}
