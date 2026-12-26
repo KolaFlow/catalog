@@ -5,6 +5,7 @@ package catalogsync
 
 import (
 	"bytes"
+	"context"
 	"crypto/sha256"
 	"encoding/base64"
 	"encoding/hex"
@@ -697,17 +698,18 @@ func (g *GitHubClient) getBlobText(repo, sha string) (string, error) {
 
 // BuildOptions configures BuildSnapshot.
 type BuildOptions struct {
-	TaxonomyPath string
-	SourcesPath  string
-	OutDir       string
-	PreviousDir  string
-	CacheFile    string
-	MetaOut      string
-	Token        string
-	GraphQLURL   string
-	Workers      int
-	Verbose      bool
-	Client       *http.Client
+	TaxonomyPath  string
+	SourcesPath   string
+	OutDir        string
+	PreviousDir   string
+	CacheFile     string
+	MetaOut       string
+	Token         string
+	GraphQLURL    string
+	Workers       int
+	Verbose       bool
+	Client        *http.Client
+	ReleaseClient *ReleaseClient
 }
 
 func encodeShardRows(sourceID string, rows [][]any) ([]byte, error) {
@@ -866,7 +868,7 @@ func readJSONRaw(path string) ([]byte, error) {
 	return raw, nil
 }
 
-// BuildSnapshot syncs all enabled github-repo sources in SourcesPath and writes
+// BuildSnapshot syncs all enabled github-repo and github-release sources in SourcesPath and writes
 // catalog-index.json, catalog-*.json shards, catalog-audit.json, and optional MetaOut.
 func BuildSnapshot(opts BuildOptions) (*IndexDoc, error) {
 	taxRaw, err := readJSONRaw(opts.TaxonomyPath)
@@ -912,6 +914,10 @@ func BuildSnapshot(opts BuildOptions) (*IndexDoc, error) {
 		graphqlURL = "https://api.github.com/graphql"
 	}
 	gh := &GitHubClient{Token: opts.Token, Client: opts.Client, GraphQLURL: graphqlURL}
+	relClient := opts.ReleaseClient
+	if relClient == nil {
+		relClient = &ReleaseClient{Token: opts.Token, HTTPClient: opts.Client}
+	}
 	now := time.Now().UTC().Format("2006-01-02T15:04:05Z")
 
 	inputs := make(map[string]string)
@@ -939,10 +945,22 @@ func BuildSnapshot(opts BuildOptions) (*IndexDoc, error) {
 	urlSet := make(map[string]struct{})
 
 	for _, cfg := range srcDoc.Sources {
-		if !cfg.Enabled || cfg.Adapter != "github-repo" {
+		if !cfg.Enabled {
 			continue
 		}
-		records, ref, fetchErr := fetchSource(gh, cfg, now, cache, workers)
+		var (
+			records  []map[string]any
+			ref      string
+			fetchErr error
+		)
+		switch cfg.Adapter {
+		case "github-repo":
+			records, ref, fetchErr = fetchSource(gh, cfg, now, cache, workers)
+		case AdapterGitHubRelease:
+			records, ref, fetchErr = fetchReleaseSource(context.Background(), relClient, cfg, now, cache)
+		default:
+			continue
+		}
 		if fetchErr != nil || len(records) < cfg.MinModules {
 			reason := "below minModules"
 			if fetchErr != nil {
@@ -1213,6 +1231,55 @@ type commitDateTarget struct {
 	rec      map[string]any
 	relPath  string
 	cacheKey string
+}
+
+func fetchReleaseSource(ctx context.Context, client *ReleaseClient, cfg SourceConfig, fetchedAt string, cache BlobCache) ([]map[string]any, string, error) {
+	resolved, err := client.ResolveLatestRelease(ctx, cfg)
+	if err != nil {
+		return nil, "", err
+	}
+	verified := make([]ReleaseAssetContent, 0, len(resolved.Assets))
+	metaByID := make(map[string]*CachedModuleMeta, len(resolved.Assets))
+	pathByID := make(map[string]string, len(resolved.Assets))
+	for _, asset := range resolved.Assets {
+		data, digest, err := client.FetchAndVerifyAsset(ctx, asset)
+		if err != nil {
+			return nil, "", fmt.Errorf("%s %s: %w", cfg.SourceID, resolved.TagName, err)
+		}
+		verified = append(verified, ReleaseAssetContent{
+			Asset:  asset,
+			Data:   data,
+			Digest: digest,
+		})
+		id := cfg.SourceID + ":" + MakeSourceModuleID(asset.Name)
+		text := string(data)
+		metaByID[id] = &CachedModuleMeta{
+			ID:         id,
+			Sections:   catalogmeta.ParseSectionHashes(text),
+			ScriptURLs: catalogmeta.ExtractScriptURLs(text),
+		}
+		pathByID[id] = asset.Name
+	}
+	records, err := BuildReleaseRecords(cfg, resolved, client.webBase(), verified, fetchedAt)
+	if err != nil {
+		return nil, "", err
+	}
+	bucket := cache[cfg.SourceID]
+	if bucket == nil {
+		bucket = make(map[string]BlobCacheEntry)
+		cache[cfg.SourceID] = bucket
+	}
+	for _, rec := range records {
+		id := fmt.Sprint(rec["id"])
+		digest := fmt.Sprint(rec["blobSha"])
+		key := blobCacheKey(cfg, pathByID[id], digest)
+		rec["_cacheKey"] = key
+		bucket[key] = BlobCacheEntry{
+			Record: cloneMap(rec),
+			Meta:   metaByID[id],
+		}
+	}
+	return records, resolved.TagName, nil
 }
 
 func fetchSource(gh *GitHubClient, cfg SourceConfig, fetchedAt string, cache BlobCache, workers int) ([]map[string]any, string, error) {

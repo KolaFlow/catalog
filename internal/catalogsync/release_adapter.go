@@ -26,8 +26,17 @@ const (
 	// MaxReleaseAssetBytes bounds downloaded .sgmodule asset bodies during digest checks.
 	MaxReleaseAssetBytes = 4 << 20
 
+	// MaxReleaseRedirects caps redirect hops followed when downloading a release asset.
+	MaxReleaseRedirects = 5
+
 	defaultReleaseListPerPage = 30
 )
+
+var defaultAllowedDownloadHosts = []string{
+	"github.com",
+	"objects.githubusercontent.com",
+	"release-assets.githubusercontent.com",
+}
 
 var (
 	// ErrNoStableRelease indicates a repository has no non-draft, non-prerelease GitHub Release.
@@ -100,6 +109,10 @@ type ReleaseClient struct {
 	WebBaseURL string
 	Token      string
 	HTTPClient *http.Client
+	// AllowedDownloadHosts overrides the default HTTPS download host allowlist
+	// (github.com, objects.githubusercontent.com, release-assets.githubusercontent.com).
+	// Intended for tests; leave nil/empty in production.
+	AllowedDownloadHosts []string
 }
 
 func (c *ReleaseClient) apiBase() string {
@@ -123,6 +136,61 @@ func (c *ReleaseClient) httpClient() *http.Client {
 		return c.HTTPClient
 	}
 	return &http.Client{Timeout: 30 * time.Second}
+}
+
+func (c *ReleaseClient) allowedDownloadHosts() map[string]struct{} {
+	hosts := c.AllowedDownloadHosts
+	if len(hosts) == 0 {
+		hosts = defaultAllowedDownloadHosts
+	}
+	out := make(map[string]struct{}, len(hosts))
+	for _, h := range hosts {
+		norm := strings.ToLower(strings.TrimSpace(h))
+		if norm != "" {
+			out[norm] = struct{}{}
+		}
+	}
+	return out
+}
+
+func (c *ReleaseClient) validateDownloadURL(u *url.URL) error {
+	if u == nil {
+		return errors.New("empty download URL")
+	}
+	if !strings.EqualFold(u.Scheme, "https") {
+		return fmt.Errorf("disallowed download scheme %q: only https is allowed", u.Scheme)
+	}
+	host := strings.ToLower(strings.TrimSpace(u.Hostname()))
+	if host == "" {
+		return fmt.Errorf("missing download host in %q", u.Redacted())
+	}
+	if u.User != nil {
+		return fmt.Errorf("disallowed userinfo in download URL host %q", host)
+	}
+	if _, ok := c.allowedDownloadHosts()[host]; !ok {
+		return fmt.Errorf("disallowed download host %q", host)
+	}
+	return nil
+}
+
+func (c *ReleaseClient) downloadHTTPClient() *http.Client {
+	base := c.httpClient()
+	cloned := *base
+	cloned.CheckRedirect = func(req *http.Request, via []*http.Request) error {
+		// Strip Authorization on every redirect hop so credentials can never leak.
+		req.Header.Del("Authorization")
+		if len(via) > MaxReleaseRedirects {
+			return fmt.Errorf("stopped after %d redirects (max %d)", len(via), MaxReleaseRedirects)
+		}
+		if len(via) > 0 && strings.EqualFold(via[len(via)-1].URL.Scheme, "https") && !strings.EqualFold(req.URL.Scheme, "https") {
+			return fmt.Errorf("blocked https to %s redirect downgrade to %s", req.URL.Scheme, req.URL.Redacted())
+		}
+		if err := c.validateDownloadURL(req.URL); err != nil {
+			return fmt.Errorf("blocked redirect: %w", err)
+		}
+		return nil
+	}
+	return &cloned
 }
 
 func parseRepoOwnerName(repo string) (owner, name string, err error) {
@@ -149,7 +217,7 @@ func BuildStableReleaseInstallURL(webBaseURL, repo, assetName string) (string, e
 		return "", err
 	}
 	asset := strings.TrimSpace(assetName)
-	if asset == "" || strings.Contains(asset, "/") || strings.Contains(asset, "\\") {
+	if asset == "" || asset == "." || asset == ".." || strings.ContainsAny(asset, "/\\\r\n") {
 		return "", fmt.Errorf("invalid asset name %q", assetName)
 	}
 	base := strings.TrimSpace(webBaseURL)
@@ -349,8 +417,8 @@ func (c *ReleaseClient) ResolveLatestRelease(ctx context.Context, cfg SourceConf
 	return ResolveReleaseAssets(cfg.SourceID, cfg.Repo, c.webBase(), *rel)
 }
 
-// FetchAndVerifyAsset downloads an asset and validates its bytes against AssetDigest
-// (or computes the SHA-256 digest when AssetDigest is empty).
+// FetchAndVerifyAsset downloads an asset over HTTPS from an allowlisted host and validates its
+// bytes against AssetDigest (or computes the SHA-256 digest when AssetDigest is empty).
 func (c *ReleaseClient) FetchAndVerifyAsset(ctx context.Context, asset ResolvedReleaseAsset) ([]byte, string, error) {
 	downloadURL := strings.TrimSpace(asset.BrowserDownloadURL)
 	if downloadURL == "" {
@@ -359,19 +427,26 @@ func (c *ReleaseClient) FetchAndVerifyAsset(ctx context.Context, asset ResolvedR
 	if downloadURL == "" {
 		return nil, "", fmt.Errorf("asset %s: missing download URL", asset.Name)
 	}
-	req, err := http.NewRequestWithContext(ctx, http.MethodGet, downloadURL, nil)
+	parsedURL, err := url.Parse(downloadURL)
+	if err != nil {
+		return nil, "", fmt.Errorf("asset %s: invalid download URL: %w", asset.Name, err)
+	}
+	if err := c.validateDownloadURL(parsedURL); err != nil {
+		return nil, "", fmt.Errorf("asset %s: %w", asset.Name, err)
+	}
+	req, err := http.NewRequestWithContext(ctx, http.MethodGet, parsedURL.String(), nil)
 	if err != nil {
 		return nil, "", err
 	}
 	req.Header.Set("User-Agent", githubAPIUA)
-	resp, err := c.httpClient().Do(req)
+	resp, err := c.downloadHTTPClient().Do(req)
 	if err != nil {
 		return nil, "", err
 	}
 	defer resp.Body.Close()
 
 	if resp.StatusCode < 200 || resp.StatusCode >= 300 {
-		return nil, "", fmt.Errorf("HTTP %d downloading %s", resp.StatusCode, downloadURL)
+		return nil, "", fmt.Errorf("HTTP %d downloading %s", resp.StatusCode, parsedURL.Redacted())
 	}
 	data, err := io.ReadAll(io.LimitReader(resp.Body, MaxReleaseAssetBytes+1))
 	if err != nil {
@@ -385,6 +460,68 @@ func (c *ReleaseClient) FetchAndVerifyAsset(ctx context.Context, asset ResolvedR
 		return nil, "", fmt.Errorf("asset %s: %w", asset.Name, err)
 	}
 	return data, digest, nil
+}
+
+// ReleaseAssetContent pairs a resolved release asset with its verified bytes and sha256 digest.
+type ReleaseAssetContent struct {
+	Asset  ResolvedReleaseAsset
+	Data   []byte
+	Digest string
+}
+
+// BuildReleaseRecords converts verified github-release .sgmodule assets into catalog shard records,
+// reusing ParseSGModule for metadata extraction while pointing rawUrl at the stable
+// /releases/latest/download/<asset> install URL and blobSha at the canonical asset digest.
+func BuildReleaseRecords(cfg SourceConfig, rel *ResolvedRelease, webBaseURL string, verified []ReleaseAssetContent, fetchedAt string) ([]map[string]any, error) {
+	if rel == nil {
+		return nil, errors.New("resolved release is nil")
+	}
+	base := strings.TrimSpace(webBaseURL)
+	if base == "" {
+		base = DefaultGitHubWebBaseURL
+	}
+	base = strings.TrimRight(base, "/")
+
+	records := make([]map[string]any, 0, len(verified))
+	for _, item := range verified {
+		digest, err := NormalizeSHA256Digest(item.Digest)
+		if err != nil {
+			return nil, fmt.Errorf("asset %s: %w", item.Asset.Name, err)
+		}
+		if digest == "" {
+			digest = "sha256:" + sha256Hex(item.Data)
+		}
+		installURL := strings.TrimSpace(item.Asset.InstallURL)
+		if installURL == "" {
+			installURL, err = BuildStableReleaseInstallURL(base, cfg.Repo, item.Asset.Name)
+			if err != nil {
+				return nil, fmt.Errorf("asset %s: %w", item.Asset.Name, err)
+			}
+		}
+		rec := ParseSGModule(string(item.Data), item.Asset.Name, cfg, fetchedAt, digest)
+		rec["rawUrl"] = installURL
+		canonicalURL := strings.TrimSpace(rel.HTMLURL)
+		if canonicalURL == "" {
+			canonicalURL = fmt.Sprintf("%s/%s/releases/tag/%s", base, cfg.Repo, url.PathEscape(rel.TagName))
+		}
+		rec["canonicalUrl"] = canonicalURL
+		if pub := strings.TrimSpace(item.Asset.ReleasePublishedAt); pub != "" {
+			rec["sourceCommittedAt"] = pub
+		} else if pub := strings.TrimSpace(rel.ReleasePublishedAt); pub != "" {
+			rec["sourceCommittedAt"] = pub
+		}
+		rec["blobSha"] = digest
+		rec["_blobSha"] = digest
+		records = append(records, rec)
+	}
+	sort.Slice(records, func(i, j int) bool {
+		a, b := fmt.Sprint(records[i]["id"]), fmt.Sprint(records[j]["id"])
+		if a != b {
+			return a < b
+		}
+		return fmt.Sprint(records[i]["rawUrl"]) < fmt.Sprint(records[j]["rawUrl"])
+	})
+	return records, nil
 }
 
 // SyncReleaseSources resolves all enabled github-release sources independently so a failure
