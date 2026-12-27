@@ -133,6 +133,7 @@ class TestProvenanceLedger(unittest.TestCase):
             "evidenceUrls": ["https://example.com/a.plugin"],
         }
         bpl._validate_entry("ok", base)
+        bpl._validate_entry("max port", {**base, "evidenceUrls": ["https://[::1]:65535/a"]})
 
         cases = [
             ("missing evidenceUrls", {k: v for k, v in base.items() if k != "evidenceUrls"}, "evidenceUrls"),
@@ -143,6 +144,7 @@ class TestProvenanceLedger(unittest.TestCase):
             ("whitespace url", {**base, "evidenceUrls": ["https://example.com/a plugin"]}, "whitespace"),
             ("control char url", {**base, "evidenceUrls": ["https://example.com/a\x00plugin"]}, "control"),
             ("empty hostname url", {**base, "evidenceUrls": ["https://:443/a.plugin"]}, "valid https:// URL"),
+            ("port overflow", {**base, "evidenceUrls": ["https://example.com:65536/a"]}, "valid https:// URL"),
             ("invalid port url", {**base, "evidenceUrls": ["https://example.com:abc/a.plugin"]}, "valid https:// URL"),
         ]
         for label, payload, want in cases:

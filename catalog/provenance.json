@@ -216,7 +216,7 @@
         "mitm",
         "script"
       ],
-      "decisionBasis": "含多定制版本与仓内重复 blob（ty7817:12 及多条优化定制版署名）"
+      "decisionBasis": "B5-A4 第二批全量核验（26 条）：0 条已证非 Surge 移植（含 2 条活跃别名 ID 与定制整合版），余 26 条保留 aggregate"
     },
     "sub-store": {
       "provenanceStatus": "verified-author",
@@ -383,7 +383,7 @@
         "mitm",
         "script"
       ],
-      "decisionBasis": "多作者/联合署名混合仓（Aioneas 与 EasyList、caixinshop、AdGuard Team 等）"
+      "decisionBasis": "B5-A4 第二批全量核验（10 条）：0 条已证非 Surge 移植，未仅凭第三方署名推断转换，余 10 条保留 aggregate"
     },
     "neurogram-r-surge": {
       "provenanceStatus": "unknown",
@@ -541,7 +541,7 @@
         "mitm",
         "script"
       ],
-      "decisionBasis": "多作者混合仓（IBL3ND:9, keywos wuhu_zz 整点猫咪:1, ddm1023:1）"
+      "decisionBasis": "B5-A4 第二批全量核验（11 条）：0 条已证非 Surge 移植，全部为自建 Surge 模块，余 11 条保留 aggregate"
     },
     "maasea": {
       "provenanceStatus": "verified-author",
@@ -570,7 +570,7 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "多作者混合仓（MeChenCC:17, 可莉🅥:5, VirgilClyne:2, ZenmoFeiShi:1 等）"
+      "decisionBasis": "B5-A4 第二批全量核验（26 条）：4 条已证 QX/Loon 移植标 converted-hold（1 QX + 3 Loon）；3 条仅署可莉未见 Loon 版本头保守留置，余 22 条保留 aggregate"
     },
     "nsringo-mapkit": {
       "provenanceStatus": "verified-author",
@@ -661,7 +661,7 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "多作者混合仓（androidcn:12, Fokit:4, Sliverkiss:2, suiyuran:2 等）"
+      "decisionBasis": "B5-A4 第二批全量核验（24 条）：2 条（vvebo / vvebo_gitlab）已证 Stash 移植标 converted-hold；4 条 Sliverkiss Gist 声明多端兼容保守留置，余 22 条保留 aggregate"
     },
     "anyehttp": {
       "provenanceStatus": "aggregate",
@@ -677,7 +677,7 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "含 Surge 模块与第三方署名混合（不仅凭上游仓名推断转换），单模块格式与来源核验留待 B5-A4 (#142)"
+      "decisionBasis": "B5-A4 第二批全量核验（17 条）：0 条已证非 Surge 移植（不凭仓名或脚本依赖推断）；task--xpnc-surge 上游 404 保守留置，余 17 条保留 aggregate"
     },
     "bit-kitchen": {
       "provenanceStatus": "unknown",
@@ -721,7 +721,7 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "多作者混合仓（bunizao:10, hututu0:4, app2smile:1）"
+      "decisionBasis": "B5-A4 第二批全量核验（15 条）：0 条已证非 Surge 移植（qx-surge 为转换工具自身）；1 条（spotifyunlock）回链 app2smile 直源，余 14 条保留 aggregate"
     },
     "cc63": {
       "provenanceStatus": "unknown",
@@ -752,7 +752,7 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "Shadowrocket 规则名仓库，多作者混合（deezertidal:9, NobyDa:3, 89996462:1, Tartarus2014:1）"
+      "decisionBasis": "B5-A4 第二批全量核验（17 条）：1 条（cubox）已证 QX 移植标 converted-hold，6 条回链 NobyDa/chavyleung/Sub-Store/Maasea 直源；kuwo-unlock 上游 404 保守留置，余 16 条保留 aggregate"
     },
     "elnfnoosm": {
       "provenanceStatus": "aggregate",
@@ -767,7 +767,7 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "集合仓（5 条），与 limbopro-adblock（4 组：nobyda、youtubeads、google、adblock4limbo）、script-hub（1 组：script-hub.surge）共存在 5 组精确重复"
+      "decisionBasis": "B5-A4 第二批全量核验（5 条）：5 条均为活跃别名旧 ID；其中 nobyda 注明改写自 QX Js.conf，但因同时关联 limbopro-adblock:nobyda 规范别名组，暂留 aggregate 待三 ID 协调处置"
     },
     "funnyzak": {
       "provenanceStatus": "unknown",
@@ -811,7 +811,7 @@
         "mitm",
         "script"
       ],
-      "decisionBasis": "多作者混合仓（gys619:11, 可莉🅥:6, 奶思:1）"
+      "decisionBasis": "B5-A4 第二批全量核验（19 条）：13 条可核实 Script-Hub 转换记录标 converted-hold，2 条仅含 404 错误标记降至 unknown，余 4 条保留 aggregate"
     },
     "mickeu": {
       "provenanceStatus": "aggregate",
@@ -828,7 +828,7 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "多作者混合仓（mickeu:21, VirgilClyne:1, keywos/xream:1, Salem:1）"
+      "decisionBasis": "B5-A4 第二批全量核验（26 条）：1 条（拼多多打卡）已证 QX 移植标 converted-hold，5 条回链 VirgilClyne/xream/Maasea/Reukix 原生 Surge 源；京东比价上游源为 .sgmodule 保守留置，余 25 条保留 aggregate"
     },
     "nuvora-f44c84": {
       "provenanceStatus": "aggregate",
@@ -858,7 +858,7 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "多作者混合仓（ppproxy:19, blackmatrix7:1）"
+      "decisionBasis": "B5-A4 第二批全量核验（20 条）：0 条已证非 Surge 移植，余 20 条保留 aggregate"
     },
     "tickmao": {
       "provenanceStatus": "aggregate",
@@ -873,7 +873,7 @@
         "mitm",
         "script"
       ],
-      "decisionBasis": "混合仓（ChavyLeung:1, tickmao:1），与 chavyleung-scripts 存在精确重复"
+      "decisionBasis": "B5-A4 第二批全量核验（2 条）：1 条（boxjs）为活跃别名旧 ID（与 chavyleung BoxJs 同 blob），1 条（substore）回链 sub-store 直源，均保留 aggregate"
     },
     "vfelix7": {
       "provenanceStatus": "unknown",
@@ -902,7 +902,7 @@
         "mitm",
         "script"
       ],
-      "decisionBasis": "多作者混合仓（yxjxx:22, NobyDa:2）"
+      "decisionBasis": "B5-A4 第二批全量核验（24 条）：1 条（invalid--notability）已证 QX 移植标 converted-hold，7 条回链 app2smile/chavyleung/NobyDa（含 2 条多上游混合），余 23 条保留 aggregate"
     },
     "nekosayax-tiebalite": {
       "provenanceStatus": "verified-author",
@@ -1162,6 +1162,42 @@
     }
   },
   "moduleOverrides": {
+    "androidcn:vvebo": {
+      "provenanceStatus": "converted-hold",
+      "formatOrigin": "converted",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/suiyuran/stash/blob/main/override/fix-vvebo.stoverride",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "引用 suiyuran/stash 脚本，上游仅提供 Stash override/fix-vvebo.stoverride，属 Stash 移植模块",
+      "evidenceUrls": [
+        "https://github.com/androidcn/userscripts/blob/1c87a234bac818a73635e56358861d0f5d607eee/VVebo.sgmodule#L8",
+        "https://github.com/suiyuran/stash/blob/main/override/fix-vvebo.stoverride"
+      ]
+    },
+    "androidcn:vvebo_gitlab": {
+      "provenanceStatus": "converted-hold",
+      "formatOrigin": "converted",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/suiyuran/stash/blob/main/override/fix-vvebo.stoverride",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "同作者 suiyuran 的 fix-vvebo 脚本镜像至 GitLab，上游原件为 suiyuran/stash override/fix-vvebo.stoverride",
+      "evidenceUrls": [
+        "https://github.com/androidcn/userscripts/blob/1c87a234bac818a73635e56358861d0f5d607eee/VVebo_gitlab.sgmodule#L8",
+        "https://github.com/suiyuran/stash/blob/main/override/fix-vvebo.stoverride"
+      ]
+    },
     "black-magic-lab:modules--disney_plus_dualsub": {
       "provenanceStatus": "aggregate",
       "formatOrigin": "native-surge",
@@ -1813,6 +1849,127 @@
       ],
       "decisionBasis": "引用原作者 xream/scripts 与 Keywos/rule（已收录直源 xream-scripts），归源聚合条目"
     },
+    "bunizao:surge--module--spotifyunlock": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "MIT",
+        "source": "https://github.com/app2smile/rules",
+        "note": "上游 app2smile/rules 声明 MIT；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script",
+        "unlock"
+      ],
+      "decisionBasis": "引用原作者 app2smile/rules（已收录直源 app2smile），保留副本归源不新增入口"
+    },
+    "deezertidal:modules--baiducloud": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/NobyDa/Script",
+        "note": "上游 NobyDa/Script 声明 GPL-3.0；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script",
+        "unlock"
+      ],
+      "decisionBasis": "引用原作者 NobyDa/Script Surge/JS/BaiduCloud.js（已收录直源 nobyda），保留副本归源不新增入口"
+    },
+    "deezertidal:modules--boxjs": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/chavyleung/scripts",
+        "note": "上游 chavyleung/scripts 声明 GPL-3.0；仅标注不作门槛"
+      },
+      "riskTags": [
+        "cookie",
+        "script"
+      ],
+      "decisionBasis": "引用原作者 chavyleung/scripts（已收录直源 chavyleung-scripts），无 [MITM] 段，保留副本归源不新增入口"
+    },
+    "deezertidal:modules--camscanner": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/NobyDa/Script",
+        "note": "上游 NobyDa/Script 声明 GPL-3.0；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script",
+        "unlock"
+      ],
+      "decisionBasis": "引用原作者 NobyDa/Script Surge/JS/CamScanner.js（已收录直源 nobyda），保留副本归源不新增入口"
+    },
+    "deezertidal:modules--cubox": {
+      "provenanceStatus": "converted-hold",
+      "formatOrigin": "converted",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/89996462/Quantumult-X/blob/main/ycdz/cubox.js",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script",
+        "unlock"
+      ],
+      "decisionBasis": "经核验上游脚本头含 Quantumult X [rewrite_local] 格式声明，属 QX 移植模块（原作者 89996462）",
+      "evidenceUrls": [
+        "https://github.com/deezertidal/shadowrocket-rules/blob/0c1becce3883872d47550388823cda746795c38c/modules/cubox.sgmodule#L8",
+        "https://github.com/89996462/Quantumult-X/blob/main/ycdz/cubox.js"
+      ]
+    },
+    "deezertidal:modules--kuwovip": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/NobyDa/Script",
+        "note": "上游 NobyDa/Script 声明 GPL-3.0；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script",
+        "unlock"
+      ],
+      "decisionBasis": "引用原作者 NobyDa/Script Surge/JS/Kuwo.js（已收录直源 nobyda），保留副本归源不新增入口"
+    },
+    "deezertidal:modules--substore": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "AGPL-3.0",
+        "source": "https://github.com/sub-store-org/Sub-Store",
+        "note": "上游 sub-store-org/Sub-Store 声明 AGPL-3.0；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "引用历史路径 Peng-YM/Sub-Store（现已收录直源 sub-store：sub-store-org/Sub-Store），保留副本归源不新增入口"
+    },
+    "deezertidal:modules--youtubead": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "Apache-2.0",
+        "source": "https://github.com/Maasea/sgmodule",
+        "note": "上游 Maasea/sgmodule 声明 Apache-2.0；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "引用原作者 Maasea/sgmodule（已收录直源 maasea），保留副本归源不新增入口"
+    },
     "fmz200:surge--module--split--part1--12306": {
       "provenanceStatus": "aggregate",
       "formatOrigin": "unknown",
@@ -2193,6 +2350,420 @@
       ],
       "decisionBasis": "引用 NSRingo/TestFlight（VirgilClyne）与 chavyleung/scripts，归源原作者直源"
     },
+    "gys619:adblock--blockads": {
+      "provenanceStatus": "converted-hold",
+      "formatOrigin": "converted",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/fmz200/wool_scripts",
+        "note": "上游 fmz200/wool_scripts 声明 GPL-3.0（gys619 仓声明 MIT）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "订阅记录明确标注 loon-plugin 转为 surge-module（上游 blockAds.plugin）",
+      "evidenceUrls": [
+        "https://github.com/gys619/surge-tools/blob/b1055f2f0d94d0b4bfc02b68d7f273ad9721ea24/adblock/blockAds.sgmodule#L3735",
+        "https://github.com/fmz200/wool_scripts/raw/main/Loon/plugin/blockAds.plugin"
+      ]
+    },
+    "gys619:modules--bilibili_remove_ads": {
+      "provenanceStatus": "converted-hold",
+      "formatOrigin": "converted",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/luestr/ProxyResource/blob/main/README.md",
+        "note": "上游可莉 Loon 资源索引标注 CC BY-NC-SA 4.0（gys619 仓声明 MIT）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "订阅记录明确标注 loon-plugin 转为 surge-module（原链返回 403，以固定提交订阅参数与 #!loon_version 为据）",
+      "evidenceUrls": [
+        "https://github.com/gys619/surge-tools/blob/b1055f2f0d94d0b4bfc02b68d7f273ad9721ea24/modules/Bilibili_remove_ads.sgmodule#L69",
+        "https://kelee.one/Tool/Loon/Lpx/Bilibili_remove_ads.lpx"
+      ]
+    },
+    "gys619:modules--block_httpdns": {
+      "provenanceStatus": "converted-hold",
+      "formatOrigin": "converted",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/luestr/ProxyResource/blob/main/README.md",
+        "note": "上游可莉 Loon 资源索引标注 CC BY-NC-SA 4.0（gys619 仓声明 MIT）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm"
+      ],
+      "decisionBasis": "订阅记录明确标注 loon-plugin 转为 surge-module（原链返回 403，以固定提交订阅参数与 #!loon_version 为据）",
+      "evidenceUrls": [
+        "https://github.com/gys619/surge-tools/blob/b1055f2f0d94d0b4bfc02b68d7f273ad9721ea24/modules/Block_HTTPDNS.sgmodule#L179",
+        "https://kelee.one/Tool/Loon/Lpx/Block_HTTPDNS.lpx"
+      ]
+    },
+    "gys619:modules--block_httpdns.sgmodule": {
+      "provenanceStatus": "converted-hold",
+      "formatOrigin": "converted",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/luestr/ProxyResource/blob/main/README.md",
+        "note": "上游可莉 Loon 资源索引标注 CC BY-NC-SA 4.0（gys619 仓声明 MIT）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm"
+      ],
+      "decisionBasis": "订阅记录明确标注 loon-plugin 转为 surge-module（原链返回 403，以固定提交订阅参数与 #!loon_version 为据）",
+      "evidenceUrls": [
+        "https://github.com/gys619/surge-tools/blob/b1055f2f0d94d0b4bfc02b68d7f273ad9721ea24/modules/Block_HTTPDNS.sgmodule.sgmodule#L204",
+        "https://kelee.one/Tool/Loon/Lpx/Block_HTTPDNS.lpx"
+      ]
+    },
+    "gys619:modules--dlm": {
+      "provenanceStatus": "converted-hold",
+      "formatOrigin": "converted",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://gist.githubusercontent.com/Sliverkiss/6b4da0d367d13790a9fd1d928c82bdf8/raw/dlm.js",
+        "note": "上游 Sliverkiss Gist 未声明开源许可（gys619 仓声明 MIT）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "credential",
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "Script-Hub 订阅记录明确标注 qx-rewrite 转为 surge-module（获取 token 凭证）",
+      "evidenceUrls": [
+        "https://github.com/gys619/surge-tools/blob/b1055f2f0d94d0b4bfc02b68d7f273ad9721ea24/modules/dlm.sgmodule#L15",
+        "https://gist.githubusercontent.com/Sliverkiss/6b4da0d367d13790a9fd1d928c82bdf8/raw/dlm.js"
+      ]
+    },
+    "gys619:modules--quarkv2": {
+      "provenanceStatus": "converted-hold",
+      "formatOrigin": "converted",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://gist.githubusercontent.com/Sliverkiss/1589f69e675019b0b685a57a89de9ea5/raw/quarkV2.js",
+        "note": "上游 Sliverkiss Gist 未声明开源许可（gys619 仓声明 MIT）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "credential",
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "Script-Hub 订阅记录明确标注 qx-rewrite 转为 surge-module（获取 token 凭证）",
+      "evidenceUrls": [
+        "https://github.com/gys619/surge-tools/blob/b1055f2f0d94d0b4bfc02b68d7f273ad9721ea24/modules/quarkV2.sgmodule#L18",
+        "https://gist.githubusercontent.com/Sliverkiss/1589f69e675019b0b685a57a89de9ea5/raw/quarkV2.js"
+      ]
+    },
+    "gys619:modules--remove_ads_by_keli": {
+      "provenanceStatus": "converted-hold",
+      "formatOrigin": "converted",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/luestr/ProxyResource/blob/main/README.md",
+        "note": "上游可莉 Loon 资源索引标注 CC BY-NC-SA 4.0（gys619 仓声明 MIT）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm"
+      ],
+      "decisionBasis": "订阅记录明确标注 loon-plugin 转为 surge-module（原链返回 403，以固定提交订阅参数与 #!loon_version 为据）",
+      "evidenceUrls": [
+        "https://github.com/gys619/surge-tools/blob/b1055f2f0d94d0b4bfc02b68d7f273ad9721ea24/modules/Remove_ads_by_keli.sgmodule#L179",
+        "https://kelee.one/Tool/Loon/Lpx/Remove_ads_by_keli.lpx"
+      ]
+    },
+    "gys619:modules--remove_ads_by_keli.sgmodule": {
+      "provenanceStatus": "converted-hold",
+      "formatOrigin": "converted",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/luestr/ProxyResource/blob/main/README.md",
+        "note": "上游可莉 Loon 资源索引标注 CC BY-NC-SA 4.0（gys619 仓声明 MIT）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm"
+      ],
+      "decisionBasis": "订阅记录明确标注 loon-plugin 转为 surge-module（原链返回 403，以固定提交订阅参数与 #!loon_version 为据）",
+      "evidenceUrls": [
+        "https://github.com/gys619/surge-tools/blob/b1055f2f0d94d0b4bfc02b68d7f273ad9721ea24/modules/Remove_ads_by_keli.sgmodule.sgmodule#L179",
+        "https://kelee.one/Tool/Loon/Lpx/Remove_ads_by_keli.lpx"
+      ]
+    },
+    "gys619:modules--startup": {
+      "provenanceStatus": "unknown",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "MIT",
+        "source": "https://github.com/gys619/surge-tools",
+        "note": "上游仓库声明 MIT 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [],
+      "decisionBasis": "Quantumult X 转换请求返回 404，固定文件仅含 #!error=404: Not Found 错误标记，原始配置不可核验；保守降至 unknown，未作下线处理",
+      "evidenceUrls": [
+        "https://github.com/gys619/surge-tools/blob/b1055f2f0d94d0b4bfc02b68d7f273ad9721ea24/modules/StartUp.sgmodule#L7"
+      ]
+    },
+    "gys619:modules--startupads": {
+      "provenanceStatus": "converted-hold",
+      "formatOrigin": "converted",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://ddgksf2013.top/rewrite/StartUpAds.conf",
+        "note": "上游 ddgksf2013 未声明开源许可（gys619 仓声明 MIT）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "Script-Hub 订阅记录明确标注 qx-rewrite 转为 surge-module（附 Quantumult X User-Agent 头）",
+      "evidenceUrls": [
+        "https://github.com/gys619/surge-tools/blob/b1055f2f0d94d0b4bfc02b68d7f273ad9721ea24/modules/StartUpAds.sgmodule#L1395",
+        "https://ddgksf2013.top/rewrite/StartUpAds.conf"
+      ]
+    },
+    "gys619:modules--unicom_remove_ads": {
+      "provenanceStatus": "unknown",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "MIT",
+        "source": "https://github.com/gys619/surge-tools",
+        "note": "上游仓库声明 MIT 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [],
+      "decisionBasis": "Loon 转换请求返回 404，固定文件仅含 #!error=404: Not Found 错误标记，原始配置不可核验；保守降至 unknown，未作下线处理",
+      "evidenceUrls": [
+        "https://github.com/gys619/surge-tools/blob/b1055f2f0d94d0b4bfc02b68d7f273ad9721ea24/modules/Unicom_remove_ads.sgmodule#L7"
+      ]
+    },
+    "gys619:modules--xiaomispeaker_remove_ads": {
+      "provenanceStatus": "converted-hold",
+      "formatOrigin": "converted",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/luestr/ProxyResource/blob/main/README.md",
+        "note": "上游可莉 Loon 资源索引标注 CC BY-NC-SA 4.0（gys619 仓声明 MIT）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm"
+      ],
+      "decisionBasis": "订阅记录明确标注 loon-plugin 转为 surge-module（原链返回 403，以固定提交订阅参数与 #!loon_version 为据）",
+      "evidenceUrls": [
+        "https://github.com/gys619/surge-tools/blob/b1055f2f0d94d0b4bfc02b68d7f273ad9721ea24/modules/XiaomiSpeaker_remove_ads.sgmodule#L23",
+        "https://kelee.one/Tool/Loon/Lpx/XiaomiSpeaker_remove_ads.lpx"
+      ]
+    },
+    "gys619:modules--xiaomispeaker_remove_ads.sgmodule": {
+      "provenanceStatus": "converted-hold",
+      "formatOrigin": "converted",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/luestr/ProxyResource/blob/main/README.md",
+        "note": "上游可莉 Loon 资源索引标注 CC BY-NC-SA 4.0（gys619 仓声明 MIT）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm"
+      ],
+      "decisionBasis": "订阅记录明确标注 loon-plugin 转为 surge-module（原链返回 403，以固定提交订阅参数与 #!loon_version 为据）",
+      "evidenceUrls": [
+        "https://github.com/gys619/surge-tools/blob/b1055f2f0d94d0b4bfc02b68d7f273ad9721ea24/modules/XiaomiSpeaker_remove_ads.sgmodule.sgmodule#L23",
+        "https://kelee.one/Tool/Loon/Lpx/XiaomiSpeaker_remove_ads.lpx"
+      ]
+    },
+    "gys619:modules-46bcca01": {
+      "provenanceStatus": "converted-hold",
+      "formatOrigin": "converted",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://gist.githubusercontent.com/Sliverkiss/8b4f5487e0f28786c7dec9c7484dcd5e/raw/teaMilk.js",
+        "note": "上游 Sliverkiss Gist 未声明开源许可（gys619 仓声明 MIT）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "credential",
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "Script-Hub 订阅记录明确标注 qx-rewrite 转为 surge-module（获取 token 凭证）",
+      "evidenceUrls": [
+        "https://github.com/gys619/surge-tools/blob/b1055f2f0d94d0b4bfc02b68d7f273ad9721ea24/modules/%E5%A5%B6%E8%8C%B6%E5%A4%9A%E5%90%88%E4%B8%80%E7%AD%BE%E5%88%B0.sgmodule#L15",
+        "https://gist.githubusercontent.com/Sliverkiss/8b4f5487e0f28786c7dec9c7484dcd5e/raw/teaMilk.js"
+      ]
+    },
+    "gys619:modules-bd2066ed": {
+      "provenanceStatus": "converted-hold",
+      "formatOrigin": "converted",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://gist.githubusercontent.com/Sliverkiss/865c82e42a5730bb696f6700ebb94cee/raw/mxbc.js",
+        "note": "上游 Sliverkiss Gist 未声明开源许可（gys619 仓声明 MIT）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "credential",
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "Script-Hub 订阅记录明确标注 qx-rewrite 转为 surge-module（获取 token 凭证）",
+      "evidenceUrls": [
+        "https://github.com/gys619/surge-tools/blob/b1055f2f0d94d0b4bfc02b68d7f273ad9721ea24/modules/%E8%9C%9C%E9%9B%AA%E5%86%B0%E5%9F%8E%E7%AD%BE%E5%88%B0.sgmodule#L13",
+        "https://gist.githubusercontent.com/Sliverkiss/865c82e42a5730bb696f6700ebb94cee/raw/mxbc.js"
+      ]
+    },
+    "mechencc:httpdns-.beta-221dec02": {
+      "provenanceStatus": "converted-hold",
+      "formatOrigin": "converted",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/luestr/ProxyResource/blob/main/README.md",
+        "note": "上游可莉 Loon 资源索引标注 CC BY-NC-SA 4.0；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm"
+      ],
+      "decisionBasis": "模块含 #!loon_version=3.2.4(787)、#!desc 指向 Loon DNS 框架且 #!homepage 指向 luestr/ProxyResource，属 Loon 移植模块",
+      "evidenceUrls": [
+        "https://github.com/MeChenCC/Surge-sgmodule/blob/ac1243ee009d8d26fb0c5de5956a25e3ff7901fa/HTTPDNS%E6%8B%A6%E6%88%AA%E5%99%A8.beta.sgmodule#L7",
+        "https://github.com/luestr/ProxyResource/blob/main/README.md"
+      ]
+    },
+    "mechencc:httpdns-a0b34b2e": {
+      "provenanceStatus": "converted-hold",
+      "formatOrigin": "converted",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/luestr/ProxyResource/blob/main/README.md",
+        "note": "上游可莉 Loon 资源索引标注 CC BY-NC-SA 4.0；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm"
+      ],
+      "decisionBasis": "模块 #!desc 明确指向 Loon DNS 框架且 #!author 指向 luestr/ProxyResource，属 Loon 移植模块",
+      "evidenceUrls": [
+        "https://github.com/MeChenCC/Surge-sgmodule/blob/ac1243ee009d8d26fb0c5de5956a25e3ff7901fa/%E6%8B%A6%E6%88%AAHTTPDNS.sgmodule#L2",
+        "https://github.com/luestr/ProxyResource/blob/main/README.md"
+      ]
+    },
+    "mechencc:m-a9ce8e3670": {
+      "provenanceStatus": "converted-hold",
+      "formatOrigin": "converted",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/MeChenCC/Surge-sgmodule",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [],
+      "decisionBasis": "模块含 #!loon_version=3.2.1(745) 及 Loon #!openUrl 指令，属 Loon 移植模块",
+      "evidenceUrls": [
+        "https://github.com/MeChenCC/Surge-sgmodule/blob/ac1243ee009d8d26fb0c5de5956a25e3ff7901fa/%E6%8D%B7%E5%81%9C%E8%BD%A6%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule#L6"
+      ]
+    },
+    "mechencc:m-b5c8c04478": {
+      "provenanceStatus": "converted-hold",
+      "formatOrigin": "converted",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/TxvideoAD.snippet",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "文件头明确注明 Converted from ZenmoFeiShi/Qx TxvideoAD.snippet（Quantumult X 配置转换）",
+      "evidenceUrls": [
+        "https://github.com/MeChenCC/Surge-sgmodule/blob/ac1243ee009d8d26fb0c5de5956a25e3ff7901fa/%E8%85%BE%E8%AE%AF%E8%A7%86%E9%A2%91%E5%8E%BB%E5%B9%BF%E5%91%8A%E5%A2%9E%E5%BC%BA.sgmodule#L5",
+        "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/TxvideoAD.snippet"
+      ]
+    },
+    "mickeu:dns": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/VirgilClyne/GetSomeFries",
+        "note": "上游 VirgilClyne/GetSomeFries 声明 GPL-3.0；仅标注不作门槛"
+      },
+      "riskTags": [],
+      "decisionBasis": "引用原作者 VirgilClyne/GetSomeFries（已收录直源 virgilclyne）精简版 DNS 模块，保留副本归源不新增入口"
+    },
+    "mickeu:m-045bb4ff12": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/xream/scripts",
+        "note": "上游 xream/scripts 声明 GPL-3.0；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "引用原作者 xream/scripts（已收录直源 xream-scripts），保留副本归源不新增入口"
+    },
+    "mickeu:m-0720a52bcf": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/xream/scripts",
+        "note": "上游 xream/scripts 声明 GPL-3.0；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "引用原作者 xream/scripts（已收录直源 xream-scripts），保留副本归源不新增入口"
+    },
+    "mickeu:m-a7ed3961b3": {
+      "provenanceStatus": "converted-hold",
+      "formatOrigin": "converted",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/ZenMoFeiShi/Qx/blob/main/pdddk.js",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "cookie",
+        "credential",
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "模块 #!author 注明 QX 原版 / Surge 移植、第 15 行注明对应 QX 原版三条 rewrite，且上游 pdddk.js 含 [rewrite_local] 与 [task_local]",
+      "evidenceUrls": [
+        "https://github.com/mickeu/surge/blob/c342c8043b3bf42c222fbf023e7ef3f73bba3233/%E6%8B%BC%E5%A4%9A%E5%A4%9A%E6%89%93%E5%8D%A1.sgmodule#L5",
+        "https://github.com/ZenMoFeiShi/Qx/blob/main/pdddk.js"
+      ]
+    },
+    "mickeu:spotify": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/Reukix/ukix",
+        "note": "上游 Reukix/ukix 为原生 Surge 仓，未声明开源许可；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script",
+        "unlock"
+      ],
+      "decisionBasis": "注明移植自 Reukix/ukix 并本地自托管；经核验 Reukix/ukix 为原生 Surge 仓库（含 Rule/、Script/、Surge.conf），非跨格式转换"
+    },
+    "mickeu:youtube.enhance": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "Apache-2.0",
+        "source": "https://github.com/Maasea/sgmodule",
+        "note": "上游 Maasea/sgmodule 声明 Apache-2.0；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "引用原作者 Maasea/sgmodule（已收录直源 maasea）并加 tailnet 放行规则，保留副本归源不新增入口"
+    },
     "nuvora-f44c84:modules--iringo-locationservice-us": {
       "provenanceStatus": "aggregate",
       "formatOrigin": "native-surge",
@@ -2431,6 +3002,139 @@
         "script"
       ],
       "decisionBasis": "引用原作者 app2smile/rules（已收录直源 app2smile），保留副本归源不新增入口"
+    },
+    "tickmao:surge--module--substore": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "AGPL-3.0",
+        "source": "https://github.com/sub-store-org/Sub-Store",
+        "note": "上游 sub-store-org/Sub-Store 声明 AGPL-3.0；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "引用原作者 sub-store-org/Sub-Store Releases（已收录直源 sub-store），保留副本归源不新增入口"
+    },
+    "yxjxx:backup--bilibili": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "MIT",
+        "source": "https://github.com/app2smile/rules",
+        "note": "上游 app2smile/rules 声明 MIT；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "引用原作者 app2smile/rules（已收录直源 app2smile），保留副本归源不新增入口"
+    },
+    "yxjxx:backup--iqiyi": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/NobyDa/Script",
+        "note": "多上游混合（yxjxx 仓 MIT、NobyDa/Script GPL-3.0、blackmatrix7/ios_rule_script）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "cookie",
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "多上游混合：#!repo 指向 NobyDa/Script，脚本由 blackmatrix7/ios_rule_script 托管并含 Cookie 捕获"
+    },
+    "yxjxx:backup--jddailybonus": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/NobyDa/Script",
+        "note": "多上游混合（yxjxx 仓 MIT、NobyDa/Script GPL-3.0、blackmatrix7/ios_rule_script）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "cookie",
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "多上游混合：#!repo 指向 NobyDa/Script，脚本由 blackmatrix7/ios_rule_script 托管并含 Cookie 捕获"
+    },
+    "yxjxx:boxswitcher": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/chavyleung/scripts",
+        "note": "上游 chavyleung/scripts 声明 GPL-3.0；仅标注不作门槛"
+      },
+      "riskTags": [
+        "script"
+      ],
+      "decisionBasis": "引用原作者 chavyleung/scripts（已收录直源 chavyleung-scripts），纯 cron 脚本无 [MITM]，保留副本归源不新增入口"
+    },
+    "yxjxx:flyert": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/chavyleung/scripts",
+        "note": "上游 chavyleung/scripts 声明 GPL-3.0；仅标注不作门槛"
+      },
+      "riskTags": [
+        "cookie",
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "引用原作者 chavyleung/scripts flyertea Cookie 捕获与签到脚本（已收录直源 chavyleung-scripts），保留副本归源不新增入口"
+    },
+    "yxjxx:getcookies": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/NobyDa/Script",
+        "note": "上游 NobyDa/Script 声明 GPL-3.0；仅标注不作门槛"
+      },
+      "riskTags": [
+        "cookie",
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "引用原作者 NobyDa/Script iQIYI Cookie 捕获（已收录直源 nobyda），保留副本归源不新增入口"
+    },
+    "yxjxx:invalid--notability": {
+      "provenanceStatus": "converted-hold",
+      "formatOrigin": "converted",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/PoetryU/Scientist/blob/master/Scripts/notabilityvip.js",
+        "note": "上游 PoetryU/Scientist 未声明开源许可（yxjxx 仓声明 MIT）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script",
+        "unlock"
+      ],
+      "decisionBasis": "经核验上游脚本头注明「圈X: [rewrite_local] Notability订阅解锁」，属 QX 移植模块",
+      "evidenceUrls": [
+        "https://github.com/yxjxx/Maintaining-Scripts/blob/ff9235be2e164d3e2b6a019b5fe62db16b0536a1/invalid/notability.sgmodule#L6",
+        "https://github.com/PoetryU/Scientist/blob/master/Scripts/notabilityvip.js"
+      ]
+    },
+    "yxjxx:iqiyi": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/NobyDa/Script",
+        "note": "上游 NobyDa/Script 声明 GPL-3.0；仅标注不作门槛"
+      },
+      "riskTags": [
+        "script"
+      ],
+      "decisionBasis": "引用原作者 NobyDa/Script iQIYI 定时签到脚本（已收录直源 nobyda），无 [MITM]，保留副本归源不新增入口"
     },
     "zhiaon-modules:adguard-safari-unlock": {
       "provenanceStatus": "aggregate",
