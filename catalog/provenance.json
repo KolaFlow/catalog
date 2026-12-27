@@ -13,7 +13,7 @@
         "mitm",
         "script"
       ],
-      "decisionBasis": "大型脚本/模块汇总仓（728 条），未逐条核验原始作者与格式来源"
+      "decisionBasis": "混合来源（728 条）。交通出行首批 20 条已按固定提交核对（维持 aggregate / unknown），其余 708 条待核，继续冻结扩收。"
     },
     "app2smile": {
       "provenanceStatus": "verified-author",
@@ -1969,6 +1969,328 @@
         "script"
       ],
       "decisionBasis": "引用原作者 Maasea/sgmodule（已收录直源 maasea），保留副本归源不新增入口"
+    },
+    "fmz200:surge--module--split--part1--12306": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/fmz200/wool_scripts",
+        "note": "上游仓库声明 GPL-3.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "文件头署名奶思，指向本仓 Surge 拆分路径；引用 kokoryh/Script 脚本；原始配置出处未证实。",
+      "evidenceUrls": [
+        "https://github.com/fmz200/wool_scripts/blob/d9154b4564681bb5de175adf5b9b87dcb18362fe/Surge/module/split/part1/12306.sgmodule"
+      ]
+    },
+    "fmz200:surge--module--split--partd--dida": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/fmz200/wool_scripts",
+        "note": "上游仓库声明 GPL-3.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm"
+      ],
+      "decisionBasis": "文件头署名奶思，指向本仓 Surge 拆分路径；原始配置出处未证实。",
+      "evidenceUrls": [
+        "https://github.com/fmz200/wool_scripts/blob/d9154b4564681bb5de175adf5b9b87dcb18362fe/Surge/module/split/partD/Dida.sgmodule"
+      ]
+    },
+    "fmz200:surge--module--split--partd--didachuxing": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/fmz200/wool_scripts",
+        "note": "上游仓库声明 GPL-3.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm"
+      ],
+      "decisionBasis": "文件头署名奶思，指向本仓 Surge 拆分路径；原始配置出处未证实。",
+      "evidenceUrls": [
+        "https://github.com/fmz200/wool_scripts/blob/d9154b4564681bb5de175adf5b9b87dcb18362fe/Surge/module/split/partD/DiDaChuxing.sgmodule"
+      ]
+    },
+    "fmz200:surge--module--split--partd--didibike": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/fmz200/wool_scripts",
+        "note": "上游仓库声明 GPL-3.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm"
+      ],
+      "decisionBasis": "文件头署名奶思，指向本仓 Surge 拆分路径；原始配置出处未证实。",
+      "evidenceUrls": [
+        "https://github.com/fmz200/wool_scripts/blob/d9154b4564681bb5de175adf5b9b87dcb18362fe/Surge/module/split/partD/DiDiBike.sgmodule"
+      ]
+    },
+    "fmz200:surge--module--split--partd--didichuxing": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/fmz200/wool_scripts",
+        "note": "上游仓库声明 GPL-3.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "文件头署名奶思，指向本仓 Surge 拆分路径；原始配置出处未证实。",
+      "evidenceUrls": [
+        "https://github.com/fmz200/wool_scripts/blob/d9154b4564681bb5de175adf5b9b87dcb18362fe/Surge/module/split/partD/DiDiChuxing.sgmodule"
+      ]
+    },
+    "fmz200:surge--module--split--partd--dididaijia": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/fmz200/wool_scripts",
+        "note": "上游仓库声明 GPL-3.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm"
+      ],
+      "decisionBasis": "文件头署名奶思，指向本仓 Surge 拆分路径；原始配置出处未证实。",
+      "evidenceUrls": [
+        "https://github.com/fmz200/wool_scripts/blob/d9154b4564681bb5de175adf5b9b87dcb18362fe/Surge/module/split/partD/DiDiDaiJia.sgmodule"
+      ]
+    },
+    "fmz200:surge--module--split--partf--fliggy": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/fmz200/wool_scripts",
+        "note": "上游仓库声明 GPL-3.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm"
+      ],
+      "decisionBasis": "文件头署名奶思，指向本仓 Surge 拆分路径；原始配置出处未证实。",
+      "evidenceUrls": [
+        "https://github.com/fmz200/wool_scripts/blob/d9154b4564681bb5de175adf5b9b87dcb18362fe/Surge/module/split/partF/Fliggy.sgmodule"
+      ]
+    },
+    "fmz200:surge--module--split--partg--gaotieguanjia": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/fmz200/wool_scripts",
+        "note": "上游仓库声明 GPL-3.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm"
+      ],
+      "decisionBasis": "文件头署名奶思，指向本仓 Surge 拆分路径；原始配置出处未证实。",
+      "evidenceUrls": [
+        "https://github.com/fmz200/wool_scripts/blob/d9154b4564681bb5de175adf5b9b87dcb18362fe/Surge/module/split/partG/GaoTieGuanJia.sgmodule"
+      ]
+    },
+    "fmz200:surge--module--split--partg--guangzhoumetroqrcode": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/fmz200/wool_scripts",
+        "note": "上游仓库声明 GPL-3.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [],
+      "decisionBasis": "文件头署名奶思，指向本仓 Surge 拆分路径；原始配置出处未证实。",
+      "evidenceUrls": [
+        "https://github.com/fmz200/wool_scripts/blob/d9154b4564681bb5de175adf5b9b87dcb18362fe/Surge/module/split/partG/GuangzhouMetroQRCode.sgmodule"
+      ]
+    },
+    "fmz200:surge--module--split--parth--hangzhoubus": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/fmz200/wool_scripts",
+        "note": "上游仓库声明 GPL-3.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm"
+      ],
+      "decisionBasis": "文件头署名奶思，指向本仓 Surge 拆分路径；原始配置出处未证实。",
+      "evidenceUrls": [
+        "https://github.com/fmz200/wool_scripts/blob/d9154b4564681bb5de175adf5b9b87dcb18362fe/Surge/module/split/partH/HangZhouBus.sgmodule"
+      ]
+    },
+    "fmz200:surge--module--split--parth--huashengditie": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/fmz200/wool_scripts",
+        "note": "上游仓库声明 GPL-3.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm"
+      ],
+      "decisionBasis": "文件头署名奶思，指向本仓 Surge 拆分路径；原始配置出处未证实。",
+      "evidenceUrls": [
+        "https://github.com/fmz200/wool_scripts/blob/d9154b4564681bb5de175adf5b9b87dcb18362fe/Surge/module/split/partH/HuaShengDiTie.sgmodule"
+      ]
+    },
+    "fmz200:surge--module--split--partm--madachuxing": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/fmz200/wool_scripts",
+        "note": "上游仓库声明 GPL-3.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm"
+      ],
+      "decisionBasis": "文件头署名奶思，指向本仓 Surge 拆分路径；原始配置出处未证实。",
+      "evidenceUrls": [
+        "https://github.com/fmz200/wool_scripts/blob/d9154b4564681bb5de175adf5b9b87dcb18362fe/Surge/module/split/partM/MaDaChuXing.sgmodule"
+      ]
+    },
+    "fmz200:surge--module--split--partn--chinasouthernairlines": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/fmz200/wool_scripts",
+        "note": "上游仓库声明 GPL-3.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm"
+      ],
+      "decisionBasis": "文件头署名奶思，指向本仓 Surge 拆分路径；原始配置出处未证实。",
+      "evidenceUrls": [
+        "https://github.com/fmz200/wool_scripts/blob/d9154b4564681bb5de175adf5b9b87dcb18362fe/Surge/module/split/partN/ChinaSouthernAirlines.sgmodule"
+      ]
+    },
+    "fmz200:surge--module--split--partq--qunar": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/fmz200/wool_scripts",
+        "note": "上游仓库声明 GPL-3.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm"
+      ],
+      "decisionBasis": "文件头署名奶思，指向本仓 Surge 拆分路径；原始配置出处未证实。",
+      "evidenceUrls": [
+        "https://github.com/fmz200/wool_scripts/blob/d9154b4564681bb5de175adf5b9b87dcb18362fe/Surge/module/split/partQ/Qunar.sgmodule"
+      ]
+    },
+    "fmz200:surge--module--split--parts--sichuanairlines": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/fmz200/wool_scripts",
+        "note": "上游仓库声明 GPL-3.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm"
+      ],
+      "decisionBasis": "文件头署名奶思，指向本仓 Surge 拆分路径；原始配置出处未证实。",
+      "evidenceUrls": [
+        "https://github.com/fmz200/wool_scripts/blob/d9154b4564681bb5de175adf5b9b87dcb18362fe/Surge/module/split/partS/SichuanAirlines.sgmodule"
+      ]
+    },
+    "fmz200:surge--module--split--partt--tencentridecode": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/fmz200/wool_scripts",
+        "note": "上游仓库声明 GPL-3.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm"
+      ],
+      "decisionBasis": "文件头署名奶思，指向本仓 Surge 拆分路径；原始配置出处未证实。",
+      "evidenceUrls": [
+        "https://github.com/fmz200/wool_scripts/blob/d9154b4564681bb5de175adf5b9b87dcb18362fe/Surge/module/split/partT/TencentRideCode.sgmodule"
+      ]
+    },
+    "fmz200:surge--module--split--partx--ctrip": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/fmz200/wool_scripts",
+        "note": "上游仓库声明 GPL-3.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm"
+      ],
+      "decisionBasis": "文件头署名奶思，指向本仓 Surge 拆分路径；原始配置出处未证实。",
+      "evidenceUrls": [
+        "https://github.com/fmz200/wool_scripts/blob/d9154b4564681bb5de175adf5b9b87dcb18362fe/Surge/module/split/partX/Ctrip.sgmodule"
+      ]
+    },
+    "fmz200:surge--module--split--partx--xiamenairlines": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/fmz200/wool_scripts",
+        "note": "上游仓库声明 GPL-3.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm"
+      ],
+      "decisionBasis": "文件头署名奶思，指向本仓 Surge 拆分路径；原始配置出处未证实。",
+      "evidenceUrls": [
+        "https://github.com/fmz200/wool_scripts/blob/d9154b4564681bb5de175adf5b9b87dcb18362fe/Surge/module/split/partX/XiamenAirlines.sgmodule"
+      ]
+    },
+    "fmz200:surge--module--split--partz--airchina": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/fmz200/wool_scripts",
+        "note": "上游仓库声明 GPL-3.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "文件头署名奶思，指向本仓 Surge 拆分路径；引用 zirawell/R-Store 脚本；原始配置出处未证实。",
+      "evidenceUrls": [
+        "https://github.com/fmz200/wool_scripts/blob/d9154b4564681bb5de175adf5b9b87dcb18362fe/Surge/module/split/partZ/AirChina.sgmodule"
+      ]
+    },
+    "fmz200:surge--module--split--partz--zhangshanggongjiao": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "unknown",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/fmz200/wool_scripts",
+        "note": "上游仓库声明 GPL-3.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "文件头署名奶思，指向本仓 Surge 拆分路径；原始配置出处未证实。",
+      "evidenceUrls": [
+        "https://github.com/fmz200/wool_scripts/blob/d9154b4564681bb5de175adf5b9b87dcb18362fe/Surge/module/split/partZ/ZhangShangGongJiao.sgmodule"
+      ]
     },
     "githubdulong-script:grow": {
       "provenanceStatus": "aggregate",
