@@ -51,6 +51,31 @@ def _parse_date(raw: str) -> datetime.date | None:
         return None
 
 
+def _validate_evidence_urls(scope: str, urls: Any) -> None:
+    if not isinstance(urls, list):
+        raise ValueError(f"{scope}: evidenceUrls must be a list")
+    seen: set[str] = set()
+    for i, raw in enumerate(urls):
+        if not isinstance(raw, str) or not raw or raw.strip() != raw:
+            raise ValueError(f"{scope}: evidenceUrls[{i}] must be a trimmed non-empty string")
+        if any(ord(ch) < 0x20 or ord(ch) == 0x7F for ch in raw):
+            raise ValueError(f"{scope}: evidenceUrls[{i}] must not contain control characters")
+        if len(raw.split()) != 1:
+            raise ValueError(f"{scope}: evidenceUrls[{i}] must not contain whitespace")
+        if not raw.startswith("https://"):
+            raise ValueError(f"{scope}: evidenceUrls[{i}] must use https:// scheme")
+        parsed = urlparse(raw)
+        try:
+            _ = parsed.port
+        except ValueError as exc:
+            raise ValueError(f"{scope}: evidenceUrls[{i}] is not a valid https:// URL") from exc
+        if parsed.scheme != "https" or not parsed.netloc or not parsed.hostname:
+            raise ValueError(f"{scope}: evidenceUrls[{i}] is not a valid https:// URL")
+        if raw in seen:
+            raise ValueError(f"{scope}: duplicate evidenceUrls entry {raw!r}")
+        seen.add(raw)
+
+
 def _validate_entry(scope: str, entry: dict[str, Any], expected_spdx: str | None = None) -> None:
     if entry.get("provenanceStatus") not in PROVENANCE_STATUSES:
         raise ValueError(f"{scope}: invalid provenanceStatus {entry.get('provenanceStatus')!r}")
@@ -73,6 +98,14 @@ def _validate_entry(scope: str, entry: dict[str, Any], expected_spdx: str | None
         raise ValueError(f"{scope}: riskTags must be sorted and unique")
     if not isinstance(entry.get("decisionBasis"), str) or not entry["decisionBasis"].strip():
         raise ValueError(f"{scope}: decisionBasis must be non-empty")
+    has_evidence = "evidenceUrls" in entry and entry["evidenceUrls"] is not None
+    if has_evidence:
+        _validate_evidence_urls(scope, entry["evidenceUrls"])
+    if entry.get("provenanceStatus") == "converted-hold":
+        if entry.get("formatOrigin") != "converted":
+            raise ValueError(f"{scope}: converted-hold requires formatOrigin 'converted' (got {entry.get('formatOrigin')!r})")
+        if not has_evidence or len(entry["evidenceUrls"]) == 0:
+            raise ValueError(f"{scope}: converted-hold requires non-empty evidenceUrls")
 
 
 def build_ledger(
@@ -136,23 +169,24 @@ def build_ledger(
                 if prev is None or d > prev:
                     latest_date_by_source[sid] = d
 
-            modules.append(
-                {
-                    "sourceId": sid,
-                    "moduleId": mod_id,
-                    "path": _extract_path(rec),
-                    "blobSha": blob_sha,
-                    "provenanceStatus": eff["provenanceStatus"],
-                    "formatOrigin": eff["formatOrigin"],
-                    "license": {
-                        "spdx": eff["license"]["spdx"],
-                        "source": eff["license"]["source"],
-                        "note": eff["license"]["note"],
-                    },
-                    "riskTags": list(eff["riskTags"]),
-                    "decisionBasis": eff["decisionBasis"],
-                }
-            )
+            mod_rec: dict[str, Any] = {
+                "sourceId": sid,
+                "moduleId": mod_id,
+                "path": _extract_path(rec),
+                "blobSha": blob_sha,
+                "provenanceStatus": eff["provenanceStatus"],
+                "formatOrigin": eff["formatOrigin"],
+                "license": {
+                    "spdx": eff["license"]["spdx"],
+                    "source": eff["license"]["source"],
+                    "note": eff["license"]["note"],
+                },
+                "riskTags": list(eff["riskTags"]),
+                "decisionBasis": eff["decisionBasis"],
+            }
+            if eff.get("evidenceUrls"):
+                mod_rec["evidenceUrls"] = list(eff["evidenceUrls"])
+            modules.append(mod_rec)
 
     modules.sort(key=lambda m: m["moduleId"])
 
@@ -207,22 +241,65 @@ def build_ledger(
     }
 
 
+def export_converted_hold(ledger: dict[str, Any]) -> dict[str, Any]:
+    """Export deterministic converted-hold module manifest from a built ledger."""
+    items = []
+    by_source: collections.Counter[str] = collections.Counter()
+    for mod in ledger["modules"]:
+        if mod["provenanceStatus"] != "converted-hold":
+            continue
+        by_source[mod["sourceId"]] += 1
+        items.append(
+            {
+                "moduleId": mod["moduleId"],
+                "sourceId": mod["sourceId"],
+                "path": mod["path"],
+                "blobSha": mod["blobSha"],
+                "formatOrigin": mod["formatOrigin"],
+                "riskTags": list(mod["riskTags"]),
+                "decisionBasis": mod["decisionBasis"],
+                "evidenceUrls": list(mod.get("evidenceUrls") or []),
+            }
+        )
+    items.sort(key=lambda item: item["moduleId"])
+    return {
+        "schemaVersion": SCHEMA_VERSION,
+        "baselineCommit": ledger["baselineCommit"],
+        "staleReferenceDate": ledger["staleReferenceDate"],
+        "totalSources": ledger["totalSources"],
+        "totalModules": ledger["totalModules"],
+        "convertedHoldCount": len(items),
+        "bySource": dict(sorted(by_source.items())),
+        "items": items,
+    }
+
+
 def main() -> None:
     repo_root = Path(__file__).resolve().parent.parent
     parser = argparse.ArgumentParser(description="Build catalog provenance ledger JSON.")
     parser.add_argument("--sources", type=Path, default=repo_root / "catalog" / "sources.json")
     parser.add_argument("--provenance", type=Path, default=repo_root / "catalog" / "provenance.json")
     parser.add_argument("--dist-dir", type=Path, default=repo_root / "catalog" / "dist")
-    parser.add_argument("--out", type=Path, default=repo_root / "catalog" / "provenance-ledger.json")
+    parser.add_argument("--out", type=Path, default=None, help="Output path for full ledger JSON (defaults to catalog/provenance-ledger.json when --export-converted-hold is omitted)")
+    parser.add_argument("--export-converted-hold", type=Path, default=None)
     parser.add_argument("--baseline-commit", type=str, default="")
     args = parser.parse_args()
 
     baseline = args.baseline_commit.strip() or _git_head(repo_root)
     ledger = build_ledger(args.sources, args.provenance, args.dist_dir, baseline)
-    args.out.parent.mkdir(parents=True, exist_ok=True)
-    with args.out.open("w", encoding="utf-8") as f:
-        json.dump(ledger, f, ensure_ascii=False, indent=2)
-        f.write("\n")
+    out_path = args.out
+    if out_path is None and args.export_converted_hold is None:
+        out_path = repo_root / "catalog" / "provenance-ledger.json"
+    if out_path is not None:
+        out_path.parent.mkdir(parents=True, exist_ok=True)
+        with out_path.open("w", encoding="utf-8") as f:
+            json.dump(ledger, f, ensure_ascii=False, indent=2)
+            f.write("\n")
+    if args.export_converted_hold is not None:
+        args.export_converted_hold.parent.mkdir(parents=True, exist_ok=True)
+        with args.export_converted_hold.open("w", encoding="utf-8") as f:
+            json.dump(export_converted_hold(ledger), f, ensure_ascii=False, indent=2)
+            f.write("\n")
 
 
 if __name__ == "__main__":

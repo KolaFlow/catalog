@@ -37,10 +37,11 @@ class TestProvenanceLedger(unittest.TestCase):
                     },
                     "beta": {
                         "provenanceStatus": "converted-hold",
-                        "formatOrigin": "unknown",
+                        "formatOrigin": "converted",
                         "license": {"spdx": "NONE", "source": "", "note": "none"},
                         "riskTags": [],
                         "decisionBasis": "hold",
+                        "evidenceUrls": ["https://example.com/beta.plugin"],
                     },
                 },
                 "moduleOverrides": {
@@ -109,9 +110,45 @@ class TestProvenanceLedger(unittest.TestCase):
             self.assertEqual(ledger["staleSourcesCount"], 1)
             by_id = {m["moduleId"]: m for m in ledger["modules"]}
             self.assertEqual(by_id["alpha:mod1"]["path"], "o/r/main/a1.sgmodule")
+            self.assertNotIn("evidenceUrls", by_id["alpha:mod1"])
             self.assertEqual(by_id["alpha:mod2"]["provenanceStatus"], "aggregate")
             self.assertEqual(by_id["alpha:mod2"]["formatOrigin"], "converted")
             self.assertEqual(by_id["alpha:mod2"]["riskTags"], ["cookie", "script"])
+            self.assertEqual(by_id["beta:mod1"]["evidenceUrls"], ["https://example.com/beta.plugin"])
+
+            exported = bpl.export_converted_hold(ledger)
+            self.assertEqual(exported["convertedHoldCount"], 1)
+            self.assertEqual(exported["bySource"], {"beta": 1})
+            self.assertEqual(len(exported["items"]), 1)
+            self.assertEqual(exported["items"][0]["moduleId"], "beta:mod1")
+            self.assertEqual(exported["items"][0]["evidenceUrls"], ["https://example.com/beta.plugin"])
+
+    def test_validate_entry_rejects_invalid_converted_hold_and_evidence_urls(self) -> None:
+        base = {
+            "provenanceStatus": "converted-hold",
+            "formatOrigin": "converted",
+            "license": {"spdx": "NONE", "source": "", "note": "n"},
+            "riskTags": ["mitm"],
+            "decisionBasis": "port",
+            "evidenceUrls": ["https://example.com/a.plugin"],
+        }
+        bpl._validate_entry("ok", base)
+
+        cases = [
+            ("missing evidenceUrls", {k: v for k, v in base.items() if k != "evidenceUrls"}, "evidenceUrls"),
+            ("empty evidenceUrls", {**base, "evidenceUrls": []}, "evidenceUrls"),
+            ("non-converted formatOrigin", {**base, "formatOrigin": "unknown"}, "formatOrigin"),
+            ("non-https url", {**base, "evidenceUrls": ["http://example.com/a.plugin"]}, "https://"),
+            ("duplicate url", {**base, "evidenceUrls": ["https://example.com/a.plugin", "https://example.com/a.plugin"]}, "duplicate"),
+            ("whitespace url", {**base, "evidenceUrls": ["https://example.com/a plugin"]}, "whitespace"),
+            ("control char url", {**base, "evidenceUrls": ["https://example.com/a\x00plugin"]}, "control"),
+            ("empty hostname url", {**base, "evidenceUrls": ["https://:443/a.plugin"]}, "valid https:// URL"),
+            ("invalid port url", {**base, "evidenceUrls": ["https://example.com:abc/a.plugin"]}, "valid https:// URL"),
+        ]
+        for label, payload, want in cases:
+            with self.subTest(label=label):
+                with self.assertRaisesRegex(ValueError, want):
+                    bpl._validate_entry("bad", payload)
 
     def test_real_catalog_ledger_matches_generated_file(self) -> None:
         ledger_path = ROOT / "catalog" / "provenance-ledger.json"
@@ -137,6 +174,18 @@ class TestProvenanceLedger(unittest.TestCase):
             on_disk["totalSources"],
         )
 
+        # Verify converted-hold floor on provenance.json overrides (resilient if upstream drops a module).
+        prov_doc = json.loads(provenance_path.read_text(encoding="utf-8"))
+        held_overrides = [
+            (mid, entry)
+            for mid, entry in prov_doc["moduleOverrides"].items()
+            if entry["provenanceStatus"] == "converted-hold"
+        ]
+        self.assertGreaterEqual(len(held_overrides), 33)
+        for mid, entry in held_overrides:
+            self.assertEqual(entry["formatOrigin"], "converted", mid)
+            self.assertTrue(entry.get("evidenceUrls"), f"{mid} missing evidenceUrls")
+
         # Always rebuild against live sources/provenance/dist to verify schema & internal invariants.
         rebuilt = bpl.build_ledger(
             sources_path,
@@ -155,6 +204,10 @@ class TestProvenanceLedger(unittest.TestCase):
             sum(v["modules"] for v in rebuilt["provenanceCounts"].values()),
             rebuilt["totalModules"],
         )
+        exported = bpl.export_converted_hold(rebuilt)
+        self.assertEqual(rebuilt["convertedHoldCount"], exported["convertedHoldCount"])
+        for item in exported["items"]:
+            self.assertTrue(item["evidenceUrls"], f"{item['moduleId']} missing evidenceUrls")
 
         # provenance-ledger.json is a pinned baseline snapshot (baselineCommit), while
         # sources.json + provenance.json advance when new sources are added before catalog-sync.yml.

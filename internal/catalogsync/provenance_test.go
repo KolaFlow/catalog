@@ -47,6 +47,48 @@ func TestRealCatalogProvenanceValid(t *testing.T) {
 	if len(prov.Sources) != len(sources.Sources) {
 		t.Fatalf("source count mismatch: got %d, want %d", len(prov.Sources), len(sources.Sources))
 	}
+
+	aliases, err := LoadAliases(filepath.Join(root, "catalog", "aliases.json"))
+	if err != nil {
+		t.Fatalf("LoadAliases failed: %v", err)
+	}
+	heldSources := make(map[string]struct{})
+	for sid, entry := range prov.Sources {
+		if entry.ProvenanceStatus == "converted-hold" {
+			heldSources[sid] = struct{}{}
+		}
+	}
+	heldOverrides := 0
+	for modID, entry := range prov.ModuleOverrides {
+		if entry.ProvenanceStatus == "converted-hold" {
+			heldOverrides++
+			if len(entry.EvidenceURLs) == 0 {
+				t.Fatalf("converted-hold override %q missing evidenceUrls", modID)
+			}
+		}
+	}
+	if heldOverrides < 33 {
+		t.Fatalf("expected at least 33 converted-hold overrides, got %d", heldOverrides)
+	}
+	isHeld := func(modID string) bool {
+		if entry, ok := prov.ModuleOverrides[modID]; ok {
+			return entry.ProvenanceStatus == "converted-hold"
+		}
+		sid, _, _ := strings.Cut(modID, ":")
+		_, ok := heldSources[sid]
+		return ok
+	}
+	for _, a := range aliases.Aliases {
+		if a.Status != "active" {
+			continue
+		}
+		if isHeld(a.OldID) {
+			t.Fatalf("active alias oldId %q collides with converted-hold", a.OldID)
+		}
+		if isHeld(a.CanonicalID) {
+			t.Fatalf("active alias canonicalId %q collides with converted-hold", a.CanonicalID)
+		}
+	}
 }
 
 func TestValidateProvenanceRejectsInvalidCases(t *testing.T) {
@@ -179,6 +221,72 @@ func TestValidateProvenanceRejectsInvalidCases(t *testing.T) {
 			mutate: func(d *ProvenanceDoc) { e := d.Sources["alpha"]; e.DecisionBasis = "  "; d.Sources["alpha"] = e },
 			want:   "decisionBasis",
 		},
+		{
+			name: "converted-hold missing evidenceUrls",
+			mutate: func(d *ProvenanceDoc) {
+				e := d.Sources["beta"]
+				e.ProvenanceStatus = "converted-hold"
+				e.FormatOrigin = "converted"
+				d.ModuleOverrides["beta:mod1"] = e
+			},
+			want: "evidenceUrls",
+		},
+		{
+			name: "converted-hold wrong formatOrigin",
+			mutate: func(d *ProvenanceDoc) {
+				e := d.Sources["beta"]
+				e.ProvenanceStatus = "converted-hold"
+				e.FormatOrigin = "unknown"
+				e.EvidenceURLs = []string{"https://example.com/a.plugin"}
+				d.ModuleOverrides["beta:mod1"] = e
+			},
+			want: "formatOrigin",
+		},
+		{
+			name: "evidenceUrls non-https",
+			mutate: func(d *ProvenanceDoc) {
+				e := d.Sources["beta"]
+				e.EvidenceURLs = []string{"http://example.com/a.plugin"}
+				d.ModuleOverrides["beta:mod1"] = e
+			},
+			want: "https://",
+		},
+		{
+			name: "evidenceUrls duplicate",
+			mutate: func(d *ProvenanceDoc) {
+				e := d.Sources["beta"]
+				e.EvidenceURLs = []string{"https://example.com/a.plugin", "https://example.com/a.plugin"}
+				d.ModuleOverrides["beta:mod1"] = e
+			},
+			want: "duplicate",
+		},
+		{
+			name: "evidenceUrls whitespace",
+			mutate: func(d *ProvenanceDoc) {
+				e := d.Sources["beta"]
+				e.EvidenceURLs = []string{"https://example.com/a plugin"}
+				d.ModuleOverrides["beta:mod1"] = e
+			},
+			want: "whitespace",
+		},
+		{
+			name: "evidenceUrls missing host",
+			mutate: func(d *ProvenanceDoc) {
+				e := d.Sources["beta"]
+				e.EvidenceURLs = []string{"https:///only-path"}
+				d.ModuleOverrides["beta:mod1"] = e
+			},
+			want: "valid https:// URL",
+		},
+		{
+			name: "evidenceUrls empty hostname with port",
+			mutate: func(d *ProvenanceDoc) {
+				e := d.Sources["beta"]
+				e.EvidenceURLs = []string{"https://:443/only-port"}
+				d.ModuleOverrides["beta:mod1"] = e
+			},
+			want: "valid https:// URL",
+		},
 	}
 
 	for _, tc := range cases {
@@ -193,6 +301,38 @@ func TestValidateProvenanceRejectsInvalidCases(t *testing.T) {
 				t.Fatalf("expected error containing %q, got %q", tc.want, err.Error())
 			}
 		})
+	}
+}
+
+func TestValidateProvenanceAcceptsConvertedHoldWithEvidence(t *testing.T) {
+	sources := &SourcesDoc{
+		SchemaVersion: 1,
+		Sources:       []SourceConfig{{SourceID: "beta", License: "NONE"}},
+	}
+	doc := &ProvenanceDoc{
+		SchemaVersion: 1,
+		Sources: map[string]ProvenanceEntry{
+			"beta": {
+				ProvenanceStatus: "aggregate",
+				FormatOrigin:     "unknown",
+				License:          LicenseAnnotation{SPDX: "NONE", Source: "", Note: "annotation only"},
+				RiskTags:         []string{},
+				DecisionBasis:    "mixed source",
+			},
+		},
+		ModuleOverrides: map[string]ProvenanceEntry{
+			"beta:mod1": {
+				ProvenanceStatus: "converted-hold",
+				FormatOrigin:     "converted",
+				License:          LicenseAnnotation{SPDX: "NONE", Source: "", Note: "annotation only"},
+				RiskTags:         []string{"mitm"},
+				DecisionBasis:    "converted from Loon plugin",
+				EvidenceURLs:     []string{"https://example.com/upstream/mod1.plugin"},
+			},
+		},
+	}
+	if err := ValidateProvenance(doc, sources); err != nil {
+		t.Fatalf("expected valid converted-hold doc, got: %v", err)
 	}
 }
 
