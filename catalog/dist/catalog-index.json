@@ -43,7 +43,7 @@
       "order": 6
     }
   ],
-  "generatedAt": "2026-12-27T13:43:11Z",
+  "generatedAt": "2026-12-27T14:27:03Z",
   "inputs": {
     "52lxcloud-scriptkit": "ad5df96b198281a5405c832a20cc6f04c7bda572",
     "aioneas-surge": "667b57bb8c41e14e10c0ee37f5d38c54e9c1c2e1",
@@ -79,7 +79,7 @@
     "kianuni-appleflow": "2fd12ea8faa4daa84a15163786d440ede92e67df",
     "kokoryh-sparkle": "357f38185c12739e041e7bffb6b95afb8bfeb0e9",
     "limbopro-adblock": "b19a10d3d39fd6ac936761ee32acedfb2fae4301",
-    "lucalin233-proxy": "371ca7e236d1375e278a4c4fd0ec954ea7229351",
+    "lucalin233-proxy": "bb315241b784e275da43964084413c5c67b5d6c7",
     "maasea": "65075cdb388fc5e3094afd7e7314c67b243f3525",
     "mechencc": "ac1243ee009d8d26fb0c5de5956a25e3ff7901fa",
     "mickeu": "c342c8043b3bf42c222fbf023e7ef3f73bba3233",
@@ -404,7 +404,7 @@
       "name": "LucaLin233",
       "sha256": "6500fef2b1807aa21aeb58248fc7811a7a73b70be4a6acf12a8d48a8739f35d7",
       "sourceId": "lucalin233-proxy",
-      "sourceRef": "371ca7e236d1375e278a4c4fd0ec954ea7229351",
+      "sourceRef": "bb315241b784e275da43964084413c5c67b5d6c7",
       "sourceType": "third_party"
     },
     {
