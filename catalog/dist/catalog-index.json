@@ -43,7 +43,7 @@
       "order": 6
     }
   ],
-  "generatedAt": "2026-12-27T15:40:36Z",
+  "generatedAt": "2026-12-27T19:54:16Z",
   "inputs": {
     "52lxcloud-scriptkit": "ad5df96b198281a5405c832a20cc6f04c7bda572",
     "aioneas-surge": "46c72cfd77ccbade0f7f23a958d7a08cecabd89a",
@@ -61,7 +61,7 @@
     "cc63": "8b8efeaa8864c32659e6d1c540234c9c1edef1c7",
     "chavyleung-scripts": "66140b44be9cfbecabfa96e6a24c65d60b88c73a",
     "cyberenchanter": "a0ea6196568a188b5c5d5e08135ea829eb8e6de3",
-    "deezertidal": "f32291b2af6925047978abeefae2da8fd2724b46",
+    "deezertidal": "5d1919d98757c819934adf0b4b4dd9be09fe3d18",
     "dualsubs-netflix": "789e861e2b51bbfe1fd50b983afd0611674df36f",
     "dualsubs-spotify": "aff5eb7d29f6dbef53fa03f4fcd68aedbf04c8ab",
     "dualsubs-universal": "4c51b939857ba866253fa9f9a538e3b4af699992",
@@ -79,12 +79,12 @@
     "kianuni-appleflow": "2fd12ea8faa4daa84a15163786d440ede92e67df",
     "kokoryh-sparkle": "357f38185c12739e041e7bffb6b95afb8bfeb0e9",
     "limbopro-adblock": "b19a10d3d39fd6ac936761ee32acedfb2fae4301",
-    "lucalin233-proxy": "bb315241b784e275da43964084413c5c67b5d6c7",
+    "lucalin233-proxy": "206295c9c4bea690f4e4d5f0c5059f5ea296e44b",
     "maasea": "65075cdb388fc5e3094afd7e7314c67b243f3525",
     "mechencc": "ac1243ee009d8d26fb0c5de5956a25e3ff7901fa",
     "mickeu": "c342c8043b3bf42c222fbf023e7ef3f73bba3233",
     "nekosayax-simplelive": "f1fecfcb0696e721a38bb24ff84023cdc99cd110",
-    "nekosayax-tiebalite": "79b53589cf79188620407835c9d13023598a4cdc",
+    "nekosayax-tiebalite": "6a307c292c493babc00adb186863980788bd4460",
     "neurogram-r-surge": "5bcaf18a89dab1f88cd817288987eb5e22a8dc4e",
     "nobyda": "0b8d083d444f4476700cb9d5d059c07b42da85eb",
     "nsringo-mapkit": "c9af737d97c0b3e26bc2f1083e36564da1b05ba4",
@@ -404,7 +404,7 @@
       "name": "LucaLin233",
       "sha256": "6500fef2b1807aa21aeb58248fc7811a7a73b70be4a6acf12a8d48a8739f35d7",
       "sourceId": "lucalin233-proxy",
-      "sourceRef": "bb315241b784e275da43964084413c5c67b5d6c7",
+      "sourceRef": "206295c9c4bea690f4e4d5f0c5059f5ea296e44b",
       "sourceType": "third_party"
     },
     {
@@ -712,7 +712,7 @@
       "name": "deezertidal",
       "sha256": "256a5540251bdbc22e5a02914e7f3fff08d7f019ce69038ab0163d06b4491936",
       "sourceId": "deezertidal",
-      "sourceRef": "f32291b2af6925047978abeefae2da8fd2724b46",
+      "sourceRef": "5d1919d98757c819934adf0b4b4dd9be09fe3d18",
       "sourceType": "third_party"
     },
     {
@@ -831,9 +831,9 @@
       "fallbackUsed": false,
       "file": "catalog-nekosayax-tiebalite.json",
       "name": "nekosayax · TiebaLite",
-      "sha256": "3f3c2694886038e684f86acfefb0dc160d03da7f3502ea7c637b6bc89678e7bc",
+      "sha256": "080751964c7f0c873570516edd6dfcb686601f999c8b548cd92feb3b01532884",
       "sourceId": "nekosayax-tiebalite",
-      "sourceRef": "79b53589cf79188620407835c9d13023598a4cdc",
+      "sourceRef": "6a307c292c493babc00adb186863980788bd4460",
       "sourceType": "third_party"
     },
     {
@@ -1024,7 +1024,7 @@
       "sourceType": "third_party"
     }
   ],
-  "snapshotVersion": "snap-7d9b0ea8e423",
+  "snapshotVersion": "snap-7e9ff4315c3a",
   "sourceTypes": [
     {
       "badge": "自研",

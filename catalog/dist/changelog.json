@@ -1,6 +1,31 @@
 {
   "events": [
     {
+      "categoryId": "enhance",
+      "changeSummary": "脚本 +4 -4",
+      "commitDate": "2026-12-27T18:50:09Z",
+      "commitMessage": "updates",
+      "commitUrl": "https://github.com/nekosayax/TiebaLite/commit/6a307c292c493babc00adb186863980788bd4460",
+      "detectedAt": "2026-12-27T19:54:16Z",
+      "fieldsChanged": [],
+      "id": "nekosayax-tiebalite:tieba.lite",
+      "kind": "updated",
+      "name": "贴吧 Lite",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/nekosayax/TiebaLite/main/Tieba.Lite.sgmodule",
+      "sectionDiff": {
+        "Script": {
+          "added": 4,
+          "removed": 4
+        }
+      },
+      "sourceId": "nekosayax-tiebalite",
+      "sourceName": "nekosayax · TiebaLite",
+      "sourceUrl": "https://github.com/nekosayax/TiebaLite",
+      "updatedAt": "2026-12-27T18:50:09Z",
+      "version": ""
+    },
+    {
       "categoryId": "utility",
       "changeSummary": "版本 2.0.0 → 2.0.1",
       "commitDate": "2026-12-27T13:30:48Z",
@@ -10632,29 +10657,8 @@
       "sourceUrl": "https://github.com/fmz200/wool_scripts",
       "updatedAt": "2026-11-11",
       "version": ""
-    },
-    {
-      "categoryId": "adblock",
-      "changeSummary": "仅说明信息变化",
-      "commitDate": "2026-12-09T08:48:42Z",
-      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
-      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
-      "detectedAt": "2026-12-24T17:19:31Z",
-      "fieldsChanged": [
-        "updatedAt"
-      ],
-      "id": "fmz200:surge--module--split--partq--qilu",
-      "kind": "updated",
-      "name": "齐鲁网",
-      "prevVersion": "",
-      "rawUrl": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Surge/module/split/partQ/Qilu.sgmodule",
-      "sourceId": "fmz200",
-      "sourceName": "fmz200",
-      "sourceUrl": "https://github.com/fmz200/wool_scripts",
-      "updatedAt": "2026-11-11",
-      "version": ""
     }
   ],
-  "generatedAt": "2026-12-27T15:40:36Z",
+  "generatedAt": "2026-12-27T19:54:16Z",
   "schemaVersion": 1
 }
