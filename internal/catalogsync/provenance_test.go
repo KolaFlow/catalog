@@ -360,3 +360,18 @@ func TestLicenseAnnotationRequiresPresentFields(t *testing.T) {
 		})
 	}
 }
+
+func TestEvidencePortRange(t *testing.T) {
+	for _, host := range []string{"example.com", "[::1]"} {
+		for _, port := range []string{"443", "65535"} {
+			if err := validateEvidenceURLs("test", []string{"https://" + host + ":" + port + "/source"}); err != nil {
+				t.Fatal(err)
+			}
+		}
+		for _, port := range []string{"65536", "99999999999999999999999", "abc"} {
+			if err := validateEvidenceURLs("test", []string{"https://" + host + ":" + port + "/source"}); err == nil {
+				t.Errorf("accepted out-of-range or invalid port %s", port)
+			}
+		}
+	}
+}
