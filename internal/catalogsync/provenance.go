@@ -7,6 +7,7 @@ import (
 	"os"
 	"slices"
 	"sort"
+	"strconv"
 	"strings"
 )
 
@@ -100,6 +101,11 @@ func validateEvidenceURLs(scope string, urls []string) error {
 		parsed, err := url.ParseRequestURI(raw)
 		if err != nil || parsed.Scheme != "https" || parsed.Host == "" || parsed.Hostname() == "" {
 			return fmt.Errorf("%s: evidenceUrls[%d] is not a valid https:// URL", scope, i)
+		}
+		if port := parsed.Port(); port != "" {
+			if _, err := strconv.ParseUint(port, 10, 16); err != nil {
+				return fmt.Errorf("%s: evidenceUrls[%d] is not a valid https:// URL", scope, i)
+			}
 		}
 		if _, dup := seen[raw]; dup {
 			return fmt.Errorf("%s: duplicate evidenceUrls entry %q", scope, raw)
