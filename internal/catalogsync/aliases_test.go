@@ -55,8 +55,17 @@ func TestRealCatalogAliasesValid(t *testing.T) {
 	if len(aliases.Aliases) != 17 {
 		t.Fatalf("expected 17 flat aliases, got %d", len(aliases.Aliases))
 	}
-	if len(aliases.Tombstones) != 0 || len(aliases.SourceRetirements) != 0 || len(aliases.NormalizedCandidates) != 0 {
-		t.Fatalf("expected empty tombstones/sourceRetirements/normalizedCandidates in A2")
+	// A7 (miniapp-server#145) 撤销实证落地后允许真实墓碑；退役候选与标准化候选仍须为空。
+	if len(aliases.Tombstones) != 1 {
+		t.Fatalf("expected exactly 1 tombstone, got %d", len(aliases.Tombstones))
+	}
+	tb := aliases.Tombstones[0]
+	if tb.ModuleID != "blankmagic:module--block--advertisingplus" || !tb.NoResurrect ||
+		tb.RevokedAt != "2026-12-23" || strings.TrimSpace(tb.Reason) == "" {
+		t.Fatalf("unexpected tombstone entry: %+v", tb)
+	}
+	if len(aliases.SourceRetirements) != 0 || len(aliases.NormalizedCandidates) != 0 {
+		t.Fatalf("expected empty sourceRetirements/normalizedCandidates until retirement evaluation lands")
 	}
 
 	// When live catalog/dist/ still matches the pinned baseline, enforce full byte-for-byte parity.
