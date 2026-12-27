@@ -12,7 +12,7 @@
 
 ## 结论
 
-- 728 条全部在文件头 25 行内署名奶思（`#!author=奶思`，均含 `#!name=` 结构），且全部为 Surge 原生模块格式，无跨格式转换实证，**不新增 converted-hold**。
+- 728 条中 727 条在文件头 25 行内署名奶思（`#!author=奶思`，均含 `#!name=` 结构）；唯一例外 LianTongMenHu 文件头 `#!author=可莉🅥`、素材署名 luestr/ProxyResource，属 fmz200 仓聚合副本，已在该条 decisionBasis 如实注明。全部文件均为 Surge 原生模块格式，无跨格式转换实证，**不新增 converted-hold**。
 - 统一维持 `aggregate`、`formatOrigin=unknown`（与首批口径一致，原始配置出处未证实），逐条写入 `moduleOverrides` 并绑定固定提交 blob 证据链接。
 - `moduleOverrides` 145 → **853**（首批 20 + 本批 708 + 其余来源 125）。
 - 许可仅标注不作门槛（2026-12-26 决议）：spdx 沿用 sources.json 声明 GPL-3.0。
@@ -38,7 +38,7 @@
 - 解锁/VIP 类规则（13 条）：iqiyi、baidu、baidunetdisk、bilibili、dingdongmaicai、kuwomusic、mangotv、smzdm、neteaseyoudaodictionary、vipshop、wechatunlocklinkrestrict、weibo、thunder。
 - 涉凭证/登录语境（3 条）：donghuafeng、shouqiyueche、zhanglecaifutong。
 - 跨仓脚本引用（30 条，涉及 12 个外部仓库）：zirawell/R-Store 14、app2smile/rules 4、NobyDa/Script 2、Sliverkiss/QuantumultX 2，其余 kokoryh/Script、kokoryh/Sparkle、VenenoSix24/Ivy-Script、zZPiglet/Task、zmqcherish/proxy-script、ishowshu/qx、Yu9191/Script、Maasea/sgmodule 各 1；已在各条 decisionBasis 注明被引仓库。其中 VenenoSix24/Ivy-Script 与 Sliverkiss/QuantumultX、NobyDa/Script(QuantumultX/File) 为 Loon/QX 专用脚本被 Surge 模块直接引用，属跨客户端脚本复用，非模块本体格式转换。
-- 头部另有 1 条引用 luestr/ProxyResource 素材（liantongmenhu）。
+- 无奶思署名的聚合副本（全仓唯一 1 条）：partL/LianTongMenHu，`#!author=可莉🅥`，素材署名 luestr/ProxyResource，维持 aggregate 并按收录来源注明。
 
 ## 判定与边界
 

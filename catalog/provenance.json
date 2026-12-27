@@ -13,7 +13,7 @@
         "mitm",
         "script"
       ],
-      "decisionBasis": "混合来源（728 条）。全部 728 条已按固定提交 d9154b45 逐条核对：文件头均署名奶思且为 Surge 原生模块格式，无跨格式转换实证，统一维持 aggregate；moduleOverrides 覆盖首批 20 条与本批 708 条，扩收冻结可解除。"
+      "decisionBasis": "混合来源（728 条）。全部 728 条已按固定提交 d9154b45 逐条核对：727 条文件头署名奶思，唯一例外 LianTongMenHu 原作者为可莉（素材署名 luestr/ProxyResource），本仓收录属聚合副本；全部为 Surge 原生模块格式，无跨格式转换实证，统一维持 aggregate；moduleOverrides 覆盖首批 20 条与本批 708 条，扩收冻结可解除。"
     },
     "app2smile": {
       "provenanceStatus": "verified-author",
@@ -6734,7 +6734,7 @@
       "riskTags": [
         "mitm"
       ],
-      "decisionBasis": "文件头署名奶思，指向本仓 Surge 拆分路径；声明 MITM 改写；引用 luestr/ProxyResource。",
+      "decisionBasis": "文件头 `#!author=可莉🅥`，素材署名 luestr/ProxyResource；fmz200 仓拆分路径为聚合副本，收录来源为 fmz200 而非原作者，维持 aggregate。",
       "evidenceUrls": [
         "https://github.com/fmz200/wool_scripts/blob/d9154b4564681bb5de175adf5b9b87dcb18362fe/Surge/module/split/partL/LianTongMenHu.sgmodule"
       ]
