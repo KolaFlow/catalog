@@ -45,7 +45,6 @@ updates:
       timezone: "Asia/Shanghai"
     open-pull-requests-limit: 10
     rebase-strategy: "auto"
-    versioning-strategy: "increase"
     allow:
       - dependency-type: "all"
     commit-message:
