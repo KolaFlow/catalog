@@ -256,6 +256,34 @@ class WorkflowChecks(unittest.TestCase):
             proc, outputs = self._run_push_fragment(prod, fragment)
             self.assertEqual(proc.returncode, 0, proc.stderr + proc.stdout)
             self.assertEqual(outputs["producer_sha"], base)
+            self.assertNotIn("drift_commit", outputs)
+
+    def test_health_only_drift_binds_report_to_pushed_health_without_dispatch(self):
+        workflow = WORKFLOW.read_text(encoding="utf-8")
+        with tempfile.TemporaryDirectory() as tmp:
+            origin, base, repos = self._setup_repos(tmp)
+            prod = repos["producer"]
+            path = prod / "catalog" / "health.json"
+            health = json.loads(path.read_text(encoding="utf-8"))
+            health["sourceHealth"] = {"a": {"status": "fallback", "drift": {
+                "kind": "default-branch", "expected": "main", "observed": "trunk",
+            }}}
+            path.write_text(json.dumps(health), encoding="utf-8")
+            proc, outputs = self._run_push_fragment(prod, self._push_fragment(workflow))
+            self.assertEqual(proc.returncode, 0, proc.stderr + proc.stdout)
+            head = git(origin, "rev-parse", "main").stdout.strip()
+            self.assertNotEqual(head, base)
+            self.assertEqual(outputs["drift_commit"], head)
+            self.assertEqual(outputs["producer_sha"], base)
+            self.assertEqual(outputs["changed"], "false")
+        build, report = workflow.split("  report-source-drift:", 1)
+        self.assertIn("--previous-health catalog/health.json", build)
+        self.assertNotIn("issues: write", build)
+        self.assertIn("github.repository == 'KolaFlow/catalog'", report)
+        self.assertIn("github.ref == 'refs/heads/main'", report)
+        self.assertIn("ref: ${{ needs.sync.outputs.drift_commit }}", report)
+        self.assertIn("issues: write", report)
+        self.assertNotIn("contents: write", report)
 
     def test_push_retry_aborts_when_upstream_dist_advanced(self):
         fragment = self._push_fragment(WORKFLOW.read_text(encoding="utf-8"))

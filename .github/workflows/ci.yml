@@ -27,3 +27,5 @@ jobs:
         run: go test ./...
       - name: go build
         run: go build -o /tmp/feeds ./cmd/feeds
+      - name: 校验目录发布和补证流程
+        run: python3 -B -m unittest discover -s tests -p 'test_*.py'

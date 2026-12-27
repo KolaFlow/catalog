@@ -402,6 +402,7 @@ func catalogSyncRun(args []string) error {
 		sources := flags.String("sources", "catalog/sources.json", "来源清单")
 		outDir := flags.String("out", "", "输出目录（必填）")
 		prevDir := flags.String("previous-dir", "", "上一版快照目录（用于单源失败回退）")
+		prevHealth := flags.String("previous-health", "", "上一次健康记录，启用来源分支与新增路径检查")
 		cacheFile := flags.String("cache-file", "", "增量 blob 缓存 JSON")
 		metaOut := flags.String("meta-out", "", "输出分节指纹与外链脚本 URL JSON")
 		tokenEnv := flags.String("token-env", "GITHUB_TOKEN", "读取 GitHub Token 的环境变量名")
@@ -418,15 +419,16 @@ func catalogSyncRun(args []string) error {
 			token = os.Getenv(*tokenEnv)
 		}
 		idx, err := catalogsync.BuildSnapshot(catalogsync.BuildOptions{
-			TaxonomyPath: *taxonomy,
-			SourcesPath:  *sources,
-			OutDir:       *outDir,
-			PreviousDir:  *prevDir,
-			CacheFile:    *cacheFile,
-			MetaOut:      *metaOut,
-			Token:        token,
-			Workers:      *workers,
-			Verbose:      *verbose,
+			PreviousHealth: *prevHealth,
+			TaxonomyPath:   *taxonomy,
+			SourcesPath:    *sources,
+			OutDir:         *outDir,
+			PreviousDir:    *prevDir,
+			CacheFile:      *cacheFile,
+			MetaOut:        *metaOut,
+			Token:          token,
+			Workers:        *workers,
+			Verbose:        *verbose,
 		})
 		if err != nil {
 			return err

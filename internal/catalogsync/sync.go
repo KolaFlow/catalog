@@ -624,6 +624,7 @@ func globMatch(pattern, name string) bool {
 
 // GitHubClient fetches repository trees and blobs with retry.
 type GitHubClient struct {
+	watches    map[string]*sourceWatch
 	Token      string
 	Client     *http.Client
 	GraphQLURL string
@@ -675,7 +676,13 @@ func (g *GitHubClient) getJSON(endpoint string) (map[string]any, error) {
 
 func (g *GitHubClient) getTree(repo, branch string) (map[string]any, error) {
 	u := fmt.Sprintf("https://api.github.com/repos/%s/git/trees/%s?recursive=1", repo, url.PathEscape(branch))
-	return g.getJSON(u)
+	doc, err := g.getJSON(u)
+	if err == nil {
+		if truncated, ok := doc["truncated"]; ok && truncated != false {
+			return nil, fmt.Errorf("incomplete source tree")
+		}
+	}
+	return doc, err
 }
 
 func (g *GitHubClient) getBlobText(repo, sha string) (string, error) {
@@ -698,18 +705,19 @@ func (g *GitHubClient) getBlobText(repo, sha string) (string, error) {
 
 // BuildOptions configures BuildSnapshot.
 type BuildOptions struct {
-	TaxonomyPath  string
-	SourcesPath   string
-	OutDir        string
-	PreviousDir   string
-	CacheFile     string
-	MetaOut       string
-	Token         string
-	GraphQLURL    string
-	Workers       int
-	Verbose       bool
-	Client        *http.Client
-	ReleaseClient *ReleaseClient
+	PreviousHealth string
+	TaxonomyPath   string
+	SourcesPath    string
+	OutDir         string
+	PreviousDir    string
+	CacheFile      string
+	MetaOut        string
+	Token          string
+	GraphQLURL     string
+	Workers        int
+	Verbose        bool
+	Client         *http.Client
+	ReleaseClient  *ReleaseClient
 }
 
 func encodeShardRows(sourceID string, rows [][]any) ([]byte, error) {
@@ -914,6 +922,10 @@ func BuildSnapshot(opts BuildOptions) (*IndexDoc, error) {
 		graphqlURL = "https://api.github.com/graphql"
 	}
 	gh := &GitHubClient{Token: opts.Token, Client: opts.Client, GraphQLURL: graphqlURL}
+	gh.watches, err = loadWatches(gh, srcDoc.Sources, opts.PreviousHealth)
+	if err != nil {
+		return nil, err
+	}
 	relClient := opts.ReleaseClient
 	if relClient == nil {
 		relClient = &ReleaseClient{Token: opts.Token, HTTPClient: opts.Client}
@@ -961,16 +973,22 @@ func BuildSnapshot(opts BuildOptions) (*IndexDoc, error) {
 		default:
 			continue
 		}
+		watch := gh.watches[cfg.SourceID]
 		if fetchErr != nil || len(records) < cfg.MinModules {
 			reason := "below minModules"
 			if fetchErr != nil {
 				reason = fetchErr.Error()
 			}
 			prevMetas, prevRaws := loadPreviousShards(opts.PreviousDir, cfg.SourceID)
-			if len(prevMetas) == 0 {
-				// A previously unseen source is isolated rather than preventing healthy releases.
+			// A source ID can survive a registry change. Do not attach old URLs
+			// to a new repository, branch or narrower path policy.
+			if len(prevMetas) == 0 || (cfg.Adapter == "github-repo" && !canReuseShards(cfg, prevRaws)) {
+				if len(prevMetas) != 0 {
+					reason = "prior modules outside current source scope: " + reason
+				}
 				isolatedSources = append(isolatedSources, cfg.SourceID)
 				sourceHealth[cfg.SourceID] = map[string]any{"status": "isolated", "lastCheckedAt": now, "reason": reason}
+				watch.attach(sourceHealth[cfg.SourceID], cfg)
 				continue
 			}
 			if opts.Verbose {
@@ -978,6 +996,7 @@ func BuildSnapshot(opts BuildOptions) (*IndexDoc, error) {
 			}
 			fallbackSources = append(fallbackSources, cfg.SourceID)
 			sourceHealth[cfg.SourceID] = map[string]any{"status": "fallback", "lastCheckedAt": now, "reason": reason}
+			watch.attach(sourceHealth[cfg.SourceID], cfg)
 			if heads, ok := previousHeads[cfg.SourceID]; ok {
 				blobHeads[cfg.SourceID] = heads
 			}
@@ -1070,6 +1089,7 @@ func BuildSnapshot(opts BuildOptions) (*IndexDoc, error) {
 		}
 		inputs[cfg.SourceID] = ref
 		sourceHealth[cfg.SourceID] = map[string]any{"status": "ok", "lastCheckedAt": now, "lastSuccessAt": now, "sourceHead": ref}
+		watch.attach(sourceHealth[cfg.SourceID], cfg)
 		totalModules += len(clean)
 
 		// Collect pure-metadata section hashes & script URLs.
@@ -1283,6 +1303,10 @@ func fetchReleaseSource(ctx context.Context, client *ReleaseClient, cfg SourceCo
 }
 
 func fetchSource(gh *GitHubClient, cfg SourceConfig, fetchedAt string, cache BlobCache, workers int) ([]map[string]any, string, error) {
+	watch := gh.watches[cfg.SourceID]
+	if err := watch.checkBranch(); err != nil {
+		return nil, "", err
+	}
 	treeDoc, err := gh.getTree(cfg.Repo, cfg.Branch)
 	if err != nil {
 		return nil, "", err
@@ -1292,7 +1316,13 @@ func fetchSource(gh *GitHubClient, cfg SourceConfig, fetchedAt string, cache Blo
 		return nil, "", fmt.Errorf("missing tree list for %s", cfg.Repo)
 	}
 	ref, _ := treeDoc["sha"].(string)
+	if err := watch.checkPaths(gh, cfg, ref, rawTree); err != nil {
+		return nil, "", err
+	}
 	if ref == "" {
+		if watch != nil {
+			return nil, "", fmt.Errorf("missing source tree identity")
+		}
 		ref = cfg.Branch
 	}
 

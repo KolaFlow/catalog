@@ -24,6 +24,8 @@ jobs:
     name: 生成并校验分片目录索引
     runs-on: ubuntu-26.04
     timeout-minutes: 20
+    outputs:
+      drift_commit: ${{ steps.publish.outputs.drift_commit }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: ./.github/actions/setup-cached-go
@@ -54,6 +56,7 @@ jobs:
             catalog-sync build
             --taxonomy catalog/taxonomy.json
             --sources catalog/sources.json
+            --previous-health catalog/health.json
             --cache-file "${RUNNER_TEMP}/catalog-cache/blob-cache.json"
             --meta-out "$META"
             --workers 12
@@ -126,6 +129,11 @@ jobs:
           fi
           jq -n --slurpfile status "$OUT/status.json" --slurpfile audit "$OUT/catalog-audit.json" --slurpfile dead "$OUT/dead-links.json" \
             '{schemaVersion:1,status:$status[0],sourceHealth:($audit[0].sourceHealth // {}),deadUrls:($dead[0].deadUrls // [])}' > catalog/health.json
+          # Leave room for the observation commit added by the Worker (256 KiB limit).
+          if [ "$(wc -c < catalog/health.json)" -gt 261120 ]; then
+            echo "::error::Source health exceeds the consumer limit"
+            exit 1
+          fi
           changed=true
           if [ -f catalog/dist/producer-manifest.json ] && [ -f catalog/dist/semantic-digest.txt ] && jq -e '.files["status.json"] and .files["dead-links.json"]' catalog/dist/producer-manifest.json >/dev/null && cmp -s "$OUT/semantic-digest.txt" catalog/dist/semantic-digest.txt; then
             changed=false
@@ -169,6 +177,10 @@ jobs:
               echo "::error::连续三次推送 catalog 更新失败"
               exit 1
             fi
+          fi
+          # Bind review evidence to the published health commit, even on a business no-op.
+          if jq -e 'any(.sourceHealth[]?; (.status == "fallback" or .status == "isolated") and .drift != null)' catalog/health.json >/dev/null; then
+            echo "drift_commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
           fi
           echo "changed=$changed" >> "$GITHUB_OUTPUT"
           echo "producer_sha=$(git log -1 --format=%H -- catalog/dist/producer-manifest.json)" >> "$GITHUB_OUTPUT"
@@ -285,3 +297,24 @@ jobs:
           path: ${{ runner.temp }}/catalog-snapshot
           if-no-files-found: error
           retention-days: 7
+
+  report-source-drift:
+    name: 为已隔离的来源变更归并补证工单
+    needs: sync
+    if: >-
+      !cancelled() && github.repository == 'KolaFlow/catalog' &&
+      github.ref == 'refs/heads/main' && needs.sync.outputs.drift_commit != ''
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ needs.sync.outputs.drift_commit }}
+          persist-credentials: false
+      - name: 查重后在本仓开单
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/report_source_drift.py catalog/health.json
