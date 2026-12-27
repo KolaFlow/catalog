@@ -239,7 +239,14 @@
       "status": "active"
     }
   ],
-  "tombstones": [],
+  "tombstones": [
+    {
+      "moduleId": "blankmagic:module--block--advertisingplus",
+      "reason": "上游删除实证：raw 地址返回 404，作者仓 blankmagic/Surge 的 module/block/ 目录现仅存 TikTok.sgmodule 与 Youtube.sgmodule（2026-12-27 GitHub API 核验）；多源同步自 2026-12-23 起未再观测到该模块，源 blankmagic 其余 14 条模块均正常在册。",
+      "revokedAt": "2026-12-23",
+      "noResurrect": true
+    }
+  ],
   "sourceRetirements": [],
   "normalizedCandidates": []
 }
