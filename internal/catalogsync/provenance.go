@@ -98,7 +98,7 @@ func validateEvidenceURLs(scope string, urls []string) error {
 			return fmt.Errorf("%s: evidenceUrls[%d] must use https:// scheme", scope, i)
 		}
 		parsed, err := url.ParseRequestURI(raw)
-		if err != nil || parsed.Scheme != "https" || parsed.Host == "" {
+		if err != nil || parsed.Scheme != "https" || parsed.Host == "" || parsed.Hostname() == "" {
 			return fmt.Errorf("%s: evidenceUrls[%d] is not a valid https:// URL", scope, i)
 		}
 		if _, dup := seen[raw]; dup {

@@ -67,8 +67,8 @@ func TestRealCatalogProvenanceValid(t *testing.T) {
 			}
 		}
 	}
-	if heldOverrides < 34 {
-		t.Fatalf("expected at least 34 converted-hold overrides, got %d", heldOverrides)
+	if heldOverrides < 33 {
+		t.Fatalf("expected at least 33 converted-hold overrides, got %d", heldOverrides)
 	}
 	isHeld := func(modID string) bool {
 		if entry, ok := prov.ModuleOverrides[modID]; ok {
@@ -79,6 +79,9 @@ func TestRealCatalogProvenanceValid(t *testing.T) {
 		return ok
 	}
 	for _, a := range aliases.Aliases {
+		if a.Status != "active" {
+			continue
+		}
 		if isHeld(a.OldID) {
 			t.Fatalf("active alias oldId %q collides with converted-hold", a.OldID)
 		}
@@ -271,6 +274,15 @@ func TestValidateProvenanceRejectsInvalidCases(t *testing.T) {
 			mutate: func(d *ProvenanceDoc) {
 				e := d.Sources["beta"]
 				e.EvidenceURLs = []string{"https:///only-path"}
+				d.ModuleOverrides["beta:mod1"] = e
+			},
+			want: "valid https:// URL",
+		},
+		{
+			name: "evidenceUrls empty hostname with port",
+			mutate: func(d *ProvenanceDoc) {
+				e := d.Sources["beta"]
+				e.EvidenceURLs = []string{"https://:443/only-port"}
 				d.ModuleOverrides["beta:mod1"] = e
 			},
 			want: "valid https:// URL",

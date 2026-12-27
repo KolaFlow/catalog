@@ -185,7 +185,7 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "B5-A4 首批全量核验（89 条）：23 条已证 QX/Loon/Stash 移植标 converted-hold 并附原格式证据，17 条回链原作者直源（xream/Maasea/app2smile/NobyDa/ClydeTime/zqzess），余 49 条因上游主分支清空/404 或原格式待核保留 aggregate/unknown"
+      "decisionBasis": "B5-A4 首批全量核验（89 条）：22 条已证 QX/Loon/Stash 移植标 converted-hold 并附原格式证据，17 条回链原作者直源（xream/Maasea/app2smile/NobyDa/ClydeTime/zqzess），1 条（webadblock）因上游配置 404 保守留作 aggregate/unknown，余 49 条待核保留 aggregate"
     },
     "zqzess": {
       "provenanceStatus": "aggregate",
@@ -1226,9 +1226,9 @@
       "provenanceStatus": "aggregate",
       "formatOrigin": "native-surge",
       "license": {
-        "spdx": "NONE",
+        "spdx": "GPL-3.0",
         "source": "https://github.com/NobyDa/Script",
-        "note": "聚合仓引用 NobyDa/Script 原生 Surge 脚本；不新增重复源"
+        "note": "上游 NobyDa/Script 声明 GPL-3.0；仅标注不作门槛"
       },
       "riskTags": [
         "mitm",
@@ -1291,9 +1291,9 @@
       "provenanceStatus": "aggregate",
       "formatOrigin": "native-surge",
       "license": {
-        "spdx": "MIT",
+        "spdx": "Apache-2.0",
         "source": "https://github.com/Maasea/sgmodule",
-        "note": "上游 Maasea/sgmodule 声明 MIT；仅标注不作门槛"
+        "note": "上游 Maasea/sgmodule 声明 Apache-2.0；仅标注不作门槛"
       },
       "riskTags": [
         "mitm",
@@ -1394,22 +1394,18 @@
       "decisionBasis": "模块 #!homepage 指向 app2smile/rules 的 tieba.sgmodule（已收录直源 app2smile）"
     },
     "blackspacee:module--adblock--webadblock": {
-      "provenanceStatus": "converted-hold",
-      "formatOrigin": "converted",
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "unknown",
       "license": {
         "spdx": "NONE",
         "source": "https://github.com/ddgksf2013/Rewrite",
-        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+        "note": "未声明开源许可；上游 Html/WebAdBlock.conf 现返回 404，adguard.js 无 QX 格式头"
       },
       "riskTags": [
         "mitm",
         "script"
       ],
-      "decisionBasis": "模块 #!homepage 指向 ddgksf2013/Rewrite QX 配置 Html/WebAdBlock.conf 并引用其脚本 adguard.js，属 QX 移植模块",
-      "evidenceUrls": [
-        "https://github.com/ddgksf2013/Rewrite",
-        "https://github.com/ddgksf2013/Scripts/blob/master/adguard.js"
-      ]
+      "decisionBasis": "模块 #!homepage 指向的 ddgksf2013/Rewrite Html/WebAdBlock.conf 返回 404 且引用脚本 adguard.js 无 QX 格式头，保守留为 aggregate/unknown 待补证"
     },
     "blackspacee:module--adblock--xianyu": {
       "provenanceStatus": "converted-hold",
@@ -1447,9 +1443,9 @@
       "provenanceStatus": "aggregate",
       "formatOrigin": "native-surge",
       "license": {
-        "spdx": "MIT",
+        "spdx": "Apache-2.0",
         "source": "https://github.com/Maasea/sgmodule",
-        "note": "上游 Maasea/sgmodule 声明 MIT；仅标注不作门槛"
+        "note": "上游 Maasea/sgmodule 声明 Apache-2.0；仅标注不作门槛"
       },
       "riskTags": [
         "mitm",
@@ -1495,9 +1491,9 @@
       "provenanceStatus": "aggregate",
       "formatOrigin": "native-surge",
       "license": {
-        "spdx": "NONE",
+        "spdx": "GPL-3.0",
         "source": "https://github.com/NobyDa/Script",
-        "note": "引用原作者 NobyDa/Script；仅标注不作门槛"
+        "note": "上游 NobyDa/Script 声明 GPL-3.0；仅标注不作门槛"
       },
       "riskTags": [
         "mitm",
@@ -1526,9 +1522,9 @@
       "provenanceStatus": "aggregate",
       "formatOrigin": "native-surge",
       "license": {
-        "spdx": "NONE",
+        "spdx": "GPL-3.0",
         "source": "https://github.com/NobyDa/Script",
-        "note": "引用原作者 NobyDa/Script；仅标注不作门槛"
+        "note": "上游 NobyDa/Script 声明 GPL-3.0；仅标注不作门槛"
       },
       "riskTags": [
         "mitm",
@@ -1656,7 +1652,7 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "模块 #!openUrl 指向 app2smile/rules/plugin/spotify.plugin 且上游无 spotify.sgmodule，属 Loon 插件移植模块（已回链原作者 app2smile）",
+      "decisionBasis": "模块 #!openUrl 指向 app2smile/rules/plugin/spotify.plugin（上游有 module/spotify.module 但无 spotify.sgmodule），属 Loon 插件移植模块（已回链原作者 app2smile）",
       "evidenceUrls": [
         "https://github.com/app2smile/rules/blob/master/plugin/spotify.plugin"
       ]
@@ -1794,9 +1790,9 @@
       "provenanceStatus": "aggregate",
       "formatOrigin": "native-surge",
       "license": {
-        "spdx": "NONE",
+        "spdx": "GPL-3.0",
         "source": "https://github.com/NobyDa/Script",
-        "note": "引用原作者 NobyDa/Script；仅标注不作门槛"
+        "note": "上游 NobyDa/Script 声明 GPL-3.0；仅标注不作门槛"
       },
       "riskTags": [
         "script"
@@ -1857,8 +1853,7 @@
         "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
       },
       "riskTags": [
-        "script",
-        "unlock"
+        "script"
       ],
       "decisionBasis": "引用 VirgilClyne/Cloudflare 与自建脚本，归源原作者 VirgilClyne"
     },
@@ -1914,6 +1909,7 @@
         "note": "上游 NSRingo/TestFlight 声明 Apache-2.0；仅标注不作门槛"
       },
       "riskTags": [
+        "credential",
         "mitm",
         "script"
       ],
@@ -2023,9 +2019,9 @@
       "provenanceStatus": "aggregate",
       "formatOrigin": "native-surge",
       "license": {
-        "spdx": "GPL-3.0",
+        "spdx": "AGPL-3.0",
         "source": "https://github.com/sub-store-org/Sub-Store",
-        "note": "引用 Peng-YM/Sub-Store（现组织 sub-store-org/Sub-Store）；仅标注不作门槛"
+        "note": "上游 sub-store-org/Sub-Store 声明 AGPL-3.0；仅标注不作门槛"
       },
       "riskTags": [
         "script"
@@ -2036,9 +2032,9 @@
       "provenanceStatus": "aggregate",
       "formatOrigin": "native-surge",
       "license": {
-        "spdx": "GPL-3.0",
+        "spdx": "AGPL-3.0",
         "source": "https://github.com/sub-store-org/Sub-Store",
-        "note": "引用 Peng-YM/Sub-Store（现组织 sub-store-org/Sub-Store）；仅标注不作门槛"
+        "note": "上游 sub-store-org/Sub-Store 声明 AGPL-3.0；仅标注不作门槛"
       },
       "riskTags": [
         "script"
@@ -2049,9 +2045,9 @@
       "provenanceStatus": "aggregate",
       "formatOrigin": "native-surge",
       "license": {
-        "spdx": "GPL-3.0",
+        "spdx": "AGPL-3.0",
         "source": "https://github.com/sub-store-org/Sub-Store",
-        "note": "引用 Peng-YM/Sub-Store（现组织 sub-store-org/Sub-Store）；仅标注不作门槛"
+        "note": "上游 sub-store-org/Sub-Store 声明 AGPL-3.0；仅标注不作门槛"
       },
       "riskTags": [
         "script"
@@ -2062,9 +2058,9 @@
       "provenanceStatus": "aggregate",
       "formatOrigin": "native-surge",
       "license": {
-        "spdx": "GPL-3.0",
+        "spdx": "AGPL-3.0",
         "source": "https://github.com/sub-store-org/Sub-Store",
-        "note": "引用 sub-store-org/Sub-Store；仅标注不作门槛"
+        "note": "上游 sub-store-org/Sub-Store 声明 AGPL-3.0；仅标注不作门槛"
       },
       "riskTags": [
         "mitm",
@@ -2078,7 +2074,7 @@
       "license": {
         "spdx": "NONE",
         "source": "https://github.com/NobyDa/Script",
-        "note": "引用原作者 NobyDa/Script；仅标注不作门槛"
+        "note": "混合引用 NobyDa/Script（GPL-3.0）与 blackmatrix7；多上游混合许可不强行归并，标 NONE 仅作标注"
       },
       "riskTags": [
         "mitm",
@@ -2090,9 +2086,9 @@
       "provenanceStatus": "aggregate",
       "formatOrigin": "native-surge",
       "license": {
-        "spdx": "NONE",
+        "spdx": "GPL-3.0",
         "source": "https://github.com/NobyDa/Script",
-        "note": "引用原作者 NobyDa/Script；仅标注不作门槛"
+        "note": "上游 NobyDa/Script 声明 GPL-3.0；仅标注不作门槛"
       },
       "riskTags": [
         "mitm",
@@ -2138,6 +2134,7 @@
         "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
       },
       "riskTags": [
+        "credential",
         "mitm",
         "script",
         "unlock"
@@ -2299,7 +2296,7 @@
       "license": {
         "spdx": "NONE",
         "source": "https://github.com/NobyDa/Script",
-        "note": "混合引用 NobyDa/Script 与 yichahucha/surge；仅标注不作门槛"
+        "note": "混合引用 NobyDa/Script（GPL-3.0）与 yichahucha/surge；多上游混合许可不强行归并，标 NONE 仅作标注"
       },
       "riskTags": [
         "mitm",
@@ -2311,9 +2308,9 @@
       "provenanceStatus": "aggregate",
       "formatOrigin": "native-surge",
       "license": {
-        "spdx": "NONE",
+        "spdx": "GPL-3.0",
         "source": "https://github.com/NobyDa/Script",
-        "note": "引用原作者 NobyDa/Script；仅标注不作门槛"
+        "note": "上游 NobyDa/Script 声明 GPL-3.0；仅标注不作门槛"
       },
       "riskTags": [
         "mitm",
@@ -2327,7 +2324,7 @@
       "license": {
         "spdx": "NONE",
         "source": "https://github.com/NobyDa/Script",
-        "note": "混合引用 NobyDa/Script 与 blackmatrix7；仅标注不作门槛"
+        "note": "混合引用 NobyDa/Script（GPL-3.0）与 blackmatrix7；多上游混合许可不强行归并，标 NONE 仅作标注"
       },
       "riskTags": [
         "mitm",
@@ -2339,9 +2336,9 @@
       "provenanceStatus": "aggregate",
       "formatOrigin": "native-surge",
       "license": {
-        "spdx": "MIT",
+        "spdx": "NONE",
         "source": "https://github.com/app2smile/rules",
-        "note": "混合引用 app2smile/rules 与 NobyDa/Script；仅标注不作门槛"
+        "note": "混合引用 app2smile/rules（MIT）与 NobyDa/Script（GPL-3.0）；多上游混合许可不强行归并，标 NONE 仅作标注"
       },
       "riskTags": [
         "mitm",
@@ -2353,9 +2350,9 @@
       "provenanceStatus": "aggregate",
       "formatOrigin": "native-surge",
       "license": {
-        "spdx": "NONE",
+        "spdx": "GPL-3.0",
         "source": "https://github.com/NobyDa/Script",
-        "note": "引用原作者 NobyDa/Script；仅标注不作门槛"
+        "note": "上游 NobyDa/Script 声明 GPL-3.0；仅标注不作门槛"
       },
       "riskTags": [
         "script"
@@ -2366,9 +2363,9 @@
       "provenanceStatus": "aggregate",
       "formatOrigin": "native-surge",
       "license": {
-        "spdx": "NONE",
+        "spdx": "GPL-3.0",
         "source": "https://github.com/NobyDa/Script",
-        "note": "引用原作者 NobyDa/Script；仅标注不作门槛"
+        "note": "上游 NobyDa/Script 声明 GPL-3.0；仅标注不作门槛"
       },
       "riskTags": [
         "mitm",
@@ -2383,7 +2380,7 @@
       "license": {
         "spdx": "NONE",
         "source": "https://github.com/chavyleung/scripts",
-        "note": "混合引用 NobyDa/Script、chavyleung/scripts、Peng-YM/QuanX 与 GoodHolidays；仅标注不作门槛"
+        "note": "混合引用 NobyDa/Script（GPL-3.0）、chavyleung/scripts（GPL-3.0）、Peng-YM/QuanX 与 GoodHolidays；多上游混合许可标 NONE 仅作标注"
       },
       "riskTags": [
         "cookie",
@@ -2398,7 +2395,7 @@
       "license": {
         "spdx": "NONE",
         "source": "https://github.com/NobyDa/Script",
-        "note": "混合引用 NobyDa/Script 与 yichahucha/surge；仅标注不作门槛"
+        "note": "混合引用 NobyDa/Script（GPL-3.0）与 yichahucha/surge；多上游混合许可不强行归并，标 NONE 仅作标注"
       },
       "riskTags": [
         "mitm",

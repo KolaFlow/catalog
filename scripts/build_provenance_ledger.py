@@ -58,12 +58,18 @@ def _validate_evidence_urls(scope: str, urls: Any) -> None:
     for i, raw in enumerate(urls):
         if not isinstance(raw, str) or not raw or raw.strip() != raw:
             raise ValueError(f"{scope}: evidenceUrls[{i}] must be a trimmed non-empty string")
+        if any(ord(ch) < 0x20 or ord(ch) == 0x7F for ch in raw):
+            raise ValueError(f"{scope}: evidenceUrls[{i}] must not contain control characters")
         if len(raw.split()) != 1:
             raise ValueError(f"{scope}: evidenceUrls[{i}] must not contain whitespace")
         if not raw.startswith("https://"):
             raise ValueError(f"{scope}: evidenceUrls[{i}] must use https:// scheme")
         parsed = urlparse(raw)
-        if parsed.scheme != "https" or not parsed.netloc:
+        try:
+            _ = parsed.port
+        except ValueError as exc:
+            raise ValueError(f"{scope}: evidenceUrls[{i}] is not a valid https:// URL") from exc
+        if parsed.scheme != "https" or not parsed.netloc or not parsed.hostname:
             raise ValueError(f"{scope}: evidenceUrls[{i}] is not a valid https:// URL")
         if raw in seen:
             raise ValueError(f"{scope}: duplicate evidenceUrls entry {raw!r}")
@@ -255,6 +261,7 @@ def export_converted_hold(ledger: dict[str, Any]) -> dict[str, Any]:
                 "evidenceUrls": list(mod.get("evidenceUrls") or []),
             }
         )
+    items.sort(key=lambda item: item["moduleId"])
     return {
         "schemaVersion": SCHEMA_VERSION,
         "baselineCommit": ledger["baselineCommit"],
@@ -273,17 +280,21 @@ def main() -> None:
     parser.add_argument("--sources", type=Path, default=repo_root / "catalog" / "sources.json")
     parser.add_argument("--provenance", type=Path, default=repo_root / "catalog" / "provenance.json")
     parser.add_argument("--dist-dir", type=Path, default=repo_root / "catalog" / "dist")
-    parser.add_argument("--out", type=Path, default=repo_root / "catalog" / "provenance-ledger.json")
+    parser.add_argument("--out", type=Path, default=None, help="Output path for full ledger JSON (defaults to catalog/provenance-ledger.json when --export-converted-hold is omitted)")
     parser.add_argument("--export-converted-hold", type=Path, default=None)
     parser.add_argument("--baseline-commit", type=str, default="")
     args = parser.parse_args()
 
     baseline = args.baseline_commit.strip() or _git_head(repo_root)
     ledger = build_ledger(args.sources, args.provenance, args.dist_dir, baseline)
-    args.out.parent.mkdir(parents=True, exist_ok=True)
-    with args.out.open("w", encoding="utf-8") as f:
-        json.dump(ledger, f, ensure_ascii=False, indent=2)
-        f.write("\n")
+    out_path = args.out
+    if out_path is None and args.export_converted_hold is None:
+        out_path = repo_root / "catalog" / "provenance-ledger.json"
+    if out_path is not None:
+        out_path.parent.mkdir(parents=True, exist_ok=True)
+        with out_path.open("w", encoding="utf-8") as f:
+            json.dump(ledger, f, ensure_ascii=False, indent=2)
+            f.write("\n")
     if args.export_converted_hold is not None:
         args.export_converted_hold.parent.mkdir(parents=True, exist_ok=True)
         with args.export_converted_hold.open("w", encoding="utf-8") as f:

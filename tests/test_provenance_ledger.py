@@ -141,6 +141,9 @@ class TestProvenanceLedger(unittest.TestCase):
             ("non-https url", {**base, "evidenceUrls": ["http://example.com/a.plugin"]}, "https://"),
             ("duplicate url", {**base, "evidenceUrls": ["https://example.com/a.plugin", "https://example.com/a.plugin"]}, "duplicate"),
             ("whitespace url", {**base, "evidenceUrls": ["https://example.com/a plugin"]}, "whitespace"),
+            ("control char url", {**base, "evidenceUrls": ["https://example.com/a\x00plugin"]}, "control"),
+            ("empty hostname url", {**base, "evidenceUrls": ["https://:443/a.plugin"]}, "valid https:// URL"),
+            ("invalid port url", {**base, "evidenceUrls": ["https://example.com:abc/a.plugin"]}, "valid https:// URL"),
         ]
         for label, payload, want in cases:
             with self.subTest(label=label):
@@ -171,6 +174,18 @@ class TestProvenanceLedger(unittest.TestCase):
             on_disk["totalSources"],
         )
 
+        # Verify converted-hold floor on provenance.json overrides (resilient if upstream drops a module).
+        prov_doc = json.loads(provenance_path.read_text(encoding="utf-8"))
+        held_overrides = [
+            (mid, entry)
+            for mid, entry in prov_doc["moduleOverrides"].items()
+            if entry["provenanceStatus"] == "converted-hold"
+        ]
+        self.assertGreaterEqual(len(held_overrides), 33)
+        for mid, entry in held_overrides:
+            self.assertEqual(entry["formatOrigin"], "converted", mid)
+            self.assertTrue(entry.get("evidenceUrls"), f"{mid} missing evidenceUrls")
+
         # Always rebuild against live sources/provenance/dist to verify schema & internal invariants.
         rebuilt = bpl.build_ledger(
             sources_path,
@@ -191,7 +206,6 @@ class TestProvenanceLedger(unittest.TestCase):
         )
         exported = bpl.export_converted_hold(rebuilt)
         self.assertEqual(rebuilt["convertedHoldCount"], exported["convertedHoldCount"])
-        self.assertGreaterEqual(rebuilt["convertedHoldCount"], 34)
         for item in exported["items"]:
             self.assertTrue(item["evidenceUrls"], f"{item['moduleId']} missing evidenceUrls")
 
