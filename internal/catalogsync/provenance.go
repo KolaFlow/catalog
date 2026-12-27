@@ -3,6 +3,7 @@ package catalogsync
 import (
 	"encoding/json"
 	"fmt"
+	"net/url"
 	"os"
 	"slices"
 	"sort"
@@ -61,6 +62,7 @@ type ProvenanceEntry struct {
 	License          LicenseAnnotation `json:"license"`
 	RiskTags         []string          `json:"riskTags"`
 	DecisionBasis    string            `json:"decisionBasis"`
+	EvidenceURLs     []string          `json:"evidenceUrls,omitempty"`
 }
 
 // ProvenanceDoc is the top-level structure of catalog/provenance.json.
@@ -81,6 +83,30 @@ func LoadProvenance(path string) (*ProvenanceDoc, error) {
 		return nil, fmt.Errorf("parse provenance %s: %w", path, err)
 	}
 	return &doc, nil
+}
+
+func validateEvidenceURLs(scope string, urls []string) error {
+	seen := make(map[string]struct{}, len(urls))
+	for i, raw := range urls {
+		if raw == "" || strings.TrimSpace(raw) != raw {
+			return fmt.Errorf("%s: evidenceUrls[%d] must be trimmed and non-empty", scope, i)
+		}
+		if len(strings.Fields(raw)) != 1 {
+			return fmt.Errorf("%s: evidenceUrls[%d] must not contain whitespace", scope, i)
+		}
+		if !strings.HasPrefix(raw, "https://") {
+			return fmt.Errorf("%s: evidenceUrls[%d] must use https:// scheme", scope, i)
+		}
+		parsed, err := url.ParseRequestURI(raw)
+		if err != nil || parsed.Scheme != "https" || parsed.Host == "" {
+			return fmt.Errorf("%s: evidenceUrls[%d] is not a valid https:// URL", scope, i)
+		}
+		if _, dup := seen[raw]; dup {
+			return fmt.Errorf("%s: duplicate evidenceUrls entry %q", scope, raw)
+		}
+		seen[raw] = struct{}{}
+	}
+	return nil
 }
 
 func validateProvenanceEntry(scope string, entry ProvenanceEntry, expectedSPDX string) error {
@@ -111,6 +137,17 @@ func validateProvenanceEntry(scope string, entry ProvenanceEntry, expectedSPDX s
 	}
 	if strings.TrimSpace(entry.DecisionBasis) == "" {
 		return fmt.Errorf("%s: decisionBasis must be non-empty", scope)
+	}
+	if err := validateEvidenceURLs(scope, entry.EvidenceURLs); err != nil {
+		return err
+	}
+	if entry.ProvenanceStatus == "converted-hold" {
+		if entry.FormatOrigin != "converted" {
+			return fmt.Errorf("%s: converted-hold requires formatOrigin \"converted\" (got %q)", scope, entry.FormatOrigin)
+		}
+		if len(entry.EvidenceURLs) == 0 {
+			return fmt.Errorf("%s: converted-hold requires non-empty evidenceUrls", scope)
+		}
 	}
 	return nil
 }
