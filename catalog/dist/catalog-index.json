@@ -43,10 +43,10 @@
       "order": 6
     }
   ],
-  "generatedAt": "2026-12-27T14:45:57Z",
+  "generatedAt": "2026-12-27T15:40:36Z",
   "inputs": {
     "52lxcloud-scriptkit": "ad5df96b198281a5405c832a20cc6f04c7bda572",
-    "aioneas-surge": "80205fe8c29d0e481f348c7921355d147704ed87",
+    "aioneas-surge": "46c72cfd77ccbade0f7f23a958d7a08cecabd89a",
     "androidcn": "1c87a234bac818a73635e56358861d0f5d607eee",
     "anyehttp": "5bf08fcef6bd1232202f79a8686a8404a54f5350",
     "aoang": "a57dccbf14a0a10f33fa7e95ef5bb3d2af04a6f0",
@@ -61,7 +61,7 @@
     "cc63": "8b8efeaa8864c32659e6d1c540234c9c1edef1c7",
     "chavyleung-scripts": "66140b44be9cfbecabfa96e6a24c65d60b88c73a",
     "cyberenchanter": "a0ea6196568a188b5c5d5e08135ea829eb8e6de3",
-    "deezertidal": "bc7825eb5d95018b44027117f1b8e60bed91c492",
+    "deezertidal": "f32291b2af6925047978abeefae2da8fd2724b46",
     "dualsubs-netflix": "789e861e2b51bbfe1fd50b983afd0611674df36f",
     "dualsubs-spotify": "aff5eb7d29f6dbef53fa03f4fcd68aedbf04c8ab",
     "dualsubs-universal": "4c51b939857ba866253fa9f9a538e3b4af699992",
@@ -437,7 +437,7 @@
       "name": "Aioneas",
       "sha256": "db29e2b300d024bff4b4ea3bd047cd0ccbab48f27d1a0a386d9791e0e81b9307",
       "sourceId": "aioneas-surge",
-      "sourceRef": "80205fe8c29d0e481f348c7921355d147704ed87",
+      "sourceRef": "46c72cfd77ccbade0f7f23a958d7a08cecabd89a",
       "sourceType": "third_party"
     },
     {
@@ -712,7 +712,7 @@
       "name": "deezertidal",
       "sha256": "256a5540251bdbc22e5a02914e7f3fff08d7f019ce69038ab0163d06b4491936",
       "sourceId": "deezertidal",
-      "sourceRef": "bc7825eb5d95018b44027117f1b8e60bed91c492",
+      "sourceRef": "f32291b2af6925047978abeefae2da8fd2724b46",
       "sourceType": "third_party"
     },
     {
