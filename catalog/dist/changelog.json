@@ -1,6 +1,27 @@
 {
   "events": [
     {
+      "categoryId": "utility",
+      "changeSummary": "版本 2.0.0 → 2.0.1",
+      "commitDate": "2026-12-27T13:30:48Z",
+      "commitMessage": "nodeseek-checkin: v2.0.1 通知显示 NodeSeek 用户名（单账号/多账号）",
+      "commitUrl": "https://github.com/zhiaon/Modules/commit/9aaaabe4a20c4d1b151c0586f7271c003bc9304e",
+      "detectedAt": "2026-12-27T13:43:11Z",
+      "fieldsChanged": [
+        "version"
+      ],
+      "id": "zhiaon-modules:nodeseek-checkin",
+      "kind": "updated",
+      "name": "NodeSeek签到",
+      "prevVersion": "2.0.0",
+      "rawUrl": "https://raw.githubusercontent.com/zhiaon/Modules/main/nodeseek-checkin.sgmodule",
+      "sourceId": "zhiaon-modules",
+      "sourceName": "zhiaon · Modules",
+      "sourceUrl": "https://github.com/zhiaon/Modules",
+      "updatedAt": "2026-12-27T13:30:48Z",
+      "version": "2.0.1"
+    },
+    {
       "categoryId": "adblock",
       "changeSummary": "MITM +1 -1",
       "commitDate": "2026-12-27T09:11:32Z",
@@ -10632,29 +10653,8 @@
       "sourceUrl": "https://github.com/fmz200/wool_scripts",
       "updatedAt": "2026-11-11",
       "version": ""
-    },
-    {
-      "categoryId": "adblock",
-      "changeSummary": "仅说明信息变化",
-      "commitDate": "2026-12-09T08:48:42Z",
-      "commitMessage": "feature：补齐规则默认占位 icon，并同步 DB 与各平台拆分文件。",
-      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/0cf9c3c5167584d3a4103acc715d7d17963e7abb",
-      "detectedAt": "2026-12-24T17:19:31Z",
-      "fieldsChanged": [
-        "updatedAt"
-      ],
-      "id": "fmz200:surge--module--split--partq--qimai",
-      "kind": "updated",
-      "name": "企迈 - QMAI(包含: 挪瓦咖啡、林里柠檬茶、霸王茶姬、陈香贵)",
-      "prevVersion": "",
-      "rawUrl": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Surge/module/split/partQ/QiMai.sgmodule",
-      "sourceId": "fmz200",
-      "sourceName": "fmz200",
-      "sourceUrl": "https://github.com/fmz200/wool_scripts",
-      "updatedAt": "2026-11-11",
-      "version": ""
     }
   ],
-  "generatedAt": "2026-12-27T12:31:38Z",
+  "generatedAt": "2026-12-27T13:43:11Z",
   "schemaVersion": 1
 }
