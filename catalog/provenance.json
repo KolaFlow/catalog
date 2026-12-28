@@ -932,6 +932,20 @@
       ],
       "decisionBasis": "单作者公开仓（nekosayax:1），声明 AGPL-3.0 许可"
     },
+    "nekosayax-bilibiliex": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "AGPL-3.0",
+        "source": "https://github.com/nekosayax/bilibiliEx",
+        "note": "上游仓库声明 AGPL-3.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "单作者公开仓（nekosayax:1），声明 AGPL-3.0 许可；原生 Surge 增强模块（含自研脚本与应用内设置页），排除 dev 开发版"
+    },
     "xingjiu29-taobao": {
       "provenanceStatus": "verified-author",
       "formatOrigin": "native-surge",
