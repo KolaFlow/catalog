@@ -43,7 +43,7 @@
       "order": 6
     }
   ],
-  "generatedAt": "2026-12-28T12:50:27Z",
+  "generatedAt": "2026-12-28T12:54:58Z",
   "inputs": {
     "52lxcloud-scriptkit": "22b190fdf5ea6c66d10f65856b1f47a42a018bae",
     "aioneas-surge": "ac04f7a68d2125051aa5594edf122da28bef8c3a",
@@ -102,7 +102,7 @@
     "sub-store": "3368db646f8a07dc44bb01788de13cfb01833fe8",
     "sukkaw-surge": "694b5277df975b15c502479241c5eaaf30f05860",
     "tartarus2014": "79a0bd172924e71bde938f96dd4719609f6d21df",
-    "tickmao": "b49b80e6107d406b9005a3d1e80ed0b4b8a790d0",
+    "tickmao": "81b6923bb1d2839a9ec01db6dc6298480bee7acd",
     "turing1988-groupip": "b88776338bd0f583cce3ffa3557cfc0836e4e8b6",
     "ty7817": "5101a3759bfa9aae2dbdc8b3b107ff5d6cad3054",
     "vaerios-nyora": "4770c6ed8d59f2dbfe9452ab668ae473feb675ac",
@@ -807,7 +807,7 @@
       "name": "tickmao",
       "sha256": "22aaea8d29e47edb6c470f995573e256bda1ff27957e052dd80b7abc18f1a517",
       "sourceId": "tickmao",
-      "sourceRef": "b49b80e6107d406b9005a3d1e80ed0b4b8a790d0",
+      "sourceRef": "81b6923bb1d2839a9ec01db6dc6298480bee7acd",
       "sourceType": "third_party"
     },
     {
