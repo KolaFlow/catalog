@@ -1335,25 +1335,6 @@
       "minModules": 1,
       "homepage": "https://github.com/xingjiu29/RT-MART",
       "notes": "独立核验公开仓（2026-12-28），含原生 Surge .sgmodule；未声明 SPDX 协议"
-    },
-    {
-      "sourceId": "p2-watch-drill",
-      "sourceType": "third_party",
-      "adapter": "github-repo",
-      "name": "P2 #145 临时源监视演练仓",
-      "enabled": false,
-      "owner": "KolaFlow",
-      "repo": "KolaFlow/p2-watch-drill",
-      "branch": "main",
-      "paths": [
-        "Surge/*.sgmodule"
-      ],
-      "exclude": [],
-      "license": "MIT",
-      "refreshHours": 12,
-      "minModules": 1,
-      "homepage": "https://github.com/KolaFlow/p2-watch-drill",
-      "notes": "临时演练源（P2 #145 glob 外新文件与默认分支变更注入演练）：paths 限定 glob Surge/*.sgmodule，演练完成后由清理 PR 移除并删除测试仓。"
     }
   ]
 }
