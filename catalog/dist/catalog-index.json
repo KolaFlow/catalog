@@ -43,10 +43,10 @@
       "order": 6
     }
   ],
-  "generatedAt": "2026-12-28T11:40:17Z",
+  "generatedAt": "2026-12-28T11:57:59Z",
   "inputs": {
     "52lxcloud-scriptkit": "22b190fdf5ea6c66d10f65856b1f47a42a018bae",
-    "aioneas-surge": "46c72cfd77ccbade0f7f23a958d7a08cecabd89a",
+    "aioneas-surge": "ac04f7a68d2125051aa5594edf122da28bef8c3a",
     "androidcn": "1c87a234bac818a73635e56358861d0f5d607eee",
     "anyehttp": "5bf08fcef6bd1232202f79a8686a8404a54f5350",
     "aoang": "a57dccbf14a0a10f33fa7e95ef5bb3d2af04a6f0",
@@ -435,9 +435,9 @@
       "fallbackUsed": false,
       "file": "catalog-aioneas-surge.json",
       "name": "Aioneas",
-      "sha256": "db29e2b300d024bff4b4ea3bd047cd0ccbab48f27d1a0a386d9791e0e81b9307",
+      "sha256": "8a256b54bfc1b0ebcbb82650aa675e36eef624a9fd6de10db1bf7efb016a8374",
       "sourceId": "aioneas-surge",
-      "sourceRef": "46c72cfd77ccbade0f7f23a958d7a08cecabd89a",
+      "sourceRef": "ac04f7a68d2125051aa5594edf122da28bef8c3a",
       "sourceType": "third_party"
     },
     {
@@ -1024,7 +1024,7 @@
       "sourceType": "third_party"
     }
   ],
-  "snapshotVersion": "snap-492897076687",
+  "snapshotVersion": "snap-0d9b9757df21",
   "sourceTypes": [
     {
       "badge": "自研",
