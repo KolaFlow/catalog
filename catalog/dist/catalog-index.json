@@ -43,7 +43,7 @@
       "order": 6
     }
   ],
-  "generatedAt": "2026-12-28T08:51:43Z",
+  "generatedAt": "2026-12-28T09:05:42Z",
   "inputs": {
     "52lxcloud-scriptkit": "22b190fdf5ea6c66d10f65856b1f47a42a018bae",
     "aioneas-surge": "46c72cfd77ccbade0f7f23a958d7a08cecabd89a",
@@ -83,13 +83,14 @@
     "maasea": "65075cdb388fc5e3094afd7e7314c67b243f3525",
     "mechencc": "ac1243ee009d8d26fb0c5de5956a25e3ff7901fa",
     "mickeu": "5c5a465b2621df3d319622bd0b2fcabb1d6ef1e4",
-    "nekosayax-tiebalite": "bbd6dcb91744265b66eb8975c97b9b160713fa72",
+    "nekosayax-bilibiliex": "c5b99fbcac3d35af352b70e3ddc406c3431719b5",
+    "nekosayax-tiebalite": "7a51ecc42251341f4270155fd34993c5aa29c30e",
     "neurogram-r-surge": "5bcaf18a89dab1f88cd817288987eb5e22a8dc4e",
     "nobyda": "0b8d083d444f4476700cb9d5d059c07b42da85eb",
     "nsringo-mapkit": "c9af737d97c0b3e26bc2f1083e36564da1b05ba4",
     "nsringo-news": "4b222f8691decf799d01107ce69935f776b6acaf",
     "nsringo-siri": "4319874e8f09f3956905ce6bc88c92c8ff89d8ea",
-    "nsringo-tvkit": "084eff98931d7b85392f47e779645ecc10bed7f2",
+    "nsringo-tvkit": "v4.0.0",
     "nsringo-weatherkit": "febf3c753ad518cc61610e6be554e1f51d2f965f",
     "nuvora-f44c84": "452253dd36d31f7359f1f955d353a47d4e80c8ef",
     "ouyubaixibao-surge": "506b94d8e20f306dd69824f6ce18531c1f51100f",
@@ -187,14 +188,14 @@
       "sourceType": "third_party"
     },
     {
-      "bytes": 2814,
-      "count": 3,
+      "bytes": 1884,
+      "count": 2,
       "fallbackUsed": false,
       "file": "catalog-nsringo-tvkit.json",
       "name": "NSRingo · TVKit",
-      "sha256": "3238221d240af5d0e11663529a2f4857bce111b3ef35f78827a100e6a6982f94",
+      "sha256": "d9285f3431e6e7c9d09c86804453fb1963419931b09f7b667418934f3c3375f2",
       "sourceId": "nsringo-tvkit",
-      "sourceRef": "084eff98931d7b85392f47e779645ecc10bed7f2",
+      "sourceRef": "v4.0.0",
       "sourceType": "third_party"
     },
     {
@@ -830,9 +831,20 @@
       "fallbackUsed": false,
       "file": "catalog-nekosayax-tiebalite.json",
       "name": "nekosayax · TiebaLite",
-      "sha256": "080751964c7f0c873570516edd6dfcb686601f999c8b548cd92feb3b01532884",
+      "sha256": "5a2de416eca6c6c496b50171706f44d76f4c7af993c06eb331ec6e5a83a6c580",
       "sourceId": "nekosayax-tiebalite",
-      "sourceRef": "bbd6dcb91744265b66eb8975c97b9b160713fa72",
+      "sourceRef": "7a51ecc42251341f4270155fd34993c5aa29c30e",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 1111,
+      "count": 1,
+      "fallbackUsed": false,
+      "file": "catalog-nekosayax-bilibiliex.json",
+      "name": "nekosayax · bilibiliEx",
+      "sha256": "03399b154d722a993394c9ff40c2e77e48b335f41d51846128e17f66fe44e063",
+      "sourceId": "nekosayax-bilibiliex",
+      "sourceRef": "c5b99fbcac3d35af352b70e3ddc406c3431719b5",
       "sourceType": "third_party"
     },
     {
@@ -1012,7 +1024,7 @@
       "sourceType": "third_party"
     }
   ],
-  "snapshotVersion": "snap-7f9ad6737319",
+  "snapshotVersion": "snap-66a0d73d1842",
   "sourceTypes": [
     {
       "badge": "自研",
@@ -1035,9 +1047,9 @@
     "fallbackSources": [],
     "isolatedSources": [],
     "totalModules": 1779,
-    "totalSources": 79,
+    "totalSources": 80,
     "unmappedCount": 0
   },
-  "taxonomySha256": "d34ac3e9ca604e60b052d98a6c04d01c4940f6ba21fbf03ed2ec7f0cf6e22a59",
+  "taxonomySha256": "eb3471086cb7cc4810e691390a0eabb2f0736eff4bff6669fade19138f2f3983",
   "taxonomyVersion": "1.0.0"
 }

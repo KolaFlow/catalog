@@ -2,6 +2,127 @@
   "events": [
     {
       "categoryId": "enhance",
+      "changeSummary": "新增收录",
+      "detectedAt": "2026-12-28T09:05:42Z",
+      "fieldsChanged": [],
+      "id": "nsringo-tvkit:iringo.tvkit",
+      "kind": "added",
+      "name": " iRingo: 📺 TVKit",
+      "rawUrl": "https://github.com/NSRingo/TVKit/releases/latest/download/iRingo.TVKit.sgmodule",
+      "sourceId": "nsringo-tvkit",
+      "sourceName": "NSRingo · TVKit",
+      "sourceUrl": "https://github.com/NSRingo/TVKit",
+      "updatedAt": "2026-12-11",
+      "version": "4.0.0"
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "新增收录",
+      "detectedAt": "2026-12-28T09:05:42Z",
+      "fieldsChanged": [],
+      "id": "nsringo-tvkit:iringo.tvkit.rewrite",
+      "kind": "added",
+      "name": " iRingo: 📺 TVKit (Rewrite)",
+      "rawUrl": "https://github.com/NSRingo/TVKit/releases/latest/download/iRingo.TVKit.Rewrite.sgmodule",
+      "sourceId": "nsringo-tvkit",
+      "sourceName": "NSRingo · TVKit",
+      "sourceUrl": "https://github.com/NSRingo/TVKit",
+      "updatedAt": "2026-12-11",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-28T03:51:06Z",
+      "commitMessage": "updates",
+      "commitUrl": "https://github.com/nekosayax/bilibiliEx/commit/c5b99fbcac3d35af352b70e3ddc406c3431719b5",
+      "detectedAt": "2026-12-28T09:05:42Z",
+      "fieldsChanged": [],
+      "id": "nekosayax-bilibiliex:bilibiliex",
+      "kind": "added",
+      "name": "bilibiliEx",
+      "rawUrl": "https://raw.githubusercontent.com/nekosayax/bilibiliEx/main/bilibiliEx.sgmodule",
+      "sourceId": "nekosayax-bilibiliex",
+      "sourceName": "nekosayax · bilibiliEx",
+      "sourceUrl": "https://github.com/nekosayax/bilibiliEx",
+      "updatedAt": "2026-12-28T03:51:06Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "脚本 +4 -4",
+      "commitDate": "2026-12-28T08:52:46Z",
+      "commitMessage": "updates",
+      "commitUrl": "https://github.com/nekosayax/TiebaLite/commit/7a51ecc42251341f4270155fd34993c5aa29c30e",
+      "detectedAt": "2026-12-28T09:05:42Z",
+      "fieldsChanged": [],
+      "id": "nekosayax-tiebalite:tieba.lite",
+      "kind": "updated",
+      "name": "贴吧 Lite",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/nekosayax/TiebaLite/main/Tieba.Lite.sgmodule",
+      "sectionDiff": {
+        "Script": {
+          "added": 4,
+          "removed": 4
+        }
+      },
+      "sourceId": "nekosayax-tiebalite",
+      "sourceName": "nekosayax · TiebaLite",
+      "sourceUrl": "https://github.com/nekosayax/TiebaLite",
+      "updatedAt": "2026-12-28T08:52:46Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "上游已移除",
+      "detectedAt": "2026-12-28T09:05:42Z",
+      "fieldsChanged": [],
+      "id": "nsringo-tvkit:archive--modules--apple_tv",
+      "kind": "removed",
+      "name": " Enable Apple TV app",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/NSRingo/TVKit/main/archive/modules/Apple_TV.sgmodule",
+      "sourceId": "nsringo-tvkit",
+      "sourceName": "NSRingo · TVKit",
+      "sourceUrl": "https://github.com/NSRingo/TVKit",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "上游已移除",
+      "detectedAt": "2026-12-28T09:05:42Z",
+      "fieldsChanged": [],
+      "id": "nsringo-tvkit:archive--modules--apple_tv.beta",
+      "kind": "removed",
+      "name": " Enable Apple TV app",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/NSRingo/TVKit/main/archive/modules/Apple_TV.beta.sgmodule",
+      "sourceId": "nsringo-tvkit",
+      "sourceName": "NSRingo · TVKit",
+      "sourceUrl": "https://github.com/NSRingo/TVKit",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "上游已移除",
+      "detectedAt": "2026-12-28T09:05:42Z",
+      "fieldsChanged": [],
+      "id": "nsringo-tvkit:archive--modules--apple_tv_en",
+      "kind": "removed",
+      "name": " Enable Apple TV app",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/NSRingo/TVKit/main/archive/modules/Apple_TV_EN.sgmodule",
+      "sourceId": "nsringo-tvkit",
+      "sourceName": "NSRingo · TVKit",
+      "sourceUrl": "https://github.com/NSRingo/TVKit",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
       "changeSummary": "仅说明信息变化（脚本 +2 -2）",
       "commitDate": "2026-12-28T04:19:41Z",
       "commitMessage": "feat(ninebot): 添加自动开盲盒开关",
@@ -110,27 +231,6 @@
       "sourceName": "杏九 · 知乎",
       "sourceUrl": "https://github.com/xingjiu29/Zhihu",
       "updatedAt": "2026-12-28T04:30:34Z",
-      "version": ""
-    },
-    {
-      "categoryId": "enhance",
-      "changeSummary": "仅说明信息变化",
-      "commitDate": "2026-12-28T04:30:30Z",
-      "commitMessage": "feat(nodeseek): Cookie 未变动时抓包静默",
-      "commitUrl": "https://github.com/52Lxcloud/ScriptKit/commit/24f344a5bcd8ccea3c6d5eaf8d7bcc7af6ee43b7",
-      "detectedAt": "2026-12-28T08:51:43Z",
-      "fieldsChanged": [
-        "updatedAt"
-      ],
-      "id": "52lxcloud-scriptkit:surge--nodeseek",
-      "kind": "updated",
-      "name": "NodeSeek 签到",
-      "prevVersion": "",
-      "rawUrl": "https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Surge/nodeseek.sgmodule",
-      "sourceId": "52lxcloud-scriptkit",
-      "sourceName": "凉心 · ScriptKit",
-      "sourceUrl": "https://github.com/52Lxcloud/ScriptKit/tree/main/Surge",
-      "updatedAt": "2026-12-28",
       "version": ""
     },
     {
@@ -1071,6 +1171,6 @@
       "version": "1.1.1"
     }
   ],
-  "generatedAt": "2026-12-28T08:51:43Z",
+  "generatedAt": "2026-12-28T09:05:42Z",
   "schemaVersion": 1
 }
