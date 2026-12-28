@@ -135,6 +135,7 @@ func TestParseSGModule(t *testing.T) {
 #!version=1.2.3
 #!system=ios
 #!tags=去广告,知乎
+#!icon=https://github.com/example/icons/raw/main/zhihu.png
 [Rule]
 DOMAIN,example.com,REJECT
 [MITM]
@@ -149,6 +150,9 @@ hostname = %APPEND% example.com
 	}
 	if rec["rawUrl"] != "https://raw.githubusercontent.com/example/repo/main/modules/zhihu.sgmodule" {
 		t.Fatalf("unexpected rawUrl: %v", rec["rawUrl"])
+	}
+	if rec["_icon"] != "https://raw.githubusercontent.com/example/icons/main/zhihu.png" {
+		t.Fatalf("unexpected icon: %v", rec["_icon"])
 	}
 }
 

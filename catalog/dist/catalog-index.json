@@ -43,7 +43,7 @@
       "order": 6
     }
   ],
-  "generatedAt": "2026-12-28T11:57:59Z",
+  "generatedAt": "2026-12-28T12:54:58Z",
   "inputs": {
     "52lxcloud-scriptkit": "22b190fdf5ea6c66d10f65856b1f47a42a018bae",
     "aioneas-surge": "ac04f7a68d2125051aa5594edf122da28bef8c3a",
@@ -61,7 +61,7 @@
     "cc63": "8b8efeaa8864c32659e6d1c540234c9c1edef1c7",
     "chavyleung-scripts": "66140b44be9cfbecabfa96e6a24c65d60b88c73a",
     "cyberenchanter": "a0ea6196568a188b5c5d5e08135ea829eb8e6de3",
-    "deezertidal": "812b1d16aced2451b5d570afee57271bf80e919d",
+    "deezertidal": "e329c3f0ff1a022e1a24ba8cf68e85e45df8059e",
     "dualsubs-netflix": "789e861e2b51bbfe1fd50b983afd0611674df36f",
     "dualsubs-spotify": "aff5eb7d29f6dbef53fa03f4fcd68aedbf04c8ab",
     "dualsubs-universal": "4c51b939857ba866253fa9f9a538e3b4af699992",
@@ -102,7 +102,7 @@
     "sub-store": "3368db646f8a07dc44bb01788de13cfb01833fe8",
     "sukkaw-surge": "694b5277df975b15c502479241c5eaaf30f05860",
     "tartarus2014": "79a0bd172924e71bde938f96dd4719609f6d21df",
-    "tickmao": "b49b80e6107d406b9005a3d1e80ed0b4b8a790d0",
+    "tickmao": "81b6923bb1d2839a9ec01db6dc6298480bee7acd",
     "turing1988-groupip": "b88776338bd0f583cce3ffa3557cfc0836e4e8b6",
     "ty7817": "5101a3759bfa9aae2dbdc8b3b107ff5d6cad3054",
     "vaerios-nyora": "4770c6ed8d59f2dbfe9452ab668ae473feb675ac",
@@ -110,6 +110,12 @@
     "virgilclyne": "b4aa767bcbc4d39bea5b549a3277a00517891d1e",
     "xingjiu29-1688": "7274dec18b2a7e9b17691e8f06be147d8c835b53",
     "xingjiu29-atour": "defad752cf660dd4ff2133d538cba519efbdd6bf",
+    "xingjiu29-baidumap": "45b3980691c3b7f77135f0854796947b2b3811cf",
+    "xingjiu29-btg-homeinns": "81ac4c607accd415498ed395b44fd749a361d936",
+    "xingjiu29-burgerking": "de0984c0dc9d88f0cb722208411e361564b06d3f",
+    "xingjiu29-cainiao": "2f2c36acb7eed386c297def13919c312d67fa9b4",
+    "xingjiu29-chagee": "df5491f7fd694938eda57429e6fb4fed9e4bcac5",
+    "xingjiu29-dianping": "49d3042ff9116fc5fe4dba27d6609a92bb035d8f",
     "xingjiu29-freshippo": "c03fb2ec116848d5d927b1cda3102283d9833535",
     "xingjiu29-h-would-group": "4ad2ec4a4d780c6e7f9186fcbb28c9c2c5dd155a",
     "xingjiu29-hilton": "17f22be894a0cdd623c92f870838b9ccfcb97649",
@@ -118,6 +124,7 @@
     "xingjiu29-luckincoffee": "fcff62e6edea3b6270e29bb0405710313a659b80",
     "xingjiu29-maoyan": "0756e8154f3f995fa463d4e2420a5e4981610da2",
     "xingjiu29-pizzahut": "d34044709e0a280059394242dc45922b398ae0b2",
+    "xingjiu29-rt-mart": "57378a28bd9d6ccc87e7412b14abd725d310f382",
     "xingjiu29-taobao": "0dfd25345f264a68318912ebc7696ea6da1bf080",
     "xingjiu29-youku": "95b71c702b9e36e782779391abee942419f2da85",
     "xingjiu29-zhihu": "bf3513c0cff42e6ad9821d1789711413b5e0da94",
@@ -712,7 +719,7 @@
       "name": "deezertidal",
       "sha256": "256a5540251bdbc22e5a02914e7f3fff08d7f019ce69038ab0163d06b4491936",
       "sourceId": "deezertidal",
-      "sourceRef": "812b1d16aced2451b5d570afee57271bf80e919d",
+      "sourceRef": "e329c3f0ff1a022e1a24ba8cf68e85e45df8059e",
       "sourceType": "third_party"
     },
     {
@@ -800,7 +807,7 @@
       "name": "tickmao",
       "sha256": "22aaea8d29e47edb6c470f995573e256bda1ff27957e052dd80b7abc18f1a517",
       "sourceId": "tickmao",
-      "sourceRef": "b49b80e6107d406b9005a3d1e80ed0b4b8a790d0",
+      "sourceRef": "81b6923bb1d2839a9ec01db6dc6298480bee7acd",
       "sourceType": "third_party"
     },
     {
@@ -1022,9 +1029,86 @@
       "sourceId": "kokoryh-sparkle",
       "sourceRef": "357f38185c12739e041e7bffb6b95afb8bfeb0e9",
       "sourceType": "third_party"
+    },
+    {
+      "bytes": 1313,
+      "count": 1,
+      "fallbackUsed": false,
+      "file": "catalog-xingjiu29-btg-homeinns.json",
+      "name": "杏九 · 首旅如家",
+      "sha256": "8a74f9e89c95201a139ed9c54ec653cdcdcaf4eec68b9b46d45940c697156441",
+      "sourceId": "xingjiu29-btg-homeinns",
+      "sourceRef": "81ac4c607accd415498ed395b44fd749a361d936",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 1821,
+      "count": 1,
+      "fallbackUsed": false,
+      "file": "catalog-xingjiu29-baidumap.json",
+      "name": "杏九 · 百度地图",
+      "sha256": "a738814e5655f764480a9c9474e125e81fe6f802c999fbf6591e121905efc555",
+      "sourceId": "xingjiu29-baidumap",
+      "sourceRef": "45b3980691c3b7f77135f0854796947b2b3811cf",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 1387,
+      "count": 1,
+      "fallbackUsed": false,
+      "file": "catalog-xingjiu29-burgerking.json",
+      "name": "杏九 · 汉堡王",
+      "sha256": "1e7f34e614c7cc0d34ab51039944e97e6c8ecf0700be110ac431341417c05e58",
+      "sourceId": "xingjiu29-burgerking",
+      "sourceRef": "de0984c0dc9d88f0cb722208411e361564b06d3f",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 1271,
+      "count": 1,
+      "fallbackUsed": false,
+      "file": "catalog-xingjiu29-chagee.json",
+      "name": "杏九 · 霸王茶姬",
+      "sha256": "a5448ffe959ae13295bfb138a77ec07bcf306e1bb792140e5608fbf674a9f1a3",
+      "sourceId": "xingjiu29-chagee",
+      "sourceRef": "df5491f7fd694938eda57429e6fb4fed9e4bcac5",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 1397,
+      "count": 1,
+      "fallbackUsed": false,
+      "file": "catalog-xingjiu29-cainiao.json",
+      "name": "杏九 · 菜鸟",
+      "sha256": "af8f1b1882537e604fc550898a17322d8e0d96a3e2a73a4ff598c06342baf1ae",
+      "sourceId": "xingjiu29-cainiao",
+      "sourceRef": "2f2c36acb7eed386c297def13919c312d67fa9b4",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 1207,
+      "count": 1,
+      "fallbackUsed": false,
+      "file": "catalog-xingjiu29-dianping.json",
+      "name": "杏九 · 大众点评",
+      "sha256": "39deaaa4422a3950340c7177e1d0a0ce393f82c56286b3795350f116ce5342af",
+      "sourceId": "xingjiu29-dianping",
+      "sourceRef": "49d3042ff9116fc5fe4dba27d6609a92bb035d8f",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 1494,
+      "count": 1,
+      "fallbackUsed": false,
+      "file": "catalog-xingjiu29-rt-mart.json",
+      "name": "杏九 · 大润发优鲜",
+      "sha256": "db73d5c0dd80a43cfdaadb0b88997f323a90f55d2f68d05f87feca4dd5a710f8",
+      "sourceId": "xingjiu29-rt-mart",
+      "sourceRef": "57378a28bd9d6ccc87e7412b14abd725d310f382",
+      "sourceType": "third_party"
     }
   ],
-  "snapshotVersion": "snap-0d9b9757df21",
+  "snapshotVersion": "snap-19efe796b4c9",
   "sourceTypes": [
     {
       "badge": "自研",
@@ -1046,8 +1130,8 @@
     "excludedByReview": 0,
     "fallbackSources": [],
     "isolatedSources": [],
-    "totalModules": 1779,
-    "totalSources": 80,
+    "totalModules": 1786,
+    "totalSources": 87,
     "unmappedCount": 0
   },
   "taxonomySha256": "eb3471086cb7cc4810e691390a0eabb2f0736eff4bff6669fade19138f2f3983",

@@ -1,0 +1,435 @@
+{
+  "schemaVersion": 1,
+  "appRules": [
+    {
+      "match": ["微信读书", "微信阅读"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/da/2d/f2/da2df269-d100-27ef-8ebf-5657524bc02c/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
+      "i": "book",
+      "t": "amber"
+    },
+    {
+      "match": ["哔哩哔哩漫画"],
+      "i": "book",
+      "t": "amber"
+    },
+    {
+      "match": ["微信", "wechat"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/40/1f/f3401fb5-9ad1-23f8-4494-ab4cdf7931dc/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-0-0-85-220.png/100x100bb.jpg",
+      "i": "message-circle",
+      "t": "green"
+    },
+    {
+      "match": ["企业微信"],
+      "i": "message-circle",
+      "t": "green"
+    },
+    {
+      "match": ["qq音乐", "qqmusic"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9c/36/a3/9c36a3bf-36f8-beac-3ff4-eb0352093abd/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.jpg",
+      "i": "player-play",
+      "t": "plum"
+    },
+    {
+      "match": ["qq"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/69/2e/08/692e084a-10e3-e675-5614-53a848afa4ea/AppIcon-1-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.jpg",
+      "i": "message-circle",
+      "t": "blue"
+    },
+    {
+      "match": ["钉钉", "dingtalk"],
+      "i": "message-circle",
+      "t": "blue"
+    },
+    {
+      "match": ["小红书", "xiaohongshu"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c9/6b/eb/c96beb80-9c94-55ab-94ec-678d12929a43/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
+      "i": "star",
+      "t": "amber"
+    },
+    {
+      "match": ["知乎", "zhihu"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ba/4f/0b/ba4f0bcf-55f2-ae51-4b87-502ae5ea847f/AppIcon-0-0-1x_U007emarketing-0-7-0-sRGB-85-220.png/100x100bb.jpg",
+      "i": "book",
+      "t": "blue"
+    },
+    {
+      "match": ["贴吧", "tieba"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/fd/5f/adfd5fd0-3762-2b33-8af8-473684f8886a/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/100x100bb.jpg",
+      "i": "message-circle",
+      "t": "blue"
+    },
+    {
+      "match": ["百度地图"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d2/6e/eb/d26eeb68-f424-cbd5-e5fd-b21c42b7604e/appIconLiquid-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/100x100bb.jpg",
+      "i": "world",
+      "t": "green"
+    },
+    {
+      "match": ["百度网盘", "baidu netdisk"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/1a/82/611a822d-a7ca-0dff-2b5e-07cb7547c6a0/AppIcon-0-0-1x_U007ephone-0-1-0-0-sRGB-85-220.png/100x100bb.jpg",
+      "i": "cloud-download",
+      "t": "blue"
+    },
+    {
+      "match": ["百度翻译"],
+      "i": "message-circle",
+      "t": "blue"
+    },
+    {
+      "match": ["百度", "baidu"],
+      "i": "world",
+      "t": "blue"
+    },
+    {
+      "match": ["哔哩哔哩", "bilibili", "b站"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/30/58/c2/3058c2ea-4962-90f6-fa61-c78e2f68d61b/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.jpg",
+      "i": "device-tv",
+      "t": "plum"
+    },
+    {
+      "match": ["抖音", "douyin"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d6/10/1b/d6101b5c-1f52-3623-2514-711a1eec0c87/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-85-220.png/100x100bb.jpg",
+      "i": "player-play",
+      "t": "plum"
+    },
+    {
+      "match": ["快手", "kuaishou"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/38/9e/c4/389ec42f-9cc1-0a7d-1be1-ad8d15ccaf2b/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/100x100bb.jpg",
+      "i": "player-play",
+      "t": "plum"
+    },
+    {
+      "match": ["淘宝", "taobao", "天猫", "tmall"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/3a/7e/ad3a7ee2-b3c3-b25a-d3fa-4e7a38bfacea/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.jpg",
+      "i": "wallet",
+      "t": "green"
+    },
+    {
+      "match": ["京东", "jd.com"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c8/bd/b9/c8bdb98a-7a65-0296-8359-5bc479668328/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.jpg",
+      "i": "wallet",
+      "t": "green"
+    },
+    {
+      "match": ["拼多多", "pinduoduo"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/2a/b4/eb2ab478-e2b2-4c85-a238-47cacea5ff80/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/100x100bb.jpg",
+      "i": "wallet",
+      "t": "green"
+    },
+    {
+      "match": ["闲鱼"],
+      "i": "wallet",
+      "t": "amber"
+    },
+    {
+      "match": ["美团", "meituan"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/a7/7a/8da77abf-ab16-05f2-9968-4664e0376795/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-85-220.png/100x100bb.jpg",
+      "i": "wallet",
+      "t": "amber"
+    },
+    {
+      "match": ["饿了么", "ele.me"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/36/d1/5b/36d15b4d-6d81-dfa6-101f-c1c6154ef936/AppIcon_new-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
+      "i": "wallet",
+      "t": "blue"
+    },
+    {
+      "match": ["大众点评"],
+      "i": "star",
+      "t": "amber"
+    },
+    {
+      "match": ["高德", "amap"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/ff/13/6bff139a-46ce-b6ef-4fd2-fce0adb49e58/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
+      "i": "world",
+      "t": "blue"
+    },
+    {
+      "match": ["支付宝", "alipay"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3a/58/9e/3a589eaa-0b67-043c-2746-67ad634060f3/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
+      "i": "wallet",
+      "t": "blue"
+    },
+    {
+      "match": ["微博", "weibo"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/15/60/46/156046d4-1f59-a033-2f8e-921718005d5f/WeiboAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
+      "i": "message-circle",
+      "t": "amber"
+    },
+    {
+      "match": ["网易云音乐", "netease cloud music"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/6c/d3/056cd32e-d0cd-db0b-1316-6cd20c6066b0/appIconNew-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.jpg",
+      "i": "player-play",
+      "t": "plum"
+    },
+    {
+      "match": ["酷狗音乐", "酷狗"],
+      "i": "player-play",
+      "t": "blue"
+    },
+    {
+      "match": ["喜马拉雅", "ximalaya"],
+      "i": "player-play",
+      "t": "amber"
+    },
+    {
+      "match": ["爱奇艺", "iqiyi"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/66/23/f3/6623f361-dfaa-e4c6-1cdd-9d795d5c0ac2/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.jpg",
+      "i": "player-play",
+      "t": "green"
+    },
+    {
+      "match": ["腾讯视频"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/bd/0e/29bd0e64-5b83-4e5d-e3ca-bc01b4381cbb/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/100x100bb.jpg",
+      "i": "player-play",
+      "t": "blue"
+    },
+    {
+      "match": ["腾讯新闻"],
+      "i": "world",
+      "t": "blue"
+    },
+    {
+      "match": ["优酷", "youku"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/14/f1/87/14f187ba-ac46-bfea-5b8a-19c36a8ac072/AppIcon-0-0-1x_U007emarketing-0-9-0-85-220.png/100x100bb.jpg",
+      "i": "player-play",
+      "t": "blue"
+    },
+    {
+      "match": ["芒果tv", "芒果"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ce/fe/bc/cefebc28-72fd-cdd0-44eb-992735391057/AppIcon-0-0-1x_U007ephone-0-1-0-0-0-85-220.png/100x100bb.jpg",
+      "i": "player-play",
+      "t": "amber"
+    },
+    {
+      "match": ["番茄小说"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/88/ad/d1/88add10c-c0a9-ed50-072c-5c1b7651488a/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
+      "i": "book",
+      "t": "amber"
+    },
+    {
+      "match": ["七猫"],
+      "i": "book",
+      "t": "amber"
+    },
+    {
+      "match": ["起点读书", "起点中文"],
+      "i": "book",
+      "t": "amber"
+    },
+    {
+      "match": ["豆瓣", "douban"],
+      "i": "book",
+      "t": "green"
+    },
+    {
+      "match": ["12306"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ad/05/62/ad056221-9f87-c034-ce27-00c21a921bf3/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.jpg",
+      "i": "world",
+      "t": "blue"
+    },
+    {
+      "match": ["携程", "ctrip"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/15/6a/23/156a235e-ee45-e4da-4c02-abaddfd11a8d/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/100x100bb.jpg",
+      "i": "world",
+      "t": "blue"
+    },
+    {
+      "match": ["飞猪", "fliggy"],
+      "i": "world",
+      "t": "amber"
+    },
+    {
+      "match": ["去哪儿", "qunar"],
+      "i": "world",
+      "t": "blue"
+    },
+    {
+      "match": ["菜鸟", "cainiao"],
+      "i": "package",
+      "t": "blue"
+    },
+    {
+      "match": ["顺丰", "sf express"],
+      "i": "package",
+      "t": "amber"
+    },
+    {
+      "match": ["阿里云盘"],
+      "i": "cloud-download",
+      "t": "blue"
+    },
+    {
+      "match": ["阿里云", "aliyun", "阿里巴巴"],
+      "i": "server",
+      "t": "blue"
+    },
+    {
+      "match": ["夸克", "quark"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/60/5a/87/605a876e-5cea-c6af-31af-a84bb5da53ec/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/100x100bb.jpg",
+      "i": "cloud-download",
+      "t": "teal"
+    },
+    {
+      "match": ["迅雷"],
+      "i": "cloud-download",
+      "t": "blue"
+    },
+    {
+      "match": ["wps"],
+      "i": "file-download",
+      "t": "amber"
+    },
+    {
+      "match": ["keep"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/69/5f/cc/695fccc3-3159-776f-a210-ee5a1c470d02/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
+      "i": "activity",
+      "t": "green"
+    },
+    {
+      "match": ["今日头条"],
+      "i": "world",
+      "t": "blue"
+    },
+    {
+      "match": ["腾讯会议"],
+      "i": "device-desktop",
+      "t": "blue"
+    },
+    {
+      "match": ["腾讯"],
+      "i": "message-circle",
+      "t": "blue"
+    },
+    {
+      "match": ["网易"],
+      "i": "world",
+      "t": "amber"
+    },
+    {
+      "match": ["youtube", "油管"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/ba/d3/cfbad38b-4063-8c53-7905-955799cb51fa/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/100x100bb.jpg",
+      "i": "player-play",
+      "t": "plum"
+    },
+    {
+      "match": ["tiktok"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6f/68/66/6f686648-0461-6a4b-03dc-aefd10ff85e1/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
+      "i": "player-play",
+      "t": "teal"
+    },
+    {
+      "match": ["netflix", "奈飞"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e0/ae/ba/e0aebafc-ce8d-c03a-24e2-4170b869db28/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/100x100bb.jpg",
+      "i": "player-play",
+      "t": "plum"
+    },
+    {
+      "match": ["disney"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/82/9c/0f829cae-8083-b346-c954-33ccde053237/AppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/100x100bb.jpg",
+      "i": "player-play",
+      "t": "blue"
+    },
+    {
+      "match": ["spotify"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/7e/e9/b67ee97c-2d08-5e8d-b010-730e05436421/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.jpg",
+      "i": "player-play",
+      "t": "green"
+    },
+    {
+      "match": ["instagram"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/98/51/5d98512a-c223-3a97-feee-5a77f92cf44a/Prod-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.jpg",
+      "i": "star",
+      "t": "amber"
+    },
+    {
+      "match": ["reddit"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/5b/6d/e55b6d86-23c9-7992-737a-b56a9f591a58/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
+      "i": "message-circle",
+      "t": "amber"
+    },
+    {
+      "match": ["telegram"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/86/65/85/866585fb-bc8a-cdfd-df18-759409d68938/Telegram-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
+      "i": "brand-telegram",
+      "t": "blue"
+    },
+    {
+      "match": ["github"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d3/8f/75/d38f75d4-f768-5449-ac01-1578f6ee7c54/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "i": "brand-github",
+      "t": "blue"
+    },
+    {
+      "match": ["twitter", "推特", "𝕏"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d3/48/49/d3484936-afa9-2221-710e-468a8ce83cc0/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+      "i": "brand-x",
+      "t": "blue"
+    },
+    {
+      "match": ["chatgpt", "openai"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/79/d5/73/79d57389-3bdc-2667-60a5-bdbfe128f6a5/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.jpg",
+      "i": "sparkles",
+      "t": "teal"
+    },
+    {
+      "match": ["claude"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/0b/08/c50b0874-fc39-c053-d8b2-746cdf69d982/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.jpg",
+      "i": "sparkles",
+      "t": "amber"
+    },
+    {
+      "match": ["deepseek"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/46/6d/84/466d84f3-078e-847c-5334-0df7c9844442/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.jpg",
+      "i": "sparkles",
+      "t": "blue"
+    },
+    {
+      "match": ["google", "谷歌"],
+      "u": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/46/ba/b846ba8e-5fec-0db3-290f-d779a78f016d/SuperG_ios26-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-0-85-220.png/100x100bb.jpg",
+      "i": "world",
+      "t": "blue"
+    },
+    {
+      "match": ["emby"],
+      "i": "device-tv",
+      "t": "amber"
+    },
+    {
+      "match": ["infuse"],
+      "i": "device-tv",
+      "t": "amber"
+    }
+  ],
+  "semanticRules": [
+    {"match": ["iringo", "siri", "weatherkit", "tvkit", "apple tv", "apple music", "apple news", "apple fitness", "icloud", "testflight", "app store", "appstore", "appleflow", "apple 智能", "apple intelligence"], "i": "brand-apple", "t": "blue"},
+    {"match": ["dualsubs", "subtrans", "transcript", "字幕", "翻译", "translate", "translation", "translator"], "i": "message-circle", "t": "blue"},
+    {"match": ["telegram", "tg优化", "tg 优化"], "i": "brand-telegram", "t": "blue"},
+    {"match": ["github"], "i": "brand-github", "t": "blue"},
+    {"match": ["twitter", "推特", "𝕏"], "i": "brand-x", "t": "blue"},
+    {"match": ["netflix", "disney", "youtube", "spotify", "tiktok", "hulu", "hbo", "prime video", "paramount", "emby", "infuse", "plex", "流媒体", "影视", "电影", "视频", "剧集", "音乐", "music", "音频", "播客", "podcast", "直播", "动画疯", "pptv"], "i": "player-play", "t": "plum"},
+    {"match": ["小说", "阅读", "读书", "漫画", "kindle", "book", "书香", "书旗"], "i": "book", "t": "amber"},
+    {"match": ["easyprivacy", "ublock", "adguard filters", "隐私", "privacy"], "i": "lock", "t": "teal"},
+    {"match": ["解锁", "unlock", "premium", "vip", "会员", "破解", "fake_vip", "svip"], "i": "key", "t": "amber"},
+    {"match": ["净化", "精简", "cleanup", "simplify", "hide vpn", "修复", "fix"], "i": "sparkles", "t": "teal"},
+    {"match": ["去广告", "广告", "adblock", "adguard", "ad blocker", "ad-block", "block ad", "block youtube", "fuck ad", "拦截", "屏蔽", "ad rewrite", "ads"], "i": "shield-lock", "t": "green"},
+    {"match": ["sub-store", "substore", "sub-sync", "订阅", "节点", "策略", "选点", "优选", "排名", "机场", "流量", "落地", "进口", "groupip", "proxy", "tun only", "tun-only"], "i": "arrows-sort", "t": "plum"},
+    {"match": ["dns", "doh", "dot ", "ipv6", "flush", "hosts", "httpdns", "重定向", "redirect", "rewrite", "重写", "分流", "规则", "rule", "skiproxy", "safredirect"], "i": "world", "t": "plum"},
+    {"match": ["天气", "weather", "日历", "calendar", "节假日", "倒数", "倒计时", "油价", "价格", "比价", "排行", "榜单", "汇率"], "i": "star", "t": "amber"},
+    {"match": ["surge"], "i": "settings", "t": "teal"},
+    {"match": ["面板", "panel", "监控", "状态", "信息", "info", "check", "检测", "测速", "速率", "速度", "延迟", "ping", "troubleshoot", "诊断", "统计"], "i": "chart-bar", "t": "blue"},
+    {"match": ["出行", "打车", "单车", "骑行", "加油", "停车"], "i": "world", "t": "blue"},
+    {"match": ["网盘", "下载", "云盘", "pikpak", "fileball", "mega", "onedrive", "dropbox", "google drive"], "i": "cloud-download", "t": "blue"},
+    {"match": ["快递", "物流", "邮政"], "i": "package", "t": "blue"},
+    {"match": ["银行", "支付", "钱包", "信用卡", "金融", "理财", "证券", "基金", "保险", "pay"], "i": "wallet", "t": "green"},
+    {"match": ["推送", "通知", "push", "notify", "webhook", "bark", "serverchan", "server酱"], "i": "message-circle", "t": "blue"},
+    {"match": ["boxjs", "box.js", "mitm", "设置", "配置", "工具", "转换", "converter"], "i": "settings", "t": "teal"},
+    {"match": ["代理", "vpn", "wifi", "网络", "stun", "nat", "端口", "port", "tailscale", "wireguard"], "i": "wifi", "t": "blue"},
+    {"match": ["bing", "必应", "duckduckgo", "搜索", "search"], "i": "world", "t": "blue"},
+    {"match": ["签到", "cookie", "脚本", "script", "get_wskey", "crontab", "自动化", "tasks", "javascript", "harness", "js"], "i": "code", "t": "teal"}
+  ],
+  "modules": {
+    "nsringo-tvkit:iringo.tvkit": {"i": "device-tv", "t": "plum"},
+    "nsringo-tvkit:iringo.tvkit.rewrite": {"i": "device-tv", "t": "plum"}
+  }
+}

@@ -57,6 +57,8 @@ func main() {
 		err = buildAuthorsRun(args)
 	case "build-notes":
 		err = buildNotesRun(args)
+	case "build-icons":
+		err = buildIconsRun(args)
 	case "-h", "--help", "help":
 		usage()
 		return
@@ -89,7 +91,8 @@ func usage() {
   check-script-links  并发只读探测外链脚本可用性，更新 status.json 的 linkCheck
   catalog-sync        纯 Go 构建或校验多源分片目录快照（build / verify）
   build-authors       从 sources.json 汇总生成公开作者档案表 catalog/authors.json
-  build-notes         从 #!desc 原文提取逐页说明与要点，生成 module-notes.json`)
+  build-notes         从 #!desc 原文提取逐页说明与要点，生成 module-notes.json
+  build-icons         合并原生 #!icon=、离线图标规则与语义兜底，生成 module-icons.json`)
 }
 
 func repoRoot() string {
@@ -405,6 +408,7 @@ func catalogSyncRun(args []string) error {
 		prevHealth := flags.String("previous-health", "", "上一次健康记录，启用来源分支与新增路径检查")
 		cacheFile := flags.String("cache-file", "", "增量 blob 缓存 JSON")
 		metaOut := flags.String("meta-out", "", "输出分节指纹与外链脚本 URL JSON")
+		headerIconsOut := flags.String("header-icons-out", "", "输出各模块原生 #!icon= 规范化 URL JSON")
 		tokenEnv := flags.String("token-env", "GITHUB_TOKEN", "读取 GitHub Token 的环境变量名")
 		workers := flags.Int("workers", 12, "并发拉取数")
 		verbose := flags.Bool("verbose", false, "输出每个源的进度")
@@ -426,6 +430,7 @@ func catalogSyncRun(args []string) error {
 			PreviousDir:    *prevDir,
 			CacheFile:      *cacheFile,
 			MetaOut:        *metaOut,
+			HeaderIconsOut: *headerIconsOut,
 			Token:          token,
 			Workers:        *workers,
 			Verbose:        *verbose,
@@ -457,6 +462,24 @@ func buildAuthorsRun(args []string) error {
 		return err
 	}
 	fmt.Printf("Generated %s (%d authors)\n", *out, n)
+	return nil
+}
+
+func buildIconsRun(args []string) error {
+	flags := flag.NewFlagSet("build-icons", flag.ExitOnError)
+	snapshotDir := flags.String("snapshot-dir", "catalog/dist", "快照目录")
+	headerIcons := flags.String("header-icons", "", "catalog-sync build --header-icons-out 生成的模块原生图标 JSON")
+	overrides := flags.String("overrides", "", "离线图标覆盖规则 JSON（catalog/icon-overrides.json）")
+	out := flags.String("out", "", "输出路径（默认 <snapshot-dir>/module-icons.json）")
+	if err := flags.Parse(args); err != nil {
+		return err
+	}
+	stats, err := catalogsync.BuildModuleIcons(*snapshotDir, *headerIcons, *overrides, *out)
+	if err != nil {
+		return err
+	}
+	fmt.Printf("Generated module-icons.json (%d modules: %d native header, %d override, %d semantic-only)\n",
+		stats.Total, stats.HeaderIcons, stats.OverrideIcons, stats.SemanticOnly)
 	return nil
 }
 

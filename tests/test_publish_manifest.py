@@ -79,6 +79,24 @@ class ManifestTests(unittest.TestCase):
                 self.assertEqual(info["sha256"], hashlib.sha256(data).hexdigest())
                 self.assertEqual(info["bytes"], len(data))
 
+    def test_optional_module_icons_hashed_only_when_present(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            out = make_snapshot(root)
+            module.build(out, root, COMMIT)
+            doc = json.loads((out / "producer-manifest.json").read_bytes())
+            self.assertNotIn("module-icons.json", doc["files"])
+
+            (out / "module-icons.json").write_text(
+                '{"schemaVersion":1,"count":0,"icons":{}}', encoding="utf-8"
+            )
+            module.build(out, root, COMMIT)
+            doc = json.loads((out / "producer-manifest.json").read_bytes())
+            self.assertIn("module-icons.json", doc["files"])
+            raw = (out / "module-icons.json").read_bytes()
+            self.assertEqual(doc["files"]["module-icons.json"]["bytes"], len(raw))
+            self.assertEqual(doc["files"]["module-icons.json"]["sha256"], hashlib.sha256(raw).hexdigest())
+
     def test_missing_required_aux_raises(self):
         for missing in ("dead-links.json", "status.json", "module-blobs.json", "catalog-audit.json"):
             with self.subTest(missing=missing), tempfile.TemporaryDirectory() as tmp:

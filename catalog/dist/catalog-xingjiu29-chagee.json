@@ -1,0 +1,6 @@
+{"fields":["id","sourceId","sourceModuleId","sourceType","sourceName","name","description","author","maintainer","categoryId","rawCategory","tags","sourceUrl","canonicalUrl","rawUrl","avatarOwner","version","updatedAt","sourceCommittedAt","blobSha","fetchedAt","platforms","requirements","capabilities","riskFlags","status","reviewStatus"]
+,"rows":[
+["xingjiu29-chagee:chagee","xingjiu29-chagee","chagee","third_party","杏九 · 霸王茶姬","霸王茶姬去广告","适配霸王茶姬微信/支付宝小程序、CHAGEE HK 及 CHAGEE 移除开屏广告、弹窗广告、悬浮挂件、首页轮播与活动横幅、点单页横幅、我的页腰部横幅及数据埋点 (不推荐大陆APP使用本插件）","杏九","xingjiu29","adblock","去广告",[],"https://github.com/xingjiu29/CHAGEE","https://github.com/xingjiu29/CHAGEE/blob/main/CHAGEE.sgmodule","https://raw.githubusercontent.com/xingjiu29/CHAGEE/main/CHAGEE.sgmodule","xingjiu29","","","2026-12-28","a4fa1cc6bfdfc60e08886c2aaa405fca3cf5dec4","2026-12-28T12:50:27Z",["Surge iOS","Surge macOS"],["需要开启 MITM 并信任 Surge CA","包含脚本执行"],["MITM","Script","Rule","URL Rewrite"],["mitm_decrypt","remote_script","external_source"],"active","approved"]
+
+],"sourceId":"xingjiu29-chagee"
+,"v":1}

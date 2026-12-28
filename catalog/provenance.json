@@ -1174,6 +1174,104 @@
       ],
       "decisionBasis": "单作者公开仓（kokoryh:1），依据 docs/candidates/kokoryh-sparkle-bilibili.md 仅白名单收录 release/surge/module/bilibili.sgmodule 原生 Surge 模块（不整仓引入其余 18 个模块）"
     },
+    "xingjiu29-btg-homeinns": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/xingjiu29/BTG-Homeinns",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "单作者公开仓（杏九:1），含原生 Surge .sgmodule"
+    },
+    "xingjiu29-baidumap": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/xingjiu29/BaiduMap",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "单作者公开仓（杏九:1），含原生 Surge .sgmodule"
+    },
+    "xingjiu29-burgerking": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/xingjiu29/BurgerKing",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "单作者公开仓（杏九:1），含原生 Surge .sgmodule"
+    },
+    "xingjiu29-chagee": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/xingjiu29/CHAGEE",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "单作者公开仓（杏九:1），含原生 Surge .sgmodule"
+    },
+    "xingjiu29-cainiao": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/xingjiu29/Cainiao",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "单作者公开仓（杏九:1），含原生 Surge .sgmodule"
+    },
+    "xingjiu29-dianping": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/xingjiu29/Dianping",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "单作者公开仓（杏九:1），含原生 Surge .sgmodule"
+    },
+    "xingjiu29-rt-mart": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/xingjiu29/RT-MART",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "单作者公开仓（杏九:1），含原生 Surge .sgmodule"
+    },
     "p2-watch-drill": {
       "provenanceStatus": "verified-author",
       "formatOrigin": "native-surge",

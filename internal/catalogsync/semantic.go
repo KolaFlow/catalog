@@ -103,7 +103,7 @@ func SemanticDigest(dir, registry, authors string) (string, error) {
 	// Consumers pin the commit that last changed producer-manifest.json. Policy
 	// changes must advance that pin even when the upstream shards are identical.
 	// Omit missing keys to preserve the digest of pre-policy snapshots.
-	for _, name := range []string{"aliases.json", "provenance.json"} {
+	for _, name := range []string{"aliases.json", "provenance.json", "icon-overrides.json"} {
 		data, err := os.ReadFile(filepath.Join(filepath.Dir(registry), name))
 		if os.IsNotExist(err) {
 			continue
