@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Bind a validated producer snapshot to its registry checkout, without a self-reference.
 
-Only the 11 AUX files plus the shard files listed in catalog-index.json are hashed
-into manifest.files (the trusted cross-repo input boundary). Operational sidecars
-such as script-urls.json are intentionally excluded even when present in catalog/dist.
+Only the 11 AUX files, the optional module-icons.json sidecar when present, plus the
+shard files listed in catalog-index.json are hashed into manifest.files (the trusted
+cross-repo input boundary). Operational sidecars such as script-urls.json are
+intentionally excluded even when present in catalog/dist.
 
 The commit argument is recorded as registryCommit: the input checkout commit that
 supplied sources.json/authors.json/taxonomy.json. Downstream validate_producer checks
@@ -25,6 +26,8 @@ AUX = {
     "taxonomy.json", "changelog.json", "module-notes.json", "module-blobs.json",
     "semantic-digest.txt", "status.json", "dead-links.json",
 }
+# Optional sidecars hashed only when the producer emitted them (keeps old snapshots valid).
+OPTIONAL_AUX = {"module-icons.json"}
 REGISTRY_FILES = {
     "registry.json": "sources.json",
     "authors.json": "authors.json",
@@ -43,6 +46,10 @@ def build(out, registry, commit):
         shutil.copyfile(registry / src, out / dst)
     idx = json.loads((out / "catalog-index.json").read_bytes())
     names = set(AUX)
+    for name in OPTIONAL_AUX:
+        optional = out / name
+        if optional.is_file() and not optional.is_symlink():
+            names.add(name)
     for entry in idx["shards"]:
         name = entry["file"]
         if not isinstance(name, str) or not SHARD.fullmatch(name):

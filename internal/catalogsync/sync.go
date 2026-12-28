@@ -31,7 +31,7 @@ import (
 )
 
 const (
-	blobCacheVersion = 6 // bump on changes to parsed metadata semantics
+	blobCacheVersion = 7 // bump on changes to parsed metadata semantics
 	MaxShardBytes    = 512 * 1024
 	MaxJSONBytes     = 4 << 20
 	githubAPIUA      = "KolaFlow-catalog-sync/2.0 (+https://github.com/KolaFlow/catalog)"
@@ -507,6 +507,7 @@ func ParseSGModule(text, relPath string, cfg SourceConfig, fetchedAt, blobSHA st
 		"status":            "active",
 		"reviewStatus":      "approved",
 		"_blobSha":          blobSHA,
+		"_icon":             NormalizeTrustedIconURL(firstNonEmpty(headers["icon"], headers["icon-url"])),
 	}
 }
 
@@ -718,6 +719,7 @@ type BuildOptions struct {
 	PreviousDir    string
 	CacheFile      string
 	MetaOut        string
+	HeaderIconsOut string
 	Token          string
 	GraphQLURL     string
 	Workers        int
@@ -942,6 +944,7 @@ func BuildSnapshot(opts BuildOptions) (*IndexDoc, error) {
 	sourceHealth := map[string]map[string]any{}
 	// Blob identities detect script-only content changes even with a cold cache.
 	blobHeads := map[string]map[string]string{}
+	headerIcons := map[string]string{}
 	previousHeads := map[string]map[string]string{}
 	if opts.PreviousDir != "" {
 		if raw, err := os.ReadFile(filepath.Join(opts.PreviousDir, "module-blobs.json")); err == nil {
@@ -1067,7 +1070,11 @@ func BuildSnapshot(opts BuildOptions) (*IndexDoc, error) {
 
 		heads := map[string]string{}
 		for _, rec := range clean {
-			heads[fmt.Sprint(rec["id"])] = fmt.Sprint(rec["_blobSha"])
+			id := fmt.Sprint(rec["id"])
+			heads[id] = fmt.Sprint(rec["_blobSha"])
+			if icon, _ := rec["_icon"].(string); icon != "" {
+				headerIcons[id] = icon
+			}
 		}
 		blobHeads[cfg.SourceID] = heads
 		preservePublishedTimestamps(opts.PreviousDir, cfg.SourceID, clean, now)
@@ -1239,6 +1246,19 @@ func BuildSnapshot(opts BuildOptions) (*IndexDoc, error) {
 			return nil, err
 		}
 		if err := os.WriteFile(opts.MetaOut, metaBytes, 0o644); err != nil {
+			return nil, err
+		}
+	}
+
+	if opts.HeaderIconsOut != "" {
+		raw, err := canonicalJSONBytes(headerIcons, true)
+		if err != nil {
+			return nil, err
+		}
+		if err := os.MkdirAll(filepath.Dir(opts.HeaderIconsOut), 0o755); err != nil {
+			return nil, err
+		}
+		if err := os.WriteFile(opts.HeaderIconsOut, raw, 0o644); err != nil {
 			return nil, err
 		}
 	}

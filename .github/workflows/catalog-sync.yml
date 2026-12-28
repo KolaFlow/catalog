@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [catalog/sources.json, catalog/authors.json, catalog/taxonomy.json, catalog/aliases.json, catalog/provenance.json]
+    paths: [catalog/sources.json, catalog/authors.json, catalog/taxonomy.json, catalog/aliases.json, catalog/provenance.json, catalog/icon-overrides.json]
   schedule:
     - cron: '23 */3 * * *' # 每 3 小时执行一次，避开整点高峰
 
@@ -59,6 +59,7 @@ jobs:
             --previous-health catalog/health.json
             --cache-file "${RUNNER_TEMP}/catalog-cache/blob-cache.json"
             --meta-out "$META"
+            --header-icons-out "${RUNNER_TEMP}/catalog-cache/header-icons.json"
             --workers 12
             --verbose
             --out "$OUT"
@@ -99,6 +100,9 @@ jobs:
           fi
           /tmp/feeds "${TRACK_ARGS[@]}"
           /tmp/feeds build-notes --snapshot-dir "$OUT"
+          /tmp/feeds build-icons --snapshot-dir "$OUT" \
+            --header-icons "${RUNNER_TEMP}/catalog-cache/header-icons.json" \
+            --overrides catalog/icon-overrides.json
 
           if [ -f "$META" ]; then
             jq '{scriptUrls: (.scriptUrls // [])}' "$META" > "${OUT}/script-urls.json"
@@ -135,7 +139,7 @@ jobs:
             exit 1
           fi
           changed=true
-          if [ -f catalog/dist/producer-manifest.json ] && [ -f catalog/dist/semantic-digest.txt ] && jq -e '.files["status.json"] and .files["dead-links.json"]' catalog/dist/producer-manifest.json >/dev/null && cmp -s "$OUT/semantic-digest.txt" catalog/dist/semantic-digest.txt; then
+          if [ -f catalog/dist/producer-manifest.json ] && [ -f catalog/dist/semantic-digest.txt ] && jq -e '.files["status.json"] and .files["dead-links.json"] and .files["module-icons.json"]' catalog/dist/producer-manifest.json >/dev/null && cmp -s "$OUT/semantic-digest.txt" catalog/dist/semantic-digest.txt; then
             changed=false
           fi
           if [ "$changed" = true ]; then
