@@ -968,6 +968,24 @@
       "notes": "已停用（2026-12-28 核验）：GitHub API 查询 nekosayax/simple_live_web 返回 HTTP 404（仓已删除或私有），自 2026-12-25T17:01:03Z 起持续处于 fallback 状态；按 blankmagic（PR #27）先例停用源并在 aliases.json 登记永久墓碑。"
     },
     {
+      "sourceId": "nekosayax-bilibiliex",
+      "sourceType": "third_party",
+      "adapter": "github-repo",
+      "name": "nekosayax · bilibiliEx",
+      "enabled": true,
+      "owner": "nekosayax",
+      "repo": "nekosayax/bilibiliEx",
+      "branch": "main",
+      "license": "AGPL-3.0",
+      "refreshHours": 12,
+      "minModules": 1,
+      "homepage": "https://github.com/nekosayax/bilibiliEx",
+      "exclude": [
+        "bilibiliEx.dev.sgmodule"
+      ],
+      "notes": "独立核验公开仓（2026-12-28），默认仅收录正式版 bilibiliEx.sgmodule"
+    },
+    {
       "sourceId": "xingjiu29-taobao",
       "sourceType": "third_party",
       "adapter": "github-repo",
