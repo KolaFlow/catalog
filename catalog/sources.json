@@ -1335,6 +1335,21 @@
       "minModules": 1,
       "homepage": "https://github.com/xingjiu29/RT-MART",
       "notes": "独立核验公开仓（2026-12-28），含原生 Surge .sgmodule；未声明 SPDX 协议"
+    },
+    {
+      "sourceId": "xingjiu29-meituan-waimai",
+      "sourceType": "third_party",
+      "adapter": "github-repo",
+      "name": "杏九 · 美团外卖",
+      "enabled": true,
+      "owner": "xingjiu29",
+      "repo": "xingjiu29/Meituan-Waimai",
+      "branch": "main",
+      "license": "NONE",
+      "refreshHours": 12,
+      "minModules": 1,
+      "homepage": "https://github.com/xingjiu29/Meituan-Waimai",
+      "notes": "独立核验公开仓（2026-12-29），含原生 Surge .sgmodule；未声明 SPDX 协议"
     }
   ]
 }
