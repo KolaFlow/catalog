@@ -31,7 +31,7 @@ import (
 )
 
 const (
-	blobCacheVersion = 5 // bump on changes to parsed metadata semantics
+	blobCacheVersion = 6 // bump on changes to parsed metadata semantics
 	MaxShardBytes    = 512 * 1024
 	MaxJSONBytes     = 4 << 20
 	githubAPIUA      = "KolaFlow-catalog-sync/2.0 (+https://github.com/KolaFlow/catalog)"
