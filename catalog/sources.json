@@ -1230,6 +1230,25 @@
       "minModules": 1,
       "homepage": "https://github.com/kokoryh/Sparkle/blob/master/release/surge/module/bilibili.sgmodule",
       "notes": "单模块白名单收录（P2-B5-A5，证据包见 docs/candidates/kokoryh-sparkle-bilibili.md），不整仓引入其余 18 个模块；依赖同作者跨仓脚本 kokoryh/Script/master/js/bili-suit-diy.js（未声明 SPDX）；涉及 MITM 与 engine=webview 脚本（master 可变分支）风险；主仓 GPL-3.0 仅标注不作门槛，不镜像模块或脚本原文。"
+    },
+    {
+      "sourceId": "p2-watch-drill",
+      "sourceType": "third_party",
+      "adapter": "github-repo",
+      "name": "P2 #145 临时源监视演练仓",
+      "enabled": true,
+      "owner": "KolaFlow",
+      "repo": "KolaFlow/p2-watch-drill",
+      "branch": "main",
+      "paths": [
+        "Surge/*.sgmodule"
+      ],
+      "exclude": [],
+      "license": "MIT",
+      "refreshHours": 12,
+      "minModules": 1,
+      "homepage": "https://github.com/KolaFlow/p2-watch-drill",
+      "notes": "临时演练源（P2 #145 glob 外新文件与默认分支变更注入演练）：paths 限定 glob Surge/*.sgmodule，演练完成后由清理 PR 移除并删除测试仓。"
     }
   ]
 }

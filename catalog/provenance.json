@@ -1173,6 +1173,17 @@
         "script"
       ],
       "decisionBasis": "单作者公开仓（kokoryh:1），依据 docs/candidates/kokoryh-sparkle-bilibili.md 仅白名单收录 release/surge/module/bilibili.sgmodule 原生 Surge 模块（不整仓引入其余 18 个模块）"
+    },
+    "p2-watch-drill": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "MIT",
+        "source": "https://github.com/KolaFlow/p2-watch-drill",
+        "note": "自有组织临时测试仓声明 MIT 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [],
+      "decisionBasis": "P2 #145 监视注入演练临时测试源（KolaFlow 自有仓，纯 RULE 无 MITM/脚本），演练后随清理 PR 移除"
     }
   },
   "moduleOverrides": {
