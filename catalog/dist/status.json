@@ -1,17 +1,17 @@
 {
   "catalog": {
-    "added": 1,
+    "added": 0,
     "degradedSources": 0,
     "fallbackSources": 0,
     "isolatedSources": 0,
-    "lastCheckedAt": "2026-12-28T16:26:55Z",
-    "lastSuccessAt": "2026-12-28T16:26:55Z",
+    "lastCheckedAt": "2026-12-28T22:47:14Z",
+    "lastSuccessAt": "2026-12-28T22:47:14Z",
     "removed": 0,
-    "snapshotVersion": "snap-482111250267",
+    "snapshotVersion": "snap-60765909448d",
     "totalModules": 1787,
     "totalSources": 88,
     "unmappedCount": 0,
-    "updated": 1
+    "updated": 2
   },
   "linkCheck": {
     "dead": 286,

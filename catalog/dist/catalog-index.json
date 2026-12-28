@@ -43,7 +43,7 @@
       "order": 6
     }
   ],
-  "generatedAt": "2026-12-28T16:26:55Z",
+  "generatedAt": "2026-12-28T22:47:14Z",
   "inputs": {
     "52lxcloud-scriptkit": "22b190fdf5ea6c66d10f65856b1f47a42a018bae",
     "aioneas-surge": "ac04f7a68d2125051aa5594edf122da28bef8c3a",
@@ -61,7 +61,7 @@
     "cc63": "8b8efeaa8864c32659e6d1c540234c9c1edef1c7",
     "chavyleung-scripts": "66140b44be9cfbecabfa96e6a24c65d60b88c73a",
     "cyberenchanter": "a0ea6196568a188b5c5d5e08135ea829eb8e6de3",
-    "deezertidal": "bf4f9fb8f4d12c3584edb41cc9e3e37ccfdd4c40",
+    "deezertidal": "79c9722a97e19fa77ba8ae7e62f546e6a7873b28",
     "dualsubs-netflix": "789e861e2b51bbfe1fd50b983afd0611674df36f",
     "dualsubs-spotify": "aff5eb7d29f6dbef53fa03f4fcd68aedbf04c8ab",
     "dualsubs-universal": "4c51b939857ba866253fa9f9a538e3b4af699992",
@@ -73,13 +73,13 @@
     "githubdulong-script": "18d0d42f7ad68c32e4c934f886780602214ca8cb",
     "gsons": "9505950728238e983a2970a95d0213b973972376",
     "gys619": "b1055f2f0d94d0b4bfc02b68d7f273ad9721ea24",
-    "hey-sayiwanna": "5961a6527609f55d75858fa5eab62b2459f58261",
+    "hey-sayiwanna": "29c6c7ca1b7fe1f349aa9ce7368b6067bf4b78e9",
     "ibl3nd": "49dad8eff9575095b76cc55c00786cab27464580",
     "justyura-surge-modules": "16b65bdcf356b0c542014eb1508eaadcccd79d7e",
     "kianuni-appleflow": "cdd942851159229da6e461864e3d3400d67866b6",
     "kokoryh-sparkle": "357f38185c12739e041e7bffb6b95afb8bfeb0e9",
     "limbopro-adblock": "b19a10d3d39fd6ac936761ee32acedfb2fae4301",
-    "lucalin233-proxy": "d58f44866854e9bb9fa30a2c033b9ab251bd9d7c",
+    "lucalin233-proxy": "fbc89a90b88cd9b01e323f40a6fb7fd9edaeddcd",
     "maasea": "65075cdb388fc5e3094afd7e7314c67b243f3525",
     "mechencc": "ac1243ee009d8d26fb0c5de5956a25e3ff7901fa",
     "mickeu": "5c5a465b2621df3d319622bd0b2fcabb1d6ef1e4",
@@ -123,7 +123,7 @@
     "xingjiu29-kfc": "144e9848c602ac5e7b5fa8ef81581f3ad050e334",
     "xingjiu29-luckincoffee": "fcff62e6edea3b6270e29bb0405710313a659b80",
     "xingjiu29-maoyan": "0756e8154f3f995fa463d4e2420a5e4981610da2",
-    "xingjiu29-meituan-waimai": "187af470a265d767b49f60975e751f9f02e0c524",
+    "xingjiu29-meituan-waimai": "dae3fe683d17b4a48f96ac5df0a06784f5458d18",
     "xingjiu29-pizzahut": "d34044709e0a280059394242dc45922b398ae0b2",
     "xingjiu29-rt-mart": "57378a28bd9d6ccc87e7412b14abd725d310f382",
     "xingjiu29-taobao": "0dfd25345f264a68318912ebc7696ea6da1bf080",
@@ -273,14 +273,14 @@
       "sourceType": "third_party"
     },
     {
-      "bytes": 13173,
+      "bytes": 13069,
       "count": 13,
       "fallbackUsed": false,
       "file": "catalog-hey-sayiwanna.json",
       "name": "Hey-sayiwanna",
-      "sha256": "36b355a2f6ce056b330ee9e8a42fb55a602729f381a3a3ff0201c2b90b24f294",
+      "sha256": "8fad80522ac21c202127379de8b3f9b4310ff114da2caa92f2885896917ac91e",
       "sourceId": "hey-sayiwanna",
-      "sourceRef": "5961a6527609f55d75858fa5eab62b2459f58261",
+      "sourceRef": "29c6c7ca1b7fe1f349aa9ce7368b6067bf4b78e9",
       "sourceType": "third_party"
     },
     {
@@ -412,7 +412,7 @@
       "name": "LucaLin233",
       "sha256": "6500fef2b1807aa21aeb58248fc7811a7a73b70be4a6acf12a8d48a8739f35d7",
       "sourceId": "lucalin233-proxy",
-      "sourceRef": "d58f44866854e9bb9fa30a2c033b9ab251bd9d7c",
+      "sourceRef": "fbc89a90b88cd9b01e323f40a6fb7fd9edaeddcd",
       "sourceType": "third_party"
     },
     {
@@ -720,7 +720,7 @@
       "name": "deezertidal",
       "sha256": "256a5540251bdbc22e5a02914e7f3fff08d7f019ce69038ab0163d06b4491936",
       "sourceId": "deezertidal",
-      "sourceRef": "bf4f9fb8f4d12c3584edb41cc9e3e37ccfdd4c40",
+      "sourceRef": "79c9722a97e19fa77ba8ae7e62f546e6a7873b28",
       "sourceType": "third_party"
     },
     {
@@ -1114,13 +1114,13 @@
       "fallbackUsed": false,
       "file": "catalog-xingjiu29-meituan-waimai.json",
       "name": "杏九 · 美团外卖",
-      "sha256": "689e57b37dfc68aba90876413f8976dc073586ea465b07cfdb09ab1957e37437",
+      "sha256": "3f35ac871e090e36b38ab105938e16e09aa15af7384f855d9aa4ac79d8969bd0",
       "sourceId": "xingjiu29-meituan-waimai",
-      "sourceRef": "187af470a265d767b49f60975e751f9f02e0c524",
+      "sourceRef": "dae3fe683d17b4a48f96ac5df0a06784f5458d18",
       "sourceType": "third_party"
     }
   ],
-  "snapshotVersion": "snap-482111250267",
+  "snapshotVersion": "snap-60765909448d",
   "sourceTypes": [
     {
       "badge": "自研",
