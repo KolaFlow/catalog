@@ -304,6 +304,156 @@ func TestTrackUpdatesGenuineDateChangeAndTier1Cap(t *testing.T) {
 	}
 }
 
+func TestTrackUpdatesLifecycleTransitionsNotSuppressedBySameBlobSHA(t *testing.T) {
+	tmp := t.TempDir()
+	prev := filepath.Join(tmp, "prev")
+	curr := filepath.Join(tmp, "curr")
+	_ = os.MkdirAll(prev, 0o755)
+	_ = os.MkdirAll(curr, 0o755)
+
+	fields := []any{"id", "name", "version", "updatedAt", "description", "status", "rawUrl", "blobSha"}
+	prevRows := []any{
+		[]any{"s:dep", "DepMod", "1.0.0", "2026-12-01", "d", "active", "https://example.com/dep.sgmodule", "sha-same-1"},
+		[]any{"s:url", "URLMod", "1.0.0", "2026-12-01", "d", "active", "https://example.com/old.sgmodule", "sha-same-2"},
+		[]any{"s:meta", "MetaMod", "1.0.0", "2026-12-01", "old desc", "active", "https://example.com/meta.sgmodule", "sha-same-3"},
+	}
+	currRows := []any{
+		[]any{"s:dep", "DepMod", "1.0.0", "2026-12-01", "d", "deprecated", "https://example.com/dep.sgmodule", "sha-same-1"},
+		[]any{"s:url", "URLMod", "1.0.0", "2026-12-01", "d", "active", "https://example.com/new.sgmodule", "sha-same-2"},
+		[]any{"s:meta", "MetaMod", "1.0.0", "2026-12-28", "new desc", "active", "https://example.com/meta.sgmodule", "sha-same-3"},
+	}
+
+	writeSnap := func(dir string, rows []any) {
+		idx := map[string]any{
+			"snapshotVersion": "snap-test",
+			"generatedAt":     "2026-12-28T08:00:00Z",
+			"shards":          []any{map[string]any{"file": "catalog-s.json"}},
+			"summary":         map[string]any{"totalSources": 1, "totalModules": len(rows), "fallbackSources": []any{}, "unmappedCount": 0},
+		}
+		b1, _ := json.Marshal(idx)
+		b2, _ := json.Marshal(map[string]any{"fields": fields, "rows": rows})
+		_ = os.WriteFile(filepath.Join(dir, "catalog-index.json"), b1, 0o644)
+		_ = os.WriteFile(filepath.Join(dir, "catalog-s.json"), b2, 0o644)
+	}
+	writeSnap(prev, prevRows)
+	writeSnap(curr, currRows)
+
+	res, err := TrackUpdates(TrackOptions{OutDir: curr, PrevDir: prev})
+	if err != nil {
+		t.Fatal(err)
+	}
+	if res.Updated != 2 {
+		t.Fatalf("Updated = %d, want 2 (status + rawUrl transitions)", res.Updated)
+	}
+	if res.Backfilled != 1 {
+		t.Fatalf("Backfilled = %d, want 1 (same blobSha desc/updatedAt only)", res.Backfilled)
+	}
+	if res.Kept != 2 {
+		t.Fatalf("Kept = %d, want 2", res.Kept)
+	}
+
+	cl, err := readJSONMap(filepath.Join(curr, "changelog.json"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	events := cl["events"].([]any)
+	if len(events) != 2 {
+		t.Fatalf("len(events) = %d, want 2", len(events))
+	}
+	// Both status and rawUrl events are Tier 0 and sorted by date desc, id asc.
+	first := events[0].(map[string]any)
+	second := events[1].(map[string]any)
+	if strVal(first, "id") != "s:dep" || strVal(first, "changeSummary") != "状态 active → deprecated" {
+		t.Fatalf("unexpected first event: %v", first)
+	}
+	if strVal(second, "id") != "s:url" || strVal(second, "changeSummary") != "上游链接变更" {
+		t.Fatalf("unexpected second event: %v", second)
+	}
+}
+
+func TestTrackUpdatesPurgesLegacyBackfillNoiseEvents(t *testing.T) {
+	tmp := t.TempDir()
+	prev := filepath.Join(tmp, "prev")
+	curr := filepath.Join(tmp, "curr")
+	_ = os.MkdirAll(prev, 0o755)
+	_ = os.MkdirAll(curr, 0o755)
+
+	fields := []any{"id", "name", "version", "updatedAt", "description", "blobSha"}
+	rows := []any{
+		[]any{"s:keep", "KeepMod", "1.0.0", "2026-12-01", "d", "sha-1"},
+	}
+	writeSnap := func(dir string) {
+		idx := map[string]any{
+			"snapshotVersion": "snap-test",
+			"generatedAt":     "2026-12-28T08:00:00Z",
+			"shards":          []any{map[string]any{"file": "catalog-s.json"}},
+			"summary":         map[string]any{"totalSources": 1, "totalModules": len(rows), "fallbackSources": []any{}, "unmappedCount": 0},
+		}
+		b1, _ := json.Marshal(idx)
+		b2, _ := json.Marshal(map[string]any{"fields": fields, "rows": rows})
+		_ = os.WriteFile(filepath.Join(dir, "catalog-index.json"), b1, 0o644)
+		_ = os.WriteFile(filepath.Join(dir, "catalog-s.json"), b2, 0o644)
+	}
+	writeSnap(prev)
+	writeSnap(curr)
+
+	genuine := []map[string]any{
+		{"id": "s:added-1", "kind": "added", "prevVersion": "", "version": "1.0.0", "fieldsChanged": []any{}},
+		{"id": "s:removed-1", "kind": "removed", "prevVersion": "1.0.0", "version": "", "fieldsChanged": []any{}},
+		{"id": "s:secdiff-1", "kind": "updated", "prevVersion": "1.0.0", "version": "1.0.0", "fieldsChanged": []any{"updatedAt"}, "sectionDiff": map[string]any{"Rule": map[string]any{"added": 1, "removed": 0}}},
+		{"id": "s:ver-1", "kind": "updated", "prevVersion": "1.0.0", "version": "1.1.0", "fieldsChanged": []any{"updatedAt"}},
+	}
+	prevEvents := make([]any, 0, 466+len(genuine))
+	prevEvents = append(prevEvents, genuine[0], genuine[1])
+	for i := 0; i < 466; i++ {
+		ev := map[string]any{
+			"id":            "s:noise-" + jsonNumber(i),
+			"kind":          "updated",
+			"prevVersion":   "1.0.0",
+			"version":       "1.0.0",
+			"fieldsChanged": []any{"updatedAt"},
+		}
+		if i%3 == 0 {
+			ev["sectionDiff"] = map[string]any{}
+		} else if i%3 == 1 {
+			ev["sectionDiff"] = nil
+		}
+		prevEvents = append(prevEvents, ev)
+	}
+	prevEvents = append(prevEvents, genuine[2], genuine[3])
+
+	if err := writeJSON(filepath.Join(prev, "changelog.json"), map[string]any{"schemaVersion": 1, "events": prevEvents}); err != nil {
+		t.Fatal(err)
+	}
+
+	res, err := TrackUpdates(TrackOptions{OutDir: curr, PrevDir: prev})
+	if err != nil {
+		t.Fatal(err)
+	}
+	if res.PurgedBackfill != 466 {
+		t.Fatalf("PurgedBackfill = %d, want 466", res.PurgedBackfill)
+	}
+	if res.Kept != len(genuine) {
+		t.Fatalf("Kept = %d, want %d", res.Kept, len(genuine))
+	}
+
+	cl, err := readJSONMap(filepath.Join(curr, "changelog.json"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	events := cl["events"].([]any)
+	wantIDs := []string{"s:added-1", "s:removed-1", "s:secdiff-1", "s:ver-1"}
+	if len(events) != len(wantIDs) {
+		t.Fatalf("len(events) = %d, want %d", len(events), len(wantIDs))
+	}
+	for i, wantID := range wantIDs {
+		gotID := strVal(events[i].(map[string]any), "id")
+		if gotID != wantID {
+			t.Fatalf("events[%d].id = %q, want %q", i, gotID, wantID)
+		}
+	}
+}
+
 func jsonNumber(i int) string {
 	b, _ := json.Marshal(i)
 	return string(b)
