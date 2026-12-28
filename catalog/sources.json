@@ -1341,7 +1341,7 @@
       "sourceType": "third_party",
       "adapter": "github-repo",
       "name": "P2 #145 临时源监视演练仓",
-      "enabled": true,
+      "enabled": false,
       "owner": "KolaFlow",
       "repo": "KolaFlow/p2-watch-drill",
       "branch": "main",
