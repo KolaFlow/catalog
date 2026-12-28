@@ -1,6 +1,24 @@
 {
   "events": [
     {
+      "categoryId": "network",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-28T12:43:50Z",
+      "commitMessage": "chore: initial drill module under Surge/ (P2 #145 watch drill)",
+      "commitUrl": "https://github.com/KolaFlow/p2-watch-drill/commit/20560055292e14d18decea4e55e690e918a7aaf8",
+      "detectedAt": "2026-12-28T13:03:24Z",
+      "fieldsChanged": [],
+      "id": "p2-watch-drill:surge--drill-alpha",
+      "kind": "added",
+      "name": "P2 Watch Drill Alpha",
+      "rawUrl": "https://raw.githubusercontent.com/KolaFlow/p2-watch-drill/main/Surge/drill-alpha.sgmodule",
+      "sourceId": "p2-watch-drill",
+      "sourceName": "P2 #145 临时源监视演练仓",
+      "sourceUrl": "https://github.com/KolaFlow/p2-watch-drill",
+      "updatedAt": "2026-12-28T12:43:50Z",
+      "version": "1.0.0"
+    },
+    {
       "categoryId": "adblock",
       "changeSummary": "新增收录",
       "commitDate": "2026-12-27T00:22:49Z",
@@ -1326,6 +1344,6 @@
       "version": "1.1.1"
     }
   ],
-  "generatedAt": "2026-12-28T12:54:58Z",
+  "generatedAt": "2026-12-28T13:03:24Z",
   "schemaVersion": 1
 }

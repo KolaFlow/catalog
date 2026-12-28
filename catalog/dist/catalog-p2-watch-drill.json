@@ -1,0 +1,6 @@
+{"fields":["id","sourceId","sourceModuleId","sourceType","sourceName","name","description","author","maintainer","categoryId","rawCategory","tags","sourceUrl","canonicalUrl","rawUrl","avatarOwner","version","updatedAt","sourceCommittedAt","blobSha","fetchedAt","platforms","requirements","capabilities","riskFlags","status","reviewStatus"]
+,"rows":[
+["p2-watch-drill:surge--drill-alpha","p2-watch-drill","surge--drill-alpha","third_party","P2 #145 临时源监视演练仓","P2 Watch Drill Alpha","Temporary P2 #145 watch drill module (pure DIRECT rule on example.invalid, no MITM, no script)","KolaFlow","KolaFlow","network","P2-Drill",[],"https://github.com/KolaFlow/p2-watch-drill","https://github.com/KolaFlow/p2-watch-drill/blob/main/Surge/drill-alpha.sgmodule","https://raw.githubusercontent.com/KolaFlow/p2-watch-drill/main/Surge/drill-alpha.sgmodule","KolaFlow","1.0.0","","2026-12-28","50d29939660f476249850973c9cf17ae544ead98","2026-12-28T13:03:24Z",["Surge iOS","Surge macOS"],[],["Rule"],["external_source"],"active","approved"]
+
+],"sourceId":"p2-watch-drill"
+,"v":1}
