@@ -2,7 +2,7 @@
 
 关联议题：`KolaFlow/miniapp-server#144`、`KolaFlow/miniapp-server#132`
 
-本试点在 `internal/catalogsync/release_adapter.go` 中落地 `github-release` 适配器与安全加固，并已接入 `internal/catalogsync/sync.go` 的 `BuildSnapshot`（原 `internal/catalogsync/sync.go:942` 过滤门控，现位于 `internal/catalogsync/sync.go:947-963`）；目前仍暂不改动 `catalog/sources.json`。
+本试点在 `internal/catalogsync/release_adapter.go` 中落地 `github-release` 适配器与安全加固，并已接入 `internal/catalogsync/sync.go` 的 `BuildSnapshot`（`switch cfg.Adapter`，见 `internal/catalogsync/sync.go:947-963`）。本 Draft PR 正式提交 `nsringo-tvkit` 单源试点配置切换（`catalog/sources.json` 由 `github-repo` 切换至 `github-release`，并同步更新 `catalog/provenance.json` 核验说明）；`catalog/dist/*` 与 `catalog/aliases.json` 保持不动，待合并后由 `catalog-sync.yml` 生成新分片并跟进别名 PR。
 
 ## 1. 试点选型与 NSRingo 资产盘点
 
@@ -12,7 +12,7 @@
 
 | 仓库 | 最新正式 Tag | 发布日期 | `.sgmodule` 资产 | 大小 (Bytes) | 当前 `catalog/sources.json` 状态 |
 | --- | --- | --- | --- | ---: | --- |
-| `NSRingo/TVKit` | `v4.0.0` | `2026-12-11` | `iRingo.TVKit.Rewrite.sgmodule`、`iRingo.TVKit.sgmodule` | `1,160`、`4,655` | 已接入（`nsringo-tvkit`，`github-repo`） |
+| `NSRingo/TVKit` | `v4.0.0` | `2026-12-11` | `iRingo.TVKit.Rewrite.sgmodule`、`iRingo.TVKit.sgmodule` | `1,160`、`4,655` | 本 Draft PR 切换为 `github-release`（`nsringo-tvkit`） |
 | `NSRingo/Siri` | `v4.2.7` | `2024-12-24` | `iRingo.Search.sgmodule`、`iRingo.Siri.sgmodule`、`iRingo.Spotlight.sgmodule` | `3,958`、`7,104`、`4,570` | 已接入（`nsringo-siri`，`github-repo`） |
 | `NSRingo/News` | `v3.2.1` | `2024-12-10` | `iRingo.News.sgmodule` | `2,758` | 已接入（`nsringo-news`，`github-repo`） |
 | `NSRingo/TestFlight` | `v3.4.0` | `2024-12-24` | `iRingo.TestFlight.sgmodule` | `2,985` | 未接入 |
@@ -50,28 +50,38 @@
 
 ## 3. 与 `catalog/aliases.json`（`P2-B5-A2`）的衔接
 
-从 `github-repo` 切换至 `github-release` 后，模块来源路径会从仓库目录树（`sourceModuleId` 基于相对路径）变为 Release 资产文件名（如 `iRingo.TVKit.sgmodule`）。为避免破坏用户已收藏/已安装记录与历史引用：
-- 切换前需在 `catalog/aliases.json`（`P2-B5-A2`）中登记旧 `github-repo` 模块 ID 到新 `github-release` 规范 ID 的精确映射。
-- 既有 `miniapp-server/contracts/catalog/legacy-id-aliases.json` 仅作历史兼容；正式切换须待 `P2-B5-A2` 落盘后再按批迁移。
+从 `github-repo` 切换至 `github-release` 后，`MakeSourceModuleID`（`internal/catalogsync/sync.go:180-200`）生成的模块 ID 会从归档目录路径变为 Release 资产文件名：
 
-## 4. 下游交叉引用与暂缓项
+| 旧 `github-repo` 模块 ID（现 `catalog/dist/catalog-nsringo-tvkit.json`） | 上游来源路径 | 切换后 `github-release` 目标 ID |
+| --- | --- | --- |
+| `nsringo-tvkit:archive--modules--apple_tv` | `archive/modules/Apple_TV.sgmodule` | `nsringo-tvkit:iringo.tvkit`（待 `catalog-sync` 确认） |
+| `nsringo-tvkit:archive--modules--apple_tv.beta` | `archive/modules/Apple_TV.beta.sgmodule` | 需人工确认（归档 BETA 分支，无对应独立 v4.0.0 资产） |
+| `nsringo-tvkit:archive--modules--apple_tv_en` | `archive/modules/Apple_TV_EN.sgmodule` | 需人工确认（归档 EN 分支，无对应独立 v4.0.0 资产） |
+| （新增独立重写模块） | Release 资产 `iRingo.TVKit.Rewrite.sgmodule` | `nsringo-tvkit:iringo.tvkit.rewrite` |
 
-1. **已接线位置**
-   - `internal/catalogsync/sync.go:942`（现已接线为 `switch cfg.Adapter`，见 `internal/catalogsync/sync.go:947-963`）
-2. **下游消费者阻塞点（刻意暂缓修改 `catalog/sources.json`）**
-   - 本 PR **刻意不修改 `catalog/sources.json`**，不添加任何 `adapter: "github-release"` 条目，避免与并行来源改动冲突或提前触发下游校验失败。
-   - `miniapp-server/scripts/catalog/gen_sources_contract.py:53`：仅允许 `adapter == "github-repo"`：
-     ```python
-     if entry.get("sourceType") != "third_party" or entry.get("adapter") != "github-repo" or sid in (internal_ids | RESERVED_IDS):
-     ```
-   - `miniapp-server/scripts/integration/catalog_package.py:37`：严格校验 `source['adapter'] == 'github-repo'` 与 `raw.githubusercontent.com` 源站。
-   - `miniapp-server/deploy/cf-worker/worker.js:1507-1512`：上游拉取配置使用 `redirect: 'manual'` 且要求 `upstream.status === 200`，会直接拒绝 `/releases/latest/download/<asset>` 返回的 `302` 重定向。
-   - `miniapp/miniapp/catalog-core.js:173`：前端可信 URL 正则仅匹配 `https://raw.githubusercontent.com/...`。
-   - 后续须先放宽上述 4 处契约/打包/Worker/前端校验（及对应测试），再将 `nsringo-tvkit` 等试点条目切换或新增至 `catalog/sources.json`。
-3. **第二批候选仓库**
+### 为何本 PR 暂不写入 `catalog/aliases.json`（防 CI 破坏说明）
+- `internal/catalogsync/aliases.go` 的 `ValidateAliases`（第 `263-270`、`336-352` 行）强制要求：
+  1. `entry.OldID` 与 `entry.CanonicalID` 均已存在于 `moduleBlobs` 且 `blobSha` 完全一致；
+  2. `baseline.exactDuplicateGroupCount == len(groups)`、`baseline.foldedAliasCount == len(aliases)`。
+- `internal/catalogsync/aliases_test.go` 的 `TestRealCatalogAliasesValid`（第 `39-57`、`95-102` 行）硬性校验 `groups == 12`、`aliases == 17` 及固定基线计数，并在分片增长分支要求每条 `a.CanonicalID` 已存在于实时 `catalog/dist/`。
+- 因此，在 `catalog-sync.yml` 首次以 `github-release` 发布 `nsringo-tvkit:iringo.tvkit` 与 `nsringo-tvkit:iringo.tvkit.rewrite` 之前提前写入别名会直接阻断 `go test`。
+- 后续顺序：
+  1. 合并本试点配置 PR 并等待 `catalog-sync.yml` 生成包含新 ID 的 `catalog/dist/catalog-nsringo-tvkit.json`；
+  2. 核对旧 `archive--modules--apple_tv*` 与新 `iringo.tvkit*` 的语义对应关系与摘要后，单开 PR 更新 `catalog/aliases.json`（或对无对应新资产的旧归档条目评估墓碑/迁移策略）并同步更新 `aliases_test.go` 基线约束；
+  3. 注：下游 `miniapp-server/scripts/catalog/data_candidate.py` 的 `resolve_module_aliases` 会在目标 ID 未出现在 `authorized_ids` 时静默跳过；`BLOB_SHA` 已通过 `KolaFlow/miniapp-server#173` 兼容 `sha256:<64-hex>` 格式。
+
+## 4. 下游交叉引用与验证状态
+
+1. **已接线 / 已兼容（均已合并至 `main`）**
+   - `internal/catalogsync/sync.go:947-963`：已通过 `switch cfg.Adapter` 接入 `AdapterGitHubRelease`。
+   - `miniapp-server/scripts/catalog/gen_sources_contract.py:53` 与 `miniapp-server/contracts/schemas/sources.schema.json:27`：均已放行 `adapter: "github-release"`。
+   - `miniapp-server/scripts/integration/catalog_package.py`：已放行 `github-release`。
+   - `KolaFlow/miniapp#66`：`catalog-core.js` 保留 71 字符 `sha256:` 前缀的 `blobSha`，并在指纹徽章展示中剥离 `sha256:` 前缀。
+   - `KolaFlow/miniapp-server#173`：`data_candidate.py` 的 `BLOB_SHA` 已接受 `sha256:<64-hex>`，并已同步更新 `.gitleaks.toml` 白名单。
+2. **第二批候选仓库**
    - `Biliverse/Global`（当前主分支仅 `unreleased/` 下 2 个 `.sgmodule`，适合评估 Release 资产通道）
    - `Enhanced` 系列等以 Release 产物作为正式分发面的仓库
    - `NSRingo/Siri`、`NSRingo/News`、`NSRingo/TestFlight`（待 `TVKit` 试点验证通过后批量迁移/补录）
-4. **尚未验证项（显式声明）**
+3. **尚未验证项（待 Phase 2.5 QA）**
    - **真机 Surge 安装未验证**：尚未在 iOS/macOS Surge 真机上实测通过 `https://github.com/NSRingo/TVKit/releases/latest/download/iRingo.TVKit.sgmodule` 完成首次安装与配置解析。
    - **上游发版更新感知未验证**：尚未实测上游发布新 Release 后 Surge 客户端自动拉取新版本及 302 跳转缓存行为。

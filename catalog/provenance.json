@@ -71,7 +71,7 @@
         "script",
         "unlock"
       ],
-      "decisionBasis": "NSRingo 官方组织仓（NSRingo:3），声明 Apache-2.0 许可，原生 Surge 模块"
+      "decisionBasis": "NSRingo 官方组织仓（P2-B5-A6 #144 试点切换至 github-release，v4.0.0 官方 Release 资产含 2 个 .sgmodule 及完整 SHA-256 摘要；原 github-repo 归档树为 3 条 archive/modules/Apple_TV*.sgmodule），声明 Apache-2.0 许可，原生 Surge 模块"
     },
     "nsringo-siri": {
       "provenanceStatus": "verified-author",
