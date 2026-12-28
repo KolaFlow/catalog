@@ -43,7 +43,7 @@
       "order": 6
     }
   ],
-  "generatedAt": "2026-12-28T13:03:24Z",
+  "generatedAt": "2026-12-28T13:21:05Z",
   "inputs": {
     "52lxcloud-scriptkit": "22b190fdf5ea6c66d10f65856b1f47a42a018bae",
     "aioneas-surge": "ac04f7a68d2125051aa5594edf122da28bef8c3a",
@@ -94,7 +94,6 @@
     "nsringo-weatherkit": "febf3c753ad518cc61610e6be554e1f51d2f965f",
     "nuvora-f44c84": "452253dd36d31f7359f1f955d353a47d4e80c8ef",
     "ouyubaixibao-surge": "506b94d8e20f306dd69824f6ce18531c1f51100f",
-    "p2-watch-drill": "20560055292e14d18decea4e55e690e918a7aaf8",
     "ppproxy": "0bbfce1f27768cb6bc22d0e04cbaf0eb3c7e5f46",
     "rabbit-spec": "c4abeb4eb6fd8ef44013bdab2eba67d3f1cd7797",
     "script-hub": "a9c513f46a40df5a4e08351d150dbabb73d037a5",
@@ -1107,20 +1106,9 @@
       "sourceId": "xingjiu29-rt-mart",
       "sourceRef": "57378a28bd9d6ccc87e7412b14abd725d310f382",
       "sourceType": "third_party"
-    },
-    {
-      "bytes": 1079,
-      "count": 1,
-      "fallbackUsed": false,
-      "file": "catalog-p2-watch-drill.json",
-      "name": "P2 #145 临时源监视演练仓",
-      "sha256": "9fba4714c7ffa7f667146642174da32f84152ef0ae4cbfb2e508ea032ce75348",
-      "sourceId": "p2-watch-drill",
-      "sourceRef": "20560055292e14d18decea4e55e690e918a7aaf8",
-      "sourceType": "third_party"
     }
   ],
-  "snapshotVersion": "snap-6fd2142ad78b",
+  "snapshotVersion": "snap-19efe796b4c9",
   "sourceTypes": [
     {
       "badge": "自研",
@@ -1142,8 +1130,8 @@
     "excludedByReview": 0,
     "fallbackSources": [],
     "isolatedSources": [],
-    "totalModules": 1787,
-    "totalSources": 88,
+    "totalModules": 1786,
+    "totalSources": 87,
     "unmappedCount": 0
   },
   "taxonomySha256": "eb3471086cb7cc4810e691390a0eabb2f0736eff4bff6669fade19138f2f3983",
