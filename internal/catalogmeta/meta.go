@@ -343,17 +343,21 @@ type TrackOptions struct {
 
 // TrackResult summarizes one changelog/status update run.
 type TrackResult struct {
-	Added      int
-	Updated    int
-	Removed    int
-	Backfilled int
-	Kept       int
+	Added          int
+	Updated        int
+	Removed        int
+	Backfilled     int
+	PurgedBackfill int
+	Kept           int
 }
 
 // isBackfillOnlyUpdate suppresses pure parser/schema backfill noise so bulk
 // metadata backfills cannot evict genuine upstream update events from changelog.json.
 func isBackfillOnlyUpdate(prev, curr map[string]any, changed []string, secDiff map[string]SectionDiff) bool {
 	if len(secDiff) > 0 {
+		return false
+	}
+	if slices.Contains(changed, "status") || slices.Contains(changed, "rawUrl") {
 		return false
 	}
 	prevSHA := strVal(prev, "blobSha")
@@ -374,6 +378,45 @@ func isBackfillOnlyUpdate(prev, curr map[string]any, changed []string, secDiff m
 		}
 	}
 	return false
+}
+
+// isLegacyBackfillNoiseEvent identifies historical pure-updatedAt backfill noise
+// events in changelog.json so they can be purged on the next TrackUpdates run.
+func isLegacyBackfillNoiseEvent(ev map[string]any) bool {
+	if strVal(ev, "kind") != "updated" {
+		return false
+	}
+	if rawSec, ok := ev["sectionDiff"]; ok && rawSec != nil {
+		switch sd := rawSec.(type) {
+		case map[string]any:
+			if len(sd) > 0 {
+				return false
+			}
+		case map[string]SectionDiff:
+			if len(sd) > 0 {
+				return false
+			}
+		default:
+			return false
+		}
+	}
+	switch fc := ev["fieldsChanged"].(type) {
+	case []any:
+		if len(fc) != 1 {
+			return false
+		}
+		s, ok := fc[0].(string)
+		if !ok || s != "updatedAt" {
+			return false
+		}
+	case []string:
+		if len(fc) != 1 || fc[0] != "updatedAt" {
+			return false
+		}
+	default:
+		return false
+	}
+	return strVal(ev, "prevVersion") == strVal(ev, "version")
 }
 
 func isHighValueEvent(ev map[string]any) bool {
@@ -639,9 +682,18 @@ func TrackUpdates(opts TrackOptions) (TrackResult, error) {
 		orderedNew = append(orderedNew, ev)
 	}
 
-	merged := make([]any, 0, min(len(orderedNew)+len(prevEvents), MaxChangelogEvents))
+	filteredPrev := make([]any, 0, len(prevEvents))
+	for _, rawEv := range prevEvents {
+		if ev, ok := rawEv.(map[string]any); ok && isLegacyBackfillNoiseEvent(ev) {
+			res.PurgedBackfill++
+			continue
+		}
+		filteredPrev = append(filteredPrev, rawEv)
+	}
+
+	merged := make([]any, 0, min(len(orderedNew)+len(filteredPrev), MaxChangelogEvents))
 	merged = append(merged, orderedNew...)
-	merged = append(merged, prevEvents...)
+	merged = append(merged, filteredPrev...)
 	if len(merged) > MaxChangelogEvents {
 		merged = merged[:MaxChangelogEvents]
 	}
