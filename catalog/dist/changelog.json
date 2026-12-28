@@ -2,6 +2,35 @@
   "events": [
     {
       "categoryId": "enhance",
+      "changeSummary": "响应体 +0 -1 · 脚本 +2 -2",
+      "commitDate": "2026-12-28T11:35:54Z",
+      "commitMessage": "updates",
+      "commitUrl": "https://github.com/nekosayax/bilibiliEx/commit/a5676280bb4923b292662002a0858ade4e677dbe",
+      "detectedAt": "2026-12-28T11:40:17Z",
+      "fieldsChanged": [],
+      "id": "nekosayax-bilibiliex:bilibiliex",
+      "kind": "updated",
+      "name": "bilibiliEx",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/nekosayax/bilibiliEx/main/bilibiliEx.sgmodule",
+      "sectionDiff": {
+        "Body Rewrite": {
+          "added": 0,
+          "removed": 1
+        },
+        "Script": {
+          "added": 2,
+          "removed": 2
+        }
+      },
+      "sourceId": "nekosayax-bilibiliex",
+      "sourceName": "nekosayax · bilibiliEx",
+      "sourceUrl": "https://github.com/nekosayax/bilibiliEx",
+      "updatedAt": "2026-12-28T11:35:54Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
       "changeSummary": "新增收录",
       "detectedAt": "2026-12-28T09:05:42Z",
       "fieldsChanged": [],
@@ -1171,6 +1200,6 @@
       "version": "1.1.1"
     }
   ],
-  "generatedAt": "2026-12-28T09:05:42Z",
+  "generatedAt": "2026-12-28T11:40:17Z",
   "schemaVersion": 1
 }
