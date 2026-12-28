@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "count": 320,
+  "count": 321,
   "notes": {
     "aioneas-surge:module--adguard.mobile-ads": {
       "bullets": [
@@ -610,6 +610,12 @@
       "bullets": [
         "网络 IP 信息面板：首行显示当前 Wi-Fi 名称，下方依次展示本机公网 IP、各策略组的入口 IP 与节点落地 IP，并标注位置与运营商",
         "兜底组常驻显示，不受参数影响"
+      ]
+    },
+    "bunizao:surge--module--all-in-one-2.x": {
+      "bullets": [
+        "Most Optimized Ad-free Experience presented with automated updates. | 提供最优化无广告体验，自动同步更新",
+        "\\nRepo: https://tuu.cat/repo・Update: 10/25/2026・Support: @bunizao・ Channel: @hututu00"
       ]
     },
     "bunizao:surge--module--gitproxy": {
