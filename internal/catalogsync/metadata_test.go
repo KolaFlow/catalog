@@ -104,6 +104,52 @@ func TestCleanAuthorDirtyPatterns(t *testing.T) {
 	}
 }
 
+func TestCleanAuthorVersionAndEditionLabels(t *testing.T) {
+	rejected := []string{
+		"综合优化版 v7 纯净稳定版",
+		"综合优化版",
+		"定制版 v1.3",
+		"完整版 v3.1",
+		"v8.1",
+		"1.0",
+		"v2.3.1",
+		"稳定版",
+		"适配版",
+		"加速版",
+		"纯净稳定版",
+		"流量触发版",
+		"增强版",
+		"优化版",
+		"精简版",
+		"去广告版",
+		"测试版",
+		"正式版",
+	}
+	for _, in := range rejected {
+		if got := cleanAuthor(in, "ty7817"); got != "ty7817" {
+			t.Errorf("cleanAuthor(%q, \"ty7817\") = %q, want \"ty7817\"", in, got)
+		}
+	}
+
+	preserved := []string{
+		"vfelix7",
+		"001",
+		"89996462",
+		"可莉🅥",
+		"奶思",
+	}
+	for _, in := range preserved {
+		if got := cleanAuthor(in, "ty7817"); got != in {
+			t.Errorf("cleanAuthor(%q, \"ty7817\") = %q, want %q", in, got, in)
+		}
+	}
+
+	// Mixed list strips version/edition tokens while keeping real authors.
+	if got := cleanAuthor("奶思, v8.1, 定制版 v1.3, 可莉🅥", "ty7817"); got != "奶思, 可莉🅥" {
+		t.Errorf("cleanAuthor mixed = %q, want \"奶思, 可莉🅥\"", got)
+	}
+}
+
 func TestParseSGModuleCommentHeaderFallback(t *testing.T) {
 	cfg := SourceConfig{SourceID: "demo", SourceType: "third_party", Name: "Demo", Repo: "alice/demo", Branch: "main"}
 	text := "# 版本：3.3\n# 更新日期：2024.09.09\n#!name=Demo\n#!loon_version=1.0.0\n[Rule]\n# 版本：99.9.9\nDOMAIN,example.com,DIRECT\n"

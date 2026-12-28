@@ -31,7 +31,7 @@ import (
 )
 
 const (
-	blobCacheVersion = 5 // bump on changes to parsed metadata semantics
+	blobCacheVersion = 6 // bump on changes to parsed metadata semantics
 	MaxShardBytes    = 512 * 1024
 	MaxJSONBytes     = 4 << 20
 	githubAPIUA      = "KolaFlow-catalog-sync/2.0 (+https://github.com/KolaFlow/catalog)"
@@ -82,6 +82,8 @@ var (
 	minisNoteRe      = regexp.MustCompile(`(?i)[（(]\s*minis\s*转换\s*[)）]`)
 	roleNoteRe       = regexp.MustCompile(`(?i)[（(][^（）()]*(?:移植|原版|转换|优化|原作者|自托管|optimized\s+by|converted\s+by|modified\s+by|adapted\s+from|ported\s+from)[^（）()]*[)）]`)
 	authorSplitRe    = regexp.MustCompile(`[,，、;；|｜]+|\s+&\s+|\s+/\s+|\s+\+\s+|@+`)
+	versionAuthorRe  = regexp.MustCompile(`(?i)^v?\d+(?:\.\d+)+(?:[-._a-z0-9]*)?$`)
+	editionAuthorRe  = regexp.MustCompile(`(?:综合优化版|完整版|定制版|稳定版|适配版|加速版|纯净[^,，]*版|流量触发版|增强版|优化版|精简版|去广告版|测试版|正式版)`)
 	tagSplitRe       = regexp.MustCompile(`[,，]`)
 	sha256HexRe      = regexp.MustCompile(`^[0-9a-f]{64}$`)
 	riskCookieRe     = regexp.MustCompile(`(?i)(?:cookie\s*(?:抓取|捕获|获取)|(?:抓取|获取|捕获)\s*(?:cookie|token|令牌|凭据)|boxjs|token\s*(?:抓取|捕获)|cookie_capture)`)
@@ -281,6 +283,10 @@ var authorPlaceholders = map[string]bool{
 	"everyone in the community": true, "everyone": true,
 }
 
+func isVersionLikeAuthor(tok string) bool {
+	return versionAuthorRe.MatchString(tok) || editionAuthorRe.MatchString(tok)
+}
+
 func cleanAuthor(raw, fallback string) string {
 	s := strings.Join(strings.Fields(raw), " ")
 	fb := strings.TrimSpace(fallback)
@@ -298,7 +304,7 @@ func cleanAuthor(raw, fallback string) string {
 	seen := make(map[string]bool)
 	for _, part := range authorSplitRe.Split(s, -1) {
 		tok := strings.Trim(part, " @·，,、:：-\t\n")
-		if tok == "" || authorPlaceholders[strings.ToLower(tok)] {
+		if tok == "" || authorPlaceholders[strings.ToLower(tok)] || isVersionLikeAuthor(tok) {
 			continue
 		}
 		if strings.IndexFunc(tok, func(r rune) bool { return unicode.IsLetter(r) || unicode.IsDigit(r) }) < 0 {
