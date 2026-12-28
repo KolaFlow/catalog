@@ -64,7 +64,7 @@
     {
       "sourceId": "nsringo-tvkit",
       "sourceType": "third_party",
-      "adapter": "github-repo",
+      "adapter": "github-release",
       "name": "NSRingo · TVKit",
       "enabled": true,
       "owner": "NSRingo",
@@ -74,7 +74,7 @@
       "refreshHours": 24,
       "minModules": 1,
       "homepage": "https://github.com/NSRingo/TVKit",
-      "notes": "独立核验公开仓（2026-12-21）"
+      "notes": "P2-B5-A6 (#144) 单源试点：切换至 github-release 适配器（NSRingo/TVKit v4.0.0 官方 Release 资产与完整 SHA-256 摘要校验）；独立核验公开仓（2026-12-21）"
     },
     {
       "sourceId": "nsringo-siri",
