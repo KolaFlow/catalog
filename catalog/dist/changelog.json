@@ -1,6 +1,49 @@
 {
   "events": [
     {
+      "categoryId": "enhance",
+      "changeSummary": "脚本 +1 -1",
+      "commitDate": "2026-12-28T13:30:31Z",
+      "commitMessage": "Update geocaching_helper.js",
+      "commitUrl": "https://github.com/FoKit/Scripts/commit/cf504ecbf82aec07504d1bbf5140a58067a8e190",
+      "detectedAt": "2026-12-28T16:26:55Z",
+      "fieldsChanged": [],
+      "id": "fokit:rewrite--geocaching_helper",
+      "kind": "updated",
+      "name": "Geocaching 助手",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/FoKit/Scripts/main/rewrite/geocaching_helper.sgmodule",
+      "sectionDiff": {
+        "Script": {
+          "added": 1,
+          "removed": 1
+        }
+      },
+      "sourceId": "fokit",
+      "sourceName": "FoKit",
+      "sourceUrl": "https://github.com/FoKit/Scripts",
+      "updatedAt": "2026-12-28T13:30:31Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-28T14:30:50Z",
+      "commitMessage": "Create Meituan Waimai.sgmodule",
+      "commitUrl": "https://github.com/xingjiu29/Meituan-Waimai/commit/133cb8e90ee3be4a47a0f9330fed19000d63f555",
+      "detectedAt": "2026-12-28T16:26:55Z",
+      "fieldsChanged": [],
+      "id": "xingjiu29-meituan-waimai:meituan-waimai-e1cf0177",
+      "kind": "added",
+      "name": "美团外卖去广告",
+      "rawUrl": "https://raw.githubusercontent.com/xingjiu29/Meituan-Waimai/main/Meituan%20Waimai.sgmodule",
+      "sourceId": "xingjiu29-meituan-waimai",
+      "sourceName": "杏九 · 美团外卖",
+      "sourceUrl": "https://github.com/xingjiu29/Meituan-Waimai",
+      "updatedAt": "2026-12-28T14:30:50Z",
+      "version": ""
+    },
+    {
       "categoryId": "network",
       "changeSummary": "上游已移除",
       "detectedAt": "2026-12-28T13:21:05Z",
@@ -1360,6 +1403,6 @@
       "version": "1.1.1"
     }
   ],
-  "generatedAt": "2026-12-28T13:29:44Z",
+  "generatedAt": "2026-12-28T16:26:55Z",
   "schemaVersion": 1
 }

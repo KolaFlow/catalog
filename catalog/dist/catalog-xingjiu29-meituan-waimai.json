@@ -1,0 +1,6 @@
+{"fields":["id","sourceId","sourceModuleId","sourceType","sourceName","name","description","author","maintainer","categoryId","rawCategory","tags","sourceUrl","canonicalUrl","rawUrl","avatarOwner","version","updatedAt","sourceCommittedAt","blobSha","fetchedAt","platforms","requirements","capabilities","riskFlags","status","reviewStatus"]
+,"rows":[
+["xingjiu29-meituan-waimai:meituan-waimai-e1cf0177","xingjiu29-meituan-waimai","meituan-waimai-e1cf0177","third_party","杏九 · 美团外卖","美团外卖去广告","移除开屏广告、首页弹窗/二楼/搜索轮播/角标/信息流广告与运营卡、必点榜横幅、搜索热榜、频道页/闪购页/买药页/神抢手/订单详情页广告与推荐、我的页神券与食安横幅及底部猜你喜欢，并提供底栏神券与我的页模块独立开关","杏九","xingjiu29","adblock","",[],"https://github.com/xingjiu29/Meituan-Waimai","https://github.com/xingjiu29/Meituan-Waimai/blob/main/Meituan%20Waimai.sgmodule","https://raw.githubusercontent.com/xingjiu29/Meituan-Waimai/main/Meituan%20Waimai.sgmodule","xingjiu29","","","2026-12-28","c3d32e6692a0b4956b8c0f35185ccd9900324a1b","2026-12-28T16:26:55Z",["Surge iOS","Surge macOS"],["需要开启 MITM 并信任 Surge CA","包含脚本执行"],["MITM","Script","Rule","URL Rewrite","可配参数"],["mitm_decrypt","remote_script","external_source"],"active","approved"]
+
+],"sourceId":"xingjiu29-meituan-waimai"
+,"v":1}

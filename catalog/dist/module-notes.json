@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "count": 328,
+  "count": 329,
   "notes": {
     "aioneas-surge:module--adguard.mobile-ads": {
       "bullets": [
@@ -2386,6 +2386,21 @@
       "bullets": [
         "精简首页及各分页/演出页及各分页/搜索页/我的页",
         "支持自定义首页/搜索页/演出页/我的页"
+      ]
+    },
+    "xingjiu29-meituan-waimai:meituan-waimai-e1cf0177": {
+      "scopes": [
+        "开屏",
+        "弹窗",
+        "首页",
+        "信息流",
+        "搜索",
+        "我的",
+        "订单",
+        "频道"
+      ],
+      "bullets": [
+        "移除开屏广告、首页弹窗/二楼/搜索轮播/角标/信息流广告与运营卡、必点榜横幅、搜索热榜、频道页/闪购页/买药页/神抢手/订单详情页广告与推荐、我的页神券与食安横幅及底部猜你喜欢，并提供底栏神券与我的页模块独立开关"
       ]
     },
     "xingjiu29-pizzahut:pizzahut": {

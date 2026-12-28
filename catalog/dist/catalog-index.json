@@ -43,7 +43,7 @@
       "order": 6
     }
   ],
-  "generatedAt": "2026-12-28T13:29:44Z",
+  "generatedAt": "2026-12-28T16:26:55Z",
   "inputs": {
     "52lxcloud-scriptkit": "22b190fdf5ea6c66d10f65856b1f47a42a018bae",
     "aioneas-surge": "ac04f7a68d2125051aa5594edf122da28bef8c3a",
@@ -55,20 +55,20 @@
     "biliverse-global": "cf1e8cf92f316c862ef4be732c947f6c4d6df204",
     "bit-kitchen": "659482302d23ed93684a390f64fd236beee0f9d8",
     "black-magic-lab": "5ca28b6c0215f2870e5b5ed691099d801b802630",
-    "blackspacee": "0f767d0100d78a484ef6a7d87085c71d291c8094",
+    "blackspacee": "e86ced9f3aeac60942bfb46e18b0c81c154cf01d",
     "blankmagic": "583695370121146b65b89d7eb5d5c4d78fdf8a68",
     "bunizao": "a64997ac10ef3263f91c548e92b78f3038a47f89",
     "cc63": "8b8efeaa8864c32659e6d1c540234c9c1edef1c7",
     "chavyleung-scripts": "66140b44be9cfbecabfa96e6a24c65d60b88c73a",
     "cyberenchanter": "a0ea6196568a188b5c5d5e08135ea829eb8e6de3",
-    "deezertidal": "e329c3f0ff1a022e1a24ba8cf68e85e45df8059e",
+    "deezertidal": "bf4f9fb8f4d12c3584edb41cc9e3e37ccfdd4c40",
     "dualsubs-netflix": "789e861e2b51bbfe1fd50b983afd0611674df36f",
     "dualsubs-spotify": "aff5eb7d29f6dbef53fa03f4fcd68aedbf04c8ab",
     "dualsubs-universal": "4c51b939857ba866253fa9f9a538e3b4af699992",
     "dualsubs-youtube": "037dce00e0082012df49f89840f9d64feaae38d9",
     "elnfnoosm": "4429ec094145c4120e8da187085936e228cb01b3",
     "fmz200": "d9154b4564681bb5de175adf5b9b87dcb18362fe",
-    "fokit": "ff76c15835319434e8b76c4e17be2519899c15cb",
+    "fokit": "cf504ecbf82aec07504d1bbf5140a58067a8e190",
     "funnyzak": "d8829e99508ea691449d4b972fc57dbb1fce5e2c",
     "githubdulong-script": "18d0d42f7ad68c32e4c934f886780602214ca8cb",
     "gsons": "9505950728238e983a2970a95d0213b973972376",
@@ -79,7 +79,7 @@
     "kianuni-appleflow": "cdd942851159229da6e461864e3d3400d67866b6",
     "kokoryh-sparkle": "357f38185c12739e041e7bffb6b95afb8bfeb0e9",
     "limbopro-adblock": "b19a10d3d39fd6ac936761ee32acedfb2fae4301",
-    "lucalin233-proxy": "206295c9c4bea690f4e4d5f0c5059f5ea296e44b",
+    "lucalin233-proxy": "d58f44866854e9bb9fa30a2c033b9ab251bd9d7c",
     "maasea": "65075cdb388fc5e3094afd7e7314c67b243f3525",
     "mechencc": "ac1243ee009d8d26fb0c5de5956a25e3ff7901fa",
     "mickeu": "5c5a465b2621df3d319622bd0b2fcabb1d6ef1e4",
@@ -91,7 +91,7 @@
     "nsringo-news": "4b222f8691decf799d01107ce69935f776b6acaf",
     "nsringo-siri": "4319874e8f09f3956905ce6bc88c92c8ff89d8ea",
     "nsringo-tvkit": "v4.0.0",
-    "nsringo-weatherkit": "febf3c753ad518cc61610e6be554e1f51d2f965f",
+    "nsringo-weatherkit": "f0bd44f889aa0bce43b6f39f73446bd0f1781bba",
     "nuvora-f44c84": "452253dd36d31f7359f1f955d353a47d4e80c8ef",
     "ouyubaixibao-surge": "506b94d8e20f306dd69824f6ce18531c1f51100f",
     "ppproxy": "0bbfce1f27768cb6bc22d0e04cbaf0eb3c7e5f46",
@@ -123,6 +123,7 @@
     "xingjiu29-kfc": "144e9848c602ac5e7b5fa8ef81581f3ad050e334",
     "xingjiu29-luckincoffee": "fcff62e6edea3b6270e29bb0405710313a659b80",
     "xingjiu29-maoyan": "0756e8154f3f995fa463d4e2420a5e4981610da2",
+    "xingjiu29-meituan-waimai": "187af470a265d767b49f60975e751f9f02e0c524",
     "xingjiu29-pizzahut": "d34044709e0a280059394242dc45922b398ae0b2",
     "xingjiu29-rt-mart": "57378a28bd9d6ccc87e7412b14abd725d310f382",
     "xingjiu29-taobao": "0dfd25345f264a68318912ebc7696ea6da1bf080",
@@ -191,7 +192,7 @@
       "name": "NSRingo · WeatherKit",
       "sha256": "54b1ce32833c1677e0617052a4feace358483dd956095633acac254f39a927f3",
       "sourceId": "nsringo-weatherkit",
-      "sourceRef": "febf3c753ad518cc61610e6be554e1f51d2f965f",
+      "sourceRef": "f0bd44f889aa0bce43b6f39f73446bd0f1781bba",
       "sourceType": "third_party"
     },
     {
@@ -290,7 +291,7 @@
       "name": "BlackSpacee",
       "sha256": "7115fba6d0161982fa3e3ffa491f16bc4c3e3714a40bac36282ade95da2d7753",
       "sourceId": "blackspacee",
-      "sourceRef": "0f767d0100d78a484ef6a7d87085c71d291c8094",
+      "sourceRef": "e86ced9f3aeac60942bfb46e18b0c81c154cf01d",
       "sourceType": "third_party"
     },
     {
@@ -411,7 +412,7 @@
       "name": "LucaLin233",
       "sha256": "6500fef2b1807aa21aeb58248fc7811a7a73b70be4a6acf12a8d48a8739f35d7",
       "sourceId": "lucalin233-proxy",
-      "sourceRef": "206295c9c4bea690f4e4d5f0c5059f5ea296e44b",
+      "sourceRef": "d58f44866854e9bb9fa30a2c033b9ab251bd9d7c",
       "sourceType": "third_party"
     },
     {
@@ -552,9 +553,9 @@
       "fallbackUsed": false,
       "file": "catalog-fokit.json",
       "name": "FoKit",
-      "sha256": "4acea0bdfbfc38492baaafef2884a3bbbca4f8c40e37ebb074657cdbc501d818",
+      "sha256": "5eeb72c07ffd61863bfe7ee602fc8e2802eb2520f5ca8903c5eabb586c57788b",
       "sourceId": "fokit",
-      "sourceRef": "ff76c15835319434e8b76c4e17be2519899c15cb",
+      "sourceRef": "cf504ecbf82aec07504d1bbf5140a58067a8e190",
       "sourceType": "third_party"
     },
     {
@@ -719,7 +720,7 @@
       "name": "deezertidal",
       "sha256": "256a5540251bdbc22e5a02914e7f3fff08d7f019ce69038ab0163d06b4491936",
       "sourceId": "deezertidal",
-      "sourceRef": "e329c3f0ff1a022e1a24ba8cf68e85e45df8059e",
+      "sourceRef": "bf4f9fb8f4d12c3584edb41cc9e3e37ccfdd4c40",
       "sourceType": "third_party"
     },
     {
@@ -1106,9 +1107,20 @@
       "sourceId": "xingjiu29-rt-mart",
       "sourceRef": "57378a28bd9d6ccc87e7412b14abd725d310f382",
       "sourceType": "third_party"
+    },
+    {
+      "bytes": 1441,
+      "count": 1,
+      "fallbackUsed": false,
+      "file": "catalog-xingjiu29-meituan-waimai.json",
+      "name": "杏九 · 美团外卖",
+      "sha256": "689e57b37dfc68aba90876413f8976dc073586ea465b07cfdb09ab1957e37437",
+      "sourceId": "xingjiu29-meituan-waimai",
+      "sourceRef": "187af470a265d767b49f60975e751f9f02e0c524",
+      "sourceType": "third_party"
     }
   ],
-  "snapshotVersion": "snap-19efe796b4c9",
+  "snapshotVersion": "snap-482111250267",
   "sourceTypes": [
     {
       "badge": "自研",
@@ -1130,8 +1142,8 @@
     "excludedByReview": 0,
     "fallbackSources": [],
     "isolatedSources": [],
-    "totalModules": 1786,
-    "totalSources": 87,
+    "totalModules": 1787,
+    "totalSources": 88,
     "unmappedCount": 0
   },
   "taxonomySha256": "eb3471086cb7cc4810e691390a0eabb2f0736eff4bff6669fade19138f2f3983",
