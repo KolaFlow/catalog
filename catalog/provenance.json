@@ -1271,6 +1271,20 @@
         "script"
       ],
       "decisionBasis": "单作者公开仓（杏九:1），含原生 Surge .sgmodule"
+    },
+    "xingjiu29-meituan-waimai": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/xingjiu29/Meituan-Waimai",
+        "note": "未声明开源许可；按 2026-12-26 决议仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "单作者公开仓（杏九:1），含原生 Surge .sgmodule"
     }
   },
   "moduleOverrides": {
