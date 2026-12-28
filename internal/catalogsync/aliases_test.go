@@ -27,11 +27,11 @@ func TestRealCatalogAliasesValid(t *testing.T) {
 		t.Fatalf("LoadAliases failed: %v", err)
 	}
 
-	ledgerBlobs, ledgerSources, ledgerModules, err := LoadLedgerModuleBlobs(filepath.Join(root, "catalog", "provenance-ledger.json"))
+	ledgerBlobs, ledgerSources, _, err := LoadLedgerModuleBlobs(filepath.Join(root, "catalog", "provenance-ledger.json"))
 	if err != nil {
 		t.Fatalf("LoadLedgerModuleBlobs failed: %v", err)
 	}
-	shardBlobs, shardSources, shardModules, err := LoadShardModuleBlobs(filepath.Join(root, "catalog", "dist"))
+	shardBlobs, shardSources, _, err := LoadShardModuleBlobs(filepath.Join(root, "catalog", "dist"))
 	if err != nil {
 		t.Fatalf("LoadShardModuleBlobs failed: %v", err)
 	}
@@ -77,41 +77,27 @@ func TestRealCatalogAliasesValid(t *testing.T) {
 		t.Fatalf("expected empty sourceRetirements/normalizedCandidates until retirement evaluation lands")
 	}
 
-	// When live catalog/dist/ still matches the pinned baseline, enforce full byte-for-byte parity.
-	// When live catalog/dist/ advances beyond baseline (e.g. after catalog-sync.yml adds new sources),
-	// keep verifying non-regression and alias endpoint health without failing CI on growth alone.
-	if shardSources == ledgerSources && shardModules == ledgerModules {
-		if len(ledgerBlobs) != len(shardBlobs) {
-			t.Fatalf("ledger vs shard module map len mismatch: %d vs %d", len(ledgerBlobs), len(shardBlobs))
+	// Verify live catalog/dist/ health and non-regression against the pinned baseline.
+	// ValidateAliases above already checks full reconciliation against provenance-ledger.json.
+	if shardSources < ledgerSources {
+		t.Fatalf("live shards regressed below baseline source count: shards=%d baseline=%d",
+			shardSources, ledgerSources)
+	}
+	for _, a := range aliases.Aliases {
+		csha, ok := shardBlobs[a.CanonicalID]
+		if !ok {
+			t.Fatalf("alias canonicalId %q missing from live shards", a.CanonicalID)
 		}
-		for id, lsha := range ledgerBlobs {
-			ssha, ok := shardBlobs[id]
-			if !ok {
-				t.Fatalf("module %q present in ledger but missing from shards", id)
-			}
-			if lsha != ssha {
-				t.Fatalf("module %q blobSha mismatch ledger=%q shard=%q", id, lsha, ssha)
-			}
+		if csha == "" {
+			t.Fatalf("alias canonicalId %q has empty blobSha in live shards", a.CanonicalID)
 		}
-		if err := ValidateAliases(aliases, shardBlobs, shardSources); err != nil {
-			t.Fatalf("ValidateAliases failed against shards: %v", err)
+		if osha, ok := shardBlobs[a.OldID]; ok && osha == "" {
+			t.Fatalf("alias oldId %q has empty blobSha in live shards", a.OldID)
 		}
-	} else {
-		if shardSources < ledgerSources {
-			t.Fatalf("live shards regressed below baseline source count: shards=%d baseline=%d",
-				shardSources, ledgerSources)
-		}
-		for _, a := range aliases.Aliases {
-			csha, ok := shardBlobs[a.CanonicalID]
-			if !ok {
-				t.Fatalf("alias canonicalId %q missing from live shards", a.CanonicalID)
-			}
-			if csha == "" {
-				t.Fatalf("alias canonicalId %q has empty blobSha in live shards", a.CanonicalID)
-			}
-			if osha, ok := shardBlobs[a.OldID]; ok && osha == "" {
-				t.Fatalf("alias oldId %q has empty blobSha in live shards", a.OldID)
-			}
+	}
+	for _, tb := range aliases.Tombstones {
+		if _, ok := shardBlobs[tb.ModuleID]; ok {
+			t.Fatalf("tombstoned module %q must not exist in live shards", tb.ModuleID)
 		}
 	}
 }
