@@ -245,6 +245,12 @@
       "reason": "上游删除实证：raw 地址返回 404，作者仓 blankmagic/Surge 的 module/block/ 目录现仅存 TikTok.sgmodule 与 Youtube.sgmodule（2026-12-27 GitHub API 核验）；多源同步自 2026-12-23 起未再观测到该模块，changelog 正式 removed 事件 detectedAt=2026-12-26T10:23:39Z。revokedAt 取最后观测日；源 blankmagic 其余 14 条模块均正常在册。",
       "revokedAt": "2026-12-23",
       "noResurrect": true
+    },
+    {
+      "moduleId": "nekosayax-simplelive:simplelive",
+      "reason": "上游仓删除或私有实证：GitHub API 查询 nekosayax/simple_live_web 返回 HTTP 404，raw 地址不可达（2026-12-28 核验）；多源同步自 2026-12-25T17:01:03Z 后持续处于 fallback 状态（default branch unavailable），按 blankmagic 先例停用该源并登记不可复活撤销墓碑。",
+      "revokedAt": "2026-12-25",
+      "noResurrect": true
     }
   ],
   "sourceRetirements": [],
