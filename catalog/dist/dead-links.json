@@ -1,5 +1,5 @@
 {
-  "count": 286,
+  "count": 285,
   "deadUrls": [
     "https://Choler.github.io/Surge/Script/WeChat.js",
     "https://gist.githubusercontent.com/Sliverkiss/4984f7f34d6df8bcdd1e13ecac4bba51/raw/bwcj.js",
@@ -47,7 +47,6 @@
     "https://raw.githubusercontent.com/Maasea/sgmodule/master/Script/Youtube/dist/youtube.response.preview.js",
     "https://raw.githubusercontent.com/NSRingo/Siri/dev/debug/request.bundle.js",
     "https://raw.githubusercontent.com/NSRingo/Siri/dev/debug/response.bundle.js",
-    "https://raw.githubusercontent.com/NSRingo/TV/beta/archive/js/Apple_TV.beta.js",
     "https://raw.githubusercontent.com/NavePnow/Profiles/master/Scripts/weibo/get_cookie_surge.js",
     "https://raw.githubusercontent.com/Neurogram-R/Surge/master/DisneyPlus-Dualsub.js",
     "https://raw.githubusercontent.com/NobyDa/Script/master/QuantumultX/File/aimeiju.js",
@@ -288,6 +287,6 @@
     "https://raw.githubusercontent.com/zqzess/rule_for_quantumultX/master/js/Mine/firewall/WiFi防火墙.js",
     "https://subweb.oss-cn-hongkong.aliyuncs.com/Script/embyPremiere.js"
   ],
-  "generatedAt": "2026-12-28T00:08:08Z",
+  "generatedAt": "2026-12-29T03:08:28Z",
   "schemaVersion": 1
 }
