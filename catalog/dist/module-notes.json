@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "count": 330,
+  "count": 338,
   "notes": {
     "aioneas-surge:module--adguard.mobile-ads": {
       "bullets": [
@@ -596,20 +596,65 @@
         "支持网络变化时进行查询通知. 提供 https://net-lsp-x.com 数据接口, 参数与模块参数相同. https://t.me/zhetengsha"
       ]
     },
-    "blankmagic:module--gamemode": {
-      "scopes": [
-        "设置"
-      ],
+    "blankmagic:module--capture": {
       "bullets": [
-        "让 Surge 为 PlayStation、Xbox 和 Nintendo Switch 正确处理 SNAT 对话",
-        "只有当 Surge Mac 作为这些设备的路由器（Surge Mac 开启「增强模式」，修改游戏机的网络配置：1.IP 地址及子网掩码保持不变",
-        "2.网关设置成 Mac 的 IP 地址.3.DNS 设置为「198.18.0.2」）时才会有用（https://nssurge.zendesk.com/hc/zh-cn/articles/900000208886-Surge-Mac-路由模式特殊设备兼容说明）"
+        "指定域名 MITM 解密抓包，启用时在参数中填写要抓包的域名（多个用逗号分隔，如 *.example.com）",
+        "平时请关闭"
+      ]
+    },
+    "blankmagic:module--dns-panel": {
+      "bullets": [
+        "DNS 解析面板：对比阿里 DoH 与 Cloudflare DoH 解析结果，判断是否被污染",
+        "启用时在参数中填写要查询的域名"
+      ]
+    },
+    "blankmagic:module--github-private": {
+      "bullets": [
+        "为 raw/gist 请求注入 GitHub Token，访问私有仓库与私有 Gist",
+        "启用时在参数中填写用户名与 Token"
       ]
     },
     "blankmagic:module--ipinfo-panel": {
       "bullets": [
         "网络 IP 信息面板：首行显示当前 Wi-Fi 名称，下方依次展示本机公网 IP、各策略组的入口 IP 与节点落地 IP，并标注位置与运营商",
         "兜底组常驻显示，不受参数影响"
+      ]
+    },
+    "blankmagic:module--quic-allow": {
+      "bullets": [
+        "临时放行 QUIC（UDP 443），用于排查不回退 TCP 导致加载失败的 App",
+        "平时请关闭"
+      ]
+    },
+    "blankmagic:module--streaming-check": {
+      "bullets": [
+        "流媒体解锁面板：检测 Netflix、Disney+、YouTube 当前出口地区",
+        "启用时在参数中填写要检测的策略组"
+      ]
+    },
+    "blankmagic:module--sub-usage": {
+      "bullets": [
+        "订阅流量提醒：每天上午检查订阅剩余流量，低于阈值时弹通知",
+        "启用时在参数中填写订阅地址和阈值"
+      ]
+    },
+    "blankmagic:module--surge-mcp-lan": {
+      "bullets": [
+        "开启 Surge MCP 端点，监听局域网 0.0.0.0，供同一局域网的电脑上的 MCP 客户端连接 iPhone 的 Surge",
+        "启用时在参数中填写自己的密钥",
+        "不用时请关闭本模块"
+      ]
+    },
+    "blankmagic:module--surge-mcp-local": {
+      "bullets": [
+        "开启 Surge MCP 端点，仅监听本机 127.0.0.1，供同一台 iPhone 上的 MCP 客户端（如 Minis、MextAI）连接",
+        "启用时在参数中填写自己的密钥"
+      ]
+    },
+    "blankmagic:module--verbose-log": {
+      "bullets": [
+        "开启详细日志（loglevel = verbose），用于排查问题",
+        "平时请关闭"
       ]
     },
     "bunizao:surge--module--all-in-one-2.x": {
@@ -1910,7 +1955,7 @@
       ],
       "bullets": [
         "0.1.1 测试版",
-        "使用官方 WeatherKit v3.3.2 脚本（由本仓库 raw 地址直供并每日自动巡检上游更新），默认美标 InstantCast AQI",
+        "使用官方 WeatherKit v4.0.0 脚本（由本仓库 raw 地址直供并每日自动巡检上游更新），默认美标 InstantCast AQI",
         "保留上游天气、降水与预警设置",
         "安装后停用其他 WeatherKit 模块及本地天气修复模块，避免重复匹配"
       ]
