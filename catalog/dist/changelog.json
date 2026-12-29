@@ -1,6 +1,129 @@
 {
   "events": [
     {
+      "categoryId": "enhance",
+      "changeSummary": "版本 4.0.0 → 4.0.1（映射 +1 -1 · 脚本 +4 -4）",
+      "detectedAt": "2026-12-29T07:28:42Z",
+      "fieldsChanged": [
+        "version",
+        "updatedAt"
+      ],
+      "id": "nsringo-tvkit:iringo.tvkit",
+      "kind": "updated",
+      "name": " iRingo: 📺 TVKit",
+      "prevVersion": "4.0.0",
+      "rawUrl": "https://github.com/NSRingo/TVKit/releases/latest/download/iRingo.TVKit.sgmodule",
+      "sectionDiff": {
+        "Map Local": {
+          "added": 1,
+          "removed": 1
+        },
+        "Script": {
+          "added": 4,
+          "removed": 4
+        }
+      },
+      "sourceId": "nsringo-tvkit",
+      "sourceName": "NSRingo · TVKit",
+      "sourceUrl": "https://github.com/NSRingo/TVKit",
+      "updatedAt": "2026-12-29",
+      "version": "4.0.1"
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "映射 +0 -2 · 响应体 +3 -2 · 脚本 +12 -9",
+      "commitDate": "2026-12-29T06:57:30Z",
+      "commitMessage": "updates",
+      "commitUrl": "https://github.com/nekosayax/bilibiliEx/commit/c73cb333d920434e9181995bbe204be31190dc74",
+      "detectedAt": "2026-12-29T07:28:42Z",
+      "fieldsChanged": [],
+      "id": "nekosayax-bilibiliex:bilibiliex",
+      "kind": "updated",
+      "name": "bilibiliEx",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/nekosayax/bilibiliEx/main/bilibiliEx.sgmodule",
+      "sectionDiff": {
+        "Body Rewrite": {
+          "added": 3,
+          "removed": 2
+        },
+        "Map Local": {
+          "added": 0,
+          "removed": 2
+        },
+        "Script": {
+          "added": 12,
+          "removed": 9
+        }
+      },
+      "sourceId": "nekosayax-bilibiliex",
+      "sourceName": "nekosayax · bilibiliEx",
+      "sourceUrl": "https://github.com/nekosayax/bilibiliEx",
+      "updatedAt": "2026-12-29T06:57:30Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-29T02:44:18Z",
+      "commitMessage": "美团外卖去广告：脚本改为本仓库引用",
+      "commitUrl": "https://github.com/ouyubaixibao/Surge/commit/3ca4d911525683b330b591aaba29b12d19b15a3e",
+      "detectedAt": "2026-12-29T07:28:42Z",
+      "fieldsChanged": [],
+      "id": "ouyubaixibao-surge:meituan-waimai",
+      "kind": "added",
+      "name": "美团外卖去广告",
+      "rawUrl": "https://raw.githubusercontent.com/ouyubaixibao/Surge/main/meituan-waimai.sgmodule",
+      "sourceId": "ouyubaixibao-surge",
+      "sourceName": "ouyubaixibao · Surge",
+      "sourceUrl": "https://github.com/ouyubaixibao/Surge",
+      "updatedAt": "2026-12-29T02:44:18Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "规则 +7 -4",
+      "commitDate": "2026-12-29T05:27:09Z",
+      "commitMessage": "Update Taobao.sgmodule",
+      "commitUrl": "https://github.com/xingjiu29/Taobao/commit/d6a9bee6470b0633caca23569b4c1238858af45d",
+      "detectedAt": "2026-12-29T07:28:42Z",
+      "fieldsChanged": [],
+      "id": "xingjiu29-taobao:taobao",
+      "kind": "updated",
+      "name": "淘宝去广告",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/xingjiu29/Taobao/main/Taobao.sgmodule",
+      "sectionDiff": {
+        "Rule": {
+          "added": 7,
+          "removed": 4
+        }
+      },
+      "sourceId": "xingjiu29-taobao",
+      "sourceName": "杏九 · 淘宝",
+      "sourceUrl": "https://github.com/xingjiu29/Taobao",
+      "updatedAt": "2026-12-29T05:27:09Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "detectedAt": "2026-12-29T07:28:42Z",
+      "fieldsChanged": [
+        "updatedAt"
+      ],
+      "id": "nsringo-tvkit:iringo.tvkit.rewrite",
+      "kind": "updated",
+      "name": " iRingo: 📺 TVKit (Rewrite)",
+      "prevVersion": "",
+      "rawUrl": "https://github.com/NSRingo/TVKit/releases/latest/download/iRingo.TVKit.Rewrite.sgmodule",
+      "sourceId": "nsringo-tvkit",
+      "sourceName": "NSRingo · TVKit",
+      "sourceUrl": "https://github.com/NSRingo/TVKit",
+      "updatedAt": "2026-12-29",
+      "version": ""
+    },
+    {
       "categoryId": "adblock",
       "changeSummary": "版本 22 → 23（规则 +1 -0 · 主机 +1 -0 · 脚本 +3 -3）",
       "commitDate": "2026-12-28T17:35:41Z",
@@ -1466,6 +1589,6 @@
       "version": "1.1.1"
     }
   ],
-  "generatedAt": "2026-12-28T22:47:14Z",
+  "generatedAt": "2026-12-29T07:28:42Z",
   "schemaVersion": 1
 }

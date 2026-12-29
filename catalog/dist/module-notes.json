@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "count": 329,
+  "count": 330,
   "notes": {
     "aioneas-surge:module--adguard.mobile-ads": {
       "bullets": [
@@ -2016,6 +2016,21 @@
       "bullets": [
         "基于 iOS 肯德基 App v6.41.0 实机抓包构建：拦截开屏、弹窗、信息流、点餐页及促销广告，保留底部导航、首页入口图标与点餐/支付功能",
         "采用 Map Local 返回空 JSON（200），避免 reject 触发 ordering/ad 无限重试"
+      ]
+    },
+    "ouyubaixibao-surge:meituan-waimai": {
+      "scopes": [
+        "开屏",
+        "弹窗",
+        "首页",
+        "信息流",
+        "搜索",
+        "我的",
+        "订单",
+        "频道"
+      ],
+      "bullets": [
+        "移除开屏广告、首页弹窗/二楼/搜索轮播/角标/信息流广告与运营卡、必点榜横幅、搜索热榜、频道页/闪购页/买药页/神抢手/订单详情页广告与推荐、我的页神券与食安横幅及底部猜你喜欢，并提供底栏神券与我的页模块独立开关"
       ]
     },
     "rabbit-spec:module--panel--net-lsp-x--moore--net-lsp-x": {
