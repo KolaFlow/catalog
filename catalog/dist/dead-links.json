@@ -1,5 +1,5 @@
 {
-  "count": 285,
+  "count": 284,
   "deadUrls": [
     "https://Choler.github.io/Surge/Script/WeChat.js",
     "https://gist.githubusercontent.com/Sliverkiss/4984f7f34d6df8bcdd1e13ecac4bba51/raw/bwcj.js",
@@ -224,7 +224,6 @@
     "https://raw.githubusercontent.com/langkhach270389/Scripting/master/workingcopy.js",
     "https://raw.githubusercontent.com/langkhach270389/Scripting/master/zingmp3.js",
     "https://raw.githubusercontent.com/langkhach270389/Scripting/master/zingtvvipv1.js",
-    "https://raw.githubusercontent.com/langkhach270389/Surge-LK/main/scripts/langkhach/old_ipa.js",
     "https://raw.githubusercontent.com/langkhach270389/Surge-LK/main/scripts/langkhach/revenuecat.js",
     "https://raw.githubusercontent.com/luestr/ProxyResource/refs/heads/main/Resource/JavaScript/Amap/Amap_remove_ads.js",
     "https://raw.githubusercontent.com/luestr/ProxyResource/refs/heads/main/Resource/JavaScript/Fileball/Fileball_mount.js",
@@ -287,6 +286,6 @@
     "https://raw.githubusercontent.com/zqzess/rule_for_quantumultX/master/js/Mine/firewall/WiFi防火墙.js",
     "https://subweb.oss-cn-hongkong.aliyuncs.com/Script/embyPremiere.js"
   ],
-  "generatedAt": "2026-12-29T03:08:28Z",
+  "generatedAt": "2026-12-30T01:28:01Z",
   "schemaVersion": 1
 }

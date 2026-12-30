@@ -14,11 +14,11 @@
     "updated": 3
   },
   "linkCheck": {
-    "dead": 285,
-    "lastSuccessAt": "2026-12-29T03:08:28Z",
+    "dead": 284,
+    "lastSuccessAt": "2026-12-30T01:28:01Z",
     "note": "链接可达不代表脚本或模块功能有效。",
-    "ok": 1104,
-    "probed": 1433,
+    "ok": 1109,
+    "probed": 1437,
     "unknown": 44
   },
   "ruleset": {
