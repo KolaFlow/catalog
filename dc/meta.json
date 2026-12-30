@@ -3,11 +3,11 @@
   "generator": "surge-networks/MTProtoDCConfigGenerator",
   "generator_commit": "1a9cac3",
   "normalized_by": "KolaFlow/catalog (feeds normalize-dc)",
-  "published_at": "2026-12-29T02:31:42Z",
-  "config_date": 1798511500,
-  "endpoints": 21,
-  "ipv4": 14,
+  "published_at": "2026-12-30T00:49:40Z",
+  "config_date": 1798591776,
+  "endpoints": 20,
+  "ipv4": 13,
   "ipv6": 7,
   "repository": "KolaFlow/catalog",
-  "run": "https://github.com/KolaFlow/catalog/actions/runs/52433622197"
+  "run": "https://github.com/KolaFlow/catalog/actions/runs/52648973624"
 }
