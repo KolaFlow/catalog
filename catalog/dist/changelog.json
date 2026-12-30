@@ -1,6 +1,103 @@
 {
   "events": [
     {
+      "categoryId": "adblock",
+      "changeSummary": "仅说明信息变化（脚本 +1 -1 · MITM +1 -1）",
+      "commitDate": "2026-12-30T08:30:40Z",
+      "commitMessage": "增强 X 网页版去广告脚本并同步更新五端配置",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/27bfa6bedb447491fdf7bb5aea5f8ba7d2120057",
+      "detectedAt": "2026-12-30T17:11:09Z",
+      "fieldsChanged": [
+        "updatedAt"
+      ],
+      "id": "fmz200:surge--module--split--partx--xwebads",
+      "kind": "updated",
+      "name": "X(Twitter)网页版去广告",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Surge/module/split/partX/XWebAds.sgmodule",
+      "sectionDiff": {
+        "MITM": {
+          "added": 1,
+          "removed": 1
+        },
+        "Script": {
+          "added": 1,
+          "removed": 1
+        }
+      },
+      "sourceId": "fmz200",
+      "sourceName": "fmz200",
+      "sourceUrl": "https://github.com/fmz200/wool_scripts",
+      "updatedAt": "2026-12-30",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "版本 23 → 27（映射 +1 -0 · 脚本 +3 -3）",
+      "commitDate": "2026-12-30T15:35:06Z",
+      "commitMessage": "feat(JD): v27，我的页去掉顶部新到券横条，足迹那一排留下",
+      "commitUrl": "https://github.com/Hey-sayiwanna/Surge-Modules/commit/c70592b9fff99b71144ad27feb4e0cdb1ddbf3ac",
+      "detectedAt": "2026-12-30T17:11:09Z",
+      "fieldsChanged": [
+        "description",
+        "version",
+        "updatedAt"
+      ],
+      "id": "hey-sayiwanna:jdpure",
+      "kind": "updated",
+      "name": "Hey京东！",
+      "prevVersion": "23",
+      "rawUrl": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/JDPure.sgmodule",
+      "sectionDiff": {
+        "Map Local": {
+          "added": 1,
+          "removed": 0
+        },
+        "Script": {
+          "added": 3,
+          "removed": 3
+        }
+      },
+      "sourceId": "hey-sayiwanna",
+      "sourceName": "Hey-sayiwanna",
+      "sourceUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
+      "updatedAt": "2026-12-30",
+      "version": "27"
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "版本 29 → 36（重写 +1 -0 · 脚本 +3 -1）",
+      "commitDate": "2026-12-30T13:32:35Z",
+      "commitMessage": "fix(TaobaoFlash): v36，下单后灵动岛和锁屏进度恢复",
+      "commitUrl": "https://github.com/Hey-sayiwanna/Surge-Modules/commit/f25c64e4318a2564a0c27150821cadaacb78dfa4",
+      "detectedAt": "2026-12-30T17:11:09Z",
+      "fieldsChanged": [
+        "description",
+        "version",
+        "updatedAt"
+      ],
+      "id": "hey-sayiwanna:taobaoflash--taobaoflashpure",
+      "kind": "updated",
+      "name": "Hey淘宝闪购！",
+      "prevVersion": "29",
+      "rawUrl": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/TaobaoFlash/TaobaoFlashPure.sgmodule",
+      "sectionDiff": {
+        "Script": {
+          "added": 3,
+          "removed": 1
+        },
+        "URL Rewrite": {
+          "added": 1,
+          "removed": 0
+        }
+      },
+      "sourceId": "hey-sayiwanna",
+      "sourceName": "Hey-sayiwanna",
+      "sourceUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
+      "updatedAt": "2026-12-30",
+      "version": "36"
+    },
+    {
       "categoryId": "enhance",
       "changeSummary": "脚本 +5 -3",
       "commitDate": "2026-12-30T05:26:57Z",
@@ -2025,6 +2122,6 @@
       "version": "1.1.1"
     }
   ],
-  "generatedAt": "2026-12-30T06:54:30Z",
+  "generatedAt": "2026-12-30T17:11:09Z",
   "schemaVersion": 1
 }
