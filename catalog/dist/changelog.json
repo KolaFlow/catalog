@@ -2,6 +2,56 @@
   "events": [
     {
       "categoryId": "adblock",
+      "changeSummary": "版本 27 → 30（脚本 +4 -3）",
+      "commitDate": "2026-12-30T17:47:00Z",
+      "commitMessage": "feat(JD): v30，我的页顶栏空白和搜索框、收藏关注页悬浮窗、种草分栏",
+      "commitUrl": "https://github.com/Hey-sayiwanna/Surge-Modules/commit/3a2db22e08e5d15a87180b59689ecc81981f771c",
+      "detectedAt": "2026-12-30T23:50:37Z",
+      "fieldsChanged": [
+        "description",
+        "version",
+        "updatedAt"
+      ],
+      "id": "hey-sayiwanna:jdpure",
+      "kind": "updated",
+      "name": "Hey京东！",
+      "prevVersion": "27",
+      "rawUrl": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/JDPure.sgmodule",
+      "sectionDiff": {
+        "Script": {
+          "added": 4,
+          "removed": 3
+        }
+      },
+      "sourceId": "hey-sayiwanna",
+      "sourceName": "Hey-sayiwanna",
+      "sourceUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
+      "updatedAt": "2026-12-31",
+      "version": "30"
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "版本 2.0.1 → 2.0.3",
+      "commitDate": "2026-12-30T23:39:01Z",
+      "commitMessage": "nodeseek-checkin: v2.0.3 参数说明同步有限重试",
+      "commitUrl": "https://github.com/zhiaon/Modules/commit/6cb0798a8bd66ef2cfece6b6d703956a4d84dc56",
+      "detectedAt": "2026-12-30T23:50:37Z",
+      "fieldsChanged": [
+        "version"
+      ],
+      "id": "zhiaon-modules:nodeseek-checkin",
+      "kind": "updated",
+      "name": "NodeSeek签到",
+      "prevVersion": "2.0.1",
+      "rawUrl": "https://raw.githubusercontent.com/zhiaon/Modules/main/nodeseek-checkin.sgmodule",
+      "sourceId": "zhiaon-modules",
+      "sourceName": "zhiaon · Modules",
+      "sourceUrl": "https://github.com/zhiaon/Modules",
+      "updatedAt": "2026-12-30T23:39:01Z",
+      "version": "2.0.3"
+    },
+    {
+      "categoryId": "adblock",
       "changeSummary": "仅说明信息变化（脚本 +1 -1 · MITM +1 -1）",
       "commitDate": "2026-12-30T08:30:40Z",
       "commitMessage": "增强 X 网页版去广告脚本并同步更新五端配置",
@@ -2122,6 +2172,6 @@
       "version": "1.1.1"
     }
   ],
-  "generatedAt": "2026-12-30T17:11:09Z",
+  "generatedAt": "2026-12-30T23:50:37Z",
   "schemaVersion": 1
 }
