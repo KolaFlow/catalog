@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [catalog/sources.json, catalog/authors.json, catalog/taxonomy.json, catalog/aliases.json, catalog/provenance.json, catalog/icon-overrides.json]
+    paths: [catalog/sources.json, catalog/authors.json, catalog/taxonomy.json, catalog/aliases.json, catalog/provenance.json, catalog/icon-overrides.json, catalog/legacy-id-aliases.json, scripts/build_public_contract.py, scripts/publish_manifest.py]
   schedule:
     - cron: '23 */3 * * *' # 每 3 小时执行一次，避开整点高峰
 
@@ -139,16 +139,18 @@ jobs:
             exit 1
           fi
           changed=true
-          if [ -f catalog/dist/producer-manifest.json ] && [ -f catalog/dist/semantic-digest.txt ] && jq -e '.files["status.json"] and .files["dead-links.json"] and .files["module-icons.json"]' catalog/dist/producer-manifest.json >/dev/null && cmp -s "$OUT/semantic-digest.txt" catalog/dist/semantic-digest.txt; then
+          if [ -f catalog/dist/producer-manifest.json ] && [ -f catalog/dist/public-release.json ] && [ -f catalog/dist/semantic-digest.txt ] && jq -e '.files["status.json"] and .files["dead-links.json"] and .files["module-icons.json"] and .files["authorization.json"] and .files["legacy-id-aliases.json"] and .files["source-contract.json"] and .files["catalog-bundle.json"] and .files["catalog-meta-bundle.json"]' catalog/dist/producer-manifest.json >/dev/null && cmp -s "$OUT/semantic-digest.txt" catalog/dist/semantic-digest.txt; then
             changed=false
           fi
           if [ "$changed" = true ]; then
+            python3 scripts/build_public_contract.py --out "$OUT" --registry catalog
             # --commit records the input registry commit (registryCommit), not the output commit SHA.
             python3 scripts/publish_manifest.py --out "$OUT" --registry catalog --commit "$BASE"
             rm -rf catalog/dist
             mkdir -p catalog/dist
             cp -r "$OUT/." catalog/dist/
             /tmp/feeds catalog-sync verify catalog/dist
+            python3 scripts/build_public_contract.py --out catalog/dist --registry catalog --check
             # script-urls.json stays in dist only as an operational input for link-check.yml; it is
             # excluded from producer-manifest.json and never read by miniapp-server consumers.
           fi

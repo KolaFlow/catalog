@@ -27,7 +27,16 @@ AUX = {
     "semantic-digest.txt", "status.json", "dead-links.json",
 }
 # Optional sidecars hashed only when the producer emitted them (keeps old snapshots valid).
-OPTIONAL_AUX = {"module-icons.json"}
+OPTIONAL_AUX = {
+    "module-icons.json",
+    "authorization.json",
+    "aliases.json",
+    "legacy-id-aliases.json",
+    "source-contract.json",
+    "provenance.json",
+    "catalog-bundle.json",
+    "catalog-meta-bundle.json",
+}
 REGISTRY_FILES = {
     "registry.json": "sources.json",
     "authors.json": "authors.json",
@@ -67,6 +76,19 @@ def build(out, registry, commit):
         manifest["files"][name] = {"sha256": hash_bytes(raw), "bytes": len(raw)}
     raw = (json.dumps(manifest, sort_keys=True, ensure_ascii=False, separators=(",", ":")) + "\n").encode()
     (out / "producer-manifest.json").write_bytes(raw)
+    # Lightweight public pointer (not part of manifest.files to avoid self-reference).
+    # Consumers pin producerManifestSha256, never a health commit or business HEAD guess.
+    pointer = {
+        "schemaVersion": 1,
+        "snapshotVersion": idx["snapshotVersion"],
+        "semanticDigest": manifest["semanticDigest"],
+        "registryCommit": commit,
+        "producerManifestSha256": hash_bytes(raw),
+        "producerManifestBytes": len(raw),
+    }
+    (out / "public-release.json").write_bytes(
+        (json.dumps(pointer, sort_keys=True, ensure_ascii=False, separators=(",", ":")) + "\n").encode()
+    )
     return hash_bytes(raw)
 
 

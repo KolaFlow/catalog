@@ -97,6 +97,28 @@ class ManifestTests(unittest.TestCase):
             self.assertEqual(doc["files"]["module-icons.json"]["bytes"], len(raw))
             self.assertEqual(doc["files"]["module-icons.json"]["sha256"], hashlib.sha256(raw).hexdigest())
 
+    def test_public_release_pointer_binds_manifest_without_self_reference(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            out = make_snapshot(root, extra_files=("authorization.json", "legacy-id-aliases.json"))
+            digest = module.build(out, root, COMMIT)
+            raw = (out / "producer-manifest.json").read_bytes()
+            doc = json.loads(raw)
+            self.assertIn("authorization.json", doc["files"])
+            self.assertIn("legacy-id-aliases.json", doc["files"])
+            self.assertNotIn("public-release.json", doc["files"])
+            self.assertNotIn("public-release.json", module.OPTIONAL_AUX)
+            self.assertEqual(digest, hashlib.sha256(raw).hexdigest())
+            ptr = json.loads((out / "public-release.json").read_bytes())
+            self.assertEqual(set(ptr), {
+                "schemaVersion", "snapshotVersion", "semanticDigest", "registryCommit",
+                "producerManifestSha256", "producerManifestBytes",
+            })
+            self.assertEqual(ptr["schemaVersion"], 1)
+            self.assertEqual(ptr["producerManifestSha256"], digest)
+            self.assertEqual(ptr["producerManifestBytes"], len(raw))
+            self.assertEqual(ptr["snapshotVersion"], "snap-test")
+
     def test_missing_required_aux_raises(self):
         for missing in ("dead-links.json", "status.json", "module-blobs.json", "catalog-audit.json"):
             with self.subTest(missing=missing), tempfile.TemporaryDirectory() as tmp:
