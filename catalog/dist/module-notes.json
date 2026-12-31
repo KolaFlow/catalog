@@ -1949,7 +1949,7 @@
       ],
       "bullets": [
         "0.1.1 测试版",
-        "使用官方 WeatherKit v4.0.0 脚本（由本仓库 raw 地址直供并每日自动巡检上游更新），默认美标 InstantCast AQI",
+        "使用官方 WeatherKit v4.1.1 脚本（由本仓库 raw 地址直供并每日自动巡检上游更新），默认美标 InstantCast AQI",
         "保留上游天气、降水与预警设置",
         "安装后停用其他 WeatherKit 模块及本地天气修复模块，避免重复匹配"
       ]
