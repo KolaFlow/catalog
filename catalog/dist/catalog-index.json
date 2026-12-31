@@ -43,7 +43,7 @@
       "order": 6
     }
   ],
-  "generatedAt": "2026-12-30T23:50:37Z",
+  "generatedAt": "2026-12-31T06:56:26Z",
   "inputs": {
     "52lxcloud-scriptkit": "22b190fdf5ea6c66d10f65856b1f47a42a018bae",
     "aioneas-surge": "3c07cc42e3de0b388f3397da65a92b2b6c4b57ce",
@@ -55,18 +55,18 @@
     "biliverse-global": "cf1e8cf92f316c862ef4be732c947f6c4d6df204",
     "bit-kitchen": "659482302d23ed93684a390f64fd236beee0f9d8",
     "black-magic-lab": "5ca28b6c0215f2870e5b5ed691099d801b802630",
-    "blackspacee": "499eb25398086c525a86e00c9d9b922a3dd2409b",
+    "blackspacee": "14d14809c58d8b62180db3ce5487038db37f2602",
     "blankmagic": "d4ee07ceaad8c24d7cefb7c35c94e7479f3f549e",
     "bunizao": "a64997ac10ef3263f91c548e92b78f3038a47f89",
     "cc63": "8b8efeaa8864c32659e6d1c540234c9c1edef1c7",
     "chavyleung-scripts": "66140b44be9cfbecabfa96e6a24c65d60b88c73a",
     "cyberenchanter": "a0ea6196568a188b5c5d5e08135ea829eb8e6de3",
-    "deezertidal": "88fa9c2dea613e0cbd3c5dba657d729e54c2b465",
+    "deezertidal": "5a7fd6dd1a9385c007f3c4c4d69adef461807cf8",
     "dualsubs-netflix": "789e861e2b51bbfe1fd50b983afd0611674df36f",
     "dualsubs-spotify": "aff5eb7d29f6dbef53fa03f4fcd68aedbf04c8ab",
     "dualsubs-universal": "4c51b939857ba866253fa9f9a538e3b4af699992",
     "dualsubs-youtube": "037dce00e0082012df49f89840f9d64feaae38d9",
-    "elnfnoosm": "4dcf473b80c8d5c3e66805c024cec3e54e2b06c7",
+    "elnfnoosm": "093dbc77047fb50e6c13c4849d8b4f2657a1bc3e",
     "fmz200": "20ffaf000b6b452db93423a4ae25b9aea929d5d5",
     "fokit": "cf504ecbf82aec07504d1bbf5140a58067a8e190",
     "funnyzak": "d8829e99508ea691449d4b972fc57dbb1fce5e2c",
@@ -75,7 +75,7 @@
     "gys619": "b1055f2f0d94d0b4bfc02b68d7f273ad9721ea24",
     "hey-sayiwanna": "3a2db22e08e5d15a87180b59689ecc81981f771c",
     "ibl3nd": "085ea7281af8c6b9bd7690fc5f53d6da89f3e8f4",
-    "justyura-surge-modules": "d2bee6a5724a18598f2c733b6548060047ef6f43",
+    "justyura-surge-modules": "ffc415a59ba690e950e544dc6a88cfb575fd278d",
     "kianuni-appleflow": "cdd942851159229da6e461864e3d3400d67866b6",
     "kokoryh-sparkle": "357f38185c12739e041e7bffb6b95afb8bfeb0e9",
     "limbopro-adblock": "b19a10d3d39fd6ac936761ee32acedfb2fae4301",
@@ -95,7 +95,7 @@
     "nuvora-f44c84": "5656a81e73be71010e8958684edf2eb03fc6c76c",
     "ouyubaixibao-surge": "bb55c63082aa60e606b5a97a2d564cd47fe5ba58",
     "ppproxy": "0bbfce1f27768cb6bc22d0e04cbaf0eb3c7e5f46",
-    "rabbit-spec": "6731fd7cea899d44c776eb2e38f559b6c1839fff",
+    "rabbit-spec": "efc5131013a622322e01bb7b54bb1c89c3c21725",
     "script-hub": "a9c513f46a40df5a4e08351d150dbabb73d037a5",
     "sirillm-siri-llm": "a4e7673438c1e3d085c6305bd7bf123e621667e5",
     "siriusrry": "4da6f8d7e52ce768cabd9f590f12cd7aa310a740",
@@ -105,7 +105,7 @@
     "tickmao": "cc6e937875f6bff3ed97cbecdddbaa74b461ff4b",
     "turing1988-groupip": "b88776338bd0f583cce3ffa3557cfc0836e4e8b6",
     "ty7817": "5101a3759bfa9aae2dbdc8b3b107ff5d6cad3054",
-    "vaerios-nyora": "f9866e3433b6700f4d6be8b363edc63f9e0d47c5",
+    "vaerios-nyora": "00c1f3862c98063f65134c3a4d4b8bf923edc955",
     "vfelix7": "d6879c39293a22956b5f8575ed5ed3bb1515d4fe",
     "virgilclyne": "b4aa767bcbc4d39bea5b549a3277a00517891d1e",
     "xingjiu29-1688": "7274dec18b2a7e9b17691e8f06be147d8c835b53",
@@ -131,7 +131,7 @@
     "xingjiu29-zhihu": "bf3513c0cff42e6ad9821d1789711413b5e0da94",
     "xream-scripts": "49248e431b1ebb3f55b6d384a25582f74cde8207",
     "yxjxx": "ff9235be2e164d3e2b6a019b5fe62db16b0536a1",
-    "zhiaon-modules": "6cb0798a8bd66ef2cfece6b6d703956a4d84dc56",
+    "zhiaon-modules": "0315f20f0f598d816b6171a8d088db483cc23733",
     "zqzess": "97d9aa430ccd8e2c012ad2f12119b61d4afff72a"
   },
   "schemaVersion": 1,
@@ -269,7 +269,7 @@
       "name": "Rabbit-Spec",
       "sha256": "a6321b63628b3c4e1663f6be1ec7adb101c3d4aadf350d965415edb07cc00b27",
       "sourceId": "rabbit-spec",
-      "sourceRef": "6731fd7cea899d44c776eb2e38f559b6c1839fff",
+      "sourceRef": "efc5131013a622322e01bb7b54bb1c89c3c21725",
       "sourceType": "third_party"
     },
     {
@@ -291,7 +291,7 @@
       "name": "BlackSpacee",
       "sha256": "7115fba6d0161982fa3e3ffa491f16bc4c3e3714a40bac36282ade95da2d7753",
       "sourceId": "blackspacee",
-      "sourceRef": "499eb25398086c525a86e00c9d9b922a3dd2409b",
+      "sourceRef": "14d14809c58d8b62180db3ce5487038db37f2602",
       "sourceType": "third_party"
     },
     {
@@ -423,7 +423,7 @@
       "name": "justyura",
       "sha256": "e4f68ee9bf14f10031351e55ce65d11da940d6a4f532d91a4ef0dc27b214c603",
       "sourceId": "justyura-surge-modules",
-      "sourceRef": "d2bee6a5724a18598f2c733b6548060047ef6f43",
+      "sourceRef": "ffc415a59ba690e950e544dc6a88cfb575fd278d",
       "sourceType": "third_party"
     },
     {
@@ -434,7 +434,7 @@
       "name": "Vaerios · Nyora",
       "sha256": "9c085376604d060472ffcba8772ca828e3cdecd57fb2a1f5017fde0a08d6fe8a",
       "sourceId": "vaerios-nyora",
-      "sourceRef": "f9866e3433b6700f4d6be8b363edc63f9e0d47c5",
+      "sourceRef": "00c1f3862c98063f65134c3a4d4b8bf923edc955",
       "sourceType": "third_party"
     },
     {
@@ -476,9 +476,9 @@
       "fallbackUsed": false,
       "file": "catalog-zhiaon-modules.json",
       "name": "zhiaon · Modules",
-      "sha256": "9fded27d2042746ed21df7be2897f1efc51001606f1091102336d5cd63581e12",
+      "sha256": "f4943c117198833421cc98c2dec99a84463d44deef220fb9f59385db8d73e968",
       "sourceId": "zhiaon-modules",
-      "sourceRef": "6cb0798a8bd66ef2cfece6b6d703956a4d84dc56",
+      "sourceRef": "0315f20f0f598d816b6171a8d088db483cc23733",
       "sourceType": "third_party"
     },
     {
@@ -720,7 +720,7 @@
       "name": "deezertidal",
       "sha256": "256a5540251bdbc22e5a02914e7f3fff08d7f019ce69038ab0163d06b4491936",
       "sourceId": "deezertidal",
-      "sourceRef": "88fa9c2dea613e0cbd3c5dba657d729e54c2b465",
+      "sourceRef": "5a7fd6dd1a9385c007f3c4c4d69adef461807cf8",
       "sourceType": "third_party"
     },
     {
@@ -731,7 +731,7 @@
       "name": "elnfnoosm",
       "sha256": "15b29479951e3e3f9cffe8607ea74db758c281b54a3b0d2ba50c51616e42ca99",
       "sourceId": "elnfnoosm",
-      "sourceRef": "4dcf473b80c8d5c3e66805c024cec3e54e2b06c7",
+      "sourceRef": "093dbc77047fb50e6c13c4849d8b4f2657a1bc3e",
       "sourceType": "third_party"
     },
     {
@@ -1120,7 +1120,7 @@
       "sourceType": "third_party"
     }
   ],
-  "snapshotVersion": "snap-1b726bfbaecb",
+  "snapshotVersion": "snap-0beda29dd8d6",
   "sourceTypes": [
     {
       "badge": "自研",

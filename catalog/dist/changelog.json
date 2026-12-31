@@ -1,6 +1,27 @@
 {
   "events": [
     {
+      "categoryId": "utility",
+      "changeSummary": "版本 2.0.3 → 2.0.4",
+      "commitDate": "2026-12-31T05:54:18Z",
+      "commitMessage": "nodeseek-checkin: v2.0.4 版本号同步",
+      "commitUrl": "https://github.com/zhiaon/Modules/commit/0315f20f0f598d816b6171a8d088db483cc23733",
+      "detectedAt": "2026-12-31T06:56:26Z",
+      "fieldsChanged": [
+        "version"
+      ],
+      "id": "zhiaon-modules:nodeseek-checkin",
+      "kind": "updated",
+      "name": "NodeSeek签到",
+      "prevVersion": "2.0.3",
+      "rawUrl": "https://raw.githubusercontent.com/zhiaon/Modules/main/nodeseek-checkin.sgmodule",
+      "sourceId": "zhiaon-modules",
+      "sourceName": "zhiaon · Modules",
+      "sourceUrl": "https://github.com/zhiaon/Modules",
+      "updatedAt": "2026-12-31T05:54:18Z",
+      "version": "2.0.4"
+    },
+    {
       "categoryId": "adblock",
       "changeSummary": "版本 27 → 30（脚本 +4 -3）",
       "commitDate": "2026-12-30T17:47:00Z",
@@ -2172,6 +2193,6 @@
       "version": "1.1.1"
     }
   ],
-  "generatedAt": "2026-12-30T23:50:37Z",
+  "generatedAt": "2026-12-31T06:56:26Z",
   "schemaVersion": 1
 }
