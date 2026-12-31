@@ -3,6 +3,7 @@ import json
 import os
 from pathlib import Path
 import re
+import shutil
 import subprocess
 import tempfile
 import unittest
@@ -102,6 +103,8 @@ class WorkflowChecks(unittest.TestCase):
                 root = Path(tmp)
                 runner_temp = root / "runner-temp"
                 out = runner_temp / "catalog-snapshot"
+                (root / "scripts").mkdir()
+                shutil.copyfile(REPO / "scripts" / "update_health.py", root / "scripts" / "update_health.py")
                 (root / "catalog" / "dist").mkdir(parents=True)
                 out.mkdir(parents=True)
                 status = {
@@ -156,6 +159,8 @@ class WorkflowChecks(unittest.TestCase):
         git(seed, "config", "user.name", "Kolacc")
         git(seed, "config", "user.email", "kolacc@users.noreply.github.com")
         (seed / "README.md").write_text("initial\n", encoding="utf-8")
+        (seed / "scripts").mkdir(exist_ok=True)
+        shutil.copyfile(REPO / "scripts" / "update_health.py", seed / "scripts" / "update_health.py")
         cat = seed / "catalog"
         populate_dist(cat / "dist", cat, "0" * 40)
         (cat / "health.json").write_text(
@@ -187,11 +192,13 @@ class WorkflowChecks(unittest.TestCase):
         start = publish.index("git add -A catalog/dist catalog/health.json")
         return 'BASE="$(git rev-parse HEAD)"\nchanged=false\n' + publish[start:]
 
-    def _run_push_fragment(self, repo, fragment):
+    def _run_push_fragment(self, repo, fragment, extra_env=None):
         out_file = repo / "github-output.txt"
         if out_file.exists():
             out_file.unlink()
         env = dict(os.environ, GITHUB_OUTPUT=str(out_file))
+        if extra_env:
+            env.update(extra_env)
         proc = subprocess.run(
             ["bash", "-c", "set -euo pipefail\n" + fragment],
             cwd=str(repo), env=env, text=True, capture_output=True,
@@ -305,6 +312,63 @@ class WorkflowChecks(unittest.TestCase):
             self.assertEqual(json.loads(remote_status), {"upstream": "link-check-update"})
             self.assertFalse((prod / ".git" / "rebase-merge").exists())
             self.assertFalse((prod / ".git" / "rebase-apply").exists())
+
+    def test_push_retry_remerges_health_conflict_preserving_concurrent_sections(self):
+        fragment = self._push_fragment(WORKFLOW.read_text(encoding="utf-8"))
+        with tempfile.TemporaryDirectory() as tmp:
+            origin, base, repos = self._setup_repos(tmp)
+            prod, comp = repos["producer"], repos["competitor"]
+            runner_temp = Path(tmp) / "runner-temp"
+            payload_dir = runner_temp / "health-sync-payload"
+            payload_dir.mkdir(parents=True)
+
+            prod_h = json.loads((prod / "catalog" / "health.json").read_text(encoding="utf-8"))
+            prod_h.setdefault("status", {}).setdefault("linkCheck", {"lastSuccessAt": "2026-12-25T01:00:00Z"})
+            new_catalog = {
+                "snapshotVersion": "snap-rebase",
+                "lastCheckedAt": "2026-12-25T06:00:00Z",
+                "lastSuccessAt": "2026-12-25T06:00:00Z",
+            }
+            prod_h["status"]["catalog"] = new_catalog
+            (prod / "catalog" / "health.json").write_text(
+                json.dumps(prod_h, indent=2) + "\n", encoding="utf-8"
+            )
+            (payload_dir / "status.json").write_text(
+                json.dumps({"catalog": new_catalog, "linkCheck": {"lastSuccessAt": "2026-12-25T01:00:00Z"}}),
+                encoding="utf-8",
+            )
+            (payload_dir / "catalog-audit.json").write_text(json.dumps({"sourceHealth": {}}), encoding="utf-8")
+            (payload_dir / "dead-links.json").write_text(json.dumps({"deadUrls": []}), encoding="utf-8")
+
+            # Competitor rewrites health.json formatting (compact) and updates linkCheck/deadUrls,
+            # guaranteeing a line-level conflict on rebase while touching no business dist file.
+            comp_h = json.loads((comp / "catalog" / "health.json").read_text(encoding="utf-8"))
+            comp_h.setdefault("status", {})["linkCheck"] = {
+                "lastSuccessAt": "2026-12-25T05:30:00Z", "dead": 3,
+            }
+            comp_h["deadUrls"] = ["https://example.com/concurrent-dead.js"]
+            (comp / "catalog" / "health.json").write_text(
+                json.dumps(comp_h, separators=(",", ":")) + "\n", encoding="utf-8"
+            )
+            git(comp, "add", "catalog/health.json")
+            git(comp, "commit", "-m", "chore: concurrent link health observation")
+            git(comp, "push", "origin", "main")
+
+            proc, outputs = self._run_push_fragment(
+                prod, fragment, extra_env={"RUNNER_TEMP": str(runner_temp)}
+            )
+            self.assertEqual(proc.returncode, 0, proc.stdout + proc.stderr)
+            self.assertFalse((prod / ".git" / "rebase-merge").exists())
+            self.assertFalse((prod / ".git" / "rebase-apply").exists())
+            self.assertEqual(git(prod, "rev-parse", "HEAD").stdout.strip(), git(origin, "rev-parse", "main").stdout.strip())
+            self.assertEqual(
+                outputs["producer_sha"],
+                git(prod, "log", "-1", "--format=%H", "--", "catalog/dist/producer-manifest.json").stdout.strip(),
+            )
+            merged_h = json.loads((prod / "catalog" / "health.json").read_text(encoding="utf-8"))
+            self.assertEqual(merged_h["status"]["catalog"]["snapshotVersion"], "snap-rebase")
+            self.assertEqual(merged_h["status"]["linkCheck"]["lastSuccessAt"], "2026-12-25T05:30:00Z")
+            self.assertEqual(merged_h["deadUrls"], ["https://example.com/concurrent-dead.js"])
 
     def test_push_retry_stops_after_three_failed_pushes(self):
         fragment = self._push_fragment(WORKFLOW.read_text(encoding="utf-8"))

@@ -78,9 +78,9 @@ jobs:
           elif [ -f "${PREV}/catalog-index.json" ]; then
             PREV_TRACK="$PREV"
           fi
-          # prevStatus.linkCheck/ruleset come from catalog/dist (latest main checkout, including
-          # link-check.yml commits); lastSuccessAt follows the latest health.json observation so a
-          # business publish between health-only commits cannot resurrect a stale lastSuccessAt.
+          # prevStatus.linkCheck/ruleset come from catalog/dist (frozen business snapshot); catalog
+          # lastSuccessAt follows the latest health.json observation so a business publish cannot
+          # regress catalog lastSuccessAt from the latest health observation.
           if [ -n "$PREV_TRACK" ] && [ -f "$PREV_TRACK/status.json" ] && [ -f catalog/health.json ]; then
             rm -rf "$RUNNER_TEMP/tracking-previous"
             cp -r "$PREV_TRACK" "$RUNNER_TEMP/tracking-previous"
@@ -131,13 +131,17 @@ jobs:
           else
             printf '{"schemaVersion":1,"generatedAt":null,"count":0,"deadUrls":[]}\n' > "$OUT/dead-links.json"
           fi
-          jq -n --slurpfile status "$OUT/status.json" --slurpfile audit "$OUT/catalog-audit.json" --slurpfile dead "$OUT/dead-links.json" \
-            '{schemaVersion:1,status:$status[0],sourceHealth:($audit[0].sourceHealth // {}),deadUrls:($dead[0].deadUrls // [])}' > catalog/health.json
-          # Leave room for the observation commit added by the Worker (256 KiB limit).
-          if [ "$(wc -c < catalog/health.json)" -gt 261120 ]; then
-            echo "::error::Source health exceeds the consumer limit"
-            exit 1
-          fi
+          # Merge only status.catalog + sourceHealth into health.json, preserving concurrent
+          # linkCheck/ruleset/deadUrls observations. Re-merge the same payload on push retry conflicts.
+          HEALTH_PAYLOAD_DIR="${RUNNER_TEMP}/health-sync-payload"
+          rm -rf "$HEALTH_PAYLOAD_DIR"
+          mkdir -p "$HEALTH_PAYLOAD_DIR"
+          cp "$OUT/status.json" "$OUT/catalog-audit.json" "$OUT/dead-links.json" "$HEALTH_PAYLOAD_DIR/"
+          python3 scripts/update_health.py merge --mode sync \
+            --health-file catalog/health.json \
+            --status-file "$OUT/status.json" \
+            --audit-file "$OUT/catalog-audit.json" \
+            --dead-links-file "$OUT/dead-links.json"
           changed=true
           if [ -f catalog/dist/producer-manifest.json ] && [ -f catalog/dist/public-release.json ] && [ -f catalog/dist/semantic-digest.txt ] && jq -e '.files["status.json"] and .files["dead-links.json"] and .files["module-icons.json"] and .files["authorization.json"] and .files["legacy-id-aliases.json"] and .files["source-contract.json"] and .files["catalog-bundle.json"] and .files["catalog-meta-bundle.json"]' catalog/dist/producer-manifest.json >/dev/null && cmp -s "$OUT/semantic-digest.txt" catalog/dist/semantic-digest.txt; then
             changed=false
@@ -169,14 +173,35 @@ jobs:
                 break
               fi
               git fetch origin main
-              if ! git diff --quiet "$BASE" origin/main -- catalog internal cmd scripts .github/workflows; then
+              # catalog/health.json is an independent mutable channel; concurrent link/ruleset health
+              # commits must not discard a business build, and must never be overwritten on rebase.
+              if ! git diff --quiet "$BASE" origin/main -- catalog internal cmd scripts .github/workflows ':(exclude)catalog/health.json'; then
                 echo "::error::Inputs, health or dist advanced; discard stale build and retry next run"
                 exit 1
               fi
               if ! git rebase origin/main; then
-                git rebase --abort || true
-                echo "::error::Rebase onto origin/main failed; aborting publish"
-                exit 1
+                if git rev-parse -q --verify REBASE_HEAD >/dev/null 2>&1 || [ -d .git/rebase-merge ] || [ -d .git/rebase-apply ]; then
+                  git checkout origin/main -- catalog/health.json || true
+                  if [ -f "${RUNNER_TEMP:-/tmp}/health-sync-payload/status.json" ]; then
+                    python3 scripts/update_health.py merge --mode sync \
+                      --health-file catalog/health.json \
+                      --status-file "${RUNNER_TEMP}/health-sync-payload/status.json" \
+                      --audit-file "${RUNNER_TEMP}/health-sync-payload/catalog-audit.json" \
+                      --dead-links-file "${RUNNER_TEMP}/health-sync-payload/dead-links.json"
+                    git add catalog/health.json
+                  fi
+                  if GIT_EDITOR=true git rebase --continue; then
+                    :
+                  else
+                    git rebase --abort || true
+                    echo "::error::Rebase onto origin/main failed; aborting publish"
+                    exit 1
+                  fi
+                else
+                  git rebase --abort || true
+                  echo "::error::Rebase onto origin/main failed; aborting publish"
+                  exit 1
+                fi
               fi
             done
             if [ "$pushed" != true ]; then

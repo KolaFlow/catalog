@@ -1,7 +1,7 @@
 name: 定时任务 · 外链脚本健康探测
 
 # 每天独立探测 catalog/dist/script-urls.json 中的外部 script-path URL 可达性，
-# 仅更新 catalog/dist/status.json 的 linkCheck 字段。
+# 仅更新独立健康通道 catalog/health.json 的 linkCheck 与 deadUrls，不改写 catalog/dist 业务产物。
 # 与 catalog-sync.yml 解耦，避免每 6 小时重复发起 ~1,400 次探测请求。
 
 on:
@@ -25,38 +25,41 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: ./.github/actions/setup-cached-go
 
-      - name: 并发探测外链脚本并更新 status.json
+      - name: 并发探测外链脚本并写入临时状态
+        id: probe
         run: |
           set -euo pipefail
           if [ ! -f catalog/dist/script-urls.json ]; then
             echo "尚未生成 catalog/dist/script-urls.json，先跳过（等待下一次 catalog-sync 生成）"
+            echo "skipped=true" >> "$GITHUB_OUTPUT"
             exit 0
           fi
+          LINK_TMP="${RUNNER_TEMP}/link-check"
+          rm -rf "$LINK_TMP"
+          mkdir -p "$LINK_TMP"
+          cp catalog/dist/status.json "$LINK_TMP/status.json"
+          # Go 只读取临时 status.json 并在同目录生成新的 dead-links.json（不依赖旧 dead-links 输入）；
+          # catalog/dist 保持只读，探测结果稍后仅合并进 catalog/health.json。
           go run ./cmd/feeds check-script-links \
             --urls-file catalog/dist/script-urls.json \
-            --status-file catalog/dist/status.json \
+            --status-file "$LINK_TMP/status.json" \
             --workers 16 \
             --timeout 10 | tee -a "$GITHUB_STEP_SUMMARY"
 
-      - name: 提交 linkCheck 状态
+      - name: 合并 linkCheck 到健康通道并提交
+        if: steps.probe.outputs.skipped != 'true'
         run: |
           set -euo pipefail
-          git add catalog/dist/status.json catalog/dist/dead-links.json
-          if git diff --cached --quiet; then
-            echo "status.json 无变化，跳过提交"
-            exit 0
-          fi
-          day="$(date -u +%F)"
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit --quiet -m "chore(status): 更新外链脚本健康探测（${day}）"
-
-          for attempt in 1 2 3; do
-            if git push; then
-              exit 0
-            fi
-            echo "推送失败，拉取最新 main 后重试（${attempt}/3）"
-            git pull --rebase --autostash origin main
-          done
-          echo "::error::连续三次推送失败，放弃本次提交"
-          exit 1
+          day="$(date -u +%F)"
+          python3 scripts/update_health.py push-with-retry \
+            --mode link-check \
+            --health-file catalog/health.json \
+            --status-file "${RUNNER_TEMP}/link-check/status.json" \
+            --dead-links-file "${RUNNER_TEMP}/link-check/dead-links.json" \
+            --remote origin \
+            --branch main \
+            --attempts 5 \
+            --sleep 2 \
+            --message "chore(status): 更新外链脚本健康探测（${day}）"
