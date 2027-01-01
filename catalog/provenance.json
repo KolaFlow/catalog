@@ -1285,6 +1285,224 @@
         "script"
       ],
       "decisionBasis": "单作者公开仓（杏九:1），含原生 Surge .sgmodule"
+    },
+    "biliverse-enhanced": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "Apache-2.0",
+        "source": "https://github.com/Biliverse/Enhanced",
+        "note": "上游仓库声明 Apache-2.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "BiliUniverse/Biliverse 官方组织仓（VirgilClyne），声明 Apache-2.0 许可，原生 Surge 模块（2027-01-01 核验）"
+    },
+    "biliverse-redirect": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "Apache-2.0",
+        "source": "https://github.com/Biliverse/Redirect",
+        "note": "上游仓库声明 Apache-2.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "BiliUniverse/Biliverse 官方组织仓（VirgilClyne），声明 Apache-2.0 许可，原生 Surge 模块（2027-01-01 核验）"
+    },
+    "biliverse-roaming": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "Apache-2.0",
+        "source": "https://github.com/Biliverse/Roaming",
+        "note": "上游仓库声明 Apache-2.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script",
+        "unlock"
+      ],
+      "decisionBasis": "BiliUniverse/Biliverse 官方组织仓（VirgilClyne），声明 Apache-2.0 许可，原生 Surge 模块（2027-01-01 核验）"
+    },
+    "dualsubs-addon": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "Apache-2.0",
+        "source": "https://github.com/DualSubs/AddOn",
+        "note": "上游仓库声明 Apache-2.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "DualSubs 官方组织仓（VirgilClyne），声明 Apache-2.0 许可，原生 Surge 模块（2027-01-01 核验）"
+    },
+    "kianuni-wqguard": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "MIT",
+        "source": "https://github.com/Kianuni/WQGuard",
+        "note": "上游仓库声明 MIT 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm"
+      ],
+      "decisionBasis": "Kianuni 原创公开仓，声明 MIT 许可；白名单仅收录 Shields/Surge/WQGuard-Brotli-Shield.sgmodule，排除重复副本（2027-01-01 核验）"
+    },
+    "xingjiu29-car-inc": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/xingjiu29/CAR-Inc.",
+        "note": "未声明 SPDX 许可（见 sources.json）；仅收录元数据与上游链接，不镜像原文"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "杏九（xingjiu29）原创公开仓，原生 Surge 模块（2027-01-01 核验）"
+    },
+    "xingjiu29-xiaoxiang-supermarket": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/xingjiu29/Xiaoxiang-Supermarket",
+        "note": "未声明 SPDX 许可（见 sources.json）；仅收录元数据与上游链接，不镜像原文"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "杏九（xingjiu29）原创公开仓，原生 Surge 模块（2027-01-01 核验）"
+    },
+    "hey-sayiwanna-youtube-chipbar": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/Hey-sayiwanna/YouTube-ChipBar-Surge",
+        "note": "未声明 SPDX 许可（见 sources.json）；仅收录元数据与上游链接，不镜像原文"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "Hey-sayiwanna 原创公开仓，原生 Surge 模块（2027-01-01 核验）"
+    },
+    "hey-sayiwanna-youtube-bilingual": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "Apache-2.0",
+        "source": "https://github.com/Hey-sayiwanna/YouTube-Bilingual-Subtitles-Surge",
+        "note": "上游仓库声明 Apache-2.0 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "Hey-sayiwanna 原创公开仓，声明 Apache-2.0 许可，原生 Surge 模块（2027-01-01 核验）"
+    },
+    "hey-sayiwanna-tencentsports": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/Hey-sayiwanna/TencentSports-Surge",
+        "note": "未声明 SPDX 许可（见 sources.json）；仅收录元数据与上游链接，不镜像原文"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "Hey-sayiwanna 原创 TencentSportsAdBlock.sgmodule，已 exclude 排除上游可莉🅥（luestr/ProxyResource）兼容副本 AdPlatformBlocker_TencentSports.sgmodule（2027-01-01 核验）"
+    },
+    "hey-sayiwanna-bilibili-adblock": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/Hey-sayiwanna/BiliBiliAdBlock",
+        "note": "未声明 SPDX 许可（见 sources.json）；仅收录元数据与上游链接，不镜像原文"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "Hey-sayiwanna 原创公开仓；paths 白名单仅收录 bilibiliReplyPreload.sgmodule，排除 upstream/ 下 3 个 BiliUniverse/Biliverse 历史副本（2027-01-01 核验）"
+    },
+    "turing1988-files": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/turing1988/files",
+        "note": "未声明 SPDX 许可（见 sources.json）；仅收录元数据与上游链接，不镜像原文"
+      },
+      "riskTags": [],
+      "decisionBasis": "turing1988 公开仓，含 ApplePCC.sgmodule 与 loopback_device.sgmodule，原生 Surge 模块（2027-01-01 核验）"
+    },
+    "nuvora-f44c84-yingyuan": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "MIT",
+        "source": "https://github.com/nuvora-f44c84/yingyuan-surge-rules",
+        "note": "上游仓库声明 MIT 许可（见 sources.json）；仅标注不作门槛"
+      },
+      "riskTags": [],
+      "decisionBasis": "nuvora-f44c84 原创公开仓，声明 MIT 许可，原生 Surge 模块（2027-01-01 核验）"
+    },
+    "sanqi37777-surge-modules": {
+      "provenanceStatus": "aggregate",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/sanqi37777/Surge-Modules",
+        "note": "未声明 SPDX 许可（见 sources.json）；仅收录元数据与上游链接，不镜像原文"
+      },
+      "riskTags": [
+        "cookie",
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "sanqi37777 个人维护 Surge 模块仓，已 exclude 排除 BoxJs、Sub-Store、HTTPDNS拦截器等明确上游副本；部分签到脚本涉及本机凭证与 MITM（2027-01-01 核验）"
+    },
+    "oriong-hub-script-lib": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/OrionG-hub/Script-Lib",
+        "note": "未声明 SPDX 许可（见 sources.json）；仅收录元数据与上游链接，不镜像原文"
+      },
+      "riskTags": [
+        "mitm",
+        "script"
+      ],
+      "decisionBasis": "OrionG-hub 原创模块仓；paths 白名单仅收录 Orion 原创 3 个模块（google307/IPPure/iReloc-Anti-Snapback），排除上游改编副本（2027-01-01 核验）"
+    },
+    "hellow2026-network": {
+      "provenanceStatus": "verified-author",
+      "formatOrigin": "native-surge",
+      "license": {
+        "spdx": "NONE",
+        "source": "https://github.com/Hellow2026/Network",
+        "note": "未声明 SPDX 许可（见 sources.json）；仅收录元数据与上游链接，不镜像原文"
+      },
+      "riskTags": [
+        "script"
+      ],
+      "decisionBasis": "Hellow2026 原创公开仓，含 4 个原生 Surge 模块及配套 JS（2027-01-01 核验）"
     }
   },
   "moduleOverrides": {
