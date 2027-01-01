@@ -10,10 +10,12 @@ import (
 	"os"
 	"path/filepath"
 	"strings"
+	"sync"
 	"testing"
 )
 
 type staticTransport struct {
+	mu        sync.Mutex
 	tree      []map[string]any
 	head      string
 	blobs     map[string]string
@@ -25,7 +27,9 @@ func (s *staticTransport) RoundTrip(req *http.Request) (*http.Response, error) {
 	if strings.Contains(req.URL.Path, "/git/trees/") {
 		body = map[string]any{"tree": s.tree, "sha": s.head}
 	} else if strings.Contains(req.URL.Path, "/git/blobs/") {
+		s.mu.Lock()
 		s.blobCalls++
+		s.mu.Unlock()
 		sha := filepath.Base(req.URL.Path)
 		text, ok := s.blobs[sha]
 		if !ok {

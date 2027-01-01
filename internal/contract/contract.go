@@ -450,104 +450,105 @@ func validateModuleIcons(doc map[string]any) error {
 	return nil
 }
 
-func verifySnapshot(root string) (map[string]any, error) {
+func verifySnapshot(root string) (map[string]any, map[string]map[string]any, error) {
 	idxRaw, err := readRegularFile(filepath.Join(root, "catalog-index.json"))
 	if err != nil {
-		return nil, errors.New("missing catalog-index.json")
+		return nil, nil, errors.New("missing catalog-index.json")
 	}
 	val, err := strictLoads(idxRaw, MaxJSONBytes)
 	if err != nil {
-		return nil, err
+		return nil, nil, err
 	}
 	idx, ok := val.(map[string]any)
 	if !ok || len(idx) != len(indexRequiredKeys) {
-		return nil, errors.New("catalog-index.json keys mismatch")
+		return nil, nil, errors.New("catalog-index.json keys mismatch")
 	}
 	for _, k := range indexRequiredKeys {
 		if _, exists := idx[k]; !exists {
-			return nil, errors.New("catalog-index.json keys mismatch")
+			return nil, nil, errors.New("catalog-index.json keys mismatch")
 		}
 	}
 	if sv, ok := asInt(idx["schemaVersion"]); !ok || sv != 1 {
-		return nil, errors.New("invalid catalog-index schemaVersion")
+		return nil, nil, errors.New("invalid catalog-index schemaVersion")
 	}
 	if taxSHA, ok := idx["taxonomySha256"].(string); !ok || !sha256Re.MatchString(taxSHA) {
-		return nil, errors.New("invalid taxonomySha256")
+		return nil, nil, errors.New("invalid taxonomySha256")
 	}
 	if snap, ok := idx["snapshotVersion"].(string); !ok || snap == "" {
-		return nil, errors.New("invalid snapshotVersion")
+		return nil, nil, errors.New("invalid snapshotVersion")
 	}
 	shards, ok := idx["shards"].([]any)
 	summary, ok2 := idx["summary"].(map[string]any)
 	if !ok || !ok2 {
-		return nil, errors.New("invalid index shards/summary")
+		return nil, nil, errors.New("invalid index shards/summary")
 	}
 
 	expectedFiles := make(map[string]bool, len(shards))
+	shardDocs := make(map[string]map[string]any, len(shards))
 	seenIDs := make(map[string]bool)
 	seenSources := make(map[string]bool)
 	total := 0
 	for _, rawEntry := range shards {
 		entry, ok := rawEntry.(map[string]any)
 		if !ok {
-			return nil, errors.New("shard entry must be an object")
+			return nil, nil, errors.New("shard entry must be an object")
 		}
 		fname, ok := entry["file"].(string)
 		if !ok || !shardFileRe.MatchString(fname) {
-			return nil, errors.New("invalid shard filename")
+			return nil, nil, errors.New("invalid shard filename")
 		}
 		if expectedFiles[fname] {
-			return nil, errors.New("duplicate shard file in index: " + fname)
+			return nil, nil, errors.New("duplicate shard file in index: " + fname)
 		}
 		expectedFiles[fname] = true
 		sid, ok := entry["sourceId"].(string)
 		if !ok || !sourceIDRe.MatchString(sid) || reservedSourceIDs[sid] || entry["sourceType"] != "third_party" {
-			return nil, errors.New("public snapshot shard must be third_party: " + sid)
+			return nil, nil, errors.New("public snapshot shard must be third_party: " + sid)
 		}
 		seenSources[sid] = true
 		raw, err := readRegularFile(filepath.Join(root, fname))
 		if err != nil {
-			return nil, errors.New("missing or symlinked shard: " + fname)
+			return nil, nil, errors.New("missing or symlinked shard: " + fname)
 		}
 		if len(raw) > MaxShardBytes {
-			return nil, errors.New("shard exceeds 512 KiB: " + fname)
+			return nil, nil, errors.New("shard exceeds 512 KiB: " + fname)
 		}
 		wantBytes, ok := asInt(entry["bytes"])
 		if !ok || len(raw) != wantBytes {
-			return nil, errors.New("shard byte size mismatch: " + fname)
+			return nil, nil, errors.New("shard byte size mismatch: " + fname)
 		}
 		if wantSHA, ok := entry["sha256"].(string); !ok || sha256Hex(raw) != wantSHA {
-			return nil, errors.New("shard sha256 mismatch: " + fname)
+			return nil, nil, errors.New("shard sha256 mismatch: " + fname)
 		}
 		sv, err := strictLoads(raw, MaxShardBytes)
 		if err != nil {
-			return nil, err
+			return nil, nil, err
 		}
 		shard, ok := sv.(map[string]any)
 		if !ok {
-			return nil, errors.New("invalid shard schema: " + fname)
+			return nil, nil, errors.New("invalid shard schema: " + fname)
 		}
 		if v, ok := asInt(shard["v"]); !ok || v != 1 || shard["sourceId"] != sid {
-			return nil, errors.New("invalid shard schema: " + fname)
+			return nil, nil, errors.New("invalid shard schema: " + fname)
 		}
 		rawFields, ok := shard["fields"].([]any)
 		if !ok || len(rawFields) != len(catalogsync.ShardFields) {
-			return nil, errors.New("invalid shard schema: " + fname)
+			return nil, nil, errors.New("invalid shard schema: " + fname)
 		}
 		for i, rf := range rawFields {
 			if fs, ok := rf.(string); !ok || fs != catalogsync.ShardFields[i] {
-				return nil, errors.New("invalid shard schema: " + fname)
+				return nil, nil, errors.New("invalid shard schema: " + fname)
 			}
 		}
 		rows, ok := shard["rows"].([]any)
 		wantCount, ok2 := asInt(entry["count"])
 		if !ok || !ok2 || len(rows) != wantCount {
-			return nil, errors.New("shard count mismatch: " + fname)
+			return nil, nil, errors.New("shard count mismatch: " + fname)
 		}
 		for _, rr := range rows {
 			row, ok := rr.([]any)
 			if !ok || len(row) != len(catalogsync.ShardFields) {
-				return nil, errors.New("malformed shard row in " + fname)
+				return nil, nil, errors.New("malformed shard row in " + fname)
 			}
 			mid, _ := row[0].(string)
 			rSid, _ := row[1].(string)
@@ -556,28 +557,29 @@ func verifySnapshot(root string) (map[string]any, error) {
 			rStatus, _ := row[25].(string)
 			rReview, _ := row[26].(string)
 			if !moduleIDRe.MatchString(mid) {
-				return nil, errors.New("invalid module id")
+				return nil, nil, errors.New("invalid module id")
 			}
 			if seenIDs[mid] {
-				return nil, errors.New("duplicate module id across shards: " + mid)
+				return nil, nil, errors.New("duplicate module id across shards: " + mid)
 			}
 			seenIDs[mid] = true
 			if rReview != "approved" || rStatus == "removed" {
-				return nil, errors.New("unapproved or removed module: " + mid)
+				return nil, nil, errors.New("unapproved or removed module: " + mid)
 			}
 			if !isSafeHTTPSURL(rRawURL) {
-				return nil, errors.New("unsafe rawUrl in module: " + mid)
+				return nil, nil, errors.New("unsafe rawUrl in module: " + mid)
 			}
 			if rSid != sid || rType != "third_party" || !strings.HasPrefix(mid, sid+":") {
-				return nil, errors.New("catalog identity mismatch: " + mid)
+				return nil, nil, errors.New("catalog identity mismatch: " + mid)
 			}
 		}
+		shardDocs[fname] = shard
 		total += len(rows)
 	}
 
 	entries, err := os.ReadDir(root)
 	if err != nil {
-		return nil, err
+		return nil, nil, err
 	}
 	actualFiles := make(map[string]bool)
 	for _, e := range entries {
@@ -593,20 +595,20 @@ func verifySnapshot(root string) (map[string]any, error) {
 		}
 	}
 	if len(actualFiles) != len(expectedFiles) {
-		return nil, errors.New("unexpected shard files")
+		return nil, nil, errors.New("unexpected shard files")
 	}
 	for f := range actualFiles {
 		if !expectedFiles[f] {
-			return nil, errors.New("unexpected shard file: " + f)
+			return nil, nil, errors.New("unexpected shard file: " + f)
 		}
 	}
 	if tm, ok := asInt(summary["totalModules"]); !ok || tm != total {
-		return nil, errors.New("summary.totalModules mismatch")
+		return nil, nil, errors.New("summary.totalModules mismatch")
 	}
 	if ts, ok := asInt(summary["totalSources"]); !ok || ts != len(seenSources) {
-		return nil, errors.New("summary.totalSources mismatch")
+		return nil, nil, errors.New("summary.totalSources mismatch")
 	}
-	return idx, nil
+	return idx, shardDocs, nil
 }
 
 func validPolicyID(mid string) bool {
@@ -837,9 +839,10 @@ func withPolicyNote(entry map[string]any) map[string]any {
 	return out
 }
 
-// Compute computes all public contract artifact bytes and summary metrics.
+// Compute computes all public contract artifact bytes and summary metrics,
+// reusing parsed shard documents from verifySnapshot to avoid double I/O and parsing.
 func Compute(outDir, registryDir string) (map[string][]byte, Summary, error) {
-	idx, err := verifySnapshot(outDir)
+	idx, shardDocs, err := verifySnapshot(outDir)
 	if err != nil {
 		return nil, Summary{}, err
 	}
@@ -980,21 +983,11 @@ func Compute(outDir, registryDir string) (map[string][]byte, Summary, error) {
 	ids := make(map[string]string)
 	heldIDs := make(map[string]bool)
 	externalIDs := make(map[string]bool)
-	shardDocs := make(map[string]map[string]any, len(shards))
 	for _, s := range shards {
 		sm := s.(map[string]any)
 		fname := sm["file"].(string)
 		sid := sm["sourceId"].(string)
-		raw, err := os.ReadFile(filepath.Join(outDir, fname))
-		if err != nil {
-			return nil, Summary{}, err
-		}
-		sdv, err := strictLoads(raw, MaxShardBytes)
-		if err != nil {
-			return nil, Summary{}, err
-		}
-		sd := sdv.(map[string]any)
-		shardDocs[fname] = sd
+		sd := shardDocs[fname]
 		source := registryByID[sid]
 		for _, rr := range sd["rows"].([]any) {
 			row := rr.([]any)

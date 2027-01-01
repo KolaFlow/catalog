@@ -1,30 +1,29 @@
 // Package drift files at most one open GitHub evidence-request issue per
 // degraded catalog source and drift kind (default-branch or outside-paths).
 //
-// It is a Go replacement for scripts/report_source_drift.py with zero
-// third-party dependencies, no-redirect HTTP handling, and safe CI logs.
+// Uses google/go-github/v72 with a no-redirect HTTP client and safe CI logs.
 package drift
 
 import (
-	"bytes"
 	"context"
 	"crypto/sha256"
 	"encoding/hex"
 	"encoding/json"
 	"errors"
 	"fmt"
-	"io"
 	"net/http"
+	"net/url"
 	"regexp"
 	"sort"
 	"strings"
 	"time"
+
+	"github.com/google/go-github/v72/github"
 )
 
 const (
-	DefaultRepo    = "KolaFlow/catalog"
-	DefaultAPIBase = "https://api.github.com"
-	BotLogin       = "github-actions[bot]"
+	DefaultRepo = "KolaFlow/catalog"
+	BotLogin    = "github-actions[bot]"
 )
 
 var (
@@ -70,15 +69,6 @@ type HealthInput struct {
 		Status string         `json:"status"`
 		Drift  map[string]any `json:"drift"`
 	} `json:"sourceHealth"`
-}
-
-type ghIssue struct {
-	State       string         `json:"state"`
-	Body        string         `json:"body"`
-	PullRequest map[string]any `json:"pull_request,omitempty"`
-	User        *struct {
-		Login string `json:"login"`
-	} `json:"user"`
 }
 
 func defaultClient() *http.Client {
@@ -207,14 +197,15 @@ func collectPending(health HealthInput) ([]pendingIssue, error) {
 	return out, nil
 }
 
-// Report reads healthJSON, deduplicates against existing bot issues on GitHub,
-// creates missing evidence-request issues, and returns the number created.
+// Report reads healthJSON, deduplicates against existing bot issues via
+// google/go-github, creates missing evidence-request issues, and returns the count created.
 func Report(ctx context.Context, healthJSON []byte, opts Options) (int, error) {
 	repo := opts.Repository
-	if repo == "" {
+	if repo != DefaultRepo {
 		return 0, errors.New("Unexpected repository")
 	}
-	if repo != DefaultRepo {
+	owner, name, ok := strings.Cut(repo, "/")
+	if !ok {
 		return 0, errors.New("Unexpected repository")
 	}
 	var health HealthInput
@@ -232,41 +223,52 @@ func Report(ctx context.Context, healthJSON []byte, opts Options) (int, error) {
 		return 0, errors.New("Missing GITHUB_TOKEN")
 	}
 
-	apiBase := strings.TrimRight(opts.APIBase, "/")
-	if apiBase == "" {
-		apiBase = DefaultAPIBase
+	httpClient := opts.Client
+	if httpClient == nil {
+		httpClient = defaultClient()
 	}
-	client := opts.Client
-	if client == nil {
-		client = defaultClient()
+	gc := github.NewClient(httpClient).WithAuthToken(opts.Token)
+	if opts.APIBase != "" {
+		u, err := url.Parse(strings.TrimRight(opts.APIBase, "/") + "/")
+		if err != nil {
+			return 0, errors.New("Catalog drift reporting failed. Check health input and GitHub API access.")
+		}
+		gc.BaseURL = u
 	}
-	baseURL := fmt.Sprintf("%s/repos/%s/issues", apiBase, repo)
 
 	active := make(map[issueKey]bool)
 	seen := make(map[seenKey]bool)
-	for page := 1; ; page++ {
-		url := fmt.Sprintf("%s?state=all&creator=github-actions%%5Bbot%%5D&per_page=100&page=%d", baseURL, page)
-		var issues []ghIssue
-		if err := doRequest(ctx, client, http.MethodGet, url, opts.Token, nil, http.StatusOK, &issues); err != nil {
-			return 0, err
+	listOpts := &github.IssueListByRepoOptions{
+		State:       "all",
+		Creator:     BotLogin,
+		ListOptions: github.ListOptions{PerPage: 100, Page: 1},
+	}
+	for {
+		issues, resp, err := gc.Issues.ListByRepo(ctx, owner, name, listOpts)
+		if err != nil {
+			if resp != nil {
+				return 0, fmt.Errorf("GitHub issues HTTP %d", resp.StatusCode)
+			}
+			return 0, errors.New("Catalog drift reporting failed. Check health input and GitHub API access.")
 		}
 		for _, iss := range issues {
-			if iss.PullRequest != nil || iss.User == nil || iss.User.Login != BotLogin {
+			if iss.IsPullRequest() || iss.User == nil || iss.User.GetLogin() != BotLogin {
 				continue
 			}
-			firstLine := strings.TrimRight(strings.SplitN(iss.Body, "\n", 2)[0], "\r")
+			firstLine := strings.TrimRight(strings.SplitN(iss.GetBody(), "\n", 2)[0], "\r")
 			m := markerRe.FindStringSubmatch(firstLine)
 			if m == nil {
 				continue
 			}
 			seen[seenKey{m[1], m[2], m[3]}] = true
-			if iss.State == "open" {
+			if iss.GetState() == "open" {
 				active[issueKey{m[1], m[2]}] = true
 			}
 		}
-		if len(issues) < 100 {
+		if resp == nil || resp.NextPage == 0 {
 			break
 		}
+		listOpts.ListOptions.Page = resp.NextPage
 	}
 
 	created := 0
@@ -274,44 +276,19 @@ func Report(ctx context.Context, healthJSON []byte, opts Options) (int, error) {
 		if active[issueKey{item.source, item.kind}] || seen[seenKey{item.source, item.kind, item.digest}] {
 			continue
 		}
-		if err := doRequest(ctx, client, http.MethodPost, baseURL, opts.Token, item.payload, http.StatusCreated, nil); err != nil {
-			return created, err
+		title := item.payload.Title
+		body := item.payload.Body
+		_, resp, err := gc.Issues.Create(ctx, owner, name, &github.IssueRequest{
+			Title: &title,
+			Body:  &body,
+		})
+		if err != nil {
+			if resp != nil {
+				return created, fmt.Errorf("GitHub issues HTTP %d", resp.StatusCode)
+			}
+			return created, errors.New("Catalog drift reporting failed. Check health input and GitHub API access.")
 		}
 		created++
 	}
 	return created, nil
-}
-
-func doRequest(ctx context.Context, client *http.Client, method, url, token string, body any, wantStatus int, out any) error {
-	var reader io.Reader
-	if body != nil {
-		data, err := json.Marshal(body)
-		if err != nil {
-			return err
-		}
-		reader = bytes.NewReader(data)
-	}
-	req, err := http.NewRequestWithContext(ctx, method, url, reader)
-	if err != nil {
-		return err
-	}
-	req.Header.Set("Accept", "application/vnd.github+json")
-	req.Header.Set("Authorization", "Bearer "+token)
-	req.Header.Set("Content-Type", "application/json")
-	req.Header.Set("X-GitHub-Api-Version", "2022-11-28")
-
-	resp, err := client.Do(req)
-	if err != nil {
-		return errors.New("Catalog drift reporting failed. Check health input and GitHub API access.")
-	}
-	defer resp.Body.Close()
-	if resp.StatusCode != wantStatus {
-		return fmt.Errorf("GitHub issues HTTP %d", resp.StatusCode)
-	}
-	if out != nil {
-		if err := json.NewDecoder(resp.Body).Decode(out); err != nil {
-			return errors.New("Catalog drift reporting failed. Check health input and GitHub API access.")
-		}
-	}
-	return nil
 }
