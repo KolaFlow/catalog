@@ -106,7 +106,7 @@ func TestSemanticNoopColdWarmThreeCyclesAndRealChanges(t *testing.T) {
 		if check() != digest {
 			t.Fatal("health changed business digest")
 		}
-		for _, name := range []string{"aliases.json", "provenance.json", "icon-overrides.json"} {
+		for _, name := range []string{"aliases.json", "provenance.json", "icon-overrides.json", "legacy-id-aliases.json"} {
 			path := filepath.Join(dir, name)
 			put := func(raw string) {
 				t.Helper()
