@@ -4,14 +4,14 @@
     "degradedSources": 0,
     "fallbackSources": 0,
     "isolatedSources": 0,
-    "lastCheckedAt": "2026-12-31T17:24:12Z",
-    "lastSuccessAt": "2026-12-31T17:24:12Z",
+    "lastCheckedAt": "2027-01-01T07:20:15Z",
+    "lastSuccessAt": "2027-01-01T07:20:15Z",
     "removed": 0,
-    "snapshotVersion": "snap-de19efbdda06",
+    "snapshotVersion": "snap-fde557c21a82",
     "totalModules": 1787,
     "totalSources": 88,
     "unmappedCount": 0,
-    "updated": 5
+    "updated": 2
   },
   "linkCheck": {
     "dead": 284,

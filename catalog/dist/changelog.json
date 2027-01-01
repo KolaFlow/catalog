@@ -1,6 +1,48 @@
 {
   "events": [
     {
+      "categoryId": "utility",
+      "changeSummary": "版本 1.2.2 → 1.2.5",
+      "commitDate": "2027-01-01T00:56:57Z",
+      "commitMessage": "bili-checkin: v1.2.5 分享 -403 风控识别为跳过不计失败，投币默认占位 -",
+      "commitUrl": "https://github.com/zhiaon/Modules/commit/3d7c0a2a8e55b2ad8b938751ceadbfe5dd6d67be",
+      "detectedAt": "2027-01-01T07:20:15Z",
+      "fieldsChanged": [
+        "version"
+      ],
+      "id": "zhiaon-modules:bili-checkin",
+      "kind": "updated",
+      "name": "B站签到",
+      "prevVersion": "1.2.2",
+      "rawUrl": "https://raw.githubusercontent.com/zhiaon/Modules/main/bili-checkin.sgmodule",
+      "sourceId": "zhiaon-modules",
+      "sourceName": "zhiaon · Modules",
+      "sourceUrl": "https://github.com/zhiaon/Modules",
+      "updatedAt": "2027-01-01T00:56:57Z",
+      "version": "1.2.5"
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2027-01-01T01:59:17Z",
+      "commitMessage": "Source sync: 2027-01-01 01:59 UTC",
+      "commitUrl": "https://github.com/elnfnoosm/iOS_network/commit/5fc84bc39861f4906789f2635a00d96fe1da4522",
+      "detectedAt": "2027-01-01T07:20:15Z",
+      "fieldsChanged": [
+        "name"
+      ],
+      "id": "elnfnoosm:surge--module--adblock4limbo",
+      "kind": "updated",
+      "name": "毒奶特供(2027年01月01日更新)",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/elnfnoosm/iOS_network/main/Surge/Module/Adblock4limbo.sgmodule",
+      "sourceId": "elnfnoosm",
+      "sourceName": "elnfnoosm",
+      "sourceUrl": "https://github.com/elnfnoosm/iOS_network",
+      "updatedAt": "2027-01-01T01:59:17Z",
+      "version": ""
+    },
+    {
       "categoryId": "privacy",
       "changeSummary": "规则 +2 -1",
       "commitDate": "2026-12-31T15:07:29Z",
@@ -2302,6 +2344,6 @@
       "version": "1.1.1"
     }
   ],
-  "generatedAt": "2026-12-31T17:24:12Z",
+  "generatedAt": "2027-01-01T07:20:15Z",
   "schemaVersion": 1
 }
