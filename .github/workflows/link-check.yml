@@ -23,7 +23,7 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: ./.github/actions/setup-cached-go
+      - uses: ./.github/actions/setup-catalog-bin
 
       - name: 读取 data 分支基线（过渡期回退 main）
         env:
@@ -58,7 +58,6 @@ jobs:
             cp "$DATA_DIR/catalog/health.json" "$LINK_TMP/health.json"
           fi
 
-          go build -o /tmp/feeds ./cmd/feeds
           /tmp/feeds check-script-links \
             --urls-file "$DATA_DIR/catalog/dist/script-urls.json" \
             --status-file "$LINK_TMP/status.json" \

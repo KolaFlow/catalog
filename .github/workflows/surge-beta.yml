@@ -23,7 +23,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: ./.github/actions/setup-cached-go
+      - uses: ./.github/actions/setup-catalog-bin
 
       - name: 拉取 data 分支留档基线（过渡期回退 main）
         run: |
@@ -43,7 +43,6 @@ jobs:
         id: watch
         run: |
           set +e
-          go build -o /tmp/feeds ./cmd/feeds
           /tmp/feeds surge-beta-watch \
             --archive "${RUNNER_TEMP}/surge-work/beta.md" \
             --index-out "${RUNNER_TEMP}/surge-work/beta-index.json" \

@@ -21,7 +21,7 @@ jobs:
       cancel-in-progress: false
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: ./.github/actions/setup-cached-go
+      - uses: ./.github/actions/setup-catalog-bin
 
       - name: 拉取 data 分支基线（过渡期回退 main）
         env:
@@ -50,7 +50,6 @@ jobs:
           cp "$DATA_DIR/catalog/dist/status.json" "$RS_TMP/status.json"
           [ -f "$DATA_DIR/catalog/health.json" ] && cp "$DATA_DIR/catalog/health.json" "$RS_TMP/health.json"
 
-          go build -o /tmp/feeds ./cmd/feeds
           RS_ARGS=(
             ruleset-sync
             --sources rulesets/sources.json
@@ -119,7 +118,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
-      - uses: ./.github/actions/setup-cached-go
+      - uses: ./.github/actions/setup-catalog-bin
 
       - name: 取 7 天前基线（优先 data 分支）
         id: baseline

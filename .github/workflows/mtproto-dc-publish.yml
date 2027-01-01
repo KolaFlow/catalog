@@ -34,7 +34,7 @@ jobs:
       - name: 检出仓库
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-      - uses: ./.github/actions/setup-cached-go
+      - uses: ./.github/actions/setup-catalog-bin
 
       - name: 解析生成器最新 commit SHA（免克隆）
         id: gen
@@ -88,8 +88,6 @@ jobs:
           set -euo pipefail
           "${RUNNER_TEMP}/mtdc-bin/mtproto-dc-config" "${RUNNER_TEMP}/raw.json"
           mkdir -p "${RUNNER_TEMP}/dc-out"
-          go build -o /tmp/feeds ./cmd/feeds
-
           baseline=()
           if [ -f "${RUNNER_TEMP}/dc-prev/mtproto-dc-config.json" ]; then
             baseline=(--baseline "${RUNNER_TEMP}/dc-prev/mtproto-dc-config.json")

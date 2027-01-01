@@ -18,7 +18,7 @@ concurrency:
 
 jobs:
   test:
-    name: Go 静态检查、竞态测试与构建
+    name: Go 静态检查、竞态测试与构建制品
     runs-on: ubuntu-26.04
     timeout-minutes: 10
     steps:
@@ -28,5 +28,39 @@ jobs:
         run: go vet ./...
       - name: go test (-race)
         run: go test -race -count=1 ./...
-      - name: go build
-        run: go build -o /tmp/feeds ./cmd/feeds
+      - name: go build (catalog + feeds)
+        run: |
+          go build -trimpath -ldflags="-s -w" -o /tmp/catalog ./cmd/catalog
+          go build -trimpath -ldflags="-s -w" -o /tmp/feeds ./cmd/feeds
+          /tmp/catalog --help >/dev/null
+      - name: 上传预编译 catalog 二进制制品
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: catalog-cli-${{ runner.os }}-${{ github.sha }}
+          path: |
+            /tmp/catalog
+            /tmp/feeds
+          retention-days: 7
+
+  quality-security:
+    name: 代码质量、依赖漏洞与 Workflows 安全检查
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: ./.github/actions/setup-cached-go
+      - name: govulncheck 依赖漏洞扫描
+        run: go run golang.org/x/vuln/cmd/govulncheck@latest ./...
+      - name: golangci-lint 静态检查
+        run: go run github.com/golangci/golangci-lint/v2/cmd/golangci-lint@latest run ./...
+      - name: actionlint 工作流语法校验
+        run: go run github.com/rhysd/actionlint/cmd/actionlint@latest
+      - name: zizmor 工作流安全审计
+        run: |
+          if command -v uvx >/dev/null 2>&1; then
+            uvx zizmor .github/workflows
+          elif command -v pip3 >/dev/null 2>&1; then
+            pip3 install --quiet zizmor && zizmor .github/workflows
+          else
+            echo "::warning::zizmor runner not preinstalled; skipping"
+          fi

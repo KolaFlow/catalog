@@ -40,7 +40,7 @@ jobs:
       data_commit: ${{ steps.publish.outputs.data_commit }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: ./.github/actions/setup-cached-go
+      - uses: ./.github/actions/setup-catalog-bin
 
       - name: 恢复增量与 ETag 缓存
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
@@ -85,8 +85,6 @@ jobs:
           META="${RUNNER_TEMP}/catalog-cache/module-meta.json"
           PREV_META="${RUNNER_TEMP}/catalog-cache/prev-module-meta.json"
           ETAG_CACHE="${RUNNER_TEMP}/catalog-cache/etag-cache.json"
-
-          go build -o /tmp/feeds ./cmd/feeds
 
           ARGS=(
             catalog-sync build
@@ -295,7 +293,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: ./.github/actions/setup-cached-go
+      - uses: ./.github/actions/setup-catalog-bin
       - name: 读取 data 分支 health.json 并查重开单（纯 Go）
         env:
           GITHUB_TOKEN: ${{ github.token }}

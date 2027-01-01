@@ -1,0 +1,28 @@
+name: setup-catalog-bin
+description: |
+  从 Actions Cache 恢复预编译的 catalog / feeds 二进制，仅在源码或依赖变更时
+  安装 Go 并重新编译，避免每个定时任务重复执行 setup-go 与 go build。
+
+runs:
+  using: composite
+  steps:
+    - name: 恢复预编译二进制缓存
+      id: bin-cache
+      uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      with:
+        path: |
+          /tmp/catalog
+          /tmp/feeds
+        key: catalog-bin-${{ runner.os }}-${{ hashFiles('go.mod', 'go.sum', 'cmd/**', 'internal/**') }}
+
+    - name: 安装 Go（仅缓存未命中时）
+      if: steps.bin-cache.outputs.cache-hit != 'true'
+      uses: ./.github/actions/setup-cached-go
+
+    - name: 编译 catalog 与 feeds 二进制（仅缓存未命中时）
+      if: steps.bin-cache.outputs.cache-hit != 'true'
+      shell: bash
+      run: |
+        set -euo pipefail
+        go build -trimpath -ldflags="-s -w" -o /tmp/catalog ./cmd/catalog
+        go build -trimpath -ldflags="-s -w" -o /tmp/feeds ./cmd/feeds
