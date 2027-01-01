@@ -186,6 +186,14 @@ func waitCtx(ctx context.Context, d time.Duration) error {
 }
 
 func detectRemoteObjectFormat(ctx context.Context, repoURL string) string {
+	if info, err := os.Stat(repoURL); err == nil && info.IsDir() {
+		if out, err := exec.CommandContext(ctx, "git", "-C", repoURL, "rev-parse", "--show-object-format").Output(); err == nil {
+			fmtName := strings.TrimSpace(string(out))
+			if fmtName == "sha256" || fmtName == "sha1" {
+				return fmtName
+			}
+		}
+	}
 	if out, err := exec.CommandContext(ctx, "git", "ls-remote", repoURL).Output(); err == nil {
 		for _, line := range strings.Split(string(out), "\n") {
 			fields := strings.Fields(line)
