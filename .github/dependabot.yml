@@ -1,17 +1,24 @@
 version: 2
 
-# Dependabot 积极更新配置：
-# - 覆盖仓库全部依赖生态（github-actions + gomod）
-# - 每日检查最新稳定版本（Asia/Shanghai），无冷却等待，第一时间开 PR
-# - 按 patch+minor / major / security 分组，减少 PR 碎片化
+# Dependabot 依赖自动更新配置：
+# - 覆盖全部实际依赖生态：github-actions (/)、gomod (/) 与隔离开发工具 gomod (/tools)
+# - 所有生态显式锁定 target-branch: "main"，严禁污染 data 分支
+# - 普通版本更新统一采用 weekly（每周一错峰检查）+ Minor/Patch 分组更新
+# - Major 更新不分组，每个 Major 独立 PR 便于兼容性评审
+# - 安全漏洞更新（security-updates）不受 weekly 周期限制，保留即时触发
+# - 每个生态最多同时开放 3 个普通版本更新 PR
+# - 不引入 Renovate 等重复依赖管理系统
+
 updates:
   - package-ecosystem: "github-actions"
     directory: "/"
+    target-branch: "main"
     schedule:
-      interval: "daily"
+      interval: "weekly"
+      day: "monday"
       time: "09:00"
       timezone: "Asia/Shanghai"
-    open-pull-requests-limit: 10
+    open-pull-requests-limit: 3
     rebase-strategy: "auto"
     commit-message:
       prefix: "chore(ci)"
@@ -26,12 +33,6 @@ updates:
         update-types:
           - "minor"
           - "patch"
-      actions-major:
-        applies-to: version-updates
-        patterns:
-          - "*"
-        update-types:
-          - "major"
       actions-security:
         applies-to: security-updates
         patterns:
@@ -39,11 +40,13 @@ updates:
 
   - package-ecosystem: "gomod"
     directory: "/"
+    target-branch: "main"
     schedule:
-      interval: "daily"
-      time: "09:30"
+      interval: "weekly"
+      day: "monday"
+      time: "09:15"
       timezone: "Asia/Shanghai"
-    open-pull-requests-limit: 10
+    open-pull-requests-limit: 3
     rebase-strategy: "auto"
     allow:
       - dependency-type: "all"
@@ -59,13 +62,37 @@ updates:
         update-types:
           - "minor"
           - "patch"
-      gomod-major:
+      gomod-security:
+        applies-to: security-updates
+        patterns:
+          - "*"
+
+  - package-ecosystem: "gomod"
+    directory: "/tools"
+    target-branch: "main"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "09:30"
+      timezone: "Asia/Shanghai"
+    open-pull-requests-limit: 3
+    rebase-strategy: "auto"
+    allow:
+      - dependency-type: "all"
+    commit-message:
+      prefix: "chore(tools)"
+    labels:
+      - "dependencies"
+      - "ci"
+    groups:
+      tools-patch-minor:
         applies-to: version-updates
         patterns:
           - "*"
         update-types:
-          - "major"
-      gomod-security:
+          - "minor"
+          - "patch"
+      tools-security:
         applies-to: security-updates
         patterns:
           - "*"

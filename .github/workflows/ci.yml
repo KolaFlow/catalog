@@ -3,6 +3,9 @@ name: CI · 构建与单测
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - 'docs/**'
+      - 'README.md'
   pull_request:
     branches: [main]
 
@@ -15,7 +18,7 @@ concurrency:
 
 jobs:
   test:
-    name: Go 测试与构建
+    name: Go 静态检查、竞态测试与构建制品
     runs-on: ubuntu-26.04
     timeout-minutes: 10
     steps:
@@ -23,9 +26,38 @@ jobs:
       - uses: ./.github/actions/setup-cached-go
       - name: go vet
         run: go vet ./...
-      - name: go test
-        run: go test ./...
-      - name: go build
-        run: go build -o /tmp/feeds ./cmd/feeds
-      - name: 校验目录发布和补证流程
-        run: python3 -B -m unittest discover -s tests -p 'test_*.py'
+      - name: go test (-race)
+        run: go test -race -count=1 ./...
+      - name: go build (catalog + feeds)
+        run: |
+          go build -trimpath -ldflags="-s -w" -o /tmp/catalog ./cmd/catalog
+          go build -trimpath -ldflags="-s -w" -o /tmp/feeds ./cmd/feeds
+          /tmp/catalog --help >/dev/null
+      - name: 上传预编译 catalog 二进制制品
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: catalog-cli-${{ runner.os }}-${{ github.sha }}
+          path: |
+            /tmp/catalog
+            /tmp/feeds
+          retention-days: 7
+
+  quality-security:
+    name: 代码质量、依赖漏洞与 Workflows 安全检查
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: ./.github/actions/setup-cached-go
+      - name: govulncheck 依赖漏洞扫描（锁定版本）
+        run: go tool -modfile=tools/go.mod govulncheck ./...
+      - name: actionlint 工作流语法校验（锁定版本）
+        run: go tool -modfile=tools/go.mod actionlint
+      - name: golangci-lint 静态检查
+        uses: golangci/golangci-lint-action@7ea8a6a1a5d2fe712d3dd4b2c555144a110eb5b6 # v10.0.0
+        with:
+          version: v2.16.0
+      - name: zizmor 工作流安全审计
+        uses: zizmorcore/zizmor-action@1e39f8d373aa54ec2f761ee0c382a90848d21b38 # v0.10.0
+        with:
+          inputs: .github/workflows

@@ -1,7 +1,7 @@
 name: 定时任务 · Surge Beta 留档同步
 
-# 每天同步 Surge 官方 Beta 频道（@SurgeTestFlightFeed）增量到 surge-logs/beta.md。
-# 无需任何外部 secret；有变化时提交仓库，无更新完全静默。
+# 每天同步 Surge 官方 Beta 频道（@SurgeTestFlightFeed）增量到 data 分支 surge-logs/。
+# 仅在发现新消息时提交，无更新 0 Commit，对 main 0 Commit。
 
 on:
   schedule:
@@ -17,64 +17,65 @@ concurrency:
 
 jobs:
   watch:
-    name: 同步 Surge Beta 留档
+    name: 同步 Surge Beta 留档至 data 分支
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-26.04
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: ./.github/actions/setup-cached-go
+      - uses: ./.github/actions/setup-catalog-bin
 
-      - name: 抓取增量并更新留档
+      - name: 拉取 data 分支留档基线（过渡期回退 main）
+        run: |
+          set -euo pipefail
+          mkdir -p "${RUNNER_TEMP}/surge-work"
+          if git ls-remote --exit-code --heads origin data >/dev/null 2>&1; then
+            git fetch --depth 1 origin data
+            git show FETCH_HEAD:surge-logs/beta.md > "${RUNNER_TEMP}/surge-work/beta.md"
+            git show FETCH_HEAD:surge-logs/beta-index.json > "${RUNNER_TEMP}/surge-work/beta-index.json" 2>/dev/null || true
+          else
+            cp surge-logs/beta.md "${RUNNER_TEMP}/surge-work/beta.md"
+            [ -f surge-logs/beta-index.json ] && cp surge-logs/beta-index.json "${RUNNER_TEMP}/surge-work/beta-index.json"
+          fi
+          cp "${RUNNER_TEMP}/surge-work/beta.md" "${RUNNER_TEMP}/surge-work/beta.prev.md"
+
+      - name: 抓取增量并更新留档（纯 Go）
         id: watch
         run: |
           set +e
-          go build -o /tmp/feeds ./cmd/feeds
           /tmp/feeds surge-beta-watch \
-            --archive surge-logs/beta.md \
-            --index-out surge-logs/beta-index.json \
+            --archive "${RUNNER_TEMP}/surge-work/beta.md" \
+            --index-out "${RUNNER_TEMP}/surge-work/beta-index.json" \
             --out /tmp/surge-beta-watch.txt
           code=$?
           set -e
-
-          if [ "$code" -ne 0 ]; then
-            {
-              echo "Surge Beta 频道抓取或留档更新失败。"
-              echo "退出码：$code"
-            } > /tmp/surge-beta-watch.txt
-          fi
-
           {
             echo '## Surge Beta 日志哨兵'
             echo '```'
-            cat /tmp/surge-beta-watch.txt
+            cat /tmp/surge-beta-watch.txt 2>/dev/null || true
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
-          exit "$code"
-
-      - name: 提交 Beta 留档
-        run: |
-          set -euo pipefail
-          git add surge-logs/beta.md surge-logs/beta-index.json
-          if git diff --cached --quiet; then
-            echo "无新消息，跳过提交"
-            exit 0
+          if [ "$code" -ne 0 ]; then
+            exit "$code"
+          fi
+          if cmp -s "${RUNNER_TEMP}/surge-work/beta.prev.md" "${RUNNER_TEMP}/surge-work/beta.md"; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
 
+      - name: 发布新增 Beta 留档至 data 分支（main 0 Commit）
+        if: steps.watch.outputs.changed == 'true'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
           day="$(date -u +%F)"
-          count="$(git diff --cached --unified=0 -- surge-logs/beta.md |
-            grep -c '^+## SurgeTestFlightFeed/' || true)"
-
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit --quiet -m "chore(surge-logs): 追加 Surge Beta 留档（${day}，+${count} 条）"
-
-          for attempt in 1 2 3; do
-            if git push; then
-              exit 0
-            fi
-            echo "推送失败，拉取最新 main 后重试（${attempt}/3）"
-            git pull --rebase --autostash origin main
-          done
-          echo "::error::连续三次推送失败，本次 Beta 留档未落库"
-          exit 1
+          /tmp/feeds publish \
+            --target git \
+            --branch data \
+            --bootstrap-orphan=true \
+            --repo-url "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" \
+            --file "${RUNNER_TEMP}/surge-work/beta.md=surge-logs/beta.md" \
+            --file "${RUNNER_TEMP}/surge-work/beta-index.json=surge-logs/beta-index.json" \
+            --message "chore(surge-logs): 追加 Surge Beta 留档（${day}）"

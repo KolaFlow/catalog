@@ -1,7 +1,7 @@
 name: 定时任务 · 规则集 / DC 源体检
 
-# 检查 rulesets/baseline.json 中记录的外部规则集与三个公开 DC 表来源。
-# 无需任何外部 secret；失败时标红并写入 step summary。
+# 并发检查 rulesets/baseline.json 外部规则集与三个公开 DC 表来源。
+# 规则集元数据索引启用语义变更检测：仅在有效规则集元数据变化时才发布到 data 分支。
 
 on:
   schedule:
@@ -9,57 +9,100 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   ruleset:
-    name: 规则集体检与索引试点
+    name: 规则集体检与并发元数据索引（纯 Go）
     runs-on: ubuntu-26.04
     timeout-minutes: 10
-    permissions:
-      contents: write
     concurrency:
       group: ruleset-health
       cancel-in-progress: false
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: ./.github/actions/setup-cached-go
+      - uses: ./.github/actions/setup-catalog-bin
 
-      - name: 生成 S4 规则集元数据索引（临时目录）
+      - name: 拉取 data 分支基线（过渡期回退 main）
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
+          DATA_DIR="${RUNNER_TEMP}/prev-data"
+          rm -rf "$DATA_DIR"
+          if git ls-remote --exit-code --heads origin data >/dev/null 2>&1; then
+            git clone --depth 1 --branch data --single-branch "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$DATA_DIR"
+          else
+            mkdir -p "$DATA_DIR/catalog" "$DATA_DIR/rulesets/dist"
+            [ -d catalog/dist ] && cp -r catalog/dist "$DATA_DIR/catalog/dist"
+            [ -f catalog/health.json ] && cp catalog/health.json "$DATA_DIR/catalog/health.json"
+            [ -f rulesets/dist/ruleset-index.json ] && cp rulesets/dist/ruleset-index.json "$DATA_DIR/rulesets/dist/ruleset-index.json"
+          fi
+
+      - name: 并发生成规则集索引并执行语义去重
+        id: rs
+        run: |
+          set -euo pipefail
+          DATA_DIR="${RUNNER_TEMP}/prev-data"
           RS_TMP="${RUNNER_TEMP}/ruleset-health"
           rm -rf "$RS_TMP"
           mkdir -p "$RS_TMP"
-          cp catalog/dist/status.json "$RS_TMP/status.json"
-          # status.json 输出到 RUNNER_TEMP，ruleset-index 也先写 RUNNER_TEMP 供重试恢复；
-          # 仓库内 catalog/dist 与 rulesets/dist 均不被生成步骤直接改写。
-          go run ./cmd/feeds ruleset-sync \
-            --sources rulesets/sources.json \
-            --out "$RS_TMP/ruleset-index.json" \
-            --status-file "$RS_TMP/status.json" | tee -a "$GITHUB_STEP_SUMMARY"
+          cp "$DATA_DIR/catalog/dist/status.json" "$RS_TMP/status.json"
+          [ -f "$DATA_DIR/catalog/health.json" ] && cp "$DATA_DIR/catalog/health.json" "$RS_TMP/health.json"
 
-      - name: 合并 ruleset 观测并提交规则集索引
+          RS_ARGS=(
+            ruleset-sync
+            --sources rulesets/sources.json
+            --out "$RS_TMP/ruleset-index.json"
+            --status-file "$RS_TMP/status.json"
+            --workers 8
+          )
+          if [ -f "$DATA_DIR/rulesets/dist/ruleset-index.json" ]; then
+            RS_ARGS+=(--prev-out "$DATA_DIR/rulesets/dist/ruleset-index.json")
+          fi
+          RS_OUT="$(/tmp/feeds "${RS_ARGS[@]}")"
+          echo "$RS_OUT" | tee -a "$GITHUB_STEP_SUMMARY"
+          index_changed=false
+          if [[ "$RS_OUT" == *"semanticChanged=true"* ]]; then
+            index_changed=true
+          fi
+
+          MERGE_OUT="$(/tmp/feeds update-health \
+            --mode ruleset \
+            --health-file "$RS_TMP/health.json" \
+            --status-file "$RS_TMP/status.json" \
+            --semantic-skip=true)"
+          echo "$MERGE_OUT" | tee -a "$GITHUB_STEP_SUMMARY"
+          health_changed=false
+          if [[ "$MERGE_OUT" == *"changed=true"* ]]; then
+            health_changed=true
+          fi
+          if [ "$health_changed" = true ] || [ "$index_changed" = true ]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: 发布语义变化到 data 分支（main 0 Commit）
+        if: steps.rs.outputs.changed == 'true'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           day="$(date -u +%F)"
-          python3 scripts/update_health.py push-with-retry \
-            --mode ruleset \
-            --health-file catalog/health.json \
-            --status-file "${RUNNER_TEMP}/ruleset-health/status.json" \
-            --extra-file "rulesets/dist/ruleset-index.json=${RUNNER_TEMP}/ruleset-health/ruleset-index.json" \
-            --remote origin \
-            --branch main \
-            --attempts 5 \
-            --sleep 2 \
+          /tmp/feeds publish \
+            --target git \
+            --branch data \
+            --bootstrap-orphan=true \
+            --repo-url "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" \
+            --file "${RUNNER_TEMP}/ruleset-health/health.json=catalog/health.json" \
+            --file "${RUNNER_TEMP}/ruleset-health/ruleset-index.json=rulesets/dist/ruleset-index.json" \
             --message "chore(rulesets): 更新规则集元数据索引（${day}）"
 
-      - name: 检查规则集
+      - name: 检查规则集基线漂移
         run: |
           set +e
-          go run ./cmd/feeds ruleset-health --baseline rulesets/baseline.json --out /tmp/ruleset-health.txt > /tmp/ruleset-health.log 2>&1
+          /tmp/feeds ruleset-health --baseline rulesets/baseline.json --out /tmp/ruleset-health.txt > /tmp/ruleset-health.log 2>&1
           code=$?
           set -e
           cat /tmp/ruleset-health.log
@@ -75,6 +118,8 @@ jobs:
     name: DC 源可用性检查
     runs-on: ubuntu-26.04
     timeout-minutes: 10
+    permissions:
+      contents: read
     concurrency:
       group: dc-source-health
       cancel-in-progress: false
@@ -82,22 +127,25 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
-      - uses: ./.github/actions/setup-cached-go
+      - uses: ./.github/actions/setup-catalog-bin
 
-      - name: 取 7 天前基线
+      - name: 取 7 天前基线（优先 data 分支）
         id: baseline
         run: |
           set -euo pipefail
-          sha=$(git log -1 --before='7 days ago' --format=%H -- dc/mtproto-dc-config.json)
+          REF="main"
+          if git ls-remote --exit-code --heads origin data >/dev/null 2>&1; then
+            git fetch --depth 30 origin data
+            REF="FETCH_HEAD"
+          fi
+          sha=$(git log -1 --before='7 days ago' --format=%H "$REF" -- dc/mtproto-dc-config.json || true)
           if [ -z "$sha" ]; then
             echo "没有 7 天前的提交，跳过端点漂移检查"
             echo "path=" >> "$GITHUB_OUTPUT"
-            echo "基线：无（仓库历史不足 7 天）" >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
           git show "$sha":dc/mtproto-dc-config.json > /tmp/dc-baseline.json
           echo "path=/tmp/dc-baseline.json" >> "$GITHUB_OUTPUT"
-          echo "基线：\`${sha:0:12}\`（7 天前）" >> "$GITHUB_STEP_SUMMARY"
 
       - name: 检查三个 DC 源
         env:
@@ -108,7 +156,7 @@ jobs:
           if [ -n "$BASELINE" ]; then
             args+=(--baseline "$BASELINE")
           fi
-          go run ./cmd/feeds dc-source-health "${args[@]}" > /tmp/dc-source-health.log 2>&1
+          /tmp/feeds dc-source-health "${args[@]}" > /tmp/dc-source-health.log 2>&1
           code=$?
           set -e
           cat /tmp/dc-source-health.log
