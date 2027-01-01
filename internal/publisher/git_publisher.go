@@ -112,7 +112,7 @@ func (p *GitPublisher) Publish(ctx context.Context, set ArtifactSet) (PublishRes
 				continue
 			}
 		} else if p.BootstrapOrphan {
-			if err := runGit(ctx, workDir, "init", "-b", p.Branch); err != nil {
+			if err := runGit(ctx, workDir, "init", "--object-format=sha1", "-b", p.Branch); err != nil {
 				return PublishResult{}, err
 			}
 			if err := runGit(ctx, workDir, "remote", "add", "origin", repoURL); err != nil {
