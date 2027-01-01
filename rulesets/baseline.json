@@ -1,128 +1,121 @@
 {
   "rulesets": {
     "https://ruleset.skk.moe/List/ip/ai.conf": {
-      "lines": 540,
-      "sha256": "df6efb95514491486fb2b3a785f73f0757610b60011b6cc414999a42e38d96c4",
+      "lines": 854,
+      "sha256": "5d0063d282edad19846b238d57af942a629b8b922ba46c84a817c15f7ba2f69d",
       "status": 200,
       "types": {
-        "DOMAIN": 1,
         "IP-ASN": 1,
-        "IP-CIDR": 538
+        "IP-CIDR": 853
       }
     },
     "https://ruleset.skk.moe/List/ip/china_ip.conf": {
-      "lines": 3891,
-      "sha256": "49bc7afcb08cc9a6412938113bdca66f64ad8d94e00b28b15317718bbbe4fa74",
+      "lines": 3859,
+      "sha256": "e27cd67c2df93923cd1f48edf4fad6b1e8cccc4b5e43f18118a3bd125b1f3348",
       "status": 200,
       "types": {
-        "DOMAIN": 1,
-        "IP-CIDR": 3890
+        "IP-CIDR": 3859
       }
     },
     "https://ruleset.skk.moe/List/ip/domestic.conf": {
-      "lines": 3,
-      "sha256": "99fd01e3b16bb3715dc2a07f5e3c4fde213c2031469256282c55aa7e1ed46494",
+      "lines": 2,
+      "sha256": "042b560a7d04f7be709ca69a1d3fbbb994e520c730a6844ba2e3e950f1dfb9cb",
       "status": 200,
       "types": {
-        "DOMAIN": 1,
         "IP-CIDR": 2
       }
     },
     "https://ruleset.skk.moe/List/ip/reject.conf": {
-      "lines": 784,
-      "sha256": "4df0edb8e635aeeaf34976e5e238b1bf6bffb4bc2cbf9425839e5e71355a5ad5",
+      "lines": 780,
+      "sha256": "313124d1ead6dafadad17238c406416bdd83745518c11d65c73dafd880099a5a",
       "status": 200,
       "types": {
-        "DOMAIN": 1,
         "IP-ASN": 15,
-        "IP-CIDR": 766,
+        "IP-CIDR": 763,
         "IP-CIDR6": 2
       }
     },
     "https://ruleset.skk.moe/List/ip/stream.conf": {
-      "lines": 20,
-      "sha256": "e99e1e589e7bb2c92f9f68dbfed59e3e1182adfb78eeedb8d74d62b5156dc348",
+      "lines": 19,
+      "sha256": "0af59b7d94c403283349f6df72342a7fb7abea47d056dcaa6fd66bd3e6906fe2",
       "status": 200,
       "types": {
-        "DOMAIN": 1,
         "IP-CIDR": 15,
         "IP-CIDR6": 4
       }
     },
     "https://ruleset.skk.moe/List/ip/telegram.conf": {
-      "lines": 15,
-      "sha256": "27f6bab896e98ec9631fd187ff5147fb101260fc7a322c0dc994bbd27ed0a81f",
+      "lines": 13,
+      "sha256": "0490dffd73c34bee99c6dcc5ee23dace25a6ec85a142e5ab9e27644ebcad7986",
       "status": 200,
       "types": {
-        "DOMAIN": 1,
         "IP-CIDR": 9,
-        "IP-CIDR6": 5
+        "IP-CIDR6": 4
       }
     },
     "https://ruleset.skk.moe/List/ip/telegram_asn.conf": {
-      "lines": 6,
-      "sha256": "d6d8f75ed1cae4c7de00c86a834c5f630abbc614f28f50f0a63e741ffa8d2cf9",
+      "lines": 5,
+      "sha256": "839c650ff1e72d98b95e19b43d9d55a08e44668be1a6031a889e5cb93d1e1578",
       "status": 200,
       "types": {
-        "DOMAIN": 1,
         "IP-ASN": 5
       }
     },
     "https://ruleset.skk.moe/List/non_ip/ai.conf": {
-      "lines": 59,
-      "sha256": "d03b69fe837f0cdb438dd36c18b70ef601d664c92295a7f477a7958a66fca339",
+      "lines": 61,
+      "sha256": "0a9e0ca7dba5142ca9027a18b4f8dcada585605d218196bd28d7ac895a9f83a8",
       "status": 200,
       "types": {
-        "DOMAIN": 20,
+        "DOMAIN": 21,
         "DOMAIN-KEYWORD": 2,
-        "DOMAIN-SUFFIX": 36,
+        "DOMAIN-SUFFIX": 37,
         "URL-REGEX": 1
       }
     },
     "https://ruleset.skk.moe/List/non_ip/apple_cn.conf": {
-      "lines": 10,
-      "sha256": "a31f9e98c5a4fdd585a7c78b6f3a1994015ab54a57a3d82057bd17f278f6a76f",
+      "lines": 9,
+      "sha256": "dab7ab087fa610067ac0c936ba9a27dde6a1a0a8d8580c3b8fb2933e78a4c815",
       "status": 200,
       "types": {
-        "DOMAIN": 4,
+        "DOMAIN": 3,
         "DOMAIN-SUFFIX": 6
       }
     },
     "https://ruleset.skk.moe/List/non_ip/apple_intelligence.conf": {
-      "lines": 6,
-      "sha256": "728d4a842e4507e042b929ed599b9a9a3de4e89ba4a29438594470dd40c1a5f8",
+      "lines": 5,
+      "sha256": "f154b0909bb142758839d02ef916c263200ff76dd88bc5d45751d6585d934eb9",
       "status": 200,
       "types": {
-        "DOMAIN": 6
+        "DOMAIN": 5
       }
     },
     "https://ruleset.skk.moe/List/non_ip/apple_services.conf": {
-      "lines": 26,
-      "sha256": "9c32e8eb6e1d334a85b972791a0afc4b0fc81f57d3a80902a50c9168269f7602",
+      "lines": 29,
+      "sha256": "9ff472834c727716cb4903d2fa30370e7a0f14bb1d40c84c4ce5438e38c6fd12",
       "status": 200,
       "types": {
-        "DOMAIN": 1,
         "DOMAIN-SUFFIX": 16,
         "IP-CIDR": 1,
+        "IP-CIDR6": 4,
         "PROCESS-NAME": 8
       }
     },
     "https://ruleset.skk.moe/List/non_ip/cdn.conf": {
-      "lines": 86,
-      "sha256": "e942b399dcd6c636e620322b56ecb0deec09d61287b93ae60406f5c6e973a5ec",
+      "lines": 85,
+      "sha256": "faa6940497c73a0a3b24ea794f717ac25f7c8e9e13469bf830541fa3e31522e0",
       "status": 200,
       "types": {
-        "DOMAIN": 5,
+        "DOMAIN": 4,
         "DOMAIN-KEYWORD": 20,
         "DOMAIN-WILDCARD": 61
       }
     },
     "https://ruleset.skk.moe/List/non_ip/direct.conf": {
-      "lines": 220,
-      "sha256": "46c65d1a59289d07f52f7652f9d1695d2996f65c125a14593b3eb7322086f8ec",
+      "lines": 219,
+      "sha256": "19af7ef129bb4924228c5da6be72a90c5931b1656d8ac2bc5fe5437269e9a674",
       "status": 200,
       "types": {
-        "DOMAIN": 19,
+        "DOMAIN": 18,
         "DOMAIN-KEYWORD": 9,
         "DOMAIN-SUFFIX": 155,
         "PROCESS-NAME": 36,
@@ -130,96 +123,94 @@
       }
     },
     "https://ruleset.skk.moe/List/non_ip/domestic.conf": {
-      "lines": 876,
-      "sha256": "b80c6ce2b79f3a4ec5288f4297f8ddee4f2ba5e0a42487fe99e1b58d6517e2d6",
+      "lines": 933,
+      "sha256": "cbd57fb258deefef1d213ca17e96eb8a03e20fcc9fedf4b487e2cd7424f5ba2b",
       "status": 200,
       "types": {
-        "DOMAIN": 29,
-        "DOMAIN-SUFFIX": 843,
+        "DOMAIN": 33,
+        "DOMAIN-SUFFIX": 896,
         "DOMAIN-WILDCARD": 1,
         "USER-AGENT": 3
       }
     },
     "https://ruleset.skk.moe/List/non_ip/download.conf": {
-      "lines": 11,
-      "sha256": "741c1e7dda34bae2dd7611262c15431a66a50f6bdac24b96f070e1529479a594",
+      "lines": 10,
+      "sha256": "0dfb995b8f74970e405cf470035cf794f4c9d8bfd540a2652698a1b6aa8bf8d3",
       "status": 200,
       "types": {
-        "DOMAIN": 1,
         "DOMAIN-WILDCARD": 9,
         "URL-REGEX": 1
       }
     },
     "https://ruleset.skk.moe/List/non_ip/global.conf": {
-      "lines": 1277,
-      "sha256": "9b5e53dc90878f3d4fa6afd56916f46f630ffe9143196384ba6be6300a883bbb",
+      "lines": 1278,
+      "sha256": "8dc7d11d7ef2bc1e600001be99aa15bf95bf4752362a9ffcfd7c32a7df13626c",
       "status": 200,
       "types": {
-        "DOMAIN": 8,
+        "DOMAIN": 7,
         "DOMAIN-KEYWORD": 9,
-        "DOMAIN-SUFFIX": 1259,
+        "DOMAIN-SUFFIX": 1261,
         "USER-AGENT": 1
       }
     },
     "https://ruleset.skk.moe/List/non_ip/lan.conf": {
-      "lines": 50,
-      "sha256": "de25958cecccfeb384d58d989ed407f8160575e4aa9a047f9d954eaef68788ae",
+      "lines": 49,
+      "sha256": "4180d9c0df2436828a6e0b550e3a0e57b4cd3e2de79cfc56f70271998dcec5ee",
       "status": 200,
       "types": {
-        "DOMAIN": 12,
+        "DOMAIN": 11,
         "DOMAIN-SUFFIX": 38
       }
     },
     "https://ruleset.skk.moe/List/non_ip/microsoft.conf": {
-      "lines": 84,
-      "sha256": "1cc7293548c9f251adf9e373a57bfef3501f6e6756d8234aed5415a5ead4e439",
+      "lines": 83,
+      "sha256": "0d14babbd7a6e393b7ea3ff93a191129ab90f4cec3455d10c72db3108a79db65",
       "status": 200,
       "types": {
-        "DOMAIN": 1,
         "DOMAIN-KEYWORD": 3,
         "DOMAIN-SUFFIX": 80
       }
     },
     "https://ruleset.skk.moe/List/non_ip/microsoft_cdn.conf": {
-      "lines": 53,
-      "sha256": "9cc652e595d6782cae91b3960306777934ae8609b46d474e452c3e9099bcef7f",
+      "lines": 49,
+      "sha256": "68589d7872476205662523dd28306a66e3267d09ba6f7208ca766355f6f32579",
       "status": 200,
       "types": {
-        "DOMAIN": 6,
-        "DOMAIN-SUFFIX": 45,
+        "DOMAIN": 5,
+        "DOMAIN-SUFFIX": 42,
         "URL-REGEX": 2
       }
     },
     "https://ruleset.skk.moe/List/non_ip/reject-drop.conf": {
-      "lines": 32,
-      "sha256": "3b82993861c30b4dbd8240fc160728fcd390804aaee51ac08d4dee398972af81",
+      "lines": 31,
+      "sha256": "f5444d929f077e69fa2669e8778d899c173d737cdb55cb26f95f48803bc5fb54",
       "status": 200,
       "types": {
         "DOMAIN": 7,
-        "DOMAIN-SUFFIX": 24,
+        "DOMAIN-SUFFIX": 23,
         "DOMAIN-WILDCARD": 1
       }
     },
     "https://ruleset.skk.moe/List/non_ip/reject-no-drop.conf": {
-      "lines": 46,
-      "sha256": "e0d48603980bd4c5862b0727e93ab0446d2c22a2a814cf4e2cbb5da28b2b8254",
+      "lines": 51,
+      "sha256": "50011577451a8ea2418dec9a83a43f6d3447e2fbc9960c3d2c20c3ae5e407725",
       "status": 200,
       "types": {
         "AND": 1,
-        "DOMAIN": 7,
+        "DOMAIN": 6,
         "DOMAIN-KEYWORD": 2,
-        "DOMAIN-SUFFIX": 29,
+        "DOMAIN-SUFFIX": 35,
         "DOMAIN-WILDCARD": 7
       }
     },
     "https://ruleset.skk.moe/List/non_ip/reject.conf": {
-      "lines": 374,
-      "sha256": "a20731d45036217728e6324ac46acc34cf1b0ab077b63424c24fc500aa7a7d12",
+      "lines": 377,
+      "sha256": "e35d7d685c4bdf41d92fbe798fa5c61b4658b69438dc69f689c716b94951c1b5",
       "status": 200,
       "types": {
-        "DOMAIN": 71,
-        "DOMAIN-KEYWORD": 144,
-        "DOMAIN-SUFFIX": 90,
+        "DOMAIN": 69,
+        "DOMAIN-KEYWORD": 151,
+        "DOMAIN-SUFFIX": 88,
         "DOMAIN-WILDCARD": 15,
         "IP-CIDR": 47,
         "IP-CIDR6": 4,
@@ -227,23 +218,22 @@
       }
     },
     "https://ruleset.skk.moe/List/non_ip/stream.conf": {
-      "lines": 336,
-      "sha256": "e35f4e37b3e1a39c6c2a1c09750299c4318feb72b65a6e79a18b4a2b39f44ce6",
+      "lines": 338,
+      "sha256": "9d5c72f4a2a6530962fe092d5c978c8c0a94c6deef6cc48b922b986fc793e092",
       "status": 200,
       "types": {
-        "DOMAIN": 60,
+        "DOMAIN": 59,
         "DOMAIN-KEYWORD": 14,
-        "DOMAIN-SUFFIX": 199,
+        "DOMAIN-SUFFIX": 202,
         "PROCESS-NAME": 14,
         "USER-AGENT": 49
       }
     },
     "https://ruleset.skk.moe/List/non_ip/telegram.conf": {
-      "lines": 15,
-      "sha256": "bccbd162554d2cb56b16cdd59fbc2d1abec645bd53c9db18460137ffccbbc2a2",
+      "lines": 14,
+      "sha256": "eed101296c0c10c7d7644e9cbb9966eccd3559174d736c1cfcb2f8f719eddea7",
       "status": 200,
       "types": {
-        "DOMAIN": 1,
         "DOMAIN-SUFFIX": 14
       }
     }

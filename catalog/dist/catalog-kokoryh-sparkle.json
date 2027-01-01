@@ -1,6 +1,0 @@
-{"fields":["id","sourceId","sourceModuleId","sourceType","sourceName","name","description","author","maintainer","categoryId","rawCategory","tags","sourceUrl","canonicalUrl","rawUrl","avatarOwner","version","updatedAt","sourceCommittedAt","blobSha","fetchedAt","platforms","requirements","capabilities","riskFlags","status","reviewStatus"]
-,"rows":[
-["kokoryh-sparkle:release--surge--module--bilibili","kokoryh-sparkle","release--surge--module--bilibili","third_party","kokoryh · Sparkle","哔哩哔哩增强","拜托，没有广告的哔哩哔哩真的超酷的","kokoryh","kokoryh","adblock","Enhancement",[],"https://github.com/kokoryh/Sparkle/blob/master/release/surge/module/bilibili.sgmodule","https://github.com/kokoryh/Sparkle/blob/master/release/surge/module/bilibili.sgmodule","https://raw.githubusercontent.com/kokoryh/Sparkle/master/release/surge/module/bilibili.sgmodule","kokoryh","","","2026-12-24","ef416cc330d63786bdb6a24782cf543a92429ac7","2026-12-26T16:21:54Z",["Surge iOS","Surge macOS"],["需要开启 MITM 并信任 Surge CA","包含脚本执行"],["MITM","Script","Rule","Map Local","可配参数"],["mitm_decrypt","remote_script","external_source"],"active","approved"]
-
-],"sourceId":"kokoryh-sparkle"
-,"v":1}

@@ -1,6 +1,0 @@
-{"fields":["id","sourceId","sourceModuleId","sourceType","sourceName","name","description","author","maintainer","categoryId","rawCategory","tags","sourceUrl","canonicalUrl","rawUrl","avatarOwner","version","updatedAt","sourceCommittedAt","blobSha","fetchedAt","platforms","requirements","capabilities","riskFlags","status","reviewStatus"]
-,"rows":[
-["xingjiu29-cainiao:cainiao","xingjiu29-cainiao","cainiao","third_party","杏九 · 菜鸟","菜鸟去广告","已同步适配微信/支付宝小程序（菜鸟、菜鸟裹裹寄件、菜鸟集运、菜鸟驿站）；移除开屏广告、穿山甲/优量汇广告、首页信息流广告瀑布流、首页/寄件/同城闪送/裹酱全屏弹窗、首页营销图标与活动卡片、我的页推广模块、搜索页推荐卡片、寄件页横幅/悬浮挂件/AI入口/营销角标与订单列表推广","杏九","xingjiu29","adblock","",[],"https://github.com/xingjiu29/Cainiao","https://github.com/xingjiu29/Cainiao/blob/main/Cainiao.sgmodule","https://raw.githubusercontent.com/xingjiu29/Cainiao/main/Cainiao.sgmodule","xingjiu29","","","2026-12-27","b8001a672a8bb4879926a956f6fcff4553b72fa1","2026-12-28T12:50:27Z",["Surge iOS","Surge macOS"],["需要开启 MITM 并信任 Surge CA","包含脚本执行"],["MITM","Script","Rule"],["mitm_decrypt","remote_script","external_source"],"active","approved"]
-
-],"sourceId":"xingjiu29-cainiao"
-,"v":1}

@@ -1,6 +1,0 @@
-{"fields":["id","sourceId","sourceModuleId","sourceType","sourceName","name","description","author","maintainer","categoryId","rawCategory","tags","sourceUrl","canonicalUrl","rawUrl","avatarOwner","version","updatedAt","sourceCommittedAt","blobSha","fetchedAt","platforms","requirements","capabilities","riskFlags","status","reviewStatus"]
-,"rows":[
-["xingjiu29-rt-mart:rt-mart","xingjiu29-rt-mart","rt-mart","third_party","杏九 · 大润发优鲜","大润发优鲜去广告","移除弹窗广告 移除首页悬浮球/底部横条/低价风暴/爆款限时抢/发哥厨房等营销楼层、首页瀑布流广告插卡、全部搜索框轮播词/搜索发现/榜单/大家都在搜/结果页广告与热卖榜插卡、全部分类页顶部推广横幅、会员中心横幅与固定广告位、我的页营销图标/气泡/底部推荐瀑布流；支持自定义首页新人专享、我的页顶部省钱卡与大润发电子购物卡","杏九","xingjiu29","adblock","",[],"https://github.com/xingjiu29/RT-MART","https://github.com/xingjiu29/RT-MART/blob/main/RT-MART.sgmodule","https://raw.githubusercontent.com/xingjiu29/RT-MART/main/RT-MART.sgmodule","xingjiu29","","","2026-12-25","d4c24d38da099be8fe3ad20c239e12d3348f7c1d","2026-12-28T12:50:27Z",["Surge iOS","Surge macOS"],["需要开启 MITM 并信任 Surge CA","包含脚本执行"],["MITM","Script","Rule","可配参数"],["mitm_decrypt","remote_script","external_source"],"active","approved"]
-
-],"sourceId":"xingjiu29-rt-mart"
-,"v":1}

@@ -1,6 +1,0 @@
-{"fields":["id","sourceId","sourceModuleId","sourceType","sourceName","name","description","author","maintainer","categoryId","rawCategory","tags","sourceUrl","canonicalUrl","rawUrl","avatarOwner","version","updatedAt","sourceCommittedAt","blobSha","fetchedAt","platforms","requirements","capabilities","riskFlags","status","reviewStatus"]
-,"rows":[
-["biliverse-roaming:modules--bilibili.roaming.beta","biliverse-roaming","modules--bilibili.roaming.beta","third_party","BiliUniverse · Roaming","📺 BiliBili: ✈ Roaming β","(BETA) 哔哩哔哩：漫游模式                      （播放链接反向代理）","VirgilClyne","Biliverse","network","",[],"https://github.com/Biliverse/Roaming","https://github.com/Biliverse/Roaming/blob/main/modules/BiliBili.Roaming.beta.sgmodule","https://raw.githubusercontent.com/Biliverse/Roaming/main/modules/BiliBili.Roaming.beta.sgmodule","Biliverse","","","2023-04-01","c921aa0aad9705cd8253b1e3c5cef9dd67c8e753","2027-01-01T15:26:32Z",["Surge iOS","Surge macOS"],["需要开启 MITM 并信任 Surge CA","包含脚本执行"],["MITM","Script"],["mitm_decrypt","remote_script","external_source"],"active","approved"]
-
-],"sourceId":"biliverse-roaming"
-,"v":1}
