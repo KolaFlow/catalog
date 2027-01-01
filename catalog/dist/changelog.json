@@ -1,0 +1,2475 @@
+{
+  "events": [
+    {
+      "categoryId": "network",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-19T08:13:54Z",
+      "commitMessage": "更新 Surge-Self-Loopback.sgmodule",
+      "commitUrl": "https://github.com/Hellow2026/Network/commit/3cea93e80bf7556bf4b548aa8fa6a52bef9444ab",
+      "detectedAt": "2027-01-01T15:26:32Z",
+      "fieldsChanged": [],
+      "id": "hellow2026-network:surge-self-loopback",
+      "kind": "added",
+      "name": "𝓦𝓖𝓛𝓸𝓸𝓹𝓫𝓪𝓬𝓴",
+      "rawUrl": "https://raw.githubusercontent.com/Hellow2026/Network/main/Surge-Self-Loopback.sgmodule",
+      "sourceId": "hellow2026-network",
+      "sourceName": "Hellow2026 · Network",
+      "sourceUrl": "https://github.com/Hellow2026/Network",
+      "updatedAt": "2026-12-19T08:13:54Z",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-20T14:00:44Z",
+      "commitMessage": "Remove WG traffic toggle",
+      "commitUrl": "https://github.com/Hellow2026/Network/commit/99417c7bd005aa953f55e4771a3ee486623c219b",
+      "detectedAt": "2027-01-01T15:26:32Z",
+      "fieldsChanged": [],
+      "id": "hellow2026-network:surge-wgloopback",
+      "kind": "added",
+      "name": "𝒲𝒾𝓇𝑒𝒢𝓊𝒶𝓇𝒹 𝐿𝑜𝑜𝓅𝒷𝒶𝒸𝓀",
+      "rawUrl": "https://raw.githubusercontent.com/Hellow2026/Network/main/Surge-WGLoopback.sgmodule",
+      "sourceId": "hellow2026-network",
+      "sourceName": "Hellow2026 · Network",
+      "sourceUrl": "https://github.com/Hellow2026/Network",
+      "updatedAt": "2026-12-20T14:00:44Z",
+      "version": ""
+    },
+    {
+      "categoryId": "uncategorized",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-11-29T09:05:19Z",
+      "commitMessage": "创建 SurgeLoopback.sgmodule",
+      "commitUrl": "https://github.com/Hellow2026/Network/commit/74be0e8c3d3bd9c3c2b1e3bad9f6598ec21e5610",
+      "detectedAt": "2027-01-01T15:26:32Z",
+      "fieldsChanged": [],
+      "id": "hellow2026-network:surgeloopback",
+      "kind": "added",
+      "name": "Local Device Loopback",
+      "rawUrl": "https://raw.githubusercontent.com/Hellow2026/Network/main/SurgeLoopback.sgmodule",
+      "sourceId": "hellow2026-network",
+      "sourceName": "Hellow2026 · Network",
+      "sourceUrl": "https://github.com/Hellow2026/Network",
+      "updatedAt": "2026-11-29T09:05:19Z",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-21T00:34:19Z",
+      "commitMessage": "SHOW_IP toggle for device list",
+      "commitUrl": "https://github.com/Hellow2026/Network/commit/5209f652e886319e3b6946d14245e68ffb38e05d",
+      "detectedAt": "2027-01-01T15:26:32Z",
+      "fieldsChanged": [],
+      "id": "hellow2026-network:surgemonitor",
+      "kind": "added",
+      "name": "𝒮𝓊𝓇𝑔𝑒 ℳ𝑜𝓃𝒾𝓉𝑜𝓇 · 𝒯𝒶𝒾𝓁𝓈𝒸𝒶𝓁𝑒 · 𝒲𝒢",
+      "rawUrl": "https://raw.githubusercontent.com/Hellow2026/Network/main/SurgeMonitor.sgmodule",
+      "sourceId": "hellow2026-network",
+      "sourceName": "Hellow2026 · Network",
+      "sourceUrl": "https://github.com/Hellow2026/Network",
+      "updatedAt": "2026-12-21T00:34:19Z",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-16T16:49:34Z",
+      "commitMessage": "✨ feat: 新增多款模块支持及脚本功能",
+      "commitUrl": "https://github.com/OrionG-hub/Script-Lib/commit/624c4479860524392e00e0a8ec81615bff9de651",
+      "detectedAt": "2027-01-01T15:26:32Z",
+      "fieldsChanged": [],
+      "id": "oriong-hub-script-lib:module--google--surge--google307",
+      "kind": "added",
+      "name": "谷歌中国重定向",
+      "rawUrl": "https://raw.githubusercontent.com/OrionG-hub/Script-Lib/master/module/google/surge/google307.sgmodule",
+      "sourceId": "oriong-hub-script-lib",
+      "sourceName": "OrionG-hub · Script-Lib",
+      "sourceUrl": "https://github.com/OrionG-hub/Script-Lib",
+      "updatedAt": "2026-12-16T16:49:34Z",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-16T16:49:34Z",
+      "commitMessage": "✨ feat: 新增多款模块支持及脚本功能",
+      "commitUrl": "https://github.com/OrionG-hub/Script-Lib/commit/624c4479860524392e00e0a8ec81615bff9de651",
+      "detectedAt": "2027-01-01T15:26:32Z",
+      "fieldsChanged": [],
+      "id": "oriong-hub-script-lib:module--ippure--surge--ippure",
+      "kind": "added",
+      "name": "IPPure 纯净度检测",
+      "rawUrl": "https://raw.githubusercontent.com/OrionG-hub/Script-Lib/master/module/ippure/surge/IPPure.sgmodule",
+      "sourceId": "oriong-hub-script-lib",
+      "sourceName": "OrionG-hub · Script-Lib",
+      "sourceUrl": "https://github.com/OrionG-hub/Script-Lib",
+      "updatedAt": "2026-12-16T16:49:34Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-16T16:49:34Z",
+      "commitMessage": "✨ feat: 新增多款模块支持及脚本功能",
+      "commitUrl": "https://github.com/OrionG-hub/Script-Lib/commit/624c4479860524392e00e0a8ec81615bff9de651",
+      "detectedAt": "2027-01-01T15:26:32Z",
+      "fieldsChanged": [],
+      "id": "oriong-hub-script-lib:module--ireloc--surge--ireloc-anti-snapback",
+      "kind": "added",
+      "name": "iReloc Anti-Snapback",
+      "rawUrl": "https://raw.githubusercontent.com/OrionG-hub/Script-Lib/master/module/ireloc/surge/iReloc-Anti-Snapback.sgmodule",
+      "sourceId": "oriong-hub-script-lib",
+      "sourceName": "OrionG-hub · Script-Lib",
+      "sourceUrl": "https://github.com/OrionG-hub/Script-Lib",
+      "updatedAt": "2026-12-16T16:49:34Z",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "版本 1.2.2 → 1.2.5",
+      "commitDate": "2027-01-01T00:56:57Z",
+      "commitMessage": "bili-checkin: v1.2.5 分享 -403 风控识别为跳过不计失败，投币默认占位 -",
+      "commitUrl": "https://github.com/zhiaon/Modules/commit/3d7c0a2a8e55b2ad8b938751ceadbfe5dd6d67be",
+      "detectedAt": "2027-01-01T07:20:15Z",
+      "fieldsChanged": [
+        "version"
+      ],
+      "id": "zhiaon-modules:bili-checkin",
+      "kind": "updated",
+      "name": "B站签到",
+      "prevVersion": "1.2.2",
+      "rawUrl": "https://raw.githubusercontent.com/zhiaon/Modules/main/bili-checkin.sgmodule",
+      "sourceId": "zhiaon-modules",
+      "sourceName": "zhiaon · Modules",
+      "sourceUrl": "https://github.com/zhiaon/Modules",
+      "updatedAt": "2027-01-01T00:56:57Z",
+      "version": "1.2.5"
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2027-01-01T01:59:17Z",
+      "commitMessage": "Source sync: 2027-01-01 01:59 UTC",
+      "commitUrl": "https://github.com/elnfnoosm/iOS_network/commit/5fc84bc39861f4906789f2635a00d96fe1da4522",
+      "detectedAt": "2027-01-01T07:20:15Z",
+      "fieldsChanged": [
+        "name"
+      ],
+      "id": "elnfnoosm:surge--module--adblock4limbo",
+      "kind": "updated",
+      "name": "毒奶特供(2027年01月01日更新)",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/elnfnoosm/iOS_network/main/Surge/Module/Adblock4limbo.sgmodule",
+      "sourceId": "elnfnoosm",
+      "sourceName": "elnfnoosm",
+      "sourceUrl": "https://github.com/elnfnoosm/iOS_network",
+      "updatedAt": "2027-01-01T01:59:17Z",
+      "version": ""
+    },
+    {
+      "categoryId": "privacy",
+      "changeSummary": "规则 +2 -1",
+      "commitDate": "2026-12-31T15:07:29Z",
+      "commitMessage": "滴滴域名直连：xiaojukeji/udache DIRECT，移除 hd.xiaojukeji.com 拦截",
+      "commitUrl": "https://github.com/ouyubaixibao/Surge/commit/2562d432e593ba3ba897d82d5dc4265eed78b0b7",
+      "detectedAt": "2026-12-31T17:24:12Z",
+      "fieldsChanged": [],
+      "id": "ouyubaixibao-surge:httpdns-blocker",
+      "kind": "updated",
+      "name": "HTTPDNS拦截器（淘宝放行版）",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/ouyubaixibao/Surge/main/httpdns-blocker.sgmodule",
+      "sectionDiff": {
+        "Rule": {
+          "added": 2,
+          "removed": 1
+        }
+      },
+      "sourceId": "ouyubaixibao-surge",
+      "sourceName": "ouyubaixibao · Surge",
+      "sourceUrl": "https://github.com/ouyubaixibao/Surge",
+      "updatedAt": "2026-03-01",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "版本 2.0.4 → 2.0.5",
+      "commitDate": "2026-12-31T16:06:14Z",
+      "commitMessage": "nodoseek-checkin: v2.0.5 版本号与说明同步",
+      "commitUrl": "https://github.com/zhiaon/Modules/commit/13ee7b2a7ce2e82c2f08e878977d81c3256c2e15",
+      "detectedAt": "2026-12-31T17:24:12Z",
+      "fieldsChanged": [
+        "version"
+      ],
+      "id": "zhiaon-modules:nodeseek-checkin",
+      "kind": "updated",
+      "name": "NodeSeek签到",
+      "prevVersion": "2.0.4",
+      "rawUrl": "https://raw.githubusercontent.com/zhiaon/Modules/main/nodeseek-checkin.sgmodule",
+      "sourceId": "zhiaon-modules",
+      "sourceName": "zhiaon · Modules",
+      "sourceUrl": "https://github.com/zhiaon/Modules",
+      "updatedAt": "2026-12-31T16:06:14Z",
+      "version": "2.0.5"
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-31T11:14:26Z",
+      "commitMessage": "chore(sync): daily sync upstream AI rules and iRingo bundles",
+      "commitUrl": "https://github.com/nuvora-f44c84/surge-modules/commit/f9fd328875e20786b5313621bf21af370b2e1e28",
+      "detectedAt": "2026-12-31T17:24:12Z",
+      "fieldsChanged": [
+        "description"
+      ],
+      "id": "nuvora-f44c84:modules--iringo-weatherkit-us",
+      "kind": "updated",
+      "name": "天气 · 美标 AQI（iRingo）",
+      "prevVersion": "0.1.1",
+      "rawUrl": "https://raw.githubusercontent.com/nuvora-f44c84/surge-modules/main/modules/iRingo-WeatherKit-US.sgmodule",
+      "sourceId": "nuvora-f44c84",
+      "sourceName": "nuvora-f44c84",
+      "sourceUrl": "https://github.com/nuvora-f44c84/surge-modules",
+      "updatedAt": "2026-11-08",
+      "version": "0.1.1"
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-31T16:00:15Z",
+      "commitMessage": "系统自动更新 Automatic updates // 一般为更新分流规则以及内容农场域名清单",
+      "commitUrl": "https://github.com/limbopro/Adblock4limbo/commit/e15f12cdfbc3764e3e339abee1828fb34b9a57ef",
+      "detectedAt": "2026-12-31T17:24:12Z",
+      "fieldsChanged": [
+        "name"
+      ],
+      "id": "limbopro-adblock:adblock4limbo",
+      "kind": "updated",
+      "name": "毒奶特供(2027年01月01日更新)",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/limbopro/Adblock4limbo/main/Adblock4limbo.sgmodule",
+      "sourceId": "limbopro-adblock",
+      "sourceName": "limbopro · Adblock4limbo",
+      "sourceUrl": "https://github.com/limbopro/Adblock4limbo",
+      "updatedAt": "2026-12-31T16:00:15Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-31T16:00:15Z",
+      "commitMessage": "系统自动更新 Automatic updates // 一般为更新分流规则以及内容农场域名清单",
+      "commitUrl": "https://github.com/limbopro/Adblock4limbo/commit/e15f12cdfbc3764e3e339abee1828fb34b9a57ef",
+      "detectedAt": "2026-12-31T17:24:12Z",
+      "fieldsChanged": [
+        "name"
+      ],
+      "id": "limbopro-adblock:surge--rewrite--adblock4limbo",
+      "kind": "updated",
+      "name": "毒奶特供(2027年01月01日更新)",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/limbopro/Adblock4limbo/main/Surge/rewrite/Adblock4limbo.sgmodule",
+      "sourceId": "limbopro-adblock",
+      "sourceName": "limbopro · Adblock4limbo",
+      "sourceUrl": "https://github.com/limbopro/Adblock4limbo",
+      "updatedAt": "2026-12-31T16:00:15Z",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "版本 2.0.3 → 2.0.4",
+      "commitDate": "2026-12-31T05:54:18Z",
+      "commitMessage": "nodeseek-checkin: v2.0.4 版本号同步",
+      "commitUrl": "https://github.com/zhiaon/Modules/commit/0315f20f0f598d816b6171a8d088db483cc23733",
+      "detectedAt": "2026-12-31T06:56:26Z",
+      "fieldsChanged": [
+        "version"
+      ],
+      "id": "zhiaon-modules:nodeseek-checkin",
+      "kind": "updated",
+      "name": "NodeSeek签到",
+      "prevVersion": "2.0.3",
+      "rawUrl": "https://raw.githubusercontent.com/zhiaon/Modules/main/nodeseek-checkin.sgmodule",
+      "sourceId": "zhiaon-modules",
+      "sourceName": "zhiaon · Modules",
+      "sourceUrl": "https://github.com/zhiaon/Modules",
+      "updatedAt": "2026-12-31T05:54:18Z",
+      "version": "2.0.4"
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "版本 27 → 30（脚本 +4 -3）",
+      "commitDate": "2026-12-30T17:47:00Z",
+      "commitMessage": "feat(JD): v30，我的页顶栏空白和搜索框、收藏关注页悬浮窗、种草分栏",
+      "commitUrl": "https://github.com/Hey-sayiwanna/Surge-Modules/commit/3a2db22e08e5d15a87180b59689ecc81981f771c",
+      "detectedAt": "2026-12-30T23:50:37Z",
+      "fieldsChanged": [
+        "description",
+        "version",
+        "updatedAt"
+      ],
+      "id": "hey-sayiwanna:jdpure",
+      "kind": "updated",
+      "name": "Hey京东！",
+      "prevVersion": "27",
+      "rawUrl": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/JDPure.sgmodule",
+      "sectionDiff": {
+        "Script": {
+          "added": 4,
+          "removed": 3
+        }
+      },
+      "sourceId": "hey-sayiwanna",
+      "sourceName": "Hey-sayiwanna",
+      "sourceUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
+      "updatedAt": "2026-12-31",
+      "version": "30"
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "版本 2.0.1 → 2.0.3",
+      "commitDate": "2026-12-30T23:39:01Z",
+      "commitMessage": "nodeseek-checkin: v2.0.3 参数说明同步有限重试",
+      "commitUrl": "https://github.com/zhiaon/Modules/commit/6cb0798a8bd66ef2cfece6b6d703956a4d84dc56",
+      "detectedAt": "2026-12-30T23:50:37Z",
+      "fieldsChanged": [
+        "version"
+      ],
+      "id": "zhiaon-modules:nodeseek-checkin",
+      "kind": "updated",
+      "name": "NodeSeek签到",
+      "prevVersion": "2.0.1",
+      "rawUrl": "https://raw.githubusercontent.com/zhiaon/Modules/main/nodeseek-checkin.sgmodule",
+      "sourceId": "zhiaon-modules",
+      "sourceName": "zhiaon · Modules",
+      "sourceUrl": "https://github.com/zhiaon/Modules",
+      "updatedAt": "2026-12-30T23:39:01Z",
+      "version": "2.0.3"
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "仅说明信息变化（脚本 +1 -1 · MITM +1 -1）",
+      "commitDate": "2026-12-30T08:30:40Z",
+      "commitMessage": "增强 X 网页版去广告脚本并同步更新五端配置",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/27bfa6bedb447491fdf7bb5aea5f8ba7d2120057",
+      "detectedAt": "2026-12-30T17:11:09Z",
+      "fieldsChanged": [
+        "updatedAt"
+      ],
+      "id": "fmz200:surge--module--split--partx--xwebads",
+      "kind": "updated",
+      "name": "X(Twitter)网页版去广告",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Surge/module/split/partX/XWebAds.sgmodule",
+      "sectionDiff": {
+        "MITM": {
+          "added": 1,
+          "removed": 1
+        },
+        "Script": {
+          "added": 1,
+          "removed": 1
+        }
+      },
+      "sourceId": "fmz200",
+      "sourceName": "fmz200",
+      "sourceUrl": "https://github.com/fmz200/wool_scripts",
+      "updatedAt": "2026-12-30",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "版本 23 → 27（映射 +1 -0 · 脚本 +3 -3）",
+      "commitDate": "2026-12-30T15:35:06Z",
+      "commitMessage": "feat(JD): v27，我的页去掉顶部新到券横条，足迹那一排留下",
+      "commitUrl": "https://github.com/Hey-sayiwanna/Surge-Modules/commit/c70592b9fff99b71144ad27feb4e0cdb1ddbf3ac",
+      "detectedAt": "2026-12-30T17:11:09Z",
+      "fieldsChanged": [
+        "description",
+        "version",
+        "updatedAt"
+      ],
+      "id": "hey-sayiwanna:jdpure",
+      "kind": "updated",
+      "name": "Hey京东！",
+      "prevVersion": "23",
+      "rawUrl": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/JDPure.sgmodule",
+      "sectionDiff": {
+        "Map Local": {
+          "added": 1,
+          "removed": 0
+        },
+        "Script": {
+          "added": 3,
+          "removed": 3
+        }
+      },
+      "sourceId": "hey-sayiwanna",
+      "sourceName": "Hey-sayiwanna",
+      "sourceUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
+      "updatedAt": "2026-12-30",
+      "version": "27"
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "版本 29 → 36（重写 +1 -0 · 脚本 +3 -1）",
+      "commitDate": "2026-12-30T13:32:35Z",
+      "commitMessage": "fix(TaobaoFlash): v36，下单后灵动岛和锁屏进度恢复",
+      "commitUrl": "https://github.com/Hey-sayiwanna/Surge-Modules/commit/f25c64e4318a2564a0c27150821cadaacb78dfa4",
+      "detectedAt": "2026-12-30T17:11:09Z",
+      "fieldsChanged": [
+        "description",
+        "version",
+        "updatedAt"
+      ],
+      "id": "hey-sayiwanna:taobaoflash--taobaoflashpure",
+      "kind": "updated",
+      "name": "Hey淘宝闪购！",
+      "prevVersion": "29",
+      "rawUrl": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/TaobaoFlash/TaobaoFlashPure.sgmodule",
+      "sectionDiff": {
+        "Script": {
+          "added": 3,
+          "removed": 1
+        },
+        "URL Rewrite": {
+          "added": 1,
+          "removed": 0
+        }
+      },
+      "sourceId": "hey-sayiwanna",
+      "sourceName": "Hey-sayiwanna",
+      "sourceUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
+      "updatedAt": "2026-12-30",
+      "version": "36"
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "脚本 +5 -3",
+      "commitDate": "2026-12-30T05:26:57Z",
+      "commitMessage": "updates",
+      "commitUrl": "https://github.com/nekosayax/bilibiliEx/commit/15a3d3e14d751d5efa198ffc051f7f26c0efb2c2",
+      "detectedAt": "2026-12-30T06:54:30Z",
+      "fieldsChanged": [],
+      "id": "nekosayax-bilibiliex:bilibiliex",
+      "kind": "updated",
+      "name": "bilibiliEx",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/nekosayax/bilibiliEx/main/bilibiliEx.sgmodule",
+      "sectionDiff": {
+        "Script": {
+          "added": 5,
+          "removed": 3
+        }
+      },
+      "sourceId": "nekosayax-bilibiliex",
+      "sourceName": "nekosayax · bilibiliEx",
+      "sourceUrl": "https://github.com/nekosayax/bilibiliEx",
+      "updatedAt": "2026-12-30T05:26:57Z",
+      "version": ""
+    },
+    {
+      "categoryId": "privacy",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-29T12:28:53Z",
+      "commitMessage": "新增 HTTPDNS拦截器淘宝放行版",
+      "commitUrl": "https://github.com/ouyubaixibao/Surge/commit/bb55c63082aa60e606b5a97a2d564cd47fe5ba58",
+      "detectedAt": "2026-12-29T17:26:51Z",
+      "fieldsChanged": [],
+      "id": "ouyubaixibao-surge:httpdns-blocker",
+      "kind": "added",
+      "name": "HTTPDNS拦截器（淘宝放行版）",
+      "rawUrl": "https://raw.githubusercontent.com/ouyubaixibao/Surge/main/httpdns-blocker.sgmodule",
+      "sourceId": "ouyubaixibao-surge",
+      "sourceName": "ouyubaixibao · Surge",
+      "sourceUrl": "https://github.com/ouyubaixibao/Surge",
+      "updatedAt": "2026-03-01",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "上游已移除",
+      "detectedAt": "2026-12-29T17:26:51Z",
+      "fieldsChanged": [],
+      "id": "blankmagic:module--block--tiktok",
+      "kind": "removed",
+      "name": "TikTok",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/blankmagic/Surge/main/module/block/TikTok.sgmodule",
+      "sourceId": "blankmagic",
+      "sourceName": "blankmagic",
+      "sourceUrl": "https://github.com/blankmagic/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "上游已移除",
+      "detectedAt": "2026-12-29T17:26:51Z",
+      "fieldsChanged": [],
+      "id": "blankmagic:module--block--youtube",
+      "kind": "removed",
+      "name": "Block YouTube Advertising",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/blankmagic/Surge/main/module/block/Youtube.sgmodule",
+      "sourceId": "blankmagic",
+      "sourceName": "blankmagic",
+      "sourceUrl": "https://github.com/blankmagic/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-29T11:11:48Z",
+      "commitMessage": "Fix casing and add category to Hide VPN Icon",
+      "commitUrl": "https://github.com/blankmagic/Surge/commit/ddc420b2513fbf4189a1771f4c28c9fe2ffda6c2",
+      "detectedAt": "2026-12-29T17:26:51Z",
+      "fieldsChanged": [],
+      "id": "blankmagic:module--capture",
+      "kind": "added",
+      "name": "Capture",
+      "rawUrl": "https://raw.githubusercontent.com/blankmagic/Surge/main/module/Capture.sgmodule",
+      "sourceId": "blankmagic",
+      "sourceName": "blankmagic",
+      "sourceUrl": "https://github.com/blankmagic/Surge",
+      "updatedAt": "2026-12-29T11:11:48Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "上游已移除",
+      "detectedAt": "2026-12-29T17:26:51Z",
+      "fieldsChanged": [],
+      "id": "blankmagic:module--compatibility-mode",
+      "kind": "removed",
+      "name": "TUN Only",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/blankmagic/Surge/main/module/compatibility-mode.sgmodule",
+      "sourceId": "blankmagic",
+      "sourceName": "blankmagic",
+      "sourceUrl": "https://github.com/blankmagic/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "上游已移除",
+      "detectedAt": "2026-12-29T17:26:51Z",
+      "fieldsChanged": [],
+      "id": "blankmagic:module--dns",
+      "kind": "removed",
+      "name": "DNS",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/blankmagic/Surge/main/module/dns.sgmodule",
+      "sourceId": "blankmagic",
+      "sourceName": "blankmagic",
+      "sourceUrl": "https://github.com/blankmagic/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-29T11:23:01Z",
+      "commitMessage": "Add DNS Panel, Network Notify, Sub Usage modules",
+      "commitUrl": "https://github.com/blankmagic/Surge/commit/8c0cacfe7611948bccface8e0ce021a431397714",
+      "detectedAt": "2026-12-29T17:26:51Z",
+      "fieldsChanged": [],
+      "id": "blankmagic:module--dns-panel",
+      "kind": "added",
+      "name": "DNS Panel",
+      "rawUrl": "https://raw.githubusercontent.com/blankmagic/Surge/main/module/DNS-Panel.sgmodule",
+      "sourceId": "blankmagic",
+      "sourceName": "blankmagic",
+      "sourceUrl": "https://github.com/blankmagic/Surge",
+      "updatedAt": "2026-12-29T11:23:01Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "上游已移除",
+      "detectedAt": "2026-12-29T17:26:51Z",
+      "fieldsChanged": [],
+      "id": "blankmagic:module--gamemode",
+      "kind": "removed",
+      "name": "Game Console SNAT",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/blankmagic/Surge/main/module/GameMode.sgmodule",
+      "sourceId": "blankmagic",
+      "sourceName": "blankmagic",
+      "sourceUrl": "https://github.com/blankmagic/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "仅说明信息变化（常规 +1 -1）",
+      "commitDate": "2026-12-29T11:11:48Z",
+      "commitMessage": "Fix casing and add category to Hide VPN Icon",
+      "commitUrl": "https://github.com/blankmagic/Surge/commit/ddc420b2513fbf4189a1771f4c28c9fe2ffda6c2",
+      "detectedAt": "2026-12-29T17:26:51Z",
+      "fieldsChanged": [
+        "categoryId"
+      ],
+      "id": "blankmagic:module--hide-vpn-icon",
+      "kind": "updated",
+      "name": "Hide VPN Icon",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/blankmagic/Surge/main/module/Hide-VPN-Icon.sgmodule",
+      "sectionDiff": {
+        "General": {
+          "added": 1,
+          "removed": 1
+        }
+      },
+      "sourceId": "blankmagic",
+      "sourceName": "blankmagic",
+      "sourceUrl": "https://github.com/blankmagic/Surge",
+      "updatedAt": "2026-12-29T11:11:48Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "上游已移除",
+      "detectedAt": "2026-12-29T17:26:51Z",
+      "fieldsChanged": [],
+      "id": "blankmagic:module--historical-price-78d5cda2",
+      "kind": "removed",
+      "name": "Historical Price",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/blankmagic/Surge/main/module/historical%20price.sgmodule",
+      "sourceId": "blankmagic",
+      "sourceName": "blankmagic",
+      "sourceUrl": "https://github.com/blankmagic/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "上游已移除",
+      "detectedAt": "2026-12-29T17:26:51Z",
+      "fieldsChanged": [],
+      "id": "blankmagic:module--mitm-all-5b972f81",
+      "kind": "removed",
+      "name": "MitM All",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/blankmagic/Surge/main/module/MITM%20All.sgmodule",
+      "sourceId": "blankmagic",
+      "sourceName": "blankmagic",
+      "sourceUrl": "https://github.com/blankmagic/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-29T11:23:01Z",
+      "commitMessage": "Add DNS Panel, Network Notify, Sub Usage modules",
+      "commitUrl": "https://github.com/blankmagic/Surge/commit/8c0cacfe7611948bccface8e0ce021a431397714",
+      "detectedAt": "2026-12-29T17:26:51Z",
+      "fieldsChanged": [],
+      "id": "blankmagic:module--network-notify",
+      "kind": "added",
+      "name": "Network Notify",
+      "rawUrl": "https://raw.githubusercontent.com/blankmagic/Surge/main/module/Network-Notify.sgmodule",
+      "sourceId": "blankmagic",
+      "sourceName": "blankmagic",
+      "sourceUrl": "https://github.com/blankmagic/Surge",
+      "updatedAt": "2026-12-29T11:23:01Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "上游已移除",
+      "detectedAt": "2026-12-29T17:26:51Z",
+      "fieldsChanged": [],
+      "id": "blankmagic:module--old-ipa-downloader",
+      "kind": "removed",
+      "name": "Old_IPA Downloader",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/blankmagic/Surge/main/module/Old-iPA-Downloader.sgmodule",
+      "sourceId": "blankmagic",
+      "sourceName": "blankmagic",
+      "sourceUrl": "https://github.com/blankmagic/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "上游已移除",
+      "detectedAt": "2026-12-29T17:26:51Z",
+      "fieldsChanged": [],
+      "id": "blankmagic:module--outbound-mode-40474e57",
+      "kind": "removed",
+      "name": "Auto Outbound Mode",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/blankmagic/Surge/main/module/Outbound%20Mode.sgmodule",
+      "sourceId": "blankmagic",
+      "sourceName": "blankmagic",
+      "sourceUrl": "https://github.com/blankmagic/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-29T10:53:49Z",
+      "commitMessage": "Add QUIC Allow, Verbose Log, Capture modules",
+      "commitUrl": "https://github.com/blankmagic/Surge/commit/335e2a661a1a35a54da207b284a03f531b69b1ef",
+      "detectedAt": "2026-12-29T17:26:51Z",
+      "fieldsChanged": [],
+      "id": "blankmagic:module--quic-allow",
+      "kind": "added",
+      "name": "QUIC Allow",
+      "rawUrl": "https://raw.githubusercontent.com/blankmagic/Surge/main/module/QUIC-Allow.sgmodule",
+      "sourceId": "blankmagic",
+      "sourceName": "blankmagic",
+      "sourceUrl": "https://github.com/blankmagic/Surge",
+      "updatedAt": "2026-12-29T10:53:49Z",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-29T14:46:50Z",
+      "commitMessage": "Add Streaming Check and WeChat Unblock modules",
+      "commitUrl": "https://github.com/blankmagic/Surge/commit/15b30a22af7f0351fdd1843d63a761214d9143b8",
+      "detectedAt": "2026-12-29T17:26:51Z",
+      "fieldsChanged": [],
+      "id": "blankmagic:module--streaming-check",
+      "kind": "added",
+      "name": "Streaming Check",
+      "rawUrl": "https://raw.githubusercontent.com/blankmagic/Surge/main/module/Streaming-Check.sgmodule",
+      "sourceId": "blankmagic",
+      "sourceName": "blankmagic",
+      "sourceUrl": "https://github.com/blankmagic/Surge",
+      "updatedAt": "2026-12-29T14:46:50Z",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-29T11:23:01Z",
+      "commitMessage": "Add DNS Panel, Network Notify, Sub Usage modules",
+      "commitUrl": "https://github.com/blankmagic/Surge/commit/8c0cacfe7611948bccface8e0ce021a431397714",
+      "detectedAt": "2026-12-29T17:26:51Z",
+      "fieldsChanged": [],
+      "id": "blankmagic:module--sub-usage",
+      "kind": "added",
+      "name": "Sub Usage",
+      "rawUrl": "https://raw.githubusercontent.com/blankmagic/Surge/main/module/Sub-Usage.sgmodule",
+      "sourceId": "blankmagic",
+      "sourceName": "blankmagic",
+      "sourceUrl": "https://github.com/blankmagic/Surge",
+      "updatedAt": "2026-12-29T11:23:01Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-29T11:11:48Z",
+      "commitMessage": "Fix casing and add category to Hide VPN Icon",
+      "commitUrl": "https://github.com/blankmagic/Surge/commit/ddc420b2513fbf4189a1771f4c28c9fe2ffda6c2",
+      "detectedAt": "2026-12-29T17:26:51Z",
+      "fieldsChanged": [],
+      "id": "blankmagic:module--surge-mcp-lan",
+      "kind": "added",
+      "name": "Surge MCP LAN",
+      "rawUrl": "https://raw.githubusercontent.com/blankmagic/Surge/main/module/Surge-MCP-LAN.sgmodule",
+      "sourceId": "blankmagic",
+      "sourceName": "blankmagic",
+      "sourceUrl": "https://github.com/blankmagic/Surge",
+      "updatedAt": "2026-12-29T11:11:48Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-29T11:11:48Z",
+      "commitMessage": "Fix casing and add category to Hide VPN Icon",
+      "commitUrl": "https://github.com/blankmagic/Surge/commit/ddc420b2513fbf4189a1771f4c28c9fe2ffda6c2",
+      "detectedAt": "2026-12-29T17:26:51Z",
+      "fieldsChanged": [],
+      "id": "blankmagic:module--surge-mcp-local",
+      "kind": "added",
+      "name": "Surge MCP Local",
+      "rawUrl": "https://raw.githubusercontent.com/blankmagic/Surge/main/module/Surge-MCP-Local.sgmodule",
+      "sourceId": "blankmagic",
+      "sourceName": "blankmagic",
+      "sourceUrl": "https://github.com/blankmagic/Surge",
+      "updatedAt": "2026-12-29T11:11:48Z",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-29T10:53:49Z",
+      "commitMessage": "Add QUIC Allow, Verbose Log, Capture modules",
+      "commitUrl": "https://github.com/blankmagic/Surge/commit/335e2a661a1a35a54da207b284a03f531b69b1ef",
+      "detectedAt": "2026-12-29T17:26:51Z",
+      "fieldsChanged": [],
+      "id": "blankmagic:module--verbose-log",
+      "kind": "added",
+      "name": "Verbose Log",
+      "rawUrl": "https://raw.githubusercontent.com/blankmagic/Surge/main/module/Verbose-Log.sgmodule",
+      "sourceId": "blankmagic",
+      "sourceName": "blankmagic",
+      "sourceUrl": "https://github.com/blankmagic/Surge",
+      "updatedAt": "2026-12-29T10:53:49Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "上游已移除",
+      "detectedAt": "2026-12-29T17:26:51Z",
+      "fieldsChanged": [],
+      "id": "blankmagic:module--wifi-assist",
+      "kind": "removed",
+      "name": "Wi-Fi Assist",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/blankmagic/Surge/main/module/WiFi-Assist.sgmodule",
+      "sourceId": "blankmagic",
+      "sourceName": "blankmagic",
+      "sourceUrl": "https://github.com/blankmagic/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "上游已移除",
+      "detectedAt": "2026-12-29T17:26:51Z",
+      "fieldsChanged": [],
+      "id": "blankmagic:module--wikiwand",
+      "kind": "removed",
+      "name": "Wikiwand",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/blankmagic/Surge/main/module/Wikiwand.sgmodule",
+      "sourceId": "blankmagic",
+      "sourceName": "blankmagic",
+      "sourceUrl": "https://github.com/blankmagic/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "脚本 +10 -11",
+      "commitDate": "2026-12-29T17:26:29Z",
+      "commitMessage": "updates",
+      "commitUrl": "https://github.com/nekosayax/bilibiliEx/commit/adf9ab0d6f85f2874aa015580809e4dc6eda2d33",
+      "detectedAt": "2026-12-29T17:26:51Z",
+      "fieldsChanged": [],
+      "id": "nekosayax-bilibiliex:bilibiliex",
+      "kind": "updated",
+      "name": "bilibiliEx",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/nekosayax/bilibiliEx/main/bilibiliEx.sgmodule",
+      "sectionDiff": {
+        "Script": {
+          "added": 10,
+          "removed": 11
+        }
+      },
+      "sourceId": "nekosayax-bilibiliex",
+      "sourceName": "nekosayax · bilibiliEx",
+      "sourceUrl": "https://github.com/nekosayax/bilibiliEx",
+      "updatedAt": "2026-12-29T17:26:29Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-29T11:17:29Z",
+      "commitMessage": "chore(sync): daily sync upstream AI rules and iRingo bundles",
+      "commitUrl": "https://github.com/nuvora-f44c84/surge-modules/commit/5656a81e73be71010e8958684edf2eb03fc6c76c",
+      "detectedAt": "2026-12-29T17:26:51Z",
+      "fieldsChanged": [
+        "description"
+      ],
+      "id": "nuvora-f44c84:modules--iringo-weatherkit-us",
+      "kind": "updated",
+      "name": "天气 · 美标 AQI（iRingo）",
+      "prevVersion": "0.1.1",
+      "rawUrl": "https://raw.githubusercontent.com/nuvora-f44c84/surge-modules/main/modules/iRingo-WeatherKit-US.sgmodule",
+      "sourceId": "nuvora-f44c84",
+      "sourceName": "nuvora-f44c84",
+      "sourceUrl": "https://github.com/nuvora-f44c84/surge-modules",
+      "updatedAt": "2026-11-08",
+      "version": "0.1.1"
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "版本 4.0.0 → 4.0.1（映射 +1 -1 · 脚本 +4 -4）",
+      "detectedAt": "2026-12-29T07:28:42Z",
+      "fieldsChanged": [
+        "version",
+        "updatedAt"
+      ],
+      "id": "nsringo-tvkit:iringo.tvkit",
+      "kind": "updated",
+      "name": " iRingo: 📺 TVKit",
+      "prevVersion": "4.0.0",
+      "rawUrl": "https://github.com/NSRingo/TVKit/releases/latest/download/iRingo.TVKit.sgmodule",
+      "sectionDiff": {
+        "Map Local": {
+          "added": 1,
+          "removed": 1
+        },
+        "Script": {
+          "added": 4,
+          "removed": 4
+        }
+      },
+      "sourceId": "nsringo-tvkit",
+      "sourceName": "NSRingo · TVKit",
+      "sourceUrl": "https://github.com/NSRingo/TVKit",
+      "updatedAt": "2026-12-29",
+      "version": "4.0.1"
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "映射 +0 -2 · 响应体 +3 -2 · 脚本 +12 -9",
+      "commitDate": "2026-12-29T06:57:30Z",
+      "commitMessage": "updates",
+      "commitUrl": "https://github.com/nekosayax/bilibiliEx/commit/c73cb333d920434e9181995bbe204be31190dc74",
+      "detectedAt": "2026-12-29T07:28:42Z",
+      "fieldsChanged": [],
+      "id": "nekosayax-bilibiliex:bilibiliex",
+      "kind": "updated",
+      "name": "bilibiliEx",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/nekosayax/bilibiliEx/main/bilibiliEx.sgmodule",
+      "sectionDiff": {
+        "Body Rewrite": {
+          "added": 3,
+          "removed": 2
+        },
+        "Map Local": {
+          "added": 0,
+          "removed": 2
+        },
+        "Script": {
+          "added": 12,
+          "removed": 9
+        }
+      },
+      "sourceId": "nekosayax-bilibiliex",
+      "sourceName": "nekosayax · bilibiliEx",
+      "sourceUrl": "https://github.com/nekosayax/bilibiliEx",
+      "updatedAt": "2026-12-29T06:57:30Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-29T02:44:18Z",
+      "commitMessage": "美团外卖去广告：脚本改为本仓库引用",
+      "commitUrl": "https://github.com/ouyubaixibao/Surge/commit/3ca4d911525683b330b591aaba29b12d19b15a3e",
+      "detectedAt": "2026-12-29T07:28:42Z",
+      "fieldsChanged": [],
+      "id": "ouyubaixibao-surge:meituan-waimai",
+      "kind": "added",
+      "name": "美团外卖去广告",
+      "rawUrl": "https://raw.githubusercontent.com/ouyubaixibao/Surge/main/meituan-waimai.sgmodule",
+      "sourceId": "ouyubaixibao-surge",
+      "sourceName": "ouyubaixibao · Surge",
+      "sourceUrl": "https://github.com/ouyubaixibao/Surge",
+      "updatedAt": "2026-12-29T02:44:18Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "规则 +7 -4",
+      "commitDate": "2026-12-29T05:27:09Z",
+      "commitMessage": "Update Taobao.sgmodule",
+      "commitUrl": "https://github.com/xingjiu29/Taobao/commit/d6a9bee6470b0633caca23569b4c1238858af45d",
+      "detectedAt": "2026-12-29T07:28:42Z",
+      "fieldsChanged": [],
+      "id": "xingjiu29-taobao:taobao",
+      "kind": "updated",
+      "name": "淘宝去广告",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/xingjiu29/Taobao/main/Taobao.sgmodule",
+      "sectionDiff": {
+        "Rule": {
+          "added": 7,
+          "removed": 4
+        }
+      },
+      "sourceId": "xingjiu29-taobao",
+      "sourceName": "杏九 · 淘宝",
+      "sourceUrl": "https://github.com/xingjiu29/Taobao",
+      "updatedAt": "2026-12-29T05:27:09Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "版本 22 → 23（规则 +1 -0 · 主机 +1 -0 · 脚本 +3 -3）",
+      "commitDate": "2026-12-28T17:35:41Z",
+      "commitMessage": "feat(JD): v23，编辑参数全部去掉，jd.local 立刻失败",
+      "commitUrl": "https://github.com/Hey-sayiwanna/Surge-Modules/commit/29c6c7ca1b7fe1f349aa9ce7368b6067bf4b78e9",
+      "detectedAt": "2026-12-28T22:47:14Z",
+      "fieldsChanged": [
+        "description",
+        "version",
+        "updatedAt",
+        "capabilities"
+      ],
+      "id": "hey-sayiwanna:jdpure",
+      "kind": "updated",
+      "name": "Hey京东！",
+      "prevVersion": "22",
+      "rawUrl": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/JDPure.sgmodule",
+      "sectionDiff": {
+        "Host": {
+          "added": 1,
+          "removed": 0
+        },
+        "Rule": {
+          "added": 1,
+          "removed": 0
+        },
+        "Script": {
+          "added": 3,
+          "removed": 3
+        }
+      },
+      "sourceId": "hey-sayiwanna",
+      "sourceName": "Hey-sayiwanna",
+      "sourceUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
+      "updatedAt": "2026-12-29",
+      "version": "23"
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "规则 +45 -40",
+      "commitDate": "2026-12-28T17:03:51Z",
+      "commitMessage": "Update Meituan Waimai.sgmodule",
+      "commitUrl": "https://github.com/xingjiu29/Meituan-Waimai/commit/d4227a61d258c5436aa3f4b90643aa50273d4bf6",
+      "detectedAt": "2026-12-28T22:47:14Z",
+      "fieldsChanged": [],
+      "id": "xingjiu29-meituan-waimai:meituan-waimai-e1cf0177",
+      "kind": "updated",
+      "name": "美团外卖去广告",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/xingjiu29/Meituan-Waimai/main/Meituan%20Waimai.sgmodule",
+      "sectionDiff": {
+        "Rule": {
+          "added": 45,
+          "removed": 40
+        }
+      },
+      "sourceId": "xingjiu29-meituan-waimai",
+      "sourceName": "杏九 · 美团外卖",
+      "sourceUrl": "https://github.com/xingjiu29/Meituan-Waimai",
+      "updatedAt": "2026-12-28T17:03:51Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "脚本 +1 -1",
+      "commitDate": "2026-12-28T13:30:31Z",
+      "commitMessage": "Update geocaching_helper.js",
+      "commitUrl": "https://github.com/FoKit/Scripts/commit/cf504ecbf82aec07504d1bbf5140a58067a8e190",
+      "detectedAt": "2026-12-28T16:26:55Z",
+      "fieldsChanged": [],
+      "id": "fokit:rewrite--geocaching_helper",
+      "kind": "updated",
+      "name": "Geocaching 助手",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/FoKit/Scripts/main/rewrite/geocaching_helper.sgmodule",
+      "sectionDiff": {
+        "Script": {
+          "added": 1,
+          "removed": 1
+        }
+      },
+      "sourceId": "fokit",
+      "sourceName": "FoKit",
+      "sourceUrl": "https://github.com/FoKit/Scripts",
+      "updatedAt": "2026-12-28T13:30:31Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-28T14:30:50Z",
+      "commitMessage": "Create Meituan Waimai.sgmodule",
+      "commitUrl": "https://github.com/xingjiu29/Meituan-Waimai/commit/133cb8e90ee3be4a47a0f9330fed19000d63f555",
+      "detectedAt": "2026-12-28T16:26:55Z",
+      "fieldsChanged": [],
+      "id": "xingjiu29-meituan-waimai:meituan-waimai-e1cf0177",
+      "kind": "added",
+      "name": "美团外卖去广告",
+      "rawUrl": "https://raw.githubusercontent.com/xingjiu29/Meituan-Waimai/main/Meituan%20Waimai.sgmodule",
+      "sourceId": "xingjiu29-meituan-waimai",
+      "sourceName": "杏九 · 美团外卖",
+      "sourceUrl": "https://github.com/xingjiu29/Meituan-Waimai",
+      "updatedAt": "2026-12-28T14:30:50Z",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "上游已移除",
+      "detectedAt": "2026-12-28T13:21:05Z",
+      "fieldsChanged": [],
+      "id": "p2-watch-drill:surge--drill-alpha",
+      "kind": "removed",
+      "name": "P2 Watch Drill Alpha",
+      "prevVersion": "1.0.0",
+      "rawUrl": "https://raw.githubusercontent.com/KolaFlow/p2-watch-drill/main/Surge/drill-alpha.sgmodule",
+      "sourceId": "p2-watch-drill",
+      "sourceName": "P2 #145 临时源监视演练仓",
+      "sourceUrl": "https://github.com/KolaFlow/p2-watch-drill",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-28T12:43:50Z",
+      "commitMessage": "chore: initial drill module under Surge/ (P2 #145 watch drill)",
+      "commitUrl": "https://github.com/KolaFlow/p2-watch-drill/commit/20560055292e14d18decea4e55e690e918a7aaf8",
+      "detectedAt": "2026-12-28T13:03:24Z",
+      "fieldsChanged": [],
+      "id": "p2-watch-drill:surge--drill-alpha",
+      "kind": "added",
+      "name": "P2 Watch Drill Alpha",
+      "rawUrl": "https://raw.githubusercontent.com/KolaFlow/p2-watch-drill/main/Surge/drill-alpha.sgmodule",
+      "sourceId": "p2-watch-drill",
+      "sourceName": "P2 #145 临时源监视演练仓",
+      "sourceUrl": "https://github.com/KolaFlow/p2-watch-drill",
+      "updatedAt": "2026-12-28T12:43:50Z",
+      "version": "1.0.0"
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-27T00:22:49Z",
+      "commitMessage": "Update BaiduMap.sgmodule",
+      "commitUrl": "https://github.com/xingjiu29/BaiduMap/commit/ef1dcfd517b7c699877b4df747afd17bd1d49c44",
+      "detectedAt": "2026-12-28T12:50:27Z",
+      "fieldsChanged": [],
+      "id": "xingjiu29-baidumap:baidumap",
+      "kind": "added",
+      "name": "百度地图去广告",
+      "rawUrl": "https://raw.githubusercontent.com/xingjiu29/BaiduMap/main/BaiduMap.sgmodule",
+      "sourceId": "xingjiu29-baidumap",
+      "sourceName": "杏九 · 百度地图",
+      "sourceUrl": "https://github.com/xingjiu29/BaiduMap",
+      "updatedAt": "2026-12-27T00:22:49Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-25T15:43:36Z",
+      "commitMessage": "Create BTG-Homeinns.sgmodule",
+      "commitUrl": "https://github.com/xingjiu29/BTG-Homeinns/commit/b54fad8e2400e596695f01561d71530ce506eed9",
+      "detectedAt": "2026-12-28T12:50:27Z",
+      "fieldsChanged": [],
+      "id": "xingjiu29-btg-homeinns:btg-homeinns",
+      "kind": "added",
+      "name": "首旅如家去广告",
+      "rawUrl": "https://raw.githubusercontent.com/xingjiu29/BTG-Homeinns/main/BTG-Homeinns.sgmodule",
+      "sourceId": "xingjiu29-btg-homeinns",
+      "sourceName": "杏九 · 首旅如家",
+      "sourceUrl": "https://github.com/xingjiu29/BTG-Homeinns",
+      "updatedAt": "2026-12-25T15:43:36Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-27T15:04:21Z",
+      "commitMessage": "Create BurgerKing.sgmodule",
+      "commitUrl": "https://github.com/xingjiu29/BurgerKing/commit/287b567701a4b367baf34dc7eea3e43bb3608ef4",
+      "detectedAt": "2026-12-28T12:50:27Z",
+      "fieldsChanged": [],
+      "id": "xingjiu29-burgerking:burgerking",
+      "kind": "added",
+      "name": "汉堡王中国去广告",
+      "rawUrl": "https://raw.githubusercontent.com/xingjiu29/BurgerKing/main/BurgerKing.sgmodule",
+      "sourceId": "xingjiu29-burgerking",
+      "sourceName": "杏九 · 汉堡王",
+      "sourceUrl": "https://github.com/xingjiu29/BurgerKing",
+      "updatedAt": "2026-12-27T15:04:21Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-27T00:40:58Z",
+      "commitMessage": "Update Cainiao.sgmodule",
+      "commitUrl": "https://github.com/xingjiu29/Cainiao/commit/2f2c36acb7eed386c297def13919c312d67fa9b4",
+      "detectedAt": "2026-12-28T12:50:27Z",
+      "fieldsChanged": [],
+      "id": "xingjiu29-cainiao:cainiao",
+      "kind": "added",
+      "name": "菜鸟去广告",
+      "rawUrl": "https://raw.githubusercontent.com/xingjiu29/Cainiao/main/Cainiao.sgmodule",
+      "sourceId": "xingjiu29-cainiao",
+      "sourceName": "杏九 · 菜鸟",
+      "sourceUrl": "https://github.com/xingjiu29/Cainiao",
+      "updatedAt": "2026-12-27T00:40:58Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-28T09:04:05Z",
+      "commitMessage": "Update CHAGEE.sgmodule",
+      "commitUrl": "https://github.com/xingjiu29/CHAGEE/commit/df5491f7fd694938eda57429e6fb4fed9e4bcac5",
+      "detectedAt": "2026-12-28T12:50:27Z",
+      "fieldsChanged": [],
+      "id": "xingjiu29-chagee:chagee",
+      "kind": "added",
+      "name": "霸王茶姬去广告",
+      "rawUrl": "https://raw.githubusercontent.com/xingjiu29/CHAGEE/main/CHAGEE.sgmodule",
+      "sourceId": "xingjiu29-chagee",
+      "sourceName": "杏九 · 霸王茶姬",
+      "sourceUrl": "https://github.com/xingjiu29/CHAGEE",
+      "updatedAt": "2026-12-28T09:04:05Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-26T06:10:50Z",
+      "commitMessage": "Update arguments description format in Dianping.sgmodule",
+      "commitUrl": "https://github.com/xingjiu29/Dianping/commit/8fa2d1d5fad32cc8201c3dcf386c5c6556fb6f88",
+      "detectedAt": "2026-12-28T12:50:27Z",
+      "fieldsChanged": [],
+      "id": "xingjiu29-dianping:dianping",
+      "kind": "added",
+      "name": "大众点评去广告",
+      "rawUrl": "https://raw.githubusercontent.com/xingjiu29/Dianping/main/Dianping.sgmodule",
+      "sourceId": "xingjiu29-dianping",
+      "sourceName": "杏九 · 大众点评",
+      "sourceUrl": "https://github.com/xingjiu29/Dianping",
+      "updatedAt": "2026-12-26T06:10:50Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-25T12:34:27Z",
+      "commitMessage": "Create RT-MART.sgmodule",
+      "commitUrl": "https://github.com/xingjiu29/RT-MART/commit/ba363c64d22268b2a7548228eb0744ac1a8623ef",
+      "detectedAt": "2026-12-28T12:50:27Z",
+      "fieldsChanged": [],
+      "id": "xingjiu29-rt-mart:rt-mart",
+      "kind": "added",
+      "name": "大润发优鲜去广告",
+      "rawUrl": "https://raw.githubusercontent.com/xingjiu29/RT-MART/main/RT-MART.sgmodule",
+      "sourceId": "xingjiu29-rt-mart",
+      "sourceName": "杏九 · 大润发优鲜",
+      "sourceUrl": "https://github.com/xingjiu29/RT-MART",
+      "updatedAt": "2026-12-25T12:34:27Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "响应体 +0 -1 · 脚本 +2 -2",
+      "commitDate": "2026-12-28T11:35:54Z",
+      "commitMessage": "updates",
+      "commitUrl": "https://github.com/nekosayax/bilibiliEx/commit/a5676280bb4923b292662002a0858ade4e677dbe",
+      "detectedAt": "2026-12-28T11:40:17Z",
+      "fieldsChanged": [],
+      "id": "nekosayax-bilibiliex:bilibiliex",
+      "kind": "updated",
+      "name": "bilibiliEx",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/nekosayax/bilibiliEx/main/bilibiliEx.sgmodule",
+      "sectionDiff": {
+        "Body Rewrite": {
+          "added": 0,
+          "removed": 1
+        },
+        "Script": {
+          "added": 2,
+          "removed": 2
+        }
+      },
+      "sourceId": "nekosayax-bilibiliex",
+      "sourceName": "nekosayax · bilibiliEx",
+      "sourceUrl": "https://github.com/nekosayax/bilibiliEx",
+      "updatedAt": "2026-12-28T11:35:54Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "新增收录",
+      "detectedAt": "2026-12-28T09:05:42Z",
+      "fieldsChanged": [],
+      "id": "nsringo-tvkit:iringo.tvkit",
+      "kind": "added",
+      "name": " iRingo: 📺 TVKit",
+      "rawUrl": "https://github.com/NSRingo/TVKit/releases/latest/download/iRingo.TVKit.sgmodule",
+      "sourceId": "nsringo-tvkit",
+      "sourceName": "NSRingo · TVKit",
+      "sourceUrl": "https://github.com/NSRingo/TVKit",
+      "updatedAt": "2026-12-11",
+      "version": "4.0.0"
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "新增收录",
+      "detectedAt": "2026-12-28T09:05:42Z",
+      "fieldsChanged": [],
+      "id": "nsringo-tvkit:iringo.tvkit.rewrite",
+      "kind": "added",
+      "name": " iRingo: 📺 TVKit (Rewrite)",
+      "rawUrl": "https://github.com/NSRingo/TVKit/releases/latest/download/iRingo.TVKit.Rewrite.sgmodule",
+      "sourceId": "nsringo-tvkit",
+      "sourceName": "NSRingo · TVKit",
+      "sourceUrl": "https://github.com/NSRingo/TVKit",
+      "updatedAt": "2026-12-11",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-28T03:51:06Z",
+      "commitMessage": "updates",
+      "commitUrl": "https://github.com/nekosayax/bilibiliEx/commit/c5b99fbcac3d35af352b70e3ddc406c3431719b5",
+      "detectedAt": "2026-12-28T09:05:42Z",
+      "fieldsChanged": [],
+      "id": "nekosayax-bilibiliex:bilibiliex",
+      "kind": "added",
+      "name": "bilibiliEx",
+      "rawUrl": "https://raw.githubusercontent.com/nekosayax/bilibiliEx/main/bilibiliEx.sgmodule",
+      "sourceId": "nekosayax-bilibiliex",
+      "sourceName": "nekosayax · bilibiliEx",
+      "sourceUrl": "https://github.com/nekosayax/bilibiliEx",
+      "updatedAt": "2026-12-28T03:51:06Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "脚本 +4 -4",
+      "commitDate": "2026-12-28T08:52:46Z",
+      "commitMessage": "updates",
+      "commitUrl": "https://github.com/nekosayax/TiebaLite/commit/7a51ecc42251341f4270155fd34993c5aa29c30e",
+      "detectedAt": "2026-12-28T09:05:42Z",
+      "fieldsChanged": [],
+      "id": "nekosayax-tiebalite:tieba.lite",
+      "kind": "updated",
+      "name": "贴吧 Lite",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/nekosayax/TiebaLite/main/Tieba.Lite.sgmodule",
+      "sectionDiff": {
+        "Script": {
+          "added": 4,
+          "removed": 4
+        }
+      },
+      "sourceId": "nekosayax-tiebalite",
+      "sourceName": "nekosayax · TiebaLite",
+      "sourceUrl": "https://github.com/nekosayax/TiebaLite",
+      "updatedAt": "2026-12-28T08:52:46Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "上游已移除",
+      "detectedAt": "2026-12-28T09:05:42Z",
+      "fieldsChanged": [],
+      "id": "nsringo-tvkit:archive--modules--apple_tv",
+      "kind": "removed",
+      "name": " Enable Apple TV app",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/NSRingo/TVKit/main/archive/modules/Apple_TV.sgmodule",
+      "sourceId": "nsringo-tvkit",
+      "sourceName": "NSRingo · TVKit",
+      "sourceUrl": "https://github.com/NSRingo/TVKit",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "上游已移除",
+      "detectedAt": "2026-12-28T09:05:42Z",
+      "fieldsChanged": [],
+      "id": "nsringo-tvkit:archive--modules--apple_tv.beta",
+      "kind": "removed",
+      "name": " Enable Apple TV app",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/NSRingo/TVKit/main/archive/modules/Apple_TV.beta.sgmodule",
+      "sourceId": "nsringo-tvkit",
+      "sourceName": "NSRingo · TVKit",
+      "sourceUrl": "https://github.com/NSRingo/TVKit",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "上游已移除",
+      "detectedAt": "2026-12-28T09:05:42Z",
+      "fieldsChanged": [],
+      "id": "nsringo-tvkit:archive--modules--apple_tv_en",
+      "kind": "removed",
+      "name": " Enable Apple TV app",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/NSRingo/TVKit/main/archive/modules/Apple_TV_EN.sgmodule",
+      "sourceId": "nsringo-tvkit",
+      "sourceName": "NSRingo · TVKit",
+      "sourceUrl": "https://github.com/NSRingo/TVKit",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化（脚本 +2 -2）",
+      "commitDate": "2026-12-28T04:19:41Z",
+      "commitMessage": "feat(ninebot): 添加自动开盲盒开关",
+      "commitUrl": "https://github.com/52Lxcloud/ScriptKit/commit/2435ea1ee1bfa3453f8825d1a248a0a658021264",
+      "detectedAt": "2026-12-28T08:51:43Z",
+      "fieldsChanged": [
+        "updatedAt"
+      ],
+      "id": "52lxcloud-scriptkit:surge--ninebot",
+      "kind": "updated",
+      "name": "九号出行 签到",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Surge/ninebot.sgmodule",
+      "sectionDiff": {
+        "Script": {
+          "added": 2,
+          "removed": 2
+        }
+      },
+      "sourceId": "52lxcloud-scriptkit",
+      "sourceName": "凉心 · ScriptKit",
+      "sourceUrl": "https://github.com/52Lxcloud/ScriptKit/tree/main/Surge",
+      "updatedAt": "2026-12-28",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "能力或风险标记变化（规则 +5 -0 · 映射 +121 -0 · 脚本 +40 -0 · MITM +3 -0）",
+      "commitDate": "2026-12-28T03:06:25Z",
+      "commitMessage": "⟳💡Sync updated from upstream",
+      "commitUrl": "https://github.com/bunizao/TutuBetterRules/commit/a64997ac10ef3263f91c548e92b78f3038a47f89",
+      "detectedAt": "2026-12-28T08:51:43Z",
+      "fieldsChanged": [
+        "name",
+        "description",
+        "categoryId",
+        "requirements",
+        "capabilities",
+        "riskFlags"
+      ],
+      "id": "bunizao:surge--module--all-in-one-2.x",
+      "kind": "updated",
+      "name": "AD ByeBye+ 2.x",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bunizao/TutuBetterRules/tutu/Surge/module/All-in-One-2.x.sgmodule",
+      "sectionDiff": {
+        "MITM": {
+          "added": 3,
+          "removed": 0
+        },
+        "Map Local": {
+          "added": 121,
+          "removed": 0
+        },
+        "Rule": {
+          "added": 5,
+          "removed": 0
+        },
+        "Script": {
+          "added": 40,
+          "removed": 0
+        }
+      },
+      "sourceId": "bunizao",
+      "sourceName": "bunizao",
+      "sourceUrl": "https://github.com/bunizao/TutuBetterRules",
+      "updatedAt": "2026-12-28T03:06:25Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "上游已移除",
+      "detectedAt": "2026-12-28T08:51:43Z",
+      "fieldsChanged": [],
+      "id": "nekosayax-simplelive:simplelive",
+      "kind": "removed",
+      "name": "simpleLive",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/nekosayax/simple_live_web/main/simplelive.sgmodule",
+      "sourceId": "nekosayax-simplelive",
+      "sourceName": "nekosayax · SimpleLive",
+      "sourceUrl": "https://github.com/nekosayax/simple_live_web",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "脚本 +1 -1",
+      "commitDate": "2026-12-28T04:30:34Z",
+      "commitMessage": "Update Zhihu.sgmodule",
+      "commitUrl": "https://github.com/xingjiu29/Zhihu/commit/eb2d87658f29c4885247bb65f522bfa79c144fed",
+      "detectedAt": "2026-12-28T08:51:43Z",
+      "fieldsChanged": [],
+      "id": "xingjiu29-zhihu:zhihu",
+      "kind": "updated",
+      "name": "知乎去广告",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/xingjiu29/Zhihu/main/Zhihu.sgmodule",
+      "sectionDiff": {
+        "Script": {
+          "added": 1,
+          "removed": 1
+        }
+      },
+      "sourceId": "xingjiu29-zhihu",
+      "sourceName": "杏九 · 知乎",
+      "sourceUrl": "https://github.com/xingjiu29/Zhihu",
+      "updatedAt": "2026-12-28T04:30:34Z",
+      "version": ""
+    },
+    {
+      "categoryId": "uncategorized",
+      "changeSummary": "能力或风险标记变化（规则 +0 -5 · 映射 +0 -121 · 脚本 +0 -40 · MITM +0 -3）",
+      "commitDate": "2026-12-27T23:07:43Z",
+      "commitMessage": "⟳💡Sync updated from upstream",
+      "commitUrl": "https://github.com/bunizao/TutuBetterRules/commit/c3c3c266da5092fe9bf58ea291848912978bdadb",
+      "detectedAt": "2026-12-28T01:24:28Z",
+      "fieldsChanged": [
+        "name",
+        "description",
+        "categoryId",
+        "requirements",
+        "capabilities",
+        "riskFlags"
+      ],
+      "id": "bunizao:surge--module--all-in-one-2.x",
+      "kind": "updated",
+      "name": "All-in-One-2.x",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bunizao/TutuBetterRules/tutu/Surge/module/All-in-One-2.x.sgmodule",
+      "sectionDiff": {
+        "MITM": {
+          "added": 0,
+          "removed": 3
+        },
+        "Map Local": {
+          "added": 0,
+          "removed": 121
+        },
+        "Rule": {
+          "added": 0,
+          "removed": 5
+        },
+        "Script": {
+          "added": 0,
+          "removed": 40
+        }
+      },
+      "sourceId": "bunizao",
+      "sourceName": "bunizao",
+      "sourceUrl": "https://github.com/bunizao/TutuBetterRules",
+      "updatedAt": "2026-12-27T23:07:43Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "脚本 +4 -4",
+      "commitDate": "2026-12-27T18:50:09Z",
+      "commitMessage": "updates",
+      "commitUrl": "https://github.com/nekosayax/TiebaLite/commit/6a307c292c493babc00adb186863980788bd4460",
+      "detectedAt": "2026-12-27T19:54:16Z",
+      "fieldsChanged": [],
+      "id": "nekosayax-tiebalite:tieba.lite",
+      "kind": "updated",
+      "name": "贴吧 Lite",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/nekosayax/TiebaLite/main/Tieba.Lite.sgmodule",
+      "sectionDiff": {
+        "Script": {
+          "added": 4,
+          "removed": 4
+        }
+      },
+      "sourceId": "nekosayax-tiebalite",
+      "sourceName": "nekosayax · TiebaLite",
+      "sourceUrl": "https://github.com/nekosayax/TiebaLite",
+      "updatedAt": "2026-12-27T18:50:09Z",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "版本 2.0.0 → 2.0.1",
+      "commitDate": "2026-12-27T13:30:48Z",
+      "commitMessage": "nodeseek-checkin: v2.0.1 通知显示 NodeSeek 用户名（单账号/多账号）",
+      "commitUrl": "https://github.com/zhiaon/Modules/commit/9aaaabe4a20c4d1b151c0586f7271c003bc9304e",
+      "detectedAt": "2026-12-27T13:43:11Z",
+      "fieldsChanged": [
+        "version"
+      ],
+      "id": "zhiaon-modules:nodeseek-checkin",
+      "kind": "updated",
+      "name": "NodeSeek签到",
+      "prevVersion": "2.0.0",
+      "rawUrl": "https://raw.githubusercontent.com/zhiaon/Modules/main/nodeseek-checkin.sgmodule",
+      "sourceId": "zhiaon-modules",
+      "sourceName": "zhiaon · Modules",
+      "sourceUrl": "https://github.com/zhiaon/Modules",
+      "updatedAt": "2026-12-27T13:30:48Z",
+      "version": "2.0.1"
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "MITM +1 -1",
+      "commitDate": "2026-12-27T09:11:32Z",
+      "commitMessage": "fix：修复 MITM hostname 粘连并统一拆分文件命名与 raw-url (#228)",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/d9154b4564681bb5de175adf5b9b87dcb18362fe",
+      "detectedAt": "2026-12-27T12:31:38Z",
+      "fieldsChanged": [],
+      "id": "fmz200:surge--module--split--partq--51job",
+      "kind": "updated",
+      "name": "前程无忧 51Job",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Surge/module/split/partQ/51Job.sgmodule",
+      "sectionDiff": {
+        "MITM": {
+          "added": 1,
+          "removed": 1
+        }
+      },
+      "sourceId": "fmz200",
+      "sourceName": "fmz200",
+      "sourceUrl": "https://github.com/fmz200/wool_scripts",
+      "updatedAt": "2026-11-11",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "MITM +1 -1",
+      "commitDate": "2026-12-27T09:11:32Z",
+      "commitMessage": "fix：修复 MITM hostname 粘连并统一拆分文件命名与 raw-url (#228)",
+      "commitUrl": "https://github.com/fmz200/wool_scripts/commit/d9154b4564681bb5de175adf5b9b87dcb18362fe",
+      "detectedAt": "2026-12-27T12:31:38Z",
+      "fieldsChanged": [],
+      "id": "fmz200:surge--module--split--partx--xiachufang",
+      "kind": "updated",
+      "name": "下厨房",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Surge/module/split/partX/XiaChuFang.sgmodule",
+      "sectionDiff": {
+        "MITM": {
+          "added": 1,
+          "removed": 1
+        }
+      },
+      "sourceId": "fmz200",
+      "sourceName": "fmz200",
+      "sourceUrl": "https://github.com/fmz200/wool_scripts",
+      "updatedAt": "2026-11-11",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "响应体 +1 -1 · 脚本 +4 -4",
+      "commitDate": "2026-12-27T11:56:25Z",
+      "commitMessage": "updates",
+      "commitUrl": "https://github.com/nekosayax/TiebaLite/commit/79b53589cf79188620407835c9d13023598a4cdc",
+      "detectedAt": "2026-12-27T12:31:38Z",
+      "fieldsChanged": [],
+      "id": "nekosayax-tiebalite:tieba.lite",
+      "kind": "updated",
+      "name": "贴吧 Lite",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/nekosayax/TiebaLite/main/Tieba.Lite.sgmodule",
+      "sectionDiff": {
+        "Body Rewrite": {
+          "added": 1,
+          "removed": 1
+        },
+        "Script": {
+          "added": 4,
+          "removed": 4
+        }
+      },
+      "sourceId": "nekosayax-tiebalite",
+      "sourceName": "nekosayax · TiebaLite",
+      "sourceUrl": "https://github.com/nekosayax/TiebaLite",
+      "updatedAt": "2026-12-27T11:56:25Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "规则 +4 -3 · MITM +1 -1",
+      "commitDate": "2026-12-27T09:06:21Z",
+      "commitMessage": "Update 1688.sgmodule",
+      "commitUrl": "https://github.com/xingjiu29/1688/commit/7274dec18b2a7e9b17691e8f06be147d8c835b53",
+      "detectedAt": "2026-12-27T12:31:38Z",
+      "fieldsChanged": [],
+      "id": "xingjiu29-1688:1688",
+      "kind": "updated",
+      "name": "阿里巴巴去广告",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/xingjiu29/1688/main/1688.sgmodule",
+      "sectionDiff": {
+        "MITM": {
+          "added": 1,
+          "removed": 1
+        },
+        "Rule": {
+          "added": 4,
+          "removed": 3
+        }
+      },
+      "sourceId": "xingjiu29-1688",
+      "sourceName": "杏九 · 阿里巴巴",
+      "sourceUrl": "https://github.com/xingjiu29/1688",
+      "updatedAt": "2026-12-27T09:06:21Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "规则 +4 -7",
+      "commitDate": "2026-12-27T08:53:39Z",
+      "commitMessage": "Update Taobao.sgmodule",
+      "commitUrl": "https://github.com/xingjiu29/Taobao/commit/0dfd25345f264a68318912ebc7696ea6da1bf080",
+      "detectedAt": "2026-12-27T12:31:38Z",
+      "fieldsChanged": [],
+      "id": "xingjiu29-taobao:taobao",
+      "kind": "updated",
+      "name": "淘宝去广告",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/xingjiu29/Taobao/main/Taobao.sgmodule",
+      "sectionDiff": {
+        "Rule": {
+          "added": 4,
+          "removed": 7
+        }
+      },
+      "sourceId": "xingjiu29-taobao",
+      "sourceName": "杏九 · 淘宝",
+      "sourceUrl": "https://github.com/xingjiu29/Taobao",
+      "updatedAt": "2026-12-27T08:53:39Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "脚本 +6 -5",
+      "commitDate": "2026-12-27T06:06:22Z",
+      "commitMessage": "updates",
+      "commitUrl": "https://github.com/nekosayax/TiebaLite/commit/3ff3c42af242c587e73246335f6b5fe250e09d6c",
+      "detectedAt": "2026-12-27T06:06:50Z",
+      "fieldsChanged": [],
+      "id": "nekosayax-tiebalite:tieba.lite",
+      "kind": "updated",
+      "name": "贴吧 Lite",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/nekosayax/TiebaLite/main/Tieba.Lite.sgmodule",
+      "sectionDiff": {
+        "Script": {
+          "added": 6,
+          "removed": 5
+        }
+      },
+      "sourceId": "nekosayax-tiebalite",
+      "sourceName": "nekosayax · TiebaLite",
+      "sourceUrl": "https://github.com/nekosayax/TiebaLite",
+      "updatedAt": "2026-12-27T06:06:22Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "版本 6 → 7（脚本 +2 -2）",
+      "commitDate": "2026-12-26T15:59:40Z",
+      "commitMessage": "feat(Amap): v7，去掉「我的」页水豚噜噜这类活动横幅",
+      "commitUrl": "https://github.com/Hey-sayiwanna/Surge-Modules/commit/5961a6527609f55d75858fa5eab62b2459f58261",
+      "detectedAt": "2026-12-26T16:21:54Z",
+      "fieldsChanged": [
+        "description",
+        "version",
+        "updatedAt"
+      ],
+      "id": "hey-sayiwanna:amap--amappure",
+      "kind": "updated",
+      "name": "Hey高德地图！",
+      "prevVersion": "6",
+      "rawUrl": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/Amap/AmapPure.sgmodule",
+      "sectionDiff": {
+        "Script": {
+          "added": 2,
+          "removed": 2
+        }
+      },
+      "sourceId": "hey-sayiwanna",
+      "sourceName": "Hey-sayiwanna",
+      "sourceUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
+      "updatedAt": "2026-12-26",
+      "version": "7"
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "版本 无版本 → 6（规则 +1 -0 · 脚本 +1 -1）",
+      "commitDate": "2026-12-26T13:40:38Z",
+      "commitMessage": "fix(Gongkaoleida): Hey公考雷达！ v6，修复无参数请求与接口小版本漏匹配并补充主域名直连",
+      "commitUrl": "https://github.com/Hey-sayiwanna/Surge-Modules/commit/578711b41732c6f72a8cc9725bc549646c9bf310",
+      "detectedAt": "2026-12-26T16:21:54Z",
+      "fieldsChanged": [
+        "description",
+        "version",
+        "updatedAt",
+        "capabilities"
+      ],
+      "id": "hey-sayiwanna:gongkaoleida--gongkaoleidapure",
+      "kind": "updated",
+      "name": "Hey公考雷达！",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/Gongkaoleida/GongkaoleidaPure.sgmodule",
+      "sectionDiff": {
+        "Rule": {
+          "added": 1,
+          "removed": 0
+        },
+        "Script": {
+          "added": 1,
+          "removed": 1
+        }
+      },
+      "sourceId": "hey-sayiwanna",
+      "sourceName": "Hey-sayiwanna",
+      "sourceUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
+      "updatedAt": "2026-12-26",
+      "version": "6"
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "版本 9 → 10（脚本 +2 -2）",
+      "commitDate": "2026-12-26T15:48:08Z",
+      "commitMessage": "feat(Xianyu): v10，去掉消息页底部「你感兴趣」推荐玩家",
+      "commitUrl": "https://github.com/Hey-sayiwanna/Surge-Modules/commit/edaf3182717087334ab32ea2c6f3fdfd41bdecf9",
+      "detectedAt": "2026-12-26T16:21:54Z",
+      "fieldsChanged": [
+        "description",
+        "version"
+      ],
+      "id": "hey-sayiwanna:xianyu--xianyupure",
+      "kind": "updated",
+      "name": "Hey闲鱼！",
+      "prevVersion": "9",
+      "rawUrl": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/Xianyu/XianyuPure.sgmodule",
+      "sectionDiff": {
+        "Script": {
+          "added": 2,
+          "removed": 2
+        }
+      },
+      "sourceId": "hey-sayiwanna",
+      "sourceName": "Hey-sayiwanna",
+      "sourceUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
+      "updatedAt": "2026-12-26",
+      "version": "10"
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "版本 16 → 17（规则 +2 -4 · 脚本 +1 -1）",
+      "commitDate": "2026-12-26T14:20:46Z",
+      "commitMessage": "feat(Xiaocan): v17，小蚕霸王餐加入一键安装页，四端适配",
+      "commitUrl": "https://github.com/Hey-sayiwanna/Surge-Modules/commit/0f8315ed51995cded8a884587f992f1eec91b8c1",
+      "detectedAt": "2026-12-26T16:21:54Z",
+      "fieldsChanged": [
+        "description",
+        "version"
+      ],
+      "id": "hey-sayiwanna:xiaocan--xiaocanpure",
+      "kind": "updated",
+      "name": "Hey小蚕霸王餐！",
+      "prevVersion": "16",
+      "rawUrl": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/Xiaocan/XiaocanPure.sgmodule",
+      "sectionDiff": {
+        "Rule": {
+          "added": 2,
+          "removed": 4
+        },
+        "Script": {
+          "added": 1,
+          "removed": 1
+        }
+      },
+      "sourceId": "hey-sayiwanna",
+      "sourceName": "Hey-sayiwanna",
+      "sourceUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
+      "updatedAt": "2026-12-26",
+      "version": "17"
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-24T13:02:51Z",
+      "commitMessage": "chore(bilibili): update the cdn host options",
+      "commitUrl": "https://github.com/kokoryh/Sparkle/commit/07da6586d795fff21ba0ae8e027d7dc3615a24b7",
+      "detectedAt": "2026-12-26T16:21:54Z",
+      "fieldsChanged": [],
+      "id": "kokoryh-sparkle:release--surge--module--bilibili",
+      "kind": "added",
+      "name": "哔哩哔哩增强",
+      "rawUrl": "https://raw.githubusercontent.com/kokoryh/Sparkle/master/release/surge/module/bilibili.sgmodule",
+      "sourceId": "kokoryh-sparkle",
+      "sourceName": "kokoryh · Sparkle",
+      "sourceUrl": "https://github.com/kokoryh/Sparkle/blob/master/release/surge/module/bilibili.sgmodule",
+      "updatedAt": "2026-12-24T13:02:51Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "版本 8 → 9（规则 +1 -0 · 脚本 +2 -2）",
+      "commitDate": "2026-12-26T01:57:18Z",
+      "commitMessage": "fix(Xianyu): Hey闲鱼！v9，封堵设置页域名私有协议并加防缓存时间戳修复跳 404",
+      "commitUrl": "https://github.com/Hey-sayiwanna/Surge-Modules/commit/dbf82cc5b39cf30209567037848068497d882ea4",
+      "detectedAt": "2026-12-26T10:23:39Z",
+      "fieldsChanged": [
+        "description",
+        "version",
+        "updatedAt"
+      ],
+      "id": "hey-sayiwanna:xianyu--xianyupure",
+      "kind": "updated",
+      "name": "Hey闲鱼！",
+      "prevVersion": "8",
+      "rawUrl": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/Xianyu/XianyuPure.sgmodule",
+      "sectionDiff": {
+        "Rule": {
+          "added": 1,
+          "removed": 0
+        },
+        "Script": {
+          "added": 2,
+          "removed": 2
+        }
+      },
+      "sourceId": "hey-sayiwanna",
+      "sourceName": "Hey-sayiwanna",
+      "sourceUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
+      "updatedAt": "2026-12-26",
+      "version": "9"
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "版本 13 → 16（脚本 +1 -1）",
+      "commitDate": "2026-12-26T07:50:44Z",
+      "commitMessage": "fix(Xiaocan): v16，底栏「购物返利」进去过再离开后图标不再消失",
+      "commitUrl": "https://github.com/Hey-sayiwanna/Surge-Modules/commit/d19d296b8440d337d6b010268e6f846cd5922d06",
+      "detectedAt": "2026-12-26T10:23:39Z",
+      "fieldsChanged": [
+        "description",
+        "version"
+      ],
+      "id": "hey-sayiwanna:xiaocan--xiaocanpure",
+      "kind": "updated",
+      "name": "Hey小蚕霸王餐！",
+      "prevVersion": "13",
+      "rawUrl": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/Xiaocan/XiaocanPure.sgmodule",
+      "sectionDiff": {
+        "Script": {
+          "added": 1,
+          "removed": 1
+        }
+      },
+      "sourceId": "hey-sayiwanna",
+      "sourceName": "Hey-sayiwanna",
+      "sourceUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
+      "updatedAt": "2026-12-26",
+      "version": "16"
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "上游已移除",
+      "detectedAt": "2026-12-26T10:23:39Z",
+      "fieldsChanged": [],
+      "id": "blankmagic:module--block--advertisingplus",
+      "kind": "removed",
+      "name": "Block Advertising Plus",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/blankmagic/Surge/main/module/block/AdvertisingPlus.sgmodule",
+      "sourceId": "blankmagic",
+      "sourceName": "blankmagic",
+      "sourceUrl": "https://github.com/blankmagic/Surge",
+      "updatedAt": "",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "重写 +1 -0",
+      "commitDate": "2026-12-26T07:55:38Z",
+      "commitMessage": "更新 Google Rewrite.sgmodule",
+      "commitUrl": "https://github.com/Vaerios/Nyora/commit/b32278723e9d9e13306c50a8b8dc4d9ed7e4c034",
+      "detectedAt": "2026-12-26T10:23:39Z",
+      "fieldsChanged": [],
+      "id": "vaerios-nyora:module--google-rewrite-4358a84a",
+      "kind": "updated",
+      "name": "Google Rewrite",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Vaerios/Nyora/Surge/Module/Google%20Rewrite.sgmodule",
+      "sectionDiff": {
+        "URL Rewrite": {
+          "added": 1,
+          "removed": 0
+        }
+      },
+      "sourceId": "vaerios-nyora",
+      "sourceName": "Vaerios · Nyora",
+      "sourceUrl": "https://github.com/Vaerios/Nyora",
+      "updatedAt": "2026-12-26T07:55:38Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "脚本 +4 -7",
+      "commitDate": "2026-12-26T04:47:36Z",
+      "commitMessage": "Update Taobao.sgmodule",
+      "commitUrl": "https://github.com/xingjiu29/Taobao/commit/30226300662d820acf6ffe1f82534d8de9255844",
+      "detectedAt": "2026-12-26T10:23:39Z",
+      "fieldsChanged": [],
+      "id": "xingjiu29-taobao:taobao",
+      "kind": "updated",
+      "name": "淘宝去广告",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/xingjiu29/Taobao/main/Taobao.sgmodule",
+      "sectionDiff": {
+        "Script": {
+          "added": 4,
+          "removed": 7
+        }
+      },
+      "sourceId": "xingjiu29-taobao",
+      "sourceName": "杏九 · 淘宝",
+      "sourceUrl": "https://github.com/xingjiu29/Taobao",
+      "updatedAt": "2026-12-26T04:47:36Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "能力或风险标记变化（规则 +5 -0 · 映射 +121 -0 · 脚本 +40 -0 · MITM +3 -0）",
+      "commitDate": "2026-12-25T20:45:35Z",
+      "commitMessage": "⟳💡Sync updated from upstream",
+      "commitUrl": "https://github.com/bunizao/TutuBetterRules/commit/27c42838e1683d9e3eb129ad81d3eb42032dcdb6",
+      "detectedAt": "2026-12-26T01:25:28Z",
+      "fieldsChanged": [
+        "name",
+        "description",
+        "categoryId",
+        "requirements",
+        "capabilities",
+        "riskFlags"
+      ],
+      "id": "bunizao:surge--module--all-in-one-2.x",
+      "kind": "updated",
+      "name": "AD ByeBye+ 2.x",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bunizao/TutuBetterRules/tutu/Surge/module/All-in-One-2.x.sgmodule",
+      "sectionDiff": {
+        "MITM": {
+          "added": 3,
+          "removed": 0
+        },
+        "Map Local": {
+          "added": 121,
+          "removed": 0
+        },
+        "Rule": {
+          "added": 5,
+          "removed": 0
+        },
+        "Script": {
+          "added": 40,
+          "removed": 0
+        }
+      },
+      "sourceId": "bunizao",
+      "sourceName": "bunizao",
+      "sourceUrl": "https://github.com/bunizao/TutuBetterRules",
+      "updatedAt": "2026-12-25T20:45:35Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-25T03:21:22Z",
+      "commitMessage": "Update 1688.sgmodule",
+      "commitUrl": "https://github.com/xingjiu29/1688/commit/133d3ec0c3a1429f9aa2ae4d75cdd23f3b392eda",
+      "detectedAt": "2026-12-25T17:59:28Z",
+      "fieldsChanged": [],
+      "id": "xingjiu29-1688:1688",
+      "kind": "added",
+      "name": "阿里巴巴去广告",
+      "rawUrl": "https://raw.githubusercontent.com/xingjiu29/1688/main/1688.sgmodule",
+      "sourceId": "xingjiu29-1688",
+      "sourceName": "杏九 · 阿里巴巴",
+      "sourceUrl": "https://github.com/xingjiu29/1688",
+      "updatedAt": "2026-12-25T03:21:22Z",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-24T10:29:02Z",
+      "commitMessage": "fix(surge): 修复模块空参数格式",
+      "commitUrl": "https://github.com/52Lxcloud/ScriptKit/commit/ad5df96b198281a5405c832a20cc6f04c7bda572",
+      "detectedAt": "2026-12-25T17:55:20Z",
+      "fieldsChanged": [],
+      "id": "52lxcloud-scriptkit:surge--akile",
+      "kind": "added",
+      "name": "AkileCloud 签到",
+      "rawUrl": "https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Surge/akile.sgmodule",
+      "sourceId": "52lxcloud-scriptkit",
+      "sourceName": "凉心 · ScriptKit",
+      "sourceUrl": "https://github.com/52Lxcloud/ScriptKit/tree/main/Surge",
+      "updatedAt": "2026-12-24",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-24T10:29:02Z",
+      "commitMessage": "fix(surge): 修复模块空参数格式",
+      "commitUrl": "https://github.com/52Lxcloud/ScriptKit/commit/ad5df96b198281a5405c832a20cc6f04c7bda572",
+      "detectedAt": "2026-12-25T17:55:20Z",
+      "fieldsChanged": [],
+      "id": "52lxcloud-scriptkit:surge--flarum",
+      "kind": "added",
+      "name": "Flarum 签到",
+      "rawUrl": "https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Surge/flarum.sgmodule",
+      "sourceId": "52lxcloud-scriptkit",
+      "sourceName": "凉心 · ScriptKit",
+      "sourceUrl": "https://github.com/52Lxcloud/ScriptKit/tree/main/Surge",
+      "updatedAt": "2026-12-24",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-24T10:29:02Z",
+      "commitMessage": "fix(surge): 修复模块空参数格式",
+      "commitUrl": "https://github.com/52Lxcloud/ScriptKit/commit/ad5df96b198281a5405c832a20cc6f04c7bda572",
+      "detectedAt": "2026-12-25T17:55:20Z",
+      "fieldsChanged": [],
+      "id": "52lxcloud-scriptkit:surge--nodeseek",
+      "kind": "added",
+      "name": "NodeSeek 签到",
+      "rawUrl": "https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Surge/nodeseek.sgmodule",
+      "sourceId": "52lxcloud-scriptkit",
+      "sourceName": "凉心 · ScriptKit",
+      "sourceUrl": "https://github.com/52Lxcloud/ScriptKit/tree/main/Surge",
+      "updatedAt": "2026-12-24",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-24T10:29:02Z",
+      "commitMessage": "fix(surge): 修复模块空参数格式",
+      "commitUrl": "https://github.com/52Lxcloud/ScriptKit/commit/ad5df96b198281a5405c832a20cc6f04c7bda572",
+      "detectedAt": "2026-12-25T17:55:20Z",
+      "fieldsChanged": [],
+      "id": "52lxcloud-scriptkit:surge--v2ex",
+      "kind": "added",
+      "name": "V2EX 签到",
+      "rawUrl": "https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Surge/v2ex.sgmodule",
+      "sourceId": "52lxcloud-scriptkit",
+      "sourceName": "凉心 · ScriptKit",
+      "sourceUrl": "https://github.com/52Lxcloud/ScriptKit/tree/main/Surge",
+      "updatedAt": "2026-12-24",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-24T09:43:33Z",
+      "commitMessage": "feat(zeeho): 添加极核签到",
+      "commitUrl": "https://github.com/52Lxcloud/ScriptKit/commit/69d061e145276f1a235587dbe2631b590cadfe10",
+      "detectedAt": "2026-12-25T17:55:20Z",
+      "fieldsChanged": [],
+      "id": "52lxcloud-scriptkit:surge--zeeho",
+      "kind": "added",
+      "name": "极核 签到",
+      "rawUrl": "https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Surge/zeeho.sgmodule",
+      "sourceId": "52lxcloud-scriptkit",
+      "sourceName": "凉心 · ScriptKit",
+      "sourceUrl": "https://github.com/52Lxcloud/ScriptKit/tree/main/Surge",
+      "updatedAt": "2026-12-24",
+      "version": ""
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-21T07:33:45Z",
+      "commitMessage": "fix(ninebot): 修复新版本失效",
+      "commitUrl": "https://github.com/52Lxcloud/ScriptKit/commit/1cffab7e1cd5f07deedadf78f2b9ee56b6d35aec",
+      "detectedAt": "2026-12-25T17:55:20Z",
+      "fieldsChanged": [],
+      "id": "52lxcloud-scriptkit:surge--ninebot",
+      "kind": "added",
+      "name": "九号出行 签到",
+      "rawUrl": "https://raw.githubusercontent.com/52Lxcloud/ScriptKit/main/Surge/ninebot.sgmodule",
+      "sourceId": "52lxcloud-scriptkit",
+      "sourceName": "凉心 · ScriptKit",
+      "sourceUrl": "https://github.com/52Lxcloud/ScriptKit/tree/main/Surge",
+      "updatedAt": "2026-12-21",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "版本 12 → 13（规则 +2 -2 · 映射 +1 -1 · 脚本 +2 -4 · MITM +1 -1）",
+      "commitDate": "2026-12-25T16:44:41Z",
+      "commitMessage": "fix(Xiaocan): v13，开屏等用户信息返回后再收起，去掉请求脚本与启动缓存",
+      "commitUrl": "https://github.com/Hey-sayiwanna/Surge-Modules/commit/99b4d13520825950123813799329daf3bcc70af0",
+      "detectedAt": "2026-12-25T17:01:03Z",
+      "fieldsChanged": [
+        "description",
+        "version",
+        "updatedAt"
+      ],
+      "id": "hey-sayiwanna:xiaocan--xiaocanpure",
+      "kind": "updated",
+      "name": "Hey小蚕霸王餐！",
+      "prevVersion": "12",
+      "rawUrl": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/Xiaocan/XiaocanPure.sgmodule",
+      "sectionDiff": {
+        "MITM": {
+          "added": 1,
+          "removed": 1
+        },
+        "Map Local": {
+          "added": 1,
+          "removed": 1
+        },
+        "Rule": {
+          "added": 2,
+          "removed": 2
+        },
+        "Script": {
+          "added": 2,
+          "removed": 4
+        }
+      },
+      "sourceId": "hey-sayiwanna",
+      "sourceName": "Hey-sayiwanna",
+      "sourceUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
+      "updatedAt": "2026-12-26",
+      "version": "13"
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "版本 4 → 6（脚本 +2 -2）",
+      "commitDate": "2026-12-25T16:57:17Z",
+      "commitMessage": "fix: 高德 v6 修 Loon 放行断开连接，闲鱼 v8 修 QuanX / Loon 设置页，小蚕 v13 修启动闪未登录",
+      "commitUrl": "https://github.com/Hey-sayiwanna/Surge-Modules/commit/a1d40e5c1b1246af2010e8473af657026cee91a2",
+      "detectedAt": "2026-12-25T17:01:03Z",
+      "fieldsChanged": [
+        "description",
+        "version",
+        "updatedAt"
+      ],
+      "id": "hey-sayiwanna:amap--amappure",
+      "kind": "updated",
+      "name": "Hey高德地图！",
+      "prevVersion": "4",
+      "rawUrl": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/Amap/AmapPure.sgmodule",
+      "sectionDiff": {
+        "Script": {
+          "added": 2,
+          "removed": 2
+        }
+      },
+      "sourceId": "hey-sayiwanna",
+      "sourceName": "Hey-sayiwanna",
+      "sourceUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
+      "updatedAt": "2026-12-25",
+      "version": "6"
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "版本 7 → 8（脚本 +2 -2）",
+      "commitDate": "2026-12-25T16:57:17Z",
+      "commitMessage": "fix: 高德 v6 修 Loon 放行断开连接，闲鱼 v8 修 QuanX / Loon 设置页，小蚕 v13 修启动闪未登录",
+      "commitUrl": "https://github.com/Hey-sayiwanna/Surge-Modules/commit/a1d40e5c1b1246af2010e8473af657026cee91a2",
+      "detectedAt": "2026-12-25T17:01:03Z",
+      "fieldsChanged": [
+        "description",
+        "version",
+        "updatedAt"
+      ],
+      "id": "hey-sayiwanna:xianyu--xianyupure",
+      "kind": "updated",
+      "name": "Hey闲鱼！",
+      "prevVersion": "7",
+      "rawUrl": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/Xianyu/XianyuPure.sgmodule",
+      "sectionDiff": {
+        "Script": {
+          "added": 2,
+          "removed": 2
+        }
+      },
+      "sourceId": "hey-sayiwanna",
+      "sourceName": "Hey-sayiwanna",
+      "sourceUrl": "https://github.com/Hey-sayiwanna/Surge-Modules",
+      "updatedAt": "2026-12-25",
+      "version": "8"
+    },
+    {
+      "categoryId": "uncategorized",
+      "changeSummary": "能力或风险标记变化（规则 +0 -5 · 映射 +0 -121 · 脚本 +0 -40 · MITM +0 -3）",
+      "commitDate": "2026-12-25T15:00:45Z",
+      "commitMessage": "⟳💡Sync updated from upstream",
+      "commitUrl": "https://github.com/bunizao/TutuBetterRules/commit/c19b5633588049a3657bbaf66dc74cb4e5947e54",
+      "detectedAt": "2026-12-25T17:01:03Z",
+      "fieldsChanged": [
+        "name",
+        "description",
+        "categoryId",
+        "requirements",
+        "capabilities",
+        "riskFlags"
+      ],
+      "id": "bunizao:surge--module--all-in-one-2.x",
+      "kind": "updated",
+      "name": "All-in-One-2.x",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/bunizao/TutuBetterRules/tutu/Surge/module/All-in-One-2.x.sgmodule",
+      "sectionDiff": {
+        "MITM": {
+          "added": 0,
+          "removed": 3
+        },
+        "Map Local": {
+          "added": 0,
+          "removed": 121
+        },
+        "Rule": {
+          "added": 0,
+          "removed": 5
+        },
+        "Script": {
+          "added": 0,
+          "removed": 40
+        }
+      },
+      "sourceId": "bunizao",
+      "sourceName": "bunizao",
+      "sourceUrl": "https://github.com/bunizao/TutuBetterRules",
+      "updatedAt": "2026-12-25T15:00:45Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "能力或风险标记变化（MITM +1 -1）",
+      "commitDate": "2026-12-25T04:03:42Z",
+      "commitMessage": "更新 kfc-adblock.sgmodule",
+      "commitUrl": "https://github.com/ouyubaixibao/Surge/commit/8871f1d5ee0491d9e73cca51f63ed7db4f005f08",
+      "detectedAt": "2026-12-25T10:52:42Z",
+      "fieldsChanged": [
+        "capabilities"
+      ],
+      "id": "ouyubaixibao-surge:kfc-adblock",
+      "kind": "updated",
+      "name": "肯德基去广告",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/ouyubaixibao/Surge/main/kfc-adblock.sgmodule",
+      "sectionDiff": {
+        "MITM": {
+          "added": 1,
+          "removed": 1
+        }
+      },
+      "sourceId": "ouyubaixibao-surge",
+      "sourceName": "ouyubaixibao · Surge",
+      "sourceUrl": "https://github.com/ouyubaixibao/Surge",
+      "updatedAt": "2026-12-25T04:03:42Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "仅说明信息变化（脚本 +3 -3）",
+      "commitDate": "2026-12-25T05:36:05Z",
+      "commitMessage": "Update Youku.sgmodule",
+      "commitUrl": "https://github.com/xingjiu29/Youku/commit/95b71c702b9e36e782779391abee942419f2da85",
+      "detectedAt": "2026-12-25T10:52:42Z",
+      "fieldsChanged": [
+        "description"
+      ],
+      "id": "xingjiu29-youku:youku",
+      "kind": "updated",
+      "name": "优酷去广告",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/xingjiu29/Youku/main/Youku.sgmodule",
+      "sectionDiff": {
+        "Script": {
+          "added": 3,
+          "removed": 3
+        }
+      },
+      "sourceId": "xingjiu29-youku",
+      "sourceName": "杏九 · 优酷",
+      "sourceUrl": "https://github.com/xingjiu29/Youku",
+      "updatedAt": "2026-12-25T05:36:05Z",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-24T17:58:12Z",
+      "commitMessage": "创建 naruto-checkin.sgmodule",
+      "commitUrl": "https://github.com/ouyubaixibao/Surge/commit/9a46fce7375a43e943fe49024dcee38429dc3f07",
+      "detectedAt": "2026-12-24T18:59:59Z",
+      "fieldsChanged": [],
+      "id": "ouyubaixibao-surge:naruto-checkin",
+      "kind": "added",
+      "name": "火影忍者福利站签到",
+      "rawUrl": "https://raw.githubusercontent.com/ouyubaixibao/Surge/main/naruto-checkin.sgmodule",
+      "sourceId": "ouyubaixibao-surge",
+      "sourceName": "ouyubaixibao · Surge",
+      "sourceUrl": "https://github.com/ouyubaixibao/Surge",
+      "updatedAt": "2026-12-24T17:58:12Z",
+      "version": ""
+    },
+    {
+      "categoryId": "network",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-24T14:43:16Z",
+      "commitMessage": "Polish IPInfo-Panel module description",
+      "commitUrl": "https://github.com/blankmagic/Surge/commit/303e770e0630559ffb35799cd5867fb40a02806f",
+      "detectedAt": "2026-12-24T17:19:31Z",
+      "fieldsChanged": [],
+      "id": "blankmagic:module--ipinfo-panel",
+      "kind": "added",
+      "name": "网络IP信息",
+      "rawUrl": "https://raw.githubusercontent.com/blankmagic/Surge/main/module/IPInfo-Panel.sgmodule",
+      "sourceId": "blankmagic",
+      "sourceName": "blankmagic",
+      "sourceUrl": "https://github.com/blankmagic/Surge",
+      "updatedAt": "2026-12-24T14:43:16Z",
+      "version": "1.2.1"
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "新增收录",
+      "commitDate": "2026-12-24T14:37:30Z",
+      "commitMessage": "chore: rename DNS split module to 国内外DNS分流 (v1.1.1)",
+      "commitUrl": "https://github.com/zhiaon/Modules/commit/43ac1c6c18416f343198f4703779ac1a01110a66",
+      "detectedAt": "2026-12-24T17:19:31Z",
+      "fieldsChanged": [],
+      "id": "zhiaon-modules:dns-split-cn",
+      "kind": "added",
+      "name": "国内外DNS分流",
+      "rawUrl": "https://raw.githubusercontent.com/zhiaon/Modules/main/dns-split-cn.sgmodule",
+      "sourceId": "zhiaon-modules",
+      "sourceName": "zhiaon · Modules",
+      "sourceUrl": "https://github.com/zhiaon/Modules",
+      "updatedAt": "2026-12-24T14:37:30Z",
+      "version": "1.1.1"
+    }
+  ],
+  "generatedAt": "2027-01-01T16:45:06Z",
+  "schemaVersion": 1
+}

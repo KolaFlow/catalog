@@ -1,0 +1,6 @@
+{"fields":["id","sourceId","sourceModuleId","sourceType","sourceName","name","description","author","maintainer","categoryId","rawCategory","tags","sourceUrl","canonicalUrl","rawUrl","avatarOwner","version","updatedAt","sourceCommittedAt","blobSha","fetchedAt","platforms","requirements","capabilities","riskFlags","status","reviewStatus"]
+,"rows":[
+["xingjiu29-burgerking:burgerking","xingjiu29-burgerking","burgerking","third_party","杏九 · 汉堡王","汉堡王中国去广告","移除弹窗广告、首页顶部轮播、首页国王卡推广横幅、首页热门活动卡片、首页活动浮窗/新人专享券/推广通知条、优惠页顶部推广横幅、点餐页顶部推广横幅与弹窗广告、点餐券包横幅与搜索热词、订单详情页与支付页广告及商城页国王卡横幅","杏九","xingjiu29","adblock","去广告",[],"https://github.com/xingjiu29/BurgerKing","https://github.com/xingjiu29/BurgerKing/blob/main/BurgerKing.sgmodule","https://raw.githubusercontent.com/xingjiu29/BurgerKing/main/BurgerKing.sgmodule","xingjiu29","","","2026-12-27","44e4dd082f5c3b7aef4fe4eb7bb7050dc6f89fb6","2026-12-28T12:50:27Z",["Surge iOS","Surge macOS"],["需要开启 MITM 并信任 Surge CA","包含脚本执行"],["MITM","Script","URL Rewrite"],["mitm_decrypt","remote_script","external_source"],"active","approved"]
+
+],"sourceId":"xingjiu29-burgerking"
+,"v":1}

@@ -1,0 +1,6 @@
+{"fields":["id","sourceId","sourceModuleId","sourceType","sourceName","name","description","author","maintainer","categoryId","rawCategory","tags","sourceUrl","canonicalUrl","rawUrl","avatarOwner","version","updatedAt","sourceCommittedAt","blobSha","fetchedAt","platforms","requirements","capabilities","riskFlags","status","reviewStatus"]
+,"rows":[
+["xingjiu29-baidumap:baidumap","xingjiu29-baidumap","baidumap","third_party","杏九 · 百度地图","百度地图去广告","移除开屏广告、首页横幅广告、底栏「出行问想想」、底栏「打车」、首页横幅广告、底栏打车「六折起」/详情页底部「特惠」角标与「一键打车立享优惠/酒店预订7折起」浮条/搜索联想「特惠打车领券」横条/路线「车道级焕新/AI副驾进化」气泡/打车页「超划算」/搜索「双旦」/我的店铺「抄底价」角标、登录有好礼与打车页弹窗、地点详情页头部「上古王冠」等游戏与酒店横幅广告及 CPC 广告、路线规划页「司乘安全保障」保险与「终点附近优惠酒店推荐」广告、我的页签到/天天领钱/出行保/借钱/热门活动/皮肤浮窗；非广告模块提供 17 个独立开关 关闭即可恢复","杏九","xingjiu29","adblock","去广告",[],"https://github.com/xingjiu29/BaiduMap","https://github.com/xingjiu29/BaiduMap/blob/main/BaiduMap.sgmodule","https://raw.githubusercontent.com/xingjiu29/BaiduMap/main/BaiduMap.sgmodule","xingjiu29","","","2026-12-27","aed53241c828acea72e71bfaefc9fc81b9e78e90","2026-12-28T12:50:27Z",["Surge iOS","Surge macOS"],["需要开启 MITM 并信任 Surge CA","包含脚本执行"],["MITM","Script","Rule","URL Rewrite","可配参数"],["mitm_decrypt","remote_script","external_source"],"active","approved"]
+
+],"sourceId":"xingjiu29-baidumap"
+,"v":1}

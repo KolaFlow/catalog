@@ -1,0 +1,6 @@
+{"fields":["id","sourceId","sourceModuleId","sourceType","sourceName","name","description","author","maintainer","categoryId","rawCategory","tags","sourceUrl","canonicalUrl","rawUrl","avatarOwner","version","updatedAt","sourceCommittedAt","blobSha","fetchedAt","platforms","requirements","capabilities","riskFlags","status","reviewStatus"]
+,"rows":[
+["hey-sayiwanna-bilibili-adblock:bilibilireplypreload","hey-sayiwanna-bilibili-adblock","bilibilireplypreload","third_party","Hey-sayiwanna · B站评论预加载","HeyBiliBili评论预加载！","v2：支持哔哩哔哩 8.76.0。修复：上一版取不到评论。打开视频时先取好第一页评论，点「评论」直接出来；要配合 HeyBiliBili！v1.5.6 用，想停用关掉这个模块就行。","Hey-sayiwanna","Hey-sayiwanna","adblock","Surge去广告",[],"https://github.com/Hey-sayiwanna/BiliBiliAdBlock","https://github.com/Hey-sayiwanna/BiliBiliAdBlock/blob/main/bilibiliReplyPreload.sgmodule","https://raw.githubusercontent.com/Hey-sayiwanna/BiliBiliAdBlock/main/bilibiliReplyPreload.sgmodule","Hey-sayiwanna","2","2026-12-27","2026-12-27","a965441df52614936bf794ceff253276abf214f7","2027-01-01T15:26:32Z",["Surge iOS","Surge macOS"],["需要开启 MITM 并信任 Surge CA","包含脚本执行"],["MITM","Script"],["mitm_decrypt","remote_script","external_source"],"active","approved"]
+
+],"sourceId":"hey-sayiwanna-bilibili-adblock"
+,"v":1}

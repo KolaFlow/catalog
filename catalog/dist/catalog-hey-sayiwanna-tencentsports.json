@@ -1,0 +1,6 @@
+{"fields":["id","sourceId","sourceModuleId","sourceType","sourceName","name","description","author","maintainer","categoryId","rawCategory","tags","sourceUrl","canonicalUrl","rawUrl","avatarOwner","version","updatedAt","sourceCommittedAt","blobSha","fetchedAt","platforms","requirements","capabilities","riskFlags","status","reviewStatus"]
+,"rows":[
+["hey-sayiwanna-tencentsports:tencentsportsadblock","hey-sayiwanna-tencentsports","tencentsportsadblock","third_party","Hey-sayiwanna · 腾讯体育去广告","Hey腾讯体育！","v1.7.0：优化：不用再装前置模块，单独安装即可，Surge / Egern / Loon / Quantumult X 四端同步。自定义：底部会员栏、推荐服务在模块参数里填。","Hey-sayiwanna","Hey-sayiwanna","enhance","",[],"https://github.com/Hey-sayiwanna/TencentSports-Surge","https://github.com/Hey-sayiwanna/TencentSports-Surge/blob/main/TencentSportsAdBlock.sgmodule","https://raw.githubusercontent.com/Hey-sayiwanna/TencentSports-Surge/main/TencentSportsAdBlock.sgmodule","Hey-sayiwanna","1.7.0","2026-12-25","2026-12-25","428bdb0b23e2985f8af917a998fe13f047996675","2027-01-01T15:26:32Z",["Surge iOS","Surge macOS"],["需要开启 MITM 并信任 Surge CA","包含脚本执行"],["MITM","Script","Rule","Map Local","可配参数"],["mitm_decrypt","remote_script","external_source"],"active","approved"]
+
+],"sourceId":"hey-sayiwanna-tencentsports"
+,"v":1}
