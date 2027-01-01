@@ -1,0 +1,64 @@
+version: '3'
+
+tasks:
+  build:
+    desc: Build unified catalog CLI and compatibility feeds binary
+    cmds:
+      - go build -o bin/catalog ./cmd/catalog
+      - go build -o bin/feeds ./cmd/feeds
+
+  test:
+    desc: Run Go unit tests
+    cmds:
+      - go test ./...
+
+  test:race:
+    desc: Run Go tests with race detector
+    cmds:
+      - go test -race -count=1 ./...
+
+  lint:
+    desc: Run go vet and golangci-lint
+    cmds:
+      - go vet ./...
+      - golangci-lint run ./...
+
+  vuln:
+    desc: Run pinned govulncheck dependency vulnerability scan
+    cmds:
+      - go tool -modfile=tools/go.mod govulncheck ./...
+
+  workflow:lint:
+    desc: Validate GitHub Actions workflows with pinned actionlint and zizmor
+    cmds:
+      - go tool -modfile=tools/go.mod actionlint
+      - zizmor .github/workflows
+
+  benchstat:
+    desc: Compare benchmark runs using pinned benchstat
+    cmds:
+      - go tool -modfile=tools/go.mod benchstat /tmp/contract-bench-before.txt /tmp/contract-bench-after.txt
+
+  bench:
+    desc: Run Go benchmarks with allocation stats
+    cmds:
+      - go test -bench=. -benchmem -count=5 ./internal/semdiff ./internal/contract
+
+  pprof:
+    desc: Capture CPU and heap pprof profiles for contract computation
+    cmds:
+      - mkdir -p tmp/pprof
+      - go test -bench=BenchmarkCompute -benchtime=500ms -cpuprofile=tmp/pprof/cpu.prof -memprofile=tmp/pprof/mem.prof ./internal/contract
+      - go tool pprof -top -nodecount=15 tmp/pprof/cpu.prof
+      - go tool pprof -top -nodecount=15 tmp/pprof/mem.prof
+
+  validate:
+    desc: Validate snapshot, B1 contracts, and embedded JSON Schemas
+    deps: [build]
+    cmds:
+      - ./bin/catalog validate --snapshot-dir catalog/dist --registry catalog --health-file catalog/health.json
+
+  clean:
+    desc: Remove local build and profiling artifacts
+    cmds:
+      - rm -rf bin tmp/pprof

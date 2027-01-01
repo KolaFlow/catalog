@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "KolaFlow Public Release Pointer",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "snapshotVersion",
+    "semanticDigest",
+    "registryCommit",
+    "producerManifestSha256",
+    "producerManifestBytes"
+  ],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "snapshotVersion": { "type": "string", "minLength": 1 },
+    "semanticDigest": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "registryCommit": { "type": "string", "pattern": "^(?:[a-f0-9]{40}|[a-f0-9]{64})$" },
+    "producerManifestSha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "producerManifestBytes": { "type": "integer", "minimum": 1 }
+  },
+  "additionalProperties": false
+}

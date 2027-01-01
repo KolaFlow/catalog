@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "KolaFlow Producer Manifest",
+  "type": "object",
+  "required": ["schemaVersion", "registryCommit", "semanticDigest", "snapshotVersion", "files"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "registryCommit": { "type": "string", "pattern": "^(?:[a-f0-9]{40}|[a-f0-9]{64})$" },
+    "semanticDigest": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "snapshotVersion": { "type": "string", "minLength": 1 },
+    "files": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["sha256", "bytes"],
+        "properties": {
+          "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+          "bytes": { "type": "integer", "minimum": 0 }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

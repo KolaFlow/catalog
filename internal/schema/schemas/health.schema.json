@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "KolaFlow Health Channel",
+  "type": "object",
+  "required": ["schemaVersion", "status", "sourceHealth"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "status": { "type": "object" },
+    "sourceHealth": { "type": "object" },
+    "deadUrls": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

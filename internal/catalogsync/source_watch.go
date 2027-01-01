@@ -18,9 +18,29 @@ type branchBaseline struct {
 }
 
 type sourceWatch struct {
-	baseline branchBaseline
-	observed string
-	drift    map[string]any
+	baseline        branchBaseline
+	observed        string
+	observedTreeOID string
+	priorSourceHead string
+	drift           map[string]any
+}
+
+// canShortCircuit reports whether a github-repo source's upstream tree OID is
+// unchanged from the last accepted snapshot, enabling zero REST calls.
+func (w *sourceWatch) canShortCircuit(cfg SourceConfig) bool {
+	if w == nil || cfg.Adapter != "github-repo" {
+		return false
+	}
+	if w.observed == "" || w.observedTreeOID == "" || w.priorSourceHead == "" {
+		return false
+	}
+	if w.baseline.DefaultBranch != "" && w.baseline.DefaultBranch != w.observed {
+		return false
+	}
+	if w.baseline.Repo != cfg.Repo || w.baseline.Branch != cfg.Branch {
+		return false
+	}
+	return w.observedTreeOID == w.priorSourceHead
 }
 
 func loadWatches(gh *GitHubClient, sources []SourceConfig, previousHealth string) (map[string]*sourceWatch, error) {
@@ -52,13 +72,15 @@ func loadWatches(gh *GitHubClient, sources []SourceConfig, previousHealth string
 		}
 	}
 	// A missing repository can produce GraphQL errors alongside valid data for
-	// the remaining aliases. Never report a branch change for a missing ref.
+	// the remaining aliases. Fetch defaultBranchRef AND current branch tree OID
+	// in the same batched query so unchanged sources skip all REST requests.
 	for batch := range slices.Chunk(enabled, 40) {
 		var q strings.Builder
 		q.WriteString("query {")
 		for i, cfg := range batch {
 			owner, name, _ := strings.Cut(cfg.Repo, "/")
-			fmt.Fprintf(&q, " s%d: repository(owner:%q, name:%q) { defaultBranchRef { name } }", i, owner, name)
+			qname := "refs/heads/" + cfg.Branch
+			fmt.Fprintf(&q, " s%d: repository(owner:%q, name:%q) { defaultBranchRef { name } ref(qualifiedName:%q) { target { ... on Commit { tree { oid } } } } }", i, owner, name, qname)
 		}
 		q.WriteString(" }")
 		response, _ := gh.postGraphQL(q.String(), nil)
@@ -67,6 +89,10 @@ func loadWatches(gh *GitHubClient, sources []SourceConfig, previousHealth string
 			repo, _ := data[fmt.Sprintf("s%d", i)].(map[string]any)
 			ref, _ := repo["defaultBranchRef"].(map[string]any)
 			observed, _ := ref["name"].(string)
+			bref, _ := repo["ref"].(map[string]any)
+			target, _ := bref["target"].(map[string]any)
+			treeObj, _ := target["tree"].(map[string]any)
+			treeOID, _ := treeObj["oid"].(string)
 			prior := previous.Health[cfg.SourceID]
 			base := prior.Watch
 			if base.Repo != cfg.Repo || base.Branch != cfg.Branch {
@@ -77,7 +103,12 @@ func loadWatches(gh *GitHubClient, sources []SourceConfig, previousHealth string
 					base.Tree = prior.SourceHead
 				}
 			}
-			watches[cfg.SourceID] = &sourceWatch{baseline: base, observed: observed}
+			watches[cfg.SourceID] = &sourceWatch{
+				baseline:        base,
+				observed:        observed,
+				observedTreeOID: treeOID,
+				priorSourceHead: prior.SourceHead,
+			}
 		}
 	}
 	return watches, nil

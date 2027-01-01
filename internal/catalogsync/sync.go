@@ -13,6 +13,7 @@ import (
 	"errors"
 	"fmt"
 	"io"
+	"log/slog"
 	"math"
 	"net/http"
 	"net/url"
@@ -28,6 +29,8 @@ import (
 	"unicode/utf8"
 
 	"github.com/KolaFlow/catalog/internal/catalogmeta"
+	"github.com/KolaFlow/catalog/internal/httpx"
+	"golang.org/x/sync/errgroup"
 )
 
 const (
@@ -629,19 +632,32 @@ func globMatch(pattern, name string) bool {
 	return err == nil && ok
 }
 
-// GitHubClient fetches repository trees and blobs with retry.
+// GitHubClient fetches repository trees and blobs with retry and optional ETag caching.
 type GitHubClient struct {
 	watches    map[string]*sourceWatch
 	Token      string
 	Client     *http.Client
 	GraphQLURL string
+	ETags      *ETagCache
+}
+
+func defaultHTTPClient() *http.Client {
+	return &http.Client{
+		Timeout: 30 * time.Second,
+		Transport: &http.Transport{
+			MaxIdleConns:        128,
+			MaxIdleConnsPerHost: 32,
+			IdleConnTimeout:     90 * time.Second,
+		},
+	}
 }
 
 func (g *GitHubClient) getJSON(endpoint string) (map[string]any, error) {
 	client := g.Client
 	if client == nil {
-		client = &http.Client{Timeout: 30 * time.Second}
+		client = defaultHTTPClient()
 	}
+	cached, hasCache := g.ETags.Get(endpoint)
 	var lastErr error
 	for attempt := range 3 {
 		req, err := http.NewRequest(http.MethodGet, endpoint, nil)
@@ -653,10 +669,25 @@ func (g *GitHubClient) getJSON(endpoint string) (map[string]any, error) {
 		if g.Token != "" {
 			req.Header.Set("Authorization", "Bearer "+g.Token)
 		}
+		if hasCache && cached.ETag != "" {
+			req.Header.Set("If-None-Match", cached.ETag)
+		}
+		g.ETags.RecordFetch()
 		resp, err := client.Do(req)
 		if err != nil {
 			lastErr = err
 			time.Sleep(time.Duration(attempt+1) * time.Second)
+			continue
+		}
+		if resp.StatusCode == http.StatusNotModified && hasCache {
+			_ = resp.Body.Close()
+			g.ETags.Record304()
+			var doc map[string]any
+			if err := json.Unmarshal([]byte(cached.Body), &doc); err == nil {
+				return doc, nil
+			}
+			// Fallback to unconditional fetch if cached body was malformed.
+			hasCache = false
 			continue
 		}
 		body, readErr := io.ReadAll(io.LimitReader(resp.Body, 16<<20))
@@ -669,6 +700,9 @@ func (g *GitHubClient) getJSON(endpoint string) (map[string]any, error) {
 			var doc map[string]any
 			if err := json.Unmarshal(body, &doc); err != nil {
 				return nil, err
+			}
+			if etag := resp.Header.Get("ETag"); etag != "" {
+				g.ETags.Set(endpoint, etag, string(body))
 			}
 			return doc, nil
 		}
@@ -718,11 +752,14 @@ type BuildOptions struct {
 	OutDir         string
 	PreviousDir    string
 	CacheFile      string
+	ETagCacheFile  string
 	MetaOut        string
 	HeaderIconsOut string
 	Token          string
 	GraphQLURL     string
 	Workers        int
+	RateLimit      float64 // outbound HTTP requests/sec (<=0 uses default 12)
+	FullRebuild    bool    // disable GraphQL tree-OID short-circuit
 	Verbose        bool
 	Client         *http.Client
 	ReleaseClient  *ReleaseClient
@@ -887,6 +924,7 @@ func readJSONRaw(path string) ([]byte, error) {
 // BuildSnapshot syncs all enabled github-repo and github-release sources in SourcesPath and writes
 // catalog-index.json, catalog-*.json shards, catalog-audit.json, and optional MetaOut.
 func BuildSnapshot(opts BuildOptions) (*IndexDoc, error) {
+	startTime := time.Now()
 	taxRaw, err := readJSONRaw(opts.TaxonomyPath)
 	if err != nil {
 		return nil, err
@@ -900,6 +938,17 @@ func BuildSnapshot(opts BuildOptions) (*IndexDoc, error) {
 		return nil, err
 	}
 	taxSHA := sha256Hex(taxCanonical)
+	taxMatched := false
+	if opts.PreviousDir != "" {
+		if prevIdxRaw, err := os.ReadFile(filepath.Join(opts.PreviousDir, "catalog-index.json")); err == nil {
+			var prevIdx struct {
+				TaxonomySHA256 string `json:"taxonomySha256"`
+			}
+			if json.Unmarshal(prevIdxRaw, &prevIdx) == nil && prevIdx.TaxonomySHA256 == taxSHA {
+				taxMatched = true
+			}
+		}
+	}
 
 	srcRaw, err := readJSONRaw(opts.SourcesPath)
 	if err != nil {
@@ -929,14 +978,51 @@ func BuildSnapshot(opts BuildOptions) (*IndexDoc, error) {
 	if graphqlURL == "" && opts.Token != "" {
 		graphqlURL = "https://api.github.com/graphql"
 	}
-	gh := &GitHubClient{Token: opts.Token, Client: opts.Client, GraphQLURL: graphqlURL}
+	var httpClient *http.Client
+	var httpRT *httpx.Transport
+	if opts.Client != nil {
+		httpClient = opts.Client
+	} else {
+		rl := opts.RateLimit
+		if rl <= 0 {
+			rl = 12
+		}
+		httpClient, httpRT = httpx.NewClient(httpx.Options{
+			Timeout:   30 * time.Second,
+			RateLimit: rl,
+			UserAgent: githubAPIUA,
+			Token:     opts.Token,
+		})
+	}
+	etagCache := LoadETagCache(opts.ETagCacheFile)
+	gh := &GitHubClient{Token: opts.Token, Client: httpClient, GraphQLURL: graphqlURL, ETags: etagCache}
 	gh.watches, err = loadWatches(gh, srcDoc.Sources, opts.PreviousHealth)
 	if err != nil {
 		return nil, err
 	}
+	defer func() {
+		if opts.ETagCacheFile != "" {
+			_ = etagCache.Save(opts.ETagCacheFile)
+		}
+		if opts.Verbose {
+			st := etagCache.Stats()
+			var reqs, h304 int64
+			if httpRT != nil {
+				rs := httpRT.Stats()
+				reqs, h304 = rs.Requests, rs.NotModified304
+			}
+			slog.Info("catalog sync http stats",
+				"etagFetches", st.Fetches,
+				"etag304", st.NotModified304,
+				"httpRequests", reqs,
+				"http304", h304,
+				"durationMs", time.Since(startTime).Milliseconds(),
+			)
+		}
+	}()
 	relClient := opts.ReleaseClient
 	if relClient == nil {
-		relClient = &ReleaseClient{Token: opts.Token, HTTPClient: opts.Client}
+		relClient = &ReleaseClient{Token: opts.Token, HTTPClient: httpClient}
 	}
 	now := time.Now().UTC().Format("2006-01-02T15:04:05Z")
 
@@ -965,24 +1051,119 @@ func BuildSnapshot(opts BuildOptions) (*IndexDoc, error) {
 	metaByID := make(map[string]map[string][]string)
 	urlSet := make(map[string]struct{})
 
+	type sourceFetchResult struct {
+		cfg            SourceConfig
+		shortCircuited bool
+		prevMetas      []IndexShard
+		prevRaws       [][]byte
+		records        []map[string]any
+		ref            string
+		fetchErr       error
+	}
+
+	var enabledSources []SourceConfig
 	for _, cfg := range srcDoc.Sources {
 		if !cfg.Enabled {
 			continue
 		}
-		var (
-			records  []map[string]any
-			ref      string
-			fetchErr error
-		)
-		switch cfg.Adapter {
-		case "github-repo":
-			records, ref, fetchErr = fetchSource(gh, cfg, now, cache, workers)
-		case AdapterGitHubRelease:
-			records, ref, fetchErr = fetchReleaseSource(context.Background(), relClient, cfg, now, cache)
-		default:
+		if cfg.Adapter != "github-repo" && cfg.Adapter != AdapterGitHubRelease {
 			continue
 		}
+		enabledSources = append(enabledSources, cfg)
+	}
+
+	// Fetch all enabled sources concurrently via bounded errgroup while writing
+	// results into a pre-allocated slice indexed by source position (deterministic).
+	results := make([]sourceFetchResult, len(enabledSources))
+	var cacheMu sync.Mutex
+	var eg errgroup.Group
+	outerLimit := min(workers, 12)
+	if outerLimit < 1 {
+		outerLimit = 1
+	}
+	eg.SetLimit(outerLimit)
+
+	shortCircuitedCount := 0
+	fetchedCount := 0
+	var scMu sync.Mutex
+
+	for idx, cfg := range enabledSources {
+		eg.Go(func() error {
+			res := sourceFetchResult{cfg: cfg}
+			watch := gh.watches[cfg.SourceID]
+			if !opts.FullRebuild && taxMatched && opts.PreviousDir != "" && watch.canShortCircuit(cfg) {
+				prevMetas, prevRaws := loadPreviousShards(opts.PreviousDir, cfg.SourceID)
+				if len(prevMetas) > 0 && canReuseShards(cfg, prevRaws) {
+					res.shortCircuited = true
+					res.prevMetas = prevMetas
+					res.prevRaws = prevRaws
+					res.ref = watch.observedTreeOID
+					results[idx] = res
+					scMu.Lock()
+					shortCircuitedCount++
+					scMu.Unlock()
+					return nil
+				}
+			}
+
+			// Isolate per-source cache bucket access under cacheMu for race safety.
+			cacheMu.Lock()
+			localCache := BlobCache{cfg.SourceID: cache[cfg.SourceID]}
+			if localCache[cfg.SourceID] == nil {
+				localCache[cfg.SourceID] = make(map[string]BlobCacheEntry)
+			}
+			cacheMu.Unlock()
+
+			switch cfg.Adapter {
+			case "github-repo":
+				res.records, res.ref, res.fetchErr = fetchSource(gh, cfg, now, localCache, max(workers/2, 2))
+			case AdapterGitHubRelease:
+				res.records, res.ref, res.fetchErr = fetchReleaseSource(context.Background(), relClient, cfg, now, localCache)
+			}
+
+			cacheMu.Lock()
+			cache[cfg.SourceID] = localCache[cfg.SourceID]
+			cacheMu.Unlock()
+
+			scMu.Lock()
+			fetchedCount++
+			scMu.Unlock()
+			results[idx] = res
+			return nil
+		})
+	}
+	if err := eg.Wait(); err != nil {
+		return nil, err
+	}
+	if opts.Verbose {
+		slog.Info("catalog sync sources processed",
+			"total", len(enabledSources),
+			"shortCircuited", shortCircuitedCount,
+			"fetched", fetchedCount,
+			"fullRebuild", opts.FullRebuild,
+		)
+	}
+
+	for _, fr := range results {
+		cfg := fr.cfg
 		watch := gh.watches[cfg.SourceID]
+		if fr.shortCircuited {
+			if heads, ok := previousHeads[cfg.SourceID]; ok {
+				blobHeads[cfg.SourceID] = heads
+			}
+			for i, pm := range fr.prevMetas {
+				if err := os.WriteFile(filepath.Join(opts.OutDir, pm.File), fr.prevRaws[i], 0o644); err != nil {
+					return nil, err
+				}
+				shards = append(shards, pm)
+				totalModules += pm.Count
+			}
+			inputs[cfg.SourceID] = fr.ref
+			sourceHealth[cfg.SourceID] = map[string]any{"status": "ok", "lastCheckedAt": now, "lastSuccessAt": now, "sourceHead": fr.ref}
+			watch.attach(sourceHealth[cfg.SourceID], cfg)
+			continue
+		}
+		records, ref, fetchErr := fr.records, fr.ref, fr.fetchErr
 		if fetchErr != nil || len(records) < cfg.MinModules {
 			reason := "below minModules"
 			if fetchErr != nil {
