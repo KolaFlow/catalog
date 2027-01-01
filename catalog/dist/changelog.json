@@ -2,6 +2,157 @@
   "events": [
     {
       "categoryId": "utility",
+      "changeSummary": "版本 1.2.2 → 1.2.5",
+      "commitDate": "2027-01-01T00:56:57Z",
+      "commitMessage": "bili-checkin: v1.2.5 分享 -403 风控识别为跳过不计失败，投币默认占位 -",
+      "commitUrl": "https://github.com/zhiaon/Modules/commit/3d7c0a2a8e55b2ad8b938751ceadbfe5dd6d67be",
+      "detectedAt": "2027-01-01T07:20:15Z",
+      "fieldsChanged": [
+        "version"
+      ],
+      "id": "zhiaon-modules:bili-checkin",
+      "kind": "updated",
+      "name": "B站签到",
+      "prevVersion": "1.2.2",
+      "rawUrl": "https://raw.githubusercontent.com/zhiaon/Modules/main/bili-checkin.sgmodule",
+      "sourceId": "zhiaon-modules",
+      "sourceName": "zhiaon · Modules",
+      "sourceUrl": "https://github.com/zhiaon/Modules",
+      "updatedAt": "2027-01-01T00:56:57Z",
+      "version": "1.2.5"
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2027-01-01T01:59:17Z",
+      "commitMessage": "Source sync: 2027-01-01 01:59 UTC",
+      "commitUrl": "https://github.com/elnfnoosm/iOS_network/commit/5fc84bc39861f4906789f2635a00d96fe1da4522",
+      "detectedAt": "2027-01-01T07:20:15Z",
+      "fieldsChanged": [
+        "name"
+      ],
+      "id": "elnfnoosm:surge--module--adblock4limbo",
+      "kind": "updated",
+      "name": "毒奶特供(2027年01月01日更新)",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/elnfnoosm/iOS_network/main/Surge/Module/Adblock4limbo.sgmodule",
+      "sourceId": "elnfnoosm",
+      "sourceName": "elnfnoosm",
+      "sourceUrl": "https://github.com/elnfnoosm/iOS_network",
+      "updatedAt": "2027-01-01T01:59:17Z",
+      "version": ""
+    },
+    {
+      "categoryId": "privacy",
+      "changeSummary": "规则 +2 -1",
+      "commitDate": "2026-12-31T15:07:29Z",
+      "commitMessage": "滴滴域名直连：xiaojukeji/udache DIRECT，移除 hd.xiaojukeji.com 拦截",
+      "commitUrl": "https://github.com/ouyubaixibao/Surge/commit/2562d432e593ba3ba897d82d5dc4265eed78b0b7",
+      "detectedAt": "2026-12-31T17:24:12Z",
+      "fieldsChanged": [],
+      "id": "ouyubaixibao-surge:httpdns-blocker",
+      "kind": "updated",
+      "name": "HTTPDNS拦截器（淘宝放行版）",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/ouyubaixibao/Surge/main/httpdns-blocker.sgmodule",
+      "sectionDiff": {
+        "Rule": {
+          "added": 2,
+          "removed": 1
+        }
+      },
+      "sourceId": "ouyubaixibao-surge",
+      "sourceName": "ouyubaixibao · Surge",
+      "sourceUrl": "https://github.com/ouyubaixibao/Surge",
+      "updatedAt": "2026-03-01",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "版本 2.0.4 → 2.0.5",
+      "commitDate": "2026-12-31T16:06:14Z",
+      "commitMessage": "nodoseek-checkin: v2.0.5 版本号与说明同步",
+      "commitUrl": "https://github.com/zhiaon/Modules/commit/13ee7b2a7ce2e82c2f08e878977d81c3256c2e15",
+      "detectedAt": "2026-12-31T17:24:12Z",
+      "fieldsChanged": [
+        "version"
+      ],
+      "id": "zhiaon-modules:nodeseek-checkin",
+      "kind": "updated",
+      "name": "NodeSeek签到",
+      "prevVersion": "2.0.4",
+      "rawUrl": "https://raw.githubusercontent.com/zhiaon/Modules/main/nodeseek-checkin.sgmodule",
+      "sourceId": "zhiaon-modules",
+      "sourceName": "zhiaon · Modules",
+      "sourceUrl": "https://github.com/zhiaon/Modules",
+      "updatedAt": "2026-12-31T16:06:14Z",
+      "version": "2.0.5"
+    },
+    {
+      "categoryId": "enhance",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-31T11:14:26Z",
+      "commitMessage": "chore(sync): daily sync upstream AI rules and iRingo bundles",
+      "commitUrl": "https://github.com/nuvora-f44c84/surge-modules/commit/f9fd328875e20786b5313621bf21af370b2e1e28",
+      "detectedAt": "2026-12-31T17:24:12Z",
+      "fieldsChanged": [
+        "description"
+      ],
+      "id": "nuvora-f44c84:modules--iringo-weatherkit-us",
+      "kind": "updated",
+      "name": "天气 · 美标 AQI（iRingo）",
+      "prevVersion": "0.1.1",
+      "rawUrl": "https://raw.githubusercontent.com/nuvora-f44c84/surge-modules/main/modules/iRingo-WeatherKit-US.sgmodule",
+      "sourceId": "nuvora-f44c84",
+      "sourceName": "nuvora-f44c84",
+      "sourceUrl": "https://github.com/nuvora-f44c84/surge-modules",
+      "updatedAt": "2026-11-08",
+      "version": "0.1.1"
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-31T16:00:15Z",
+      "commitMessage": "系统自动更新 Automatic updates // 一般为更新分流规则以及内容农场域名清单",
+      "commitUrl": "https://github.com/limbopro/Adblock4limbo/commit/e15f12cdfbc3764e3e339abee1828fb34b9a57ef",
+      "detectedAt": "2026-12-31T17:24:12Z",
+      "fieldsChanged": [
+        "name"
+      ],
+      "id": "limbopro-adblock:adblock4limbo",
+      "kind": "updated",
+      "name": "毒奶特供(2027年01月01日更新)",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/limbopro/Adblock4limbo/main/Adblock4limbo.sgmodule",
+      "sourceId": "limbopro-adblock",
+      "sourceName": "limbopro · Adblock4limbo",
+      "sourceUrl": "https://github.com/limbopro/Adblock4limbo",
+      "updatedAt": "2026-12-31T16:00:15Z",
+      "version": ""
+    },
+    {
+      "categoryId": "adblock",
+      "changeSummary": "仅说明信息变化",
+      "commitDate": "2026-12-31T16:00:15Z",
+      "commitMessage": "系统自动更新 Automatic updates // 一般为更新分流规则以及内容农场域名清单",
+      "commitUrl": "https://github.com/limbopro/Adblock4limbo/commit/e15f12cdfbc3764e3e339abee1828fb34b9a57ef",
+      "detectedAt": "2026-12-31T17:24:12Z",
+      "fieldsChanged": [
+        "name"
+      ],
+      "id": "limbopro-adblock:surge--rewrite--adblock4limbo",
+      "kind": "updated",
+      "name": "毒奶特供(2027年01月01日更新)",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/limbopro/Adblock4limbo/main/Surge/rewrite/Adblock4limbo.sgmodule",
+      "sourceId": "limbopro-adblock",
+      "sourceName": "limbopro · Adblock4limbo",
+      "sourceUrl": "https://github.com/limbopro/Adblock4limbo",
+      "updatedAt": "2026-12-31T16:00:15Z",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
       "changeSummary": "版本 2.0.3 → 2.0.4",
       "commitDate": "2026-12-31T05:54:18Z",
       "commitMessage": "nodeseek-checkin: v2.0.4 版本号同步",
@@ -2193,6 +2344,6 @@
       "version": "1.1.1"
     }
   ],
-  "generatedAt": "2026-12-31T06:56:26Z",
+  "generatedAt": "2027-01-01T07:20:15Z",
   "schemaVersion": 1
 }

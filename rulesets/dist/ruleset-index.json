@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:04:08Z",
+  "generatedAt": "2027-01-01T08:43:39Z",
   "totalSources": 4,
   "totalRulesets": 46,
   "okCount": 46,
@@ -25,7 +25,7 @@
         "IP-CIDR6": 4,
         "URL-REGEX": 3
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "sukkaw:non-ip-reject-drop",
@@ -43,7 +43,7 @@
         "DOMAIN-SUFFIX": 23,
         "DOMAIN-WILDCARD": 1
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "sukkaw:non-ip-reject-no-drop",
@@ -63,7 +63,7 @@
         "DOMAIN-SUFFIX": 35,
         "DOMAIN-WILDCARD": 7
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "sukkaw:non-ip-ai",
@@ -82,7 +82,7 @@
         "DOMAIN-SUFFIX": 37,
         "URL-REGEX": 1
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "sukkaw:non-ip-stream",
@@ -102,7 +102,7 @@
         "PROCESS-NAME": 14,
         "USER-AGENT": 49
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "sukkaw:non-ip-telegram",
@@ -118,7 +118,7 @@
       "types": {
         "DOMAIN-SUFFIX": 14
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "sukkaw:non-ip-cdn",
@@ -136,7 +136,7 @@
         "DOMAIN-KEYWORD": 20,
         "DOMAIN-WILDCARD": 61
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "sukkaw:non-ip-apple-cn",
@@ -153,7 +153,7 @@
         "DOMAIN": 3,
         "DOMAIN-SUFFIX": 6
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "sukkaw:non-ip-microsoft",
@@ -170,7 +170,7 @@
         "DOMAIN-KEYWORD": 3,
         "DOMAIN-SUFFIX": 80
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "sukkaw:non-ip-download",
@@ -187,7 +187,7 @@
         "DOMAIN-WILDCARD": 9,
         "URL-REGEX": 1
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "sukkaw:non-ip-lan",
@@ -204,7 +204,7 @@
         "DOMAIN": 11,
         "DOMAIN-SUFFIX": 38
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "sukkaw:non-ip-domestic",
@@ -216,14 +216,14 @@
       "format": "RULE-SET",
       "url": "https://ruleset.skk.moe/List/non_ip/domestic.conf",
       "status": 200,
-      "lines": 881,
+      "lines": 933,
       "types": {
-        "DOMAIN": 29,
-        "DOMAIN-SUFFIX": 848,
+        "DOMAIN": 33,
+        "DOMAIN-SUFFIX": 896,
         "DOMAIN-WILDCARD": 1,
         "USER-AGENT": 3
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "sukkaw:non-ip-global",
@@ -242,7 +242,7 @@
         "DOMAIN-SUFFIX": 1261,
         "USER-AGENT": 1
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "sukkaw:ip-china",
@@ -254,11 +254,11 @@
       "format": "RULE-SET",
       "url": "https://ruleset.skk.moe/List/ip/china_ip.conf",
       "status": 200,
-      "lines": 3866,
+      "lines": 3859,
       "types": {
-        "IP-CIDR": 3866
+        "IP-CIDR": 3859
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "sukkaw:ip-telegram",
@@ -275,7 +275,7 @@
         "IP-CIDR": 9,
         "IP-CIDR6": 4
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "loyalsoldier:reject",
@@ -287,11 +287,11 @@
       "format": "DOMAIN-SET",
       "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/reject.txt",
       "status": 200,
-      "lines": 217932,
+      "lines": 222902,
       "types": {
-        "DOMAIN-SET": 217932
+        "DOMAIN-SET": 222902
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "loyalsoldier:proxy",
@@ -303,11 +303,11 @@
       "format": "DOMAIN-SET",
       "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/proxy.txt",
       "status": 200,
-      "lines": 26902,
+      "lines": 27107,
       "types": {
-        "DOMAIN-SET": 26902
+        "DOMAIN-SET": 27107
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "loyalsoldier:direct",
@@ -319,11 +319,11 @@
       "format": "DOMAIN-SET",
       "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/direct.txt",
       "status": 200,
-      "lines": 108156,
+      "lines": 108653,
       "types": {
-        "DOMAIN-SET": 108156
+        "DOMAIN-SET": 108653
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "loyalsoldier:private",
@@ -339,7 +339,7 @@
       "types": {
         "DOMAIN-SET": 132
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "loyalsoldier:apple",
@@ -355,7 +355,7 @@
       "types": {
         "DOMAIN-SET": 165
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "loyalsoldier:icloud",
@@ -371,7 +371,7 @@
       "types": {
         "DOMAIN-SET": 53
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "loyalsoldier:gfw",
@@ -383,11 +383,11 @@
       "format": "DOMAIN-SET",
       "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/gfw.txt",
       "status": 200,
-      "lines": 4493,
+      "lines": 4537,
       "types": {
-        "DOMAIN-SET": 4493
+        "DOMAIN-SET": 4537
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "loyalsoldier:telegramcidr",
@@ -404,7 +404,7 @@
         "IP-CIDR": 8,
         "IP-CIDR6": 4
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "loyalsoldier:cncidr",
@@ -416,12 +416,12 @@
       "format": "RULE-SET",
       "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/cncidr.txt",
       "status": 200,
-      "lines": 5427,
+      "lines": 5407,
       "types": {
-        "IP-CIDR": 4134,
-        "IP-CIDR6": 1293
+        "IP-CIDR": 4102,
+        "IP-CIDR6": 1305
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "bm7:advertising",
@@ -441,7 +441,7 @@
         "IP-CIDR6": 3,
         "URL-REGEX": 14
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "bm7:privacy",
@@ -458,7 +458,7 @@
         "DOMAIN-KEYWORD": 9,
         "IP-CIDR": 11
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "bm7:hijacking",
@@ -476,7 +476,7 @@
         "DOMAIN-SUFFIX": 185,
         "IP-CIDR": 42
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "bm7:openai",
@@ -496,7 +496,7 @@
         "IP-ASN": 1,
         "IP-CIDR": 2
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "bm7:claude",
@@ -513,7 +513,7 @@
         "DOMAIN": 1,
         "DOMAIN-SUFFIX": 2
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "bm7:gemini",
@@ -531,7 +531,7 @@
         "DOMAIN-KEYWORD": 3,
         "DOMAIN-SUFFIX": 7
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "bm7:youtube",
@@ -551,7 +551,7 @@
         "IP-CIDR6": 1,
         "USER-AGENT": 7
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "bm7:netflix",
@@ -573,7 +573,7 @@
         "PROCESS-NAME": 1,
         "USER-AGENT": 1
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "bm7:disney",
@@ -591,7 +591,7 @@
         "PROCESS-NAME": 2,
         "USER-AGENT": 1
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "bm7:spotify",
@@ -612,7 +612,7 @@
         "PROCESS-NAME": 1,
         "USER-AGENT": 1
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "bm7:telegram",
@@ -635,7 +635,7 @@
         "OR": 1,
         "PROCESS-NAME": 5
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "bm7:github",
@@ -652,7 +652,7 @@
         "DOMAIN-KEYWORD": 1,
         "DOMAIN-SUFFIX": 30
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "bm7:apple",
@@ -672,7 +672,7 @@
         "PROCESS-NAME": 13,
         "USER-AGENT": 23
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "bm7:microsoft",
@@ -692,7 +692,7 @@
         "PROCESS-NAME": 2,
         "USER-AGENT": 3
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "bm7:chinamax",
@@ -714,7 +714,7 @@
         "PROCESS-NAME": 12,
         "USER-AGENT": 65
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "dler:ai",
@@ -732,7 +732,7 @@
         "DOMAIN-SUFFIX": 99,
         "IP-CIDR": 23
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "dler:proxy",
@@ -751,7 +751,7 @@
         "IP-CIDR": 60,
         "USER-AGENT": 3
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "dler:domestic",
@@ -771,7 +771,7 @@
         "IP-CIDR6": 4,
         "USER-AGENT": 3
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "dler:apple",
@@ -789,7 +789,7 @@
         "IP-CIDR": 10,
         "PROCESS-NAME": 1
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "dler:telegram",
@@ -807,7 +807,7 @@
         "IP-CIDR": 14,
         "IP-CIDR6": 5
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "dler:netflix",
@@ -823,7 +823,7 @@
       "types": {
         "DOMAIN-SUFFIX": 7
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     },
     {
       "id": "dler:youtube",
@@ -840,7 +840,7 @@
         "DOMAIN-SUFFIX": 165,
         "USER-AGENT": 2
       },
-      "checkedAt": "2026-12-23T13:04:08Z"
+      "checkedAt": "2027-01-01T08:43:39Z"
     }
   ]
 }

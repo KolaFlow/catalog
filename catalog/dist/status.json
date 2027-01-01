@@ -4,25 +4,25 @@
     "degradedSources": 0,
     "fallbackSources": 0,
     "isolatedSources": 0,
-    "lastCheckedAt": "2026-12-31T06:56:26Z",
-    "lastSuccessAt": "2026-12-31T06:56:26Z",
+    "lastCheckedAt": "2027-01-01T07:20:15Z",
+    "lastSuccessAt": "2027-01-01T07:20:15Z",
     "removed": 0,
-    "snapshotVersion": "snap-0beda29dd8d6",
+    "snapshotVersion": "snap-fde557c21a82",
     "totalModules": 1787,
     "totalSources": 88,
     "unmappedCount": 0,
-    "updated": 1
+    "updated": 2
   },
   "linkCheck": {
     "dead": 284,
-    "lastSuccessAt": "2026-12-31T01:13:50Z",
+    "lastSuccessAt": "2027-01-01T01:30:41Z",
     "note": "链接可达不代表脚本或模块功能有效。",
     "ok": 1110,
     "probed": 1438,
     "unknown": 44
   },
   "ruleset": {
-    "lastSuccessAt": "2026-12-23T13:04:08Z",
+    "lastSuccessAt": "2027-01-01T08:43:39Z",
     "okCount": 46,
     "totalRulesets": 46,
     "totalSources": 4
