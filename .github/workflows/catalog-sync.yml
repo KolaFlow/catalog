@@ -200,8 +200,12 @@ jobs:
             --repo-url "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
             --message "chore(data): sync catalog dist and semantic health"
           )
+          bootstrap_data=false
+          if [ "${{ steps.baseline.outputs.baseline_source }}" = "main-fallback" ]; then
+            bootstrap_data=true
+          fi
           should_publish=false
-          if [ "$changed" = true ]; then
+          if [ "$changed" = true ] || [ "$bootstrap_data" = true ]; then
             /tmp/feeds build-contract --out "$OUT" --registry catalog
             /tmp/feeds publish-manifest --out "$OUT" --registry catalog --commit "$BASE"
             /tmp/feeds catalog-sync verify "$OUT"
@@ -209,9 +213,11 @@ jobs:
             PUB_ARGS+=(--delete-dir catalog/dist --file "${OUT}=catalog/dist")
             should_publish=true
           fi
-          if [ "$health_changed" = true ]; then
-            PUB_ARGS+=(--file "${HEALTH_WORK}=catalog/health.json")
-            should_publish=true
+          if [ "$health_changed" = true ] || [ "$bootstrap_data" = true ]; then
+            if [ -f "$HEALTH_WORK" ]; then
+              PUB_ARGS+=(--file "${HEALTH_WORK}=catalog/health.json")
+              should_publish=true
+            fi
           fi
 
           data_commit=""
