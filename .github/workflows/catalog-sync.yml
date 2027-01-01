@@ -226,9 +226,11 @@ jobs:
           if [ -f "$HEALTH_WORK" ] && jq -e 'any(.sourceHealth[]?; (.status == "fallback" or .status == "isolated") and .drift != null)' "$HEALTH_WORK" >/dev/null; then
             echo "drift_commit=${data_commit}" >> "$GITHUB_OUTPUT"
           fi
-          echo "changed=$changed" >> "$GITHUB_OUTPUT"
-          echo "data_commit=$data_commit" >> "$GITHUB_OUTPUT"
-          echo "producer_sha=$data_commit" >> "$GITHUB_OUTPUT"
+          {
+            echo "changed=$changed"
+            echo "data_commit=$data_commit"
+            echo "producer_sha=$data_commit"
+          } >> "$GITHUB_OUTPUT"
 
       - name: 通知 miniapp-server 拉取最新索引（仅业务变更时派发）
         if: steps.publish.outcome == 'success' && steps.publish.outputs.changed == 'true' && steps.publish.outputs.producer_sha != ''
