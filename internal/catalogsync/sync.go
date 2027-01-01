@@ -629,19 +629,32 @@ func globMatch(pattern, name string) bool {
 	return err == nil && ok
 }
 
-// GitHubClient fetches repository trees and blobs with retry.
+// GitHubClient fetches repository trees and blobs with retry and optional ETag caching.
 type GitHubClient struct {
 	watches    map[string]*sourceWatch
 	Token      string
 	Client     *http.Client
 	GraphQLURL string
+	ETags      *ETagCache
+}
+
+func defaultHTTPClient() *http.Client {
+	return &http.Client{
+		Timeout: 30 * time.Second,
+		Transport: &http.Transport{
+			MaxIdleConns:        128,
+			MaxIdleConnsPerHost: 32,
+			IdleConnTimeout:     90 * time.Second,
+		},
+	}
 }
 
 func (g *GitHubClient) getJSON(endpoint string) (map[string]any, error) {
 	client := g.Client
 	if client == nil {
-		client = &http.Client{Timeout: 30 * time.Second}
+		client = defaultHTTPClient()
 	}
+	cached, hasCache := g.ETags.Get(endpoint)
 	var lastErr error
 	for attempt := range 3 {
 		req, err := http.NewRequest(http.MethodGet, endpoint, nil)
@@ -653,10 +666,25 @@ func (g *GitHubClient) getJSON(endpoint string) (map[string]any, error) {
 		if g.Token != "" {
 			req.Header.Set("Authorization", "Bearer "+g.Token)
 		}
+		if hasCache && cached.ETag != "" {
+			req.Header.Set("If-None-Match", cached.ETag)
+		}
+		g.ETags.RecordFetch()
 		resp, err := client.Do(req)
 		if err != nil {
 			lastErr = err
 			time.Sleep(time.Duration(attempt+1) * time.Second)
+			continue
+		}
+		if resp.StatusCode == http.StatusNotModified && hasCache {
+			_ = resp.Body.Close()
+			g.ETags.Record304()
+			var doc map[string]any
+			if err := json.Unmarshal([]byte(cached.Body), &doc); err == nil {
+				return doc, nil
+			}
+			// Fallback to unconditional fetch if cached body was malformed.
+			hasCache = false
 			continue
 		}
 		body, readErr := io.ReadAll(io.LimitReader(resp.Body, 16<<20))
@@ -669,6 +697,9 @@ func (g *GitHubClient) getJSON(endpoint string) (map[string]any, error) {
 			var doc map[string]any
 			if err := json.Unmarshal(body, &doc); err != nil {
 				return nil, err
+			}
+			if etag := resp.Header.Get("ETag"); etag != "" {
+				g.ETags.Set(endpoint, etag, string(body))
 			}
 			return doc, nil
 		}
@@ -718,6 +749,7 @@ type BuildOptions struct {
 	OutDir         string
 	PreviousDir    string
 	CacheFile      string
+	ETagCacheFile  string
 	MetaOut        string
 	HeaderIconsOut string
 	Token          string
@@ -929,11 +961,21 @@ func BuildSnapshot(opts BuildOptions) (*IndexDoc, error) {
 	if graphqlURL == "" && opts.Token != "" {
 		graphqlURL = "https://api.github.com/graphql"
 	}
-	gh := &GitHubClient{Token: opts.Token, Client: opts.Client, GraphQLURL: graphqlURL}
+	etagCache := LoadETagCache(opts.ETagCacheFile)
+	gh := &GitHubClient{Token: opts.Token, Client: opts.Client, GraphQLURL: graphqlURL, ETags: etagCache}
 	gh.watches, err = loadWatches(gh, srcDoc.Sources, opts.PreviousHealth)
 	if err != nil {
 		return nil, err
 	}
+	defer func() {
+		if opts.ETagCacheFile != "" {
+			_ = etagCache.Save(opts.ETagCacheFile)
+		}
+		if opts.Verbose {
+			st := etagCache.Stats()
+			fmt.Printf("[etag] fetches=%d notModified304=%d stored=%d\n", st.Fetches, st.NotModified304, st.Stored)
+		}
+	}()
 	relClient := opts.ReleaseClient
 	if relClient == nil {
 		relClient = &ReleaseClient{Token: opts.Token, HTTPClient: opts.Client}

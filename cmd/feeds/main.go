@@ -59,6 +59,22 @@ func main() {
 		err = buildNotesRun(args)
 	case "build-icons":
 		err = buildIconsRun(args)
+	case "build-contract":
+		err = buildContractRun(args)
+	case "publish-manifest":
+		err = publishManifestRun(args)
+	case "update-health":
+		err = updateHealthRun(args)
+	case "report-drift":
+		err = reportDriftRun(args)
+	case "build-ledger":
+		err = buildLedgerRun(args)
+	case "dc-meta":
+		err = dcMetaRun(args)
+	case "semdiff":
+		err = semdiffRun(args)
+	case "publish":
+		err = publishRun(args)
 	case "-h", "--help", "help":
 		usage()
 		return
@@ -92,7 +108,15 @@ func usage() {
   catalog-sync        纯 Go 构建或校验多源分片目录快照（build / verify）
   build-authors       从 sources.json 汇总生成公开作者档案表 catalog/authors.json
   build-notes         从 #!desc 原文提取逐页说明与要点，生成 module-notes.json
-  build-icons         合并原生 #!icon=、离线图标规则与语义兜底，生成 module-icons.json`)
+  build-icons         合并原生 #!icon=、离线图标规则与语义兜底，生成 module-icons.json
+  build-contract      生成或校验 B1 公开直读契约产物（替代 build_public_contract.py）
+  publish-manifest    生成 producer-manifest.json 与 public-release.json（替代 publish_manifest.py）
+  update-health       合并健康观测到 catalog/health.json（支持语义去重跳过）
+  report-drift        为已隔离/回退的来源变更查重并开补证工单
+  build-ledger        生成溯源账本与 converted-hold 清单
+  dc-meta             生成 dc/meta.json 并支持与上一版语义比对
+  semdiff             比较两份 JSON 文档的语义哈希（忽略易变时间戳）
+  publish             通过统一 Publisher 接口发布制品（git / pages-dry-run / release-dry-run）`)
 }
 
 func repoRoot() string {
@@ -293,14 +317,18 @@ func rulesetSyncRun(args []string) error {
 	flags := flag.NewFlagSet("ruleset-sync", flag.ExitOnError)
 	sources := flags.String("sources", "rulesets/sources.json", "规则集来源清单")
 	outFile := flags.String("out", "rulesets/dist/ruleset-index.json", "输出元数据索引路径")
+	prevOut := flags.String("prev-out", "", "可选：上一版 ruleset-index.json（启用语义变更检测）")
 	statusFile := flags.String("status-file", "catalog/dist/status.json", "同步更新 status.json 的 ruleset 字段")
+	workers := flags.Int("workers", 8, "并发抓取数")
 	if err := flags.Parse(args); err != nil {
 		return err
 	}
 	_, err := rulesetsync.Run(rulesetsync.Options{
 		SourcesPath: *sources,
 		OutFile:     *outFile,
+		PrevOutFile: *prevOut,
 		StatusFile:  *statusFile,
+		Workers:     *workers,
 	})
 	return err
 }
@@ -407,6 +435,7 @@ func catalogSyncRun(args []string) error {
 		prevDir := flags.String("previous-dir", "", "上一版快照目录（用于单源失败回退）")
 		prevHealth := flags.String("previous-health", "", "上一次健康记录，启用来源分支与新增路径检查")
 		cacheFile := flags.String("cache-file", "", "增量 blob 缓存 JSON")
+		etagCacheFile := flags.String("etag-cache-file", "", "HTTP ETag 条件请求缓存 JSON")
 		metaOut := flags.String("meta-out", "", "输出分节指纹与外链脚本 URL JSON")
 		headerIconsOut := flags.String("header-icons-out", "", "输出各模块原生 #!icon= 规范化 URL JSON")
 		tokenEnv := flags.String("token-env", "GITHUB_TOKEN", "读取 GitHub Token 的环境变量名")
@@ -429,6 +458,7 @@ func catalogSyncRun(args []string) error {
 			OutDir:         *outDir,
 			PreviousDir:    *prevDir,
 			CacheFile:      *cacheFile,
+			ETagCacheFile:  *etagCacheFile,
 			MetaOut:        *metaOut,
 			HeaderIconsOut: *headerIconsOut,
 			Token:          token,
