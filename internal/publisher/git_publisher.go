@@ -99,7 +99,9 @@ func (p *GitPublisher) Publish(ctx context.Context, set ArtifactSet) (PublishRes
 		if err != nil {
 			lastErr = err
 			if attempt < maxAttempts && p.RetryDelay > 0 {
-				time.Sleep(p.RetryDelay)
+				if err := waitCtx(ctx, p.RetryDelay); err != nil {
+					return PublishResult{}, err
+				}
 			}
 			continue
 		}
@@ -162,11 +164,24 @@ func (p *GitPublisher) Publish(ctx context.Context, set ArtifactSet) (PublishRes
 		} else {
 			lastErr = fmt.Errorf("push attempt %d/%d failed: %w", attempt, maxAttempts, err)
 			if attempt < maxAttempts && p.RetryDelay > 0 {
-				time.Sleep(p.RetryDelay)
+				if err := waitCtx(ctx, p.RetryDelay); err != nil {
+					return PublishResult{}, err
+				}
 			}
 		}
 	}
 	return PublishResult{}, fmt.Errorf("git publish failed after %d attempts: %w", maxAttempts, lastErr)
+}
+
+func waitCtx(ctx context.Context, d time.Duration) error {
+	timer := time.NewTimer(d)
+	defer timer.Stop()
+	select {
+	case <-timer.C:
+		return nil
+	case <-ctx.Done():
+		return ctx.Err()
+	}
 }
 
 func remoteBranchExists(ctx context.Context, repoURL, branch string) (bool, error) {

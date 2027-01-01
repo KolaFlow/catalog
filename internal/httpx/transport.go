@@ -65,7 +65,9 @@ func LoadConditionalCache(path string) *ConditionalCache {
 	if err := json.Unmarshal(raw, &m); err != nil {
 		return c
 	}
-	c.entries = m
+	if m != nil {
+		c.entries = m
+	}
 	return c
 }
 
@@ -242,6 +244,16 @@ func (t *Transport) RoundTrip(orig *http.Request) (*http.Response, error) {
 			}
 		}
 		req := orig.Clone(ctx)
+		if attempt > 0 && orig.Body != nil {
+			if orig.GetBody == nil {
+				return nil, fmt.Errorf("cannot retry request with non-replayable body")
+			}
+			body, err := orig.GetBody()
+			if err != nil {
+				return nil, fmt.Errorf("reset request body for retry: %w", err)
+			}
+			req.Body = body
+		}
 		if t.userAgent != "" && req.Header.Get("User-Agent") == "" {
 			req.Header.Set("User-Agent", t.userAgent)
 		}
@@ -261,10 +273,8 @@ func (t *Transport) RoundTrip(orig *http.Request) (*http.Response, error) {
 		resp, err := t.base.RoundTrip(req)
 		if err != nil {
 			lastErr = err
-			if attempt < t.maxRetries && orig.GetBody != nil {
-				orig.Body, _ = orig.GetBody()
-			}
-			if attempt < t.maxRetries && sleepCtx(ctx, t.backoff(attempt, nil)) == nil {
+			canRetry := attempt < t.maxRetries && (orig.Body == nil || orig.GetBody != nil)
+			if canRetry && sleepCtx(ctx, t.backoff(attempt, nil)) == nil {
 				t.retries.Add(1)
 				continue
 			}
@@ -286,7 +296,7 @@ func (t *Transport) RoundTrip(orig *http.Request) (*http.Response, error) {
 			return &replayed, nil
 		}
 
-		if shouldRetryStatus(resp) && attempt < t.maxRetries {
+		if shouldRetryStatus(resp) && attempt < t.maxRetries && (orig.Body == nil || orig.GetBody != nil) {
 			delay := t.backoff(attempt, resp)
 			_, _ = io.Copy(io.Discard, io.LimitReader(resp.Body, 4096))
 			_ = resp.Body.Close()

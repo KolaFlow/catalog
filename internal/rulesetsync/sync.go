@@ -112,7 +112,7 @@ func sameSemantics(a, b IndexEntry) bool {
 		a.URL == b.URL &&
 		a.Status == b.Status &&
 		a.Lines == b.Lines &&
-		reflect.DeepEqual(a.Types, b.Types)
+		((len(a.Types) == 0 && len(b.Types) == 0) || reflect.DeepEqual(a.Types, b.Types))
 }
 
 func defaultClient() *http.Client {

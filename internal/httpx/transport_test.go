@@ -4,7 +4,9 @@ import (
 	"io"
 	"net/http"
 	"net/http/httptest"
+	"os"
 	"path/filepath"
+	"strings"
 	"sync/atomic"
 	"testing"
 	"time"
@@ -85,5 +87,44 @@ func TestTransportRetryOn503(t *testing.T) {
 	}
 	if rt.Stats().Retries != 2 {
 		t.Fatalf("expected 2 retries, got %+v", rt.Stats())
+	}
+}
+
+func TestTransportRetryPOSTResetsBody(t *testing.T) {
+	var attempts atomic.Int32
+	srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		body, _ := io.ReadAll(r.Body)
+		if string(body) != `{"query":"ok"}` {
+			t.Errorf("attempt %d received corrupted/empty body: %q", attempts.Load()+1, string(body))
+		}
+		if attempts.Add(1) == 1 {
+			w.WriteHeader(http.StatusServiceUnavailable)
+			return
+		}
+		w.WriteHeader(http.StatusOK)
+		_, _ = w.Write([]byte(`ok`))
+	}))
+	defer srv.Close()
+
+	client, rt := NewClient(Options{MaxRetries: 2, BaseDelay: 5 * time.Millisecond})
+	resp, err := client.Post(srv.URL, "application/json", strings.NewReader(`{"query":"ok"}`))
+	if err != nil {
+		t.Fatal(err)
+	}
+	_ = resp.Body.Close()
+	if resp.StatusCode != http.StatusOK || rt.Stats().Retries != 1 {
+		t.Fatalf("unexpected result: status=%d stats=%+v", resp.StatusCode, rt.Stats())
+	}
+}
+
+func TestLoadConditionalCacheJSONNullNoPanic(t *testing.T) {
+	p := filepath.Join(t.TempDir(), "null.json")
+	if err := os.WriteFile(p, []byte("null"), 0o644); err != nil {
+		t.Fatal(err)
+	}
+	c := LoadConditionalCache(p)
+	c.set("https://example.com/a", CacheEntry{ETag: `"v1"`, Body: []byte("ok")})
+	if _, ok := c.get("https://example.com/a"); !ok {
+		t.Fatalf("expected cache entry after loading JSON null")
 	}
 }

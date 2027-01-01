@@ -49,7 +49,9 @@ func LoadETagCache(path string) *ETagCache {
 	if err := json.Unmarshal(raw, &m); err != nil {
 		return c
 	}
-	c.entries = m
+	if m != nil {
+		c.entries = m
+	}
 	return c
 }
 
