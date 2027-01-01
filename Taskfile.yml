@@ -24,15 +24,20 @@ tasks:
       - golangci-lint run ./...
 
   vuln:
-    desc: Run govulncheck dependency vulnerability scan
+    desc: Run pinned govulncheck dependency vulnerability scan
     cmds:
-      - govulncheck ./...
+      - go tool -modfile=tools/go.mod govulncheck ./...
 
   workflow:lint:
-    desc: Validate GitHub Actions workflows with actionlint and zizmor
+    desc: Validate GitHub Actions workflows with pinned actionlint and zizmor
     cmds:
-      - actionlint
+      - go tool -modfile=tools/go.mod actionlint
       - zizmor .github/workflows
+
+  benchstat:
+    desc: Compare benchmark runs using pinned benchstat
+    cmds:
+      - go tool -modfile=tools/go.mod benchstat /tmp/contract-bench-before.txt /tmp/contract-bench-after.txt
 
   bench:
     desc: Run Go benchmarks with allocation stats
