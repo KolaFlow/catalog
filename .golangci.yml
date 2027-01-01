@@ -28,6 +28,8 @@ linters:
         - "all"
         - "-ST1005"
         - "-ST1013"
+        - "-ST1021"
+        - "-ST1022"
         - "-QF1003"
   exclusions:
     rules:
