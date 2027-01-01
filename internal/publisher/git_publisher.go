@@ -112,7 +112,8 @@ func (p *GitPublisher) Publish(ctx context.Context, set ArtifactSet) (PublishRes
 				continue
 			}
 		} else if p.BootstrapOrphan {
-			if err := runGit(ctx, workDir, "init", "--object-format=sha1", "-b", p.Branch); err != nil {
+			objFmt := detectRemoteObjectFormat(ctx, repoURL)
+			if err := runGit(ctx, workDir, "init", "--object-format="+objFmt, "-b", p.Branch); err != nil {
 				return PublishResult{}, err
 			}
 			if err := runGit(ctx, workDir, "remote", "add", "origin", repoURL); err != nil {
@@ -182,6 +183,38 @@ func waitCtx(ctx context.Context, d time.Duration) error {
 	case <-ctx.Done():
 		return ctx.Err()
 	}
+}
+
+func detectRemoteObjectFormat(ctx context.Context, repoURL string) string {
+	if info, err := os.Stat(repoURL); err == nil && info.IsDir() {
+		if out, err := exec.CommandContext(ctx, "git", "-C", repoURL, "rev-parse", "--show-object-format").Output(); err == nil {
+			fmtName := strings.TrimSpace(string(out))
+			if fmtName == "sha256" || fmtName == "sha1" {
+				return fmtName
+			}
+		}
+	}
+	if out, err := exec.CommandContext(ctx, "git", "ls-remote", repoURL).Output(); err == nil {
+		for _, line := range strings.Split(string(out), "\n") {
+			fields := strings.Fields(line)
+			if len(fields) == 0 {
+				continue
+			}
+			switch len(fields[0]) {
+			case 64:
+				return "sha256"
+			case 40:
+				return "sha1"
+			}
+		}
+	}
+	if out, err := exec.CommandContext(ctx, "git", "rev-parse", "--show-object-format").Output(); err == nil {
+		fmtName := strings.TrimSpace(string(out))
+		if fmtName == "sha256" || fmtName == "sha1" {
+			return fmtName
+		}
+	}
+	return "sha1"
 }
 
 func remoteBranchExists(ctx context.Context, repoURL, branch string) (bool, error) {
