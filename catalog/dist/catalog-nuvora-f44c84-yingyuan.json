@@ -1,6 +1,0 @@
-{"fields":["id","sourceId","sourceModuleId","sourceType","sourceName","name","description","author","maintainer","categoryId","rawCategory","tags","sourceUrl","canonicalUrl","rawUrl","avatarOwner","version","updatedAt","sourceCommittedAt","blobSha","fetchedAt","platforms","requirements","capabilities","riskFlags","status","reviewStatus"]
-,"rows":[
-["nuvora-f44c84-yingyuan:modules--yingyuan-direct","nuvora-f44c84-yingyuan","modules--yingyuan-direct","third_party","nuvora-f44c84 · YingYuan","映源 · 国内媒体直连","让已确认会拒绝境外出口的映源媒体 CDN 走 DIRECT；不启用 MITM，不包含 CMS API 代理规则。","nuvora-f44c84","nuvora-f44c84","network","",[],"https://github.com/nuvora-f44c84/yingyuan-surge-rules","https://github.com/nuvora-f44c84/yingyuan-surge-rules/blob/main/modules/yingyuan-direct.sgmodule","https://raw.githubusercontent.com/nuvora-f44c84/yingyuan-surge-rules/main/modules/yingyuan-direct.sgmodule","nuvora-f44c84","","","2026-10-16","a07db283f340d1477e8fbdf8f9cd16273a169620","2027-01-01T15:26:32Z",["Surge iOS","Surge macOS"],[],["Rule"],["external_source"],"active","approved"]
-
-],"sourceId":"nuvora-f44c84-yingyuan"
-,"v":1}

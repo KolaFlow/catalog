@@ -1,6 +1,0 @@
-{"fields":["id","sourceId","sourceModuleId","sourceType","sourceName","name","description","author","maintainer","categoryId","rawCategory","tags","sourceUrl","canonicalUrl","rawUrl","avatarOwner","version","updatedAt","sourceCommittedAt","blobSha","fetchedAt","platforms","requirements","capabilities","riskFlags","status","reviewStatus"]
-,"rows":[
-["xingjiu29-dianping:dianping","xingjiu29-dianping","dianping","third_party","杏九 · 大众点评","大众点评去广告","移除开屏广告、精简首页、支持自定义首页、精简我的页、支持自定义我的页、精简搜索页、移除搜索框填充词","SummerSun","xingjiu29","adblock","",[],"https://github.com/xingjiu29/Dianping","https://github.com/xingjiu29/Dianping/blob/main/Dianping.sgmodule","https://raw.githubusercontent.com/xingjiu29/Dianping/main/Dianping.sgmodule","xingjiu29","","","2026-12-26","eb9199146a9796f4a53a2f59bee4836f01fb237b","2026-12-28T12:50:27Z",["Surge iOS","Surge macOS"],["需要开启 MITM 并信任 Surge CA","包含脚本执行"],["MITM","Script","Rule","URL Rewrite","可配参数"],["mitm_decrypt","remote_script","external_source"],"active","approved"]
-
-],"sourceId":"xingjiu29-dianping"
-,"v":1}

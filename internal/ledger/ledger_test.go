@@ -1,12 +1,16 @@
 package ledger
 
 import (
+	"os"
 	"path/filepath"
 	"testing"
 )
 
 func TestBuildAndExportOnCheckedInCatalog(t *testing.T) {
 	root := filepath.Join("..", "..")
+	if _, err := os.Stat(filepath.Join(root, "catalog", "dist", "catalog-index.json")); err != nil {
+		t.Skip("catalog/dist/catalog-index.json not present (generated artifacts live on orphan data branch)")
+	}
 	l, err := Build(
 		filepath.Join(root, "catalog", "sources.json"),
 		filepath.Join(root, "catalog", "provenance.json"),

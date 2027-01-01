@@ -1,6 +1,0 @@
-{"fields":["id","sourceId","sourceModuleId","sourceType","sourceName","name","description","author","maintainer","categoryId","rawCategory","tags","sourceUrl","canonicalUrl","rawUrl","avatarOwner","version","updatedAt","sourceCommittedAt","blobSha","fetchedAt","platforms","requirements","capabilities","riskFlags","status","reviewStatus"]
-,"rows":[
-["nekosayax-bilibiliex:bilibiliex","nekosayax-bilibiliex","bilibiliex","third_party","nekosayax · bilibiliEx","bilibiliEx","bilibiliEx！by nekosayax","nekosayax","nekosayax","enhance","ツキユキサヤ",[],"https://github.com/nekosayax/bilibiliEx","https://github.com/nekosayax/bilibiliEx/blob/main/bilibiliEx.sgmodule","https://raw.githubusercontent.com/nekosayax/bilibiliEx/main/bilibiliEx.sgmodule","nekosayax","","","2026-12-30","3aa2209005bf95f1ab459ed5cc81d3247eb5c651","2026-12-30T06:54:30Z",["Surge iOS","Surge macOS"],["需要开启 MITM 并信任 Surge CA","包含脚本执行"],["MITM","Script","Rule","Map Local","可配参数"],["mitm_decrypt","remote_script","external_source"],"active","approved"]
-
-],"sourceId":"nekosayax-bilibiliex"
-,"v":1}

@@ -1,6 +1,7 @@
 package schema
 
 import (
+	"os"
 	"path/filepath"
 	"testing"
 )
@@ -18,6 +19,11 @@ func TestValidateCheckedInContracts(t *testing.T) {
 	}
 	for _, tc := range cases {
 		t.Run(tc.schema, func(t *testing.T) {
+			if tc.schema != "sources" {
+				if _, err := os.Stat(tc.file); err != nil {
+					t.Skipf("%s not present (generated artifacts live on orphan data branch)", tc.file)
+				}
+			}
 			if err := ValidateFile(tc.schema, tc.file); err != nil {
 				t.Fatalf("schema %s failed on %s: %v", tc.schema, tc.file, err)
 			}
