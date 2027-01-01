@@ -60,7 +60,12 @@ jobs:
           if [ -f "$DATA_DIR/rulesets/dist/ruleset-index.json" ]; then
             RS_ARGS+=(--prev-out "$DATA_DIR/rulesets/dist/ruleset-index.json")
           fi
-          /tmp/feeds "${RS_ARGS[@]}" | tee -a "$GITHUB_STEP_SUMMARY"
+          RS_OUT="$(/tmp/feeds "${RS_ARGS[@]}")"
+          echo "$RS_OUT" | tee -a "$GITHUB_STEP_SUMMARY"
+          index_changed=false
+          if [[ "$RS_OUT" == *"semanticChanged=true"* ]]; then
+            index_changed=true
+          fi
 
           MERGE_OUT="$(/tmp/feeds update-health \
             --mode ruleset \
@@ -68,7 +73,11 @@ jobs:
             --status-file "$RS_TMP/status.json" \
             --semantic-skip=true)"
           echo "$MERGE_OUT" | tee -a "$GITHUB_STEP_SUMMARY"
+          health_changed=false
           if [[ "$MERGE_OUT" == *"changed=true"* ]]; then
+            health_changed=true
+          fi
+          if [ "$health_changed" = true ] || [ "$index_changed" = true ]; then
             echo "changed=true" >> "$GITHUB_OUTPUT"
           else
             echo "changed=false" >> "$GITHUB_OUTPUT"
@@ -147,7 +156,7 @@ jobs:
           if [ -n "$BASELINE" ]; then
             args+=(--baseline "$BASELINE")
           fi
-          go run ./cmd/feeds dc-source-health "${args[@]}" > /tmp/dc-source-health.log 2>&1
+          /tmp/feeds dc-source-health "${args[@]}" > /tmp/dc-source-health.log 2>&1
           code=$?
           set -e
           cat /tmp/dc-source-health.log

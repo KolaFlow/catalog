@@ -52,6 +52,7 @@ jobs:
             catalog-go-cache-
 
       - name: 拉取当前 data 分支基线（平滑过渡期回退 main 冻结副本）
+        id: baseline
         run: |
           set -euo pipefail
           DATA_DIR="${RUNNER_TEMP}/prev-data"
@@ -187,7 +188,7 @@ jobs:
           fi
 
           changed=true
-          if [ -f "$PREV/producer-manifest.json" ] && [ -f "$PREV/public-release.json" ] && [ -f "$PREV/semantic-digest.txt" ] && cmp -s "$OUT/semantic-digest.txt" "$PREV/semantic-digest.txt"; then
+          if [ -f "$PREV/producer-manifest.json" ] && [ -f "$PREV/public-release.json" ] && [ -f "$PREV/semantic-digest.txt" ] && jq -e '.files["status.json"] and .files["dead-links.json"] and .files["module-icons.json"] and .files["authorization.json"] and .files["legacy-id-aliases.json"] and .files["source-contract.json"] and .files["catalog-bundle.json"] and .files["catalog-meta-bundle.json"]' "$PREV/producer-manifest.json" >/dev/null && cmp -s "$OUT/semantic-digest.txt" "$PREV/semantic-digest.txt"; then
             changed=false
           fi
 
@@ -303,4 +304,4 @@ jobs:
           set -euo pipefail
           git fetch --depth 1 origin "${DRIFT_COMMIT}"
           git show "${DRIFT_COMMIT}:catalog/health.json" > "${RUNNER_TEMP}/drift-health.json"
-          go run ./cmd/feeds report-drift --health-file "${RUNNER_TEMP}/drift-health.json" --repo "${GITHUB_REPOSITORY}"
+          /tmp/feeds report-drift --health-file "${RUNNER_TEMP}/drift-health.json" --repo "${GITHUB_REPOSITORY}"

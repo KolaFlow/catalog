@@ -11,6 +11,7 @@ import (
 var (
 	externalUsesRe = regexp.MustCompile(`uses:\s*([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)@([^\s#]+)`)
 	fullSHARe      = regexp.MustCompile(`^[0-9a-f]{40}$`)
+	goCmdRe        = regexp.MustCompile(`\bgo\s+(?:run|build)\b`)
 )
 
 func TestWorkflowsArePureGoAndTargetDataBranch(t *testing.T) {
@@ -69,10 +70,44 @@ func TestWorkflowsArePureGoAndTargetDataBranch(t *testing.T) {
 			if !strings.Contains(content, "--bootstrap-orphan=true") {
 				t.Errorf("data workflow %s must pass --bootstrap-orphan=true", e.Name())
 			}
-			// Must reuse cached prebuilt binary.
+			// Must reuse cached prebuilt binary and never invoke go run / go build directly.
 			if !strings.Contains(content, "./.github/actions/setup-catalog-bin") {
 				t.Errorf("data workflow %s must reuse ./.github/actions/setup-catalog-bin", e.Name())
 			}
+			for _, line := range strings.Split(content, "\n") {
+				trimmed := strings.TrimSpace(line)
+				if strings.HasPrefix(trimmed, "#") {
+					continue
+				}
+				if goCmdRe.MatchString(trimmed) {
+					t.Errorf("data workflow %s uses setup-catalog-bin and must not invoke go run or go build: %s", e.Name(), trimmed)
+				}
+			}
+		}
+	}
+
+	// Verify composite actions also pin all external Actions by full 40-char SHA.
+	actionMatches, err := filepath.Glob(filepath.Join("..", "..", ".github", "actions", "*", "action.yml"))
+	if err != nil {
+		t.Fatalf("glob composite actions: %v", err)
+	}
+	for _, path := range actionMatches {
+		raw, err := os.ReadFile(path)
+		if err != nil {
+			t.Fatal(err)
+		}
+		for _, m := range externalUsesRe.FindAllStringSubmatch(string(raw), -1) {
+			action, ref := m[1], m[2]
+			if !fullSHARe.MatchString(ref) {
+				t.Errorf("action %s uses %s@%s which is not a full 40-char commit SHA", path, action, ref)
+			}
+		}
+	}
+
+	// Ensure no duplicate Renovate configuration exists.
+	for _, rel := range []string{"renovate.json", ".github/renovate.json", ".renovaterc", ".renovaterc.json"} {
+		if _, err := os.Stat(filepath.Join("..", "..", rel)); err == nil {
+			t.Errorf("duplicate dependency manager config must not exist: %s", rel)
 		}
 	}
 

@@ -63,7 +63,7 @@ Compute-16                     553.3k ± ∞   │   350.4k ± ∞   -36.67% (p=
 
 > `catalog-sync.yml` 的 `paths:` 不包含 `go.mod`、`go.sum`、`tools/` 或 `.github/`，因此 Dependabot 依赖更新不会触发无关数据同步、`data` 分支发布或跨仓部署。
 
-## 4. `pprof` CPU 与内存热点分析（`contract.BenchmarkCompute`）
+## 6. `pprof` CPU 与内存热点分析（`contract.BenchmarkCompute`）
 
 ### CPU Top Hotspots（总采样 4,460 ms）
 1. `syscall.rawsyscalln` — **21.75%**（88 个分片文件打开/读取系统调用）
@@ -80,7 +80,7 @@ Compute-16                     553.3k ± ∞   │   350.4k ± ∞   -36.67% (p=
 
 > **后续进一步优化方向**（需时再评估）：将 `parseStrictValue` 改为强类型 struct + `sync.Pool` 复用字节缓冲，以及用简单前缀/字符检查替代热路径正则，预计可再降 30%–50% CPU 与分配。
 
-## 5. 五场景同步性能与网络请求分析
+## 7. 五场景同步性能与网络请求分析
 
 | 场景 | 基线（串行外层循环） | 新架构（GraphQL OID 短路 + `errgroup` + ETag） | 说明 |
 |---|---|---|---|
@@ -92,7 +92,7 @@ Compute-16                     553.3k ± ∞   │   350.4k ± ∞   -36.67% (p=
 
 > **实测口径说明**：由于沙盒内无对真实 GitHub 上游仓库 88 源的带令牌压测窗口，全量/增量/冷热缓存的真实网络 RTT 与 Actions 计费分钟数需在合并后跑满 7 天实测并回填至 `KolaFlow/miniapp-server#151`（P2-B4-C4）；本地数据处理、字节级对等、`pprof` 分配及模拟并发测试均已在上述表格给出真实数据。
 
-## 6. Actions 优化与预估降耗
+## 8. Actions 优化与预估降耗
 
 | Workflow | 基线平均耗时 | 采样计费分钟 | 新增优化 |
 |---|---:|---:|---|
