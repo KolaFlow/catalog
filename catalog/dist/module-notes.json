@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "count": 338,
+  "count": 377,
   "notes": {
     "aioneas-surge:module--adguard.mobile-ads": {
       "bullets": [
@@ -830,6 +830,54 @@
         "移除开屏广告、应用内横幅广告及弹窗广告"
       ]
     },
+    "hellow2026-network:surge-self-loopback": {
+      "bullets": [
+        "在本机用两条 WireGuard 隧道（127.0.0.1 互连）把 10.7.0.1 回环到设备自身服务，无需 VPS、不额外开 VPN",
+        "参数可留空用默认值",
+        "装上后还需在「配置」中添加 [Proxy] 两行与 [Rule] 一条（见下方注释）"
+      ]
+    },
+    "hellow2026-network:surge-wgloopback": {
+      "bullets": [
+        "在本机用两条 WireGuard 隧道（127.0.0.1 互连）把 10.7.0.1 回环到设备自身服务，无需 VPS、不额外开 VPN",
+        "装完打开面板点刷新：自动检查配置，缺隧道则生成密钥并写入当前配置的 [WireGuard local-loop-a] / [WireGuard local-loop-b] 段"
+      ]
+    },
+    "hey-sayiwanna-bilibili-adblock:bilibilireplypreload": {
+      "scopes": [
+        "评论"
+      ],
+      "bullets": [
+        "v2：支持哔哩哔哩 8.76.0",
+        "修复：上一版取不到评论",
+        "打开视频时先取好第一页评论，点「评论」直接出来",
+        "要配合 HeyBiliBili！v1.5.6 用，想停用关掉这个模块就行"
+      ]
+    },
+    "hey-sayiwanna-tencentsports:tencentsportsadblock": {
+      "bullets": [
+        "v1.7.0：优化：不用再装前置模块，单独安装即可，Surge / Egern / Loon / Quantumult X 四端同步",
+        "自定义：底部会员栏、推荐服务在模块参数里填"
+      ]
+    },
+    "hey-sayiwanna-youtube-bilingual:youtube.bilingual": {
+      "bullets": [
+        "v51 微软翻译把整段字幕合成一两个大请求，不再同时开十几条连接，字幕出得更快、不和视频起播抢网",
+        "精简模块参数并统一双翻译线路出口接管：移除冗余参数开关（默认常开原声双语字幕），将谷歌（translate.googleapis.com）与微软（edge.microsoft.com）两条字幕翻译线路统一收归「翻译出口策略」参数控制并自动兼容策略组名称大小写（不影响系统与电脑 Office 流量）",
+        "v49 对齐微软与谷歌单波全并发起播速度",
+        "v48 升级微软一步免鉴权接口与三层翻译保底链路",
+        "v47 一小时内视频完整逐句翻译、一小时以上限时补位",
+        "v45 零依赖起播自动弹字幕引擎",
+        "保留 v43 防谷歌 302 熔断与 v41 三语种断句模型"
+      ]
+    },
+    "hey-sayiwanna-youtube-chipbar:youtube-chipbar": {
+      "bullets": [
+        "v14：支持 YouTube 20.50.9",
+        "修复：无 ack 参数的 initplayback 预热请求漏网报 400 的问题，统一由本地 0ms 返回空响应",
+        "自定义：模块参数（请放在模块列表最底部）"
+      ]
+    },
     "hey-sayiwanna:amap--amappure": {
       "scopes": [
         "我的"
@@ -1183,6 +1231,13 @@
       "bullets": [
         "仅面向不使用大陆简体中文 Siri、改为繁体中文（台湾）或英文以开启 iOS 27.3+ 玻璃球 Siri AI (Beta)（含仅改 RegionCode=LL 保留 CH/A 后缀）的场景",
         "注意：若你使用大陆简体普通话 Siri 与普通话来电筛选，请勿启用本模块，改用标准版 AppleFlow-Full.sgmodule"
+      ]
+    },
+    "kianuni-wqguard:shields--surge--wqguard-brotli-shield": {
+      "bullets": [
+        "Mitigates unpatched iOS 26.x / 27.0–27.2.0 libbrotli heap OOB write (CVE-2026-111497 / HTTP2Shell, CVSS 9.2) by stripping br in Accept-Encoding \u0026 blocking unsolicited br responses",
+        "16 Apple/banking exclusions. | 针对未修复 libbrotli 堆越界写漏洞，剥离 br 压缩声明并拦截强推响应",
+        "内置 16 项苹果与网银负向排除"
       ]
     },
     "limbopro-adblock:adblock4limbo": {
@@ -1659,6 +1714,12 @@
         "\\n⚠️本模块不含自定义「Siri与聚焦」中的「询问 Siri」功能"
       ]
     },
+    "nuvora-f44c84-yingyuan:modules--yingyuan-direct": {
+      "bullets": [
+        "让已确认会拒绝境外出口的映源媒体 CDN 走 DIRECT",
+        "不启用 MITM，不包含 CMS API 代理规则"
+      ]
+    },
     "nuvora-f44c84:modules--12306-adblock-lite": {
       "bullets": [
         "0.1.0 测试版",
@@ -2119,6 +2180,226 @@
         "\\n状态看 Surge 的面板"
       ]
     },
+    "sanqi37777-surge-modules:datareport-slim": {
+      "bullets": [
+        "只抓 peisongapi.meituan.com 的 dataReport 安全数据上报，存下来供解析",
+        "请求原样放行，不拦截不修改",
+        "替代旧的「美团录音上传盯梢」全域盯梢版：旧版全域脚本排在前面抢跑，捕获轮不到，且 MITM 范围大拖累 Surge",
+        "本版 MITM 只开 peisongapi.meituan.com 一个域名，只有一条捕获脚本"
+      ]
+    },
+    "sanqi37777-surge-modules:network-radar": {
+      "bullets": [
+        "Surge 面板:累计流量/活跃请求/出口IP/各组当前选择/AI与常用服务连通性",
+        "三仔+旺仔出品"
+      ]
+    },
+    "sanqi37777-surge-modules:s3plus-watch": {
+      "bullets": [
+        "记录美团系域名的大文件上传请求并通知，只记录不拦截",
+        "不读请求体，不会断大文件上传"
+      ]
+    },
+    "sanqi37777-surge-modules:surge--agentrouter": {
+      "bullets": [
+        "抓取 AgentRouter 账密登录请求存本地, 每天自动重新登录签到领 $25 Credit 并通知余额",
+        "本站签到机制为「重新登录即签到」, 无独立签到接口",
+        "账密只存本机 $persistentStore, 不外发"
+      ]
+    },
+    "sanqi37777-surge-modules:surge--amap": {
+      "scopes": [
+        "我的"
+      ],
+      "bullets": [
+        "打车福利中心每日签到领里程 + 会员成长值，通知带里程余额",
+        "抓取与定时任务一体：打开高德 App → 打车 → 福利中心，再进「我的」页触发抓取，之后每天 05:00 自动签到"
+      ]
+    },
+    "sanqi37777-surge-modules:surge--blockads-no-meituan": {
+      "scopes": [
+        "启动"
+      ],
+      "bullets": [
+        "(支持约730款APP/小程序，移除美团)奶思原版去美团版：删除美团 REJECT 规则、URL 重写与 MITM 主机名，避免美团众包冷启动断联",
+        "其余规则与原版一致",
+        "原作者奶思 fmz200，修改：三七 2026-11-20"
+      ]
+    },
+    "sanqi37777-surge-modules:surge--caiyun": {
+      "bullets": [
+        "彩云天气去广告 + 解锁SVIP，转换自 wf021325 的 Quantumult X 脚本，脚本仍指向原作者地址、上游更新自动生效",
+        "注意：大于 7.20.2 的版本不可以 MITM 解锁，需使用最新版（如 7.22.0），可通过登录旧版解锁后在线升级到新版",
+        "广告无法消除时可卸载重装，或清除 App 数据后重新登录"
+      ]
+    },
+    "sanqi37777-surge-modules:surge--emby-direct": {
+      "bullets": [
+        "Emby 播放流量走 DIRECT，不经过代理节点，避免视频流烧爆 Cloudflare Workers 额度",
+        "规则表在仓库 Rules/Emby.list，新增服务器只需更新规则表，无需重装模块"
+      ]
+    },
+    "sanqi37777-surge-modules:surge--fengniao_checkin": {
+      "bullets": [
+        "每天 04:05 用 App 原生 pizza 请求的登录态头（只存手机本地）重放 clock 签到，5004「今日已签到」视为成功，再调详情接口核对今日状态",
+        "登录态首次保存或有变化时会通知一次",
+        "无签名可重放已于 2026-10-21 由探针实测通过",
+        "执行时间可在模块参数 checkin_time 里改（cron 表达式，默认每天 04:05）",
+        "04:35 另有一次补签检查：先查今日状态，未签才补 clock，已签则静默跳过（补签时间可在模块参数 backup_time 里改）",
+        "脚本走 raw 地址，免 CDN 缓存滞后",
+        "捕获通知可在模块参数 capture_mode 里改：notify（默认，变化时通知）、silent（只保存不通知）、off（不捕获）"
+      ]
+    },
+    "sanqi37777-surge-modules:surge--fengniao_mall_rush": {
+      "scopes": [
+        "下单"
+      ],
+      "bullets": [
+        "每天 10:00 / 14:00 / 20:00 自动抢 20 元支付宝话费红包（100 金币，每月限抢到 1 次，抢中即停）",
+        "整点前 1 分钟预刷新 open_id，整点场次跳过重放直接开抢",
+        "再轮询库存、下单前用 getAlipayAccount 做手机号自校验",
+        "售罄回 402 时通知「已抢光」",
+        "手机号填在模块参数 mobile 一栏即可（只存本机，cron 场次会自动存入本机存储，无需手动跑脚本）",
+        "若你的 Surge 没有参数栏，改用本机配置 generic 行 argument 预存",
+        "2026-10-25 修：脚本源由 jsdelivr 切到 raw.githubusercontent.com（旧版脚本缓存在手机上不更新，10-25 两场因此报缺手机号），通知带版本号便于核对"
+      ]
+    },
+    "sanqi37777-surge-modules:surge--iqoo-ee90b81e": {
+      "bullets": [
+        "IQOO社区酷币商城定时兑换：每天 11:00 一班，两个号一次跑完，不用补跑",
+        "商品ID=0 只列商品不兑换",
+        "每个号打开一次 IQOO 社区就自动存好登录态，和签到插件共用一套",
+        "抓完两个号可以把获取Token开关关掉"
+      ]
+    },
+    "sanqi37777-surge-modules:surge--lhtj": {
+      "bullets": [
+        "微信小程序 C2 通道签到（与 App 版共用次数，只选一套），抓取与定时任务一体：打开「龙湖天街」小程序会员日日签点一次触发抓取，之后每天 04:15 自动签到",
+        "支持修改签到时间和独立通知"
+      ]
+    },
+    "sanqi37777-surge-modules:surge--meituan-adblock": {
+      "scopes": [
+        "开屏",
+        "首页",
+        "信息流",
+        "搜索",
+        "我的"
+      ],
+      "bullets": [
+        "ZenmoFeiShi QX 版 MT.snippet 转 Surge：屏蔽美团广告/追踪域名（shark、httpdns、广告 IP 段）+ 8 条响应体重写，去首页/信息流/我的页/搜索/开屏广告",
+        "脚本走作者上游 raw 链接，更新自动生效",
+        "适用美团 App 12.67.403"
+      ]
+    },
+    "sanqi37777-surge-modules:surge--mishop": {
+      "bullets": [
+        "米金签到，抓取与定时任务一体：打开小米商城 App 触发抓取，之后每天 04:10 自动签到",
+        "支持修改签到时间和独立通知"
+      ]
+    },
+    "sanqi37777-surge-modules:surge--nodeseek": {
+      "bullets": [
+        "NodeSeek 每日签到领鸡腿，通知带余额",
+        "抓取与定时任务一体：浏览器打开 nodeseek.com 登录触发抓取，之后每天 05:10 自动签到",
+        "可能被 Cloudflare 拦截时用浏览器重开站点刷新 Cookie"
+      ]
+    },
+    "sanqi37777-surge-modules:surge--panvod": {
+      "bullets": [
+        "国内主流追剧网盘（115/阿里夸克UC/百度/天翼/迅雷/123/移动云盘/光鸭）与玩偶系资源站域名强制直连",
+        "规则源自 eulac-dev/Proxy，上游更新自动生效",
+        "模块规则位于主配置规则之前"
+      ]
+    },
+    "sanqi37777-surge-modules:surge--pingme": {
+      "bullets": [
+        "PingMe 每日签到 + 看视频领金币（多账号），改自 leiyiyan/resource 的通用版（原作者 怎么肥事）",
+        "账号由捕获脚本从 PingMe App 的接口请求自动存（只存手机本地），存储键沿用原版 pingme_accounts_v1"
+      ]
+    },
+    "sanqi37777-surge-modules:surge--qqmusic": {
+      "scopes": [
+        "我的"
+      ],
+      "bullets": [
+        "绿钻成长值 + 金币中心签到、每日任务、定时金币、红包雨，一次抓取自动续期",
+        "抓取与定时任务一体：打开 QQ 音乐 App → 我的 → 会员中心，再进金币中心每日签到一次触发抓取",
+        "时间卡活动时段，保留作者排程：07:30 每日任务、9-10 点定时金币、红包雨六个时段",
+        "临时收藏/关注任务默认关"
+      ]
+    },
+    "sanqi37777-surge-modules:surge--quark": {
+      "bullets": [
+        "抓取夸克网盘 App 的 kps/sign/vcode 凭证存本地, 每天自动签到领空间并通知本次/累计容量",
+        "移植自 LDP924/auto-checkin 的 quark_sign.py, 脚本托管在本仓库 (sanqi37777/Surge-Modules), 由 Muse 维护"
+      ]
+    },
+    "sanqi37777-surge-modules:surge--sanqi-adblock": {
+      "bullets": [
+        "三七常用去广告规则合集：通用广告域名 + 拼多多 + 微信小程序/微博/菜鸟/淘宝/高德/滴滴/彩云/优酷等 + 京东/哔哩哔哩/贴吧/抖音/闲鱼/夸克/下厨房",
+        "不含 perzikkop 脚本",
+        "优先推荐直接装奶思 blockAds.module"
+      ]
+    },
+    "sanqi37777-surge-modules:surge--sfexpress": {
+      "bullets": [
+        "会员每日签到 + 积分任务，积分可兑寄件券",
+        "抓取与定时任务一体：打开顺丰速运 App 进会员/积分页触发抓取，之后每天 05:05 自动签到"
+      ]
+    },
+    "sanqi37777-surge-modules:surge--sgcc": {
+      "bullets": [
+        "国家电网积分每日签到，手机号+密码自动登录，无需抓包",
+        "默认每日 04:40",
+        "首次登录需短信验证时把验证码填进 sms 参数，15 分钟内再跑一次"
+      ]
+    },
+    "sanqi37777-surge-modules:surge--smzdm": {
+      "bullets": [
+        "抓取什么值得买 App 签到请求的 Cookie 与 sk 参数，确认移植路线",
+        "只抓包，不自动签到",
+        "审计见 smzdm-audit.md"
+      ]
+    },
+    "sanqi37777-surge-modules:surge--tieba": {
+      "bullets": [
+        "百度贴吧每日自动签到领经验",
+        "重写自 NobyDa/Script 的 TieBa.js (2024/06/01), 修复原脚本并行挂起导致静默无通知的问题, 改串行+90 秒兜底通知, User-Agent 更新到 iOS 18.3.2",
+        "Cookie 由捕获脚本从贴吧 App 的 login 请求自动存 (只存手机本地, 键名 CookieTB)"
+      ]
+    },
+    "sanqi37777-surge-modules:surge--unicom": {
+      "bullets": [
+        "每日签到、浏览任务和月签领奖，红包用于兑换充值抵扣券",
+        "抓取与定时任务一体：打开联通 App 触发抓取，之后每天 04:20 自动签到",
+        "支持修改签到时间和独立通知"
+      ]
+    },
+    "sanqi37777-surge-modules:surge--unicom-adblock": {
+      "scopes": [
+        "开屏"
+      ]
+    },
+    "sanqi37777-surge-modules:surge--unicom_checkin": {
+      "scopes": [
+        "首页"
+      ],
+      "bullets": [
+        "由 smallfawn/QLScriptPublic 的联通脚本抽出的最小路线：仅首页签到区（getContinuous 查状态 + daySign 打卡），领话费红包/积分",
+        "认证只用 Cookie（token_online + appId + 本地 UUID）加一个 UA，不用 RSA",
+        "token_online 由捕获脚本从联通 App 的 onLine.htm 请求自动存（只存手机本地），appId 抓不到时按原版格式本地生成",
+        "天天领现金（立减金）等不在本模块，签到跑通后再挖"
+      ]
+    },
+    "sanqi37777-surge-modules:surge-68d4c38a": {
+      "bullets": [
+        "按三七的 App 清单从青稞模块库（surge.qingr.moe）合并：哔哩哔哩Official/下厨房/百度贴吧/彩云天气/淘宝/拼多多/闲鱼/京东/Spotify/微信三件/中国联通/YouTube/贴吧签到/123云盘/夸克/DNS防泄露",
+        "脚本仍指向原作者地址，上游更新自动生效",
+        "未含：高德（上游脚本已删）、广告平台拦截器（引用失效）、云闪付（谨慎单装）、BoxJs（地基单装）",
+        "2026-10-21 合并"
+      ]
+    },
     "sirillm-siri-llm:siri.llm": {
       "scopes": [
         "设置"
@@ -2170,6 +2451,12 @@
       ],
       "bullets": [
         "支持 Surge 正式版的参数设置功能. 测落地功能 ability: http-client-policy, 同步配置的定时 cronexp: 55 23 * * *"
+      ]
+    },
+    "turing1988-files:surge--applepcc": {
+      "bullets": [
+        "将 Apple 智能、PCC、ChatGPT 扩展中继及相关服务交给指定策略",
+        "包含地区检测和 iCloud 专用代理域名，可能影响地图及其他 iCloud 服务"
       ]
     },
     "ty7817:app-_-d00d8102": {
@@ -2323,6 +2610,17 @@
       "bullets": [
         "已同步适配微信/支付宝小程序（菜鸟、菜鸟裹裹寄件、菜鸟集运、菜鸟驿站）",
         "移除开屏广告、穿山甲/优量汇广告、首页信息流广告瀑布流、首页/寄件/同城闪送/裹酱全屏弹窗、首页营销图标与活动卡片、我的页推广模块、搜索页推荐卡片、寄件页横幅/悬浮挂件/AI入口/营销角标与订单列表推广"
+      ]
+    },
+    "xingjiu29-car-inc:car-inc-9fda5b3d": {
+      "scopes": [
+        "开屏",
+        "弹窗",
+        "首页",
+        "我的"
+      ],
+      "bullets": [
+        "移除开屏广告、首页弹窗、推荐瀑布流、轮播推广及我的页推广模块"
       ]
     },
     "xingjiu29-chagee:chagee": {
@@ -2510,6 +2808,21 @@
         "移除商详页底部促销词条、SKU顶部保障等浮条、顶部搜索框滚动词及底部看了又看瀑布流",
         "移除下单确认页顶部轮播与顺手买",
         "精简闪购页"
+      ]
+    },
+    "xingjiu29-xiaoxiang-supermarket:xiaoxiang-supermarket-d8251c45": {
+      "scopes": [
+        "开屏",
+        "弹窗",
+        "首页",
+        "信息流",
+        "搜索",
+        "购物车",
+        "我的",
+        "发现"
+      ],
+      "bullets": [
+        "移除开屏广告、全量弹窗与福利中心浮标、底栏会员红球与活动底图、首页金刚位角标/年货节大横幅/限时秒杀/严选好物/信息流轮播广告卡、搜索框轮播词/搜索发现/热搜榜单、购物车与我的页你可能想买、我的页会员卡/资产行/运营推广/企业采购批发价角标/中部横幅"
       ]
     },
     "xingjiu29-youku:youku": {
