@@ -75,8 +75,9 @@ jobs:
           mkdir -p "${RUNNER_TEMP}/dc-prev"
           if git ls-remote --exit-code --heads origin data >/dev/null 2>&1; then
             git fetch --depth 1 origin data
-            git show FETCH_HEAD:dc/mtproto-dc-config.json > "${RUNNER_TEMP}/dc-prev/mtproto-dc-config.json" 2>/dev/null || true
-          elif [ -f dc/mtproto-dc-config.json ]; then
+            git show FETCH_HEAD:dc/mtproto-dc-config.json > "${RUNNER_TEMP}/dc-prev/mtproto-dc-config.json" 2>/dev/null || rm -f "${RUNNER_TEMP}/dc-prev/mtproto-dc-config.json"
+          fi
+          if [ ! -s "${RUNNER_TEMP}/dc-prev/mtproto-dc-config.json" ] && [ -f dc/mtproto-dc-config.json ]; then
             cp dc/mtproto-dc-config.json "${RUNNER_TEMP}/dc-prev/mtproto-dc-config.json"
           fi
 
