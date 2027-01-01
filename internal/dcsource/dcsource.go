@@ -46,7 +46,7 @@ type Source struct {
 var Sources = []Source{
 	{
 		Name:      "KolaFlow 公开仓",
-		URL:       "https://raw.githubusercontent.com/KolaFlow/catalog/main/dc/mtproto-dc-config.json",
+		URL:       "https://raw.githubusercontent.com/KolaFlow/catalog/data/dc/mtproto-dc-config.json",
 		MaxAge:    72 * time.Hour,
 		CheckRepo: true,
 	},
