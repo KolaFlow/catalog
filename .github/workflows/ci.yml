@@ -49,18 +49,15 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: ./.github/actions/setup-cached-go
-      - name: govulncheck 依赖漏洞扫描
-        run: go run golang.org/x/vuln/cmd/govulncheck@latest ./...
+      - name: govulncheck 依赖漏洞扫描（锁定版本）
+        run: go tool -modfile=tools/go.mod govulncheck ./...
+      - name: actionlint 工作流语法校验（锁定版本）
+        run: go tool -modfile=tools/go.mod actionlint
       - name: golangci-lint 静态检查
-        run: go run github.com/golangci/golangci-lint/v2/cmd/golangci-lint@latest run ./...
-      - name: actionlint 工作流语法校验
-        run: go run github.com/rhysd/actionlint/cmd/actionlint@latest
+        uses: golangci/golangci-lint-action@7ea8a6a1a5d2fe712d3dd4b2c555144a110eb5b6 # v10.0.0
+        with:
+          version: v2
       - name: zizmor 工作流安全审计
-        run: |
-          if command -v uvx >/dev/null 2>&1; then
-            uvx zizmor .github/workflows
-          elif command -v pip3 >/dev/null 2>&1; then
-            pip3 install --quiet zizmor && zizmor .github/workflows
-          else
-            echo "::warning::zizmor runner not preinstalled; skipping"
-          fi
+        uses: zizmorcore/zizmor-action@1e39f8d373aa54ec2f761ee0c382a90848d21b38 # v0.10.0
+        with:
+          inputs: .github/workflows

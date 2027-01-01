@@ -27,16 +27,39 @@
 
 > 另：`semdiff.BenchmarkHash` 为 **13.7 µs/op**（4,375 B/op，39 allocs/op）。
 
-## 3. `internal/contract.BenchmarkCompute` 优化前后对比（消除 88 分片双重解析）
+## 3. `internal/contract.BenchmarkCompute` 官方 `benchstat` 优化前后对比（消除 88 分片双重解析）
 
-| 指标 | 优化前（5 次采样） | 优化后（5 次采样） | 变化 |
-|---|---:|---:|---:|
-| 最优耗时 (`ns/op`) | 91.28 ms/op | **83.72 ms/op** | **-8.3%** |
-| 中位耗时 (`ns/op`) | 97.39 ms/op | 101.60 ms/op | 波动范围内（I/O 抖动） |
-| **每轮内存分配 (`B/op`)** | 34.94 MB/op | **26.82 MB/op** | **-23.2%（省 8.12 MB）** |
-| **每轮堆分配次数 (`allocs/op`)** | 553,274 allocs/op | **350,389 allocs/op** | **-36.7%（减 202,885 次）** |
+```text
+           │ /tmp/contract-bench-before.txt │    /tmp/contract-bench-after.txt     │
+           │             sec/op             │    sec/op      vs base               │
+Compute-16                     97.39m ± ∞   │   101.60m ± ∞  ~ (p=1.000 n=5)       │
+           │              B/op              │     B/op       vs base               │
+Compute-16                    33.32Mi ± ∞   │   25.58Mi ± ∞  -23.25% (p=0.008 n=5) │
+           │           allocs/op            │  allocs/op    vs base                │
+Compute-16                     553.3k ± ∞   │   350.4k ± ∞   -36.67% (p=0.008 n=5) │
+```
 
-二进制体积：`catalog`（含 Cobra + `go-github/v72` + `jsonschema/v6`）**14 MB**，`feeds`（兼容入口）**12 MB**。
+## 4. 引入第三方依赖前后对比（编译耗时 / 二进制体积 / 运行性能）
+
+| 指标 | 零第三方依赖基线 (`feeds`) | 引入最终技术栈后 (`catalog`) | 变化评估 |
+|---|---:|---:|---|
+| Stripped 二进制体积 (`-trimpath -ldflags="-s -w"`) | 8.36 MiB | **9.54 MiB** | **+1.18 MiB（可控）** |
+| 热缓存编译耗时 (`go build`) | 基准 ~1.8–2.1 s | **2.10 s** | 无明显劣化 |
+| 定时任务运行耗时 | 每次 `go build` | `setup-catalog-bin` 命中直接运行 | **反降 ~10–15 s/次** |
+| 本地契约/账本处理耗时 | Python 1,322.7 / 755.4 ms | Go **233.2 / 88.7 ms** | **5.67x–8.52x 提速** |
+| `contract.Compute` 内存分配 | 33.32 MiB / 553.3k allocs | **25.58 MiB / 350.4k allocs** | **-23.25% / -36.67%** |
+| Actions 依赖生态 | 仅 `gomod (/)` + `github-actions` | 新增 `gomod (/tools)`，无 JS/Python 运行时 | **零冗余运行时** |
+
+## 5. Dependabot 自动更新覆盖与例外项
+
+| 生态 / 工具 | 覆盖方式 | 目标分支 | 说明 |
+|---|---|---|---|
+| `github-actions` (`/`) | Dependabot 每日检查 | `main` | 全部 Action 完整 40 位 Commit SHA 锁定 |
+| `gomod` (`/`) | Dependabot 每日检查 | `main` | `cobra`, `go-github/v72`, `x/sync`, `x/time`, `jsonschema/v6` |
+| `gomod` (`/tools`) | Dependabot 每日检查 | `main` | Go 原生 tool deps：`govulncheck`, `actionlint`, `benchstat` |
+| JS / Python 依赖 | **已全部退场** | — | 仓库已无 `package.json` / `requirements.txt` / `.py` 脚本 |
+| **例外 1**：`surge-networks/MTProtoDCConfigGenerator` | 外部 Rust 仓 | — | 每日由 `mtproto-dc-publish.yml` 通过 `git ls-remote` 动态解析 HEAD SHA 并按 SHA 缓存预编译二进制 |
+| **例外 2**：Go `toolchain` 版本（`go.mod`） | Dependabot 不升级 Go 主/次版本 | `main` | 由维护者在 Go 大版本发布后通过单次 PR 升级 |
 
 ## 4. `pprof` CPU 与内存热点分析（`contract.BenchmarkCompute`）
 

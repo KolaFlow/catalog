@@ -1,12 +1,15 @@
 version: 2
 
-# Dependabot 积极更新配置：
-# - 覆盖仓库全部依赖生态（github-actions + gomod）
-# - 每日检查最新稳定版本（Asia/Shanghai），无冷却等待，第一时间开 PR
-# - 按 patch+minor / major / security 分组，减少 PR 碎片化
+# Dependabot 依赖自动更新配置：
+# - 覆盖全部实际依赖生态：github-actions (/)、gomod (/) 与 Go 工具模块 gomod (/tools)
+# - 已无 JS/Python 运行时脚本，故不包含 npm/pnpm/pip 生态
+# - 所有生态显式锁定 target-branch: "main"，严禁污染 data 分支
+# - 每日检查最新稳定版本（Asia/Shanghai），按 patch+minor / major / security 分组
+
 updates:
   - package-ecosystem: "github-actions"
     directory: "/"
+    target-branch: "main"
     schedule:
       interval: "daily"
       time: "09:00"
@@ -39,6 +42,7 @@ updates:
 
   - package-ecosystem: "gomod"
     directory: "/"
+    target-branch: "main"
     schedule:
       interval: "daily"
       time: "09:30"
@@ -66,6 +70,41 @@ updates:
         update-types:
           - "major"
       gomod-security:
+        applies-to: security-updates
+        patterns:
+          - "*"
+
+  - package-ecosystem: "gomod"
+    directory: "/tools"
+    target-branch: "main"
+    schedule:
+      interval: "daily"
+      time: "09:45"
+      timezone: "Asia/Shanghai"
+    open-pull-requests-limit: 10
+    rebase-strategy: "auto"
+    allow:
+      - dependency-type: "all"
+    commit-message:
+      prefix: "chore(tools)"
+    labels:
+      - "dependencies"
+      - "ci"
+    groups:
+      tools-patch-minor:
+        applies-to: version-updates
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
+      tools-major:
+        applies-to: version-updates
+        patterns:
+          - "*"
+        update-types:
+          - "major"
+      tools-security:
         applies-to: security-updates
         patterns:
           - "*"

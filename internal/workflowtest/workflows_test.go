@@ -3,8 +3,14 @@ package workflowtest
 import (
 	"os"
 	"path/filepath"
+	"regexp"
 	"strings"
 	"testing"
+)
+
+var (
+	externalUsesRe = regexp.MustCompile(`uses:\s*([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)@([^\s#]+)`)
+	fullSHARe      = regexp.MustCompile(`^[0-9a-f]{40}$`)
 )
 
 func TestWorkflowsArePureGoAndTargetDataBranch(t *testing.T) {
@@ -36,6 +42,17 @@ func TestWorkflowsArePureGoAndTargetDataBranch(t *testing.T) {
 		if strings.Contains(content, "python3") || strings.Contains(content, "scripts/") && strings.Contains(content, ".py") {
 			t.Errorf("workflow %s still references python3 or scripts/*.py", e.Name())
 		}
+		// Zero unpinned @latest references.
+		if strings.Contains(content, "@latest") {
+			t.Errorf("workflow %s contains unpinned @latest tool reference", e.Name())
+		}
+		// All external Actions must be pinned by full 40-char commit SHA.
+		for _, m := range externalUsesRe.FindAllStringSubmatch(content, -1) {
+			action, ref := m[1], m[2]
+			if !fullSHARe.MatchString(ref) {
+				t.Errorf("workflow %s uses %s@%s which is not a full 40-char commit SHA", e.Name(), action, ref)
+			}
+		}
 
 		if dataWorkflows[e.Name()] {
 			// Zero pushes to main.
@@ -52,6 +69,10 @@ func TestWorkflowsArePureGoAndTargetDataBranch(t *testing.T) {
 			if !strings.Contains(content, "--bootstrap-orphan=true") {
 				t.Errorf("data workflow %s must pass --bootstrap-orphan=true", e.Name())
 			}
+			// Must reuse cached prebuilt binary.
+			if !strings.Contains(content, "./.github/actions/setup-catalog-bin") {
+				t.Errorf("data workflow %s must reuse ./.github/actions/setup-catalog-bin", e.Name())
+			}
 		}
 	}
 
@@ -61,7 +82,7 @@ func TestWorkflowsArePureGoAndTargetDataBranch(t *testing.T) {
 		"link-check.yml":         {"--semantic-skip=true"},
 		"ruleset-health.yml":     {"--semantic-skip=true", "--prev-out", "--workers 8"},
 		"mtproto-dc-publish.yml": {"dc-meta", "--prev", "mtdc-bin-"},
-		"ci.yml":                 {"go vet ./...", "go test -race -count=1 ./..."},
+		"ci.yml":                 {"go vet ./...", "go test -race -count=1 ./...", "go tool -modfile=tools/go.mod govulncheck", "go tool -modfile=tools/go.mod actionlint"},
 	}
 	for name, mustHave := range checks {
 		raw, err := os.ReadFile(filepath.Join(wfDir, name))
@@ -74,5 +95,18 @@ func TestWorkflowsArePureGoAndTargetDataBranch(t *testing.T) {
 				t.Errorf("workflow %s missing expected P0/perf token %q", name, tok)
 			}
 		}
+	}
+
+	// Verify Dependabot stays strictly on main and covers /tools.
+	depRaw, err := os.ReadFile(filepath.Join("..", "..", ".github", "dependabot.yml"))
+	if err != nil {
+		t.Fatalf("read dependabot.yml: %v", err)
+	}
+	dep := string(depRaw)
+	if strings.Count(dep, `target-branch: "main"`) < 3 {
+		t.Errorf("dependabot.yml must explicitly pin target-branch: \"main\" for all 3 ecosystems")
+	}
+	if !strings.Contains(dep, `directory: "/tools"`) {
+		t.Errorf("dependabot.yml must cover /tools Go native tool module")
 	}
 }
