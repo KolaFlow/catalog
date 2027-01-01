@@ -97,7 +97,8 @@ func TestWorkflowsArePureGoAndTargetDataBranch(t *testing.T) {
 		}
 	}
 
-	// Verify Dependabot stays strictly on main and covers /tools.
+	// Verify Dependabot stays strictly on main, uses weekly cadence,
+	// caps open PRs at 3, keeps major updates ungrouped, and covers /tools.
 	depRaw, err := os.ReadFile(filepath.Join("..", "..", ".github", "dependabot.yml"))
 	if err != nil {
 		t.Fatalf("read dependabot.yml: %v", err)
@@ -106,7 +107,30 @@ func TestWorkflowsArePureGoAndTargetDataBranch(t *testing.T) {
 	if strings.Count(dep, `target-branch: "main"`) < 3 {
 		t.Errorf("dependabot.yml must explicitly pin target-branch: \"main\" for all 3 ecosystems")
 	}
+	if strings.Count(dep, `interval: "weekly"`) < 3 {
+		t.Errorf("dependabot.yml must use weekly interval for all 3 ecosystems")
+	}
+	if strings.Count(dep, "open-pull-requests-limit: 3") < 3 {
+		t.Errorf("dependabot.yml must cap open-pull-requests-limit at 3 for all 3 ecosystems")
+	}
 	if !strings.Contains(dep, `directory: "/tools"`) {
 		t.Errorf("dependabot.yml must cover /tools Go native tool module")
+	}
+	for _, forbidden := range []string{"actions-major:", "gomod-major:", "tools-major:"} {
+		if strings.Contains(dep, forbidden) {
+			t.Errorf("dependabot.yml must keep major updates independent (found %s)", forbidden)
+		}
+	}
+
+	// Ensure dependency updates cannot trigger catalog-sync data publishing or cross-repo dispatch.
+	syncRaw, err := os.ReadFile(filepath.Join(wfDir, "catalog-sync.yml"))
+	if err != nil {
+		t.Fatalf("read catalog-sync.yml: %v", err)
+	}
+	syncWF := string(syncRaw)
+	for _, forbiddenPath := range []string{"go.mod", "go.sum", "tools/", ".github/"} {
+		if strings.Contains(syncWF, "- "+forbiddenPath) || strings.Contains(syncWF, " "+forbiddenPath) {
+			t.Errorf("catalog-sync.yml must not trigger on dependency/tool path %q", forbiddenPath)
+		}
 	}
 }

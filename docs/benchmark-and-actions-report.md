@@ -52,14 +52,16 @@ Compute-16                     553.3k ± ∞   │   350.4k ± ∞   -36.67% (p=
 
 ## 5. Dependabot 自动更新覆盖与例外项
 
-| 生态 / 工具 | 覆盖方式 | 目标分支 | 说明 |
-|---|---|---|---|
-| `github-actions` (`/`) | Dependabot 每日检查 | `main` | 全部 Action 完整 40 位 Commit SHA 锁定 |
-| `gomod` (`/`) | Dependabot 每日检查 | `main` | `cobra`, `go-github/v72`, `x/sync`, `x/time`, `jsonschema/v6` |
-| `gomod` (`/tools`) | Dependabot 每日检查 | `main` | Go 原生 tool deps：`govulncheck`, `actionlint`, `benchstat` |
-| JS / Python 依赖 | **已全部退场** | — | 仓库已无 `package.json` / `requirements.txt` / `.py` 脚本 |
-| **例外 1**：`surge-networks/MTProtoDCConfigGenerator` | 外部 Rust 仓 | — | 每日由 `mtproto-dc-publish.yml` 通过 `git ls-remote` 动态解析 HEAD SHA 并按 SHA 缓存预编译二进制 |
-| **例外 2**：Go `toolchain` 版本（`go.mod`） | Dependabot 不升级 Go 主/次版本 | `main` | 由维护者在 Go 大版本发布后通过单次 PR 升级 |
+| 生态 / 工具 | 检查周期与分组 | 并发上限 | 目标分支 | 说明 |
+|---|---|---|---|---|
+| `github-actions` (`/`) | 每周一 09:00 · Minor/Patch 分组 | 3 PR | `main` | Major 独立 PR；安全更新即时触发；全部 40 位 Commit SHA 锁定 |
+| `gomod` (`/`) | 每周一 09:15 · Minor/Patch 分组 | 3 PR | `main` | Go 运行时依赖（`cobra`, `go-github/v72`, `x/sync`, `x/time`, `jsonschema/v6`）；Major 独立 PR；安全更新即时触发 |
+| `gomod` (`/tools`) | 每周一 09:30 · Minor/Patch 分组 | 3 PR | `main` | 隔离开发工具（`govulncheck`, `actionlint`, `benchstat`）；Major 独立 PR；安全更新即时触发 |
+| JS / Python 依赖 | **已全部退场** | — | — | 仓库已无 `package.json` / `requirements.txt` / `.py` 脚本；不引入 Renovate |
+| **例外 1**：`surge-networks/MTProtoDCConfigGenerator` | 外部 Rust 仓 | — | — | 每日由 `mtproto-dc-publish.yml` 通过 `git ls-remote` 动态解析 HEAD SHA 并按 SHA 缓存预编译二进制 |
+| **例外 2**：Go `toolchain` 版本（`go.mod`） | Dependabot 不升级 Go 主/次版本 | — | `main` | 由维护者在 Go 大版本发布后通过单次 PR 升级 |
+
+> `catalog-sync.yml` 的 `paths:` 不包含 `go.mod`、`go.sum`、`tools/` 或 `.github/`，因此 Dependabot 依赖更新不会触发无关数据同步、`data` 分支发布或跨仓部署。
 
 ## 4. `pprof` CPU 与内存热点分析（`contract.BenchmarkCompute`）
 
