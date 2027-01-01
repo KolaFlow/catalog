@@ -1,0 +1,6 @@
+{"fields":["id","sourceId","sourceModuleId","sourceType","sourceName","name","description","author","maintainer","categoryId","rawCategory","tags","sourceUrl","canonicalUrl","rawUrl","avatarOwner","version","updatedAt","sourceCommittedAt","blobSha","fetchedAt","platforms","requirements","capabilities","riskFlags","status","reviewStatus"]
+,"rows":[
+["biliverse-redirect:modules--bilibili.redirect.v2.beta","biliverse-redirect","modules--bilibili.redirect.v2.beta","third_party","BiliUniverse · Redirect","📺 BiliBili: 🔀 Redirect β","(BETA)\\n哔哩哔哩：重定向（自定义 CDN）","VirgilClyne","Biliverse","enhance","📺 Biliverse",[],"https://github.com/Biliverse/Redirect","https://github.com/Biliverse/Redirect/blob/main/modules/BiliBili.Redirect.V2.beta.sgmodule","https://raw.githubusercontent.com/Biliverse/Redirect/main/modules/BiliBili.Redirect.V2.beta.sgmodule","Biliverse","","","","6b4a628d3e54232fb1b716478eddd997c2b95e2b","2027-01-01T15:16:06Z",["Surge iOS","Surge macOS"],["需要开启 MITM 并信任 Surge CA","包含脚本执行"],["MITM","Script","可配参数"],["mitm_decrypt","remote_script","external_source"],"active","approved"]
+
+],"sourceId":"biliverse-redirect"
+,"v":1}

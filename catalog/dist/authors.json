@@ -63,7 +63,10 @@
       "homepage": "https://github.com/Biliverse/ADBlock",
       "sources": [
         "biliverse-adblock",
-        "biliverse-global"
+        "biliverse-enhanced",
+        "biliverse-global",
+        "biliverse-redirect",
+        "biliverse-roaming"
       ]
     },
     "bit-kitchen": {
@@ -153,6 +156,7 @@
       "avatar": "https://avatars.githubusercontent.com/u/100578089?v=4",
       "homepage": "https://github.com/DualSubs/Universal",
       "sources": [
+        "dualsubs-addon",
         "dualsubs-netflix",
         "dualsubs-spotify",
         "dualsubs-universal",
@@ -222,13 +226,26 @@
         "gys619"
       ]
     },
+    "hellow2026": {
+      "github": "Hellow2026",
+      "displayName": "ＭＲ．ＴＡＸＩ",
+      "avatar": "https://avatars.githubusercontent.com/u/39685199?v=4",
+      "homepage": "https://github.com/Hellow2026/Network",
+      "sources": [
+        "hellow2026-network"
+      ]
+    },
     "hey-sayiwanna": {
       "github": "Hey-sayiwanna",
       "displayName": "Hey-sayiwanna",
       "avatar": "https://avatars.githubusercontent.com/u/188036649?v=4",
       "homepage": "https://hey-sayiwanna.github.io/Surge-Modules/",
       "sources": [
-        "hey-sayiwanna"
+        "hey-sayiwanna",
+        "hey-sayiwanna-bilibili-adblock",
+        "hey-sayiwanna-tencentsports",
+        "hey-sayiwanna-youtube-bilingual",
+        "hey-sayiwanna-youtube-chipbar"
       ]
     },
     "ibl3nd": {
@@ -255,7 +272,8 @@
       "avatar": "https://avatars.githubusercontent.com/u/354704145?v=4",
       "homepage": "https://github.com/Kianuni/AppleFlow",
       "sources": [
-        "kianuni-appleflow"
+        "kianuni-appleflow",
+        "kianuni-wqguard"
       ]
     },
     "kokoryh": {
@@ -359,7 +377,17 @@
       "avatar": "https://avatars.githubusercontent.com/u/3013056?v=4",
       "homepage": "https://github.com/nuvora-f44c84/surge-modules",
       "sources": [
-        "nuvora-f44c84"
+        "nuvora-f44c84",
+        "nuvora-f44c84-yingyuan"
+      ]
+    },
+    "oriong-hub": {
+      "github": "OrionG-hub",
+      "displayName": "Orion",
+      "avatar": "https://avatars.githubusercontent.com/u/182080240?v=4",
+      "homepage": "https://github.com/OrionG-hub/Script-Lib",
+      "sources": [
+        "oriong-hub-script-lib"
       ]
     },
     "ouyubaixibao": {
@@ -387,6 +415,15 @@
       "homepage": "https://github.com/Rabbit-Spec/Surge",
       "sources": [
         "rabbit-spec"
+      ]
+    },
+    "sanqi37777": {
+      "github": "sanqi37777",
+      "displayName": "sanqi37777",
+      "avatar": "https://avatars.githubusercontent.com/u/154667654?v=4",
+      "homepage": "https://github.com/sanqi37777/Surge-Modules",
+      "sources": [
+        "sanqi37777-surge-modules"
       ]
     },
     "script-hub-org": {
@@ -458,6 +495,7 @@
       "avatar": "https://avatars.githubusercontent.com/u/1237716?v=4",
       "homepage": "https://github.com/turing1988/GroupIP",
       "sources": [
+        "turing1988-files",
         "turing1988-groupip"
       ]
     },
@@ -510,6 +548,7 @@
         "xingjiu29-btg-homeinns",
         "xingjiu29-burgerking",
         "xingjiu29-cainiao",
+        "xingjiu29-car-inc",
         "xingjiu29-chagee",
         "xingjiu29-dianping",
         "xingjiu29-freshippo",
@@ -523,6 +562,7 @@
         "xingjiu29-pizzahut",
         "xingjiu29-rt-mart",
         "xingjiu29-taobao",
+        "xingjiu29-xiaoxiang-supermarket",
         "xingjiu29-youku",
         "xingjiu29-zhihu"
       ]

@@ -1,7 +1,10 @@
 {
   "fallbackSources": [],
   "generatedAt": "2027-01-01T12:34:30Z",
-  "isolatedSources": [],
+  "isolatedSources": [
+    "hellow2026-network",
+    "oriong-hub-script-lib"
+  ],
   "quality": {
     "authorCoveragePct": 100,
     "committedAtCoveragePct": 100,
@@ -15,7 +18,7 @@
     "withVersion": 131
   },
   "schemaVersion": 1,
-  "snapshotVersion": "snap-c57c1fb1982e",
+  "snapshotVersion": "snap-9b55691197e8",
   "sourceHealth": {
     "52lxcloud-scriptkit": {
       "lastCheckedAt": "2027-01-01T12:34:30Z",
@@ -981,6 +984,100 @@
         "branch": "master",
         "defaultBranch": "master"
       }
+    },
+    "biliverse-enhanced": {
+      "lastCheckedAt": "2027-01-01T15:16:06Z",
+      "lastSuccessAt": "2027-01-01T15:16:06Z",
+      "sourceHead": "27dada480261e9857cdb7b95049f5fef8dcc1595",
+      "status": "ok"
+    },
+    "biliverse-redirect": {
+      "lastCheckedAt": "2027-01-01T15:16:06Z",
+      "lastSuccessAt": "2027-01-01T15:16:06Z",
+      "sourceHead": "a4c32dd3de1a4323b8c3b569630565d378da0cda",
+      "status": "ok"
+    },
+    "biliverse-roaming": {
+      "lastCheckedAt": "2027-01-01T15:16:06Z",
+      "lastSuccessAt": "2027-01-01T15:16:06Z",
+      "sourceHead": "71af46fb354f3ea2ff2aa00981ae3a9489f5cffd",
+      "status": "ok"
+    },
+    "dualsubs-addon": {
+      "lastCheckedAt": "2027-01-01T15:16:06Z",
+      "lastSuccessAt": "2027-01-01T15:16:06Z",
+      "sourceHead": "110486d9d43db732d780b7265a7a61d208a97cc4",
+      "status": "ok"
+    },
+    "hellow2026-network": {
+      "lastCheckedAt": "2027-01-01T15:16:06Z",
+      "reason": "HTTP 403 from https://api.github.com/repos/Hellow2026/Network/git/trees/main?recursive=1",
+      "status": "isolated"
+    },
+    "hey-sayiwanna-bilibili-adblock": {
+      "lastCheckedAt": "2027-01-01T15:16:06Z",
+      "lastSuccessAt": "2027-01-01T15:16:06Z",
+      "sourceHead": "d3169cbb3ecbccd4976d51023e52e4bbb2bdc2ef",
+      "status": "ok"
+    },
+    "hey-sayiwanna-tencentsports": {
+      "lastCheckedAt": "2027-01-01T15:16:06Z",
+      "lastSuccessAt": "2027-01-01T15:16:06Z",
+      "sourceHead": "aebc562942a9294683f794e382eebf488e5a0fcc",
+      "status": "ok"
+    },
+    "hey-sayiwanna-youtube-bilingual": {
+      "lastCheckedAt": "2027-01-01T15:16:06Z",
+      "lastSuccessAt": "2027-01-01T15:16:06Z",
+      "sourceHead": "0ab79b6d7976a1af8aa6cc5c6b46eb945622a4ab",
+      "status": "ok"
+    },
+    "hey-sayiwanna-youtube-chipbar": {
+      "lastCheckedAt": "2027-01-01T15:16:06Z",
+      "lastSuccessAt": "2027-01-01T15:16:06Z",
+      "sourceHead": "ad2a079de939f6587de0ac85caea8d7be2696205",
+      "status": "ok"
+    },
+    "kianuni-wqguard": {
+      "lastCheckedAt": "2027-01-01T15:16:06Z",
+      "lastSuccessAt": "2027-01-01T15:16:06Z",
+      "sourceHead": "1175fe98aeabd0e7f45fdab6e0e697b4f1044ba7",
+      "status": "ok"
+    },
+    "nuvora-f44c84-yingyuan": {
+      "lastCheckedAt": "2027-01-01T15:16:06Z",
+      "lastSuccessAt": "2027-01-01T15:16:06Z",
+      "sourceHead": "a939bdb4b992332325486bcb19fa7b3aec3a6ce2",
+      "status": "ok"
+    },
+    "oriong-hub-script-lib": {
+      "lastCheckedAt": "2027-01-01T15:16:06Z",
+      "reason": "HTTP 403 from https://api.github.com/repos/OrionG-hub/Script-Lib/git/trees/master?recursive=1",
+      "status": "isolated"
+    },
+    "sanqi37777-surge-modules": {
+      "lastCheckedAt": "2027-01-01T15:16:06Z",
+      "lastSuccessAt": "2027-01-01T15:16:06Z",
+      "sourceHead": "a84fdb24fdfb4d8fddae982b7bd4c527bff3a4bd",
+      "status": "ok"
+    },
+    "turing1988-files": {
+      "lastCheckedAt": "2027-01-01T15:16:06Z",
+      "lastSuccessAt": "2027-01-01T15:16:06Z",
+      "sourceHead": "9e4b454668ae68e5b3fd370569f247333d445056",
+      "status": "ok"
+    },
+    "xingjiu29-car-inc": {
+      "lastCheckedAt": "2027-01-01T15:16:06Z",
+      "lastSuccessAt": "2027-01-01T15:16:06Z",
+      "sourceHead": "9cc26a92ccad347eea467f87e269045689cae41f",
+      "status": "ok"
+    },
+    "xingjiu29-xiaoxiang-supermarket": {
+      "lastCheckedAt": "2027-01-01T15:16:06Z",
+      "lastSuccessAt": "2027-01-01T15:16:06Z",
+      "sourceHead": "d1f5380d5e630d3c3c67a8db4ac2b013dc1a2fcf",
+      "status": "ok"
     }
   },
   "totalModules": 1787,

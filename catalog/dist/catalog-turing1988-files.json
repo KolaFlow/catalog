@@ -1,0 +1,8 @@
+{"fields":["id","sourceId","sourceModuleId","sourceType","sourceName","name","description","author","maintainer","categoryId","rawCategory","tags","sourceUrl","canonicalUrl","rawUrl","avatarOwner","version","updatedAt","sourceCommittedAt","blobSha","fetchedAt","platforms","requirements","capabilities","riskFlags","status","reviewStatus"]
+,"rows":[
+["turing1988-files:override--loopback_device","turing1988-files","override--loopback_device","third_party","turing1988 · files","Local Device Loopback","Reflect 10.7.0.1 back to this device for on-device developer tools.","turing1988","turing1988","uncategorized","",[],"https://github.com/turing1988/files","https://github.com/turing1988/files/blob/main/override/loopback_device.sgmodule","https://raw.githubusercontent.com/turing1988/files/main/override/loopback_device.sgmodule","turing1988","","","","7894b8b635082d514976fb7a6ad55b3107a8d0b2","2027-01-01T15:16:06Z",["Surge iOS","Surge macOS"],[],[],["external_source"],"active","approved"]
+,
+["turing1988-files:surge--applepcc","turing1988-files","surge--applepcc","third_party","turing1988 · files","Apple Intelligence 与 PCC 分流","将 Apple 智能、PCC、ChatGPT 扩展中继及相关服务交给指定策略。包含地区检测和 iCloud 专用代理域名，可能影响地图及其他 iCloud 服务。","turing1988","turing1988","network","网络分流",[],"https://github.com/turing1988/files","https://github.com/turing1988/files/blob/main/Surge/ApplePCC.sgmodule","https://raw.githubusercontent.com/turing1988/files/main/Surge/ApplePCC.sgmodule","turing1988","","","","1a89cc1d7bfdf318b28b986b85757958d1709abc","2027-01-01T15:16:06Z",["Surge iOS","Surge macOS"],[],["Rule","可配参数"],["external_source"],"active","approved"]
+
+],"sourceId":"turing1988-files"
+,"v":1}

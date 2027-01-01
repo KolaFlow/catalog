@@ -5,42 +5,48 @@
       "icon": "shield-lock",
       "id": "adblock",
       "label": "广告拦截",
-      "order": 1
+      "order": 1,
+      "count": 980
     },
     {
       "description": "精简页面元素、弹窗、红点与非广告干扰项",
       "icon": "sparkles",
       "id": "purify",
       "label": "界面净化",
-      "order": 2
+      "order": 2,
+      "count": 9
     },
     {
       "description": "代理、规则分流、连通性优化与网络诊断",
       "icon": "wifi",
       "id": "network",
       "label": "网络优化",
-      "order": 3
+      "order": 3,
+      "count": 158
     },
     {
       "description": "反追踪、HTTPDNS 拦截与隐私防护",
       "icon": "eye-off",
       "id": "privacy",
       "label": "隐私保护",
-      "order": 4
+      "order": 4,
+      "count": 8
     },
     {
       "description": "流媒体增强、脚本扩展、签到、解锁与字幕翻译",
       "icon": "bolt",
       "id": "enhance",
       "label": "功能增强",
-      "order": 5
+      "order": 5,
+      "count": 382
     },
     {
       "description": "流量/余额/状态面板、运维与日常辅助工具",
       "icon": "chart-bar",
       "id": "utility",
       "label": "工具辅助",
-      "order": 6
+      "order": 6,
+      "count": 294
     }
   ],
   "generatedAt": "2027-01-01T12:34:30Z",
@@ -137,304 +143,14 @@
   "schemaVersion": 1,
   "shards": [
     {
-      "bytes": 523754,
-      "count": 699,
-      "fallbackUsed": false,
-      "file": "catalog-fmz200-p1.json",
-      "name": "fmz200",
-      "part": 1,
-      "sha256": "59f2569c30b964ab29e7d9abe57f1410cf3f5ce4ba9f8a5ea118a52fe7ad70ee",
-      "sourceId": "fmz200",
-      "sourceRef": "20ffaf000b6b452db93423a4ae25b9aea929d5d5",
-      "sourceType": "third_party",
-      "totalParts": 2
-    },
-    {
-      "bytes": 22335,
-      "count": 29,
-      "fallbackUsed": false,
-      "file": "catalog-fmz200-p2.json",
-      "name": "fmz200",
-      "part": 2,
-      "sha256": "af4c84d6a4e082629ce142d0d64bbb1dda74aa82eac6385c872c5ac705957a8a",
-      "sourceId": "fmz200",
-      "sourceRef": "20ffaf000b6b452db93423a4ae25b9aea929d5d5",
-      "sourceType": "third_party",
-      "totalParts": 2
-    },
-    {
-      "bytes": 10172,
-      "count": 14,
-      "fallbackUsed": false,
-      "file": "catalog-app2smile.json",
-      "name": "app2smile",
-      "sha256": "cc763fceafad849b5380fcde48b936f69704b46c50fbe7e5d25612f700391188",
-      "sourceId": "app2smile",
-      "sourceRef": "df6366a7024e0b3f0aa3510c5b791eea6f3cba89",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 14337,
-      "count": 19,
-      "fallbackUsed": false,
-      "file": "catalog-virgilclyne.json",
-      "name": "VirgilClyne",
-      "sha256": "48a8a76925a84d836672883d92f6bde5cab2313f11be85b385bac34286b3868e",
-      "sourceId": "virgilclyne",
-      "sourceRef": "b4aa767bcbc4d39bea5b549a3277a00517891d1e",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 1359,
-      "count": 1,
-      "fallbackUsed": false,
-      "file": "catalog-nsringo-weatherkit.json",
-      "name": "NSRingo · WeatherKit",
-      "sha256": "54b1ce32833c1677e0617052a4feace358483dd956095633acac254f39a927f3",
-      "sourceId": "nsringo-weatherkit",
-      "sourceRef": "f0bd44f889aa0bce43b6f39f73446bd0f1781bba",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 1884,
-      "count": 2,
-      "fallbackUsed": false,
-      "file": "catalog-nsringo-tvkit.json",
-      "name": "NSRingo · TVKit",
-      "sha256": "758f9b6c401710ceb51434d711deaaf77fe8895d0341a6727e843d9f4fe5e25b",
-      "sourceId": "nsringo-tvkit",
-      "sourceRef": "v4.0.1",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 13629,
-      "count": 16,
-      "fallbackUsed": false,
-      "file": "catalog-nsringo-siri.json",
-      "name": "NSRingo · Siri",
-      "sha256": "7b1758ea5b3c0bfa368a5cc2fdf3c72c654a36f93cbab3b57ac89904a4369721",
-      "sourceId": "nsringo-siri",
-      "sourceRef": "4319874e8f09f3956905ce6bc88c92c8ff89d8ea",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 5686,
+      "bytes": 4702,
       "count": 6,
       "fallbackUsed": false,
-      "file": "catalog-dualsubs-universal.json",
-      "name": "DualSubs · Universal",
-      "sha256": "4d8e755873f8abed7a2f4015a545e11af6d468eede4a9bdf887c027038af0e11",
-      "sourceId": "dualsubs-universal",
-      "sourceRef": "4c51b939857ba866253fa9f9a538e3b4af699992",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 1133,
-      "count": 1,
-      "fallbackUsed": false,
-      "file": "catalog-dualsubs-youtube.json",
-      "name": "DualSubs · YouTube",
-      "sha256": "72ea7df391001963e8248ca06c63511e4ca0131f4f8c45366701c45ae4ce7b55",
-      "sourceId": "dualsubs-youtube",
-      "sourceRef": "037dce00e0082012df49f89840f9d64feaae38d9",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 2036,
-      "count": 2,
-      "fallbackUsed": false,
-      "file": "catalog-dualsubs-spotify.json",
-      "name": "DualSubs · Spotify",
-      "sha256": "71ee3154c86f18fdfafa51510fb9a528814fd30a3c680eea25771e73fb4cf7d2",
-      "sourceId": "dualsubs-spotify",
-      "sourceRef": "aff5eb7d29f6dbef53fa03f4fcd68aedbf04c8ab",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 3555,
-      "count": 4,
-      "fallbackUsed": false,
-      "file": "catalog-dualsubs-netflix.json",
-      "name": "DualSubs · Netflix",
-      "sha256": "31d380fbd0059284a66c2e86e8c1ddb42545774e3bd21b91cb0087d9701327a0",
-      "sourceId": "dualsubs-netflix",
-      "sourceRef": "789e861e2b51bbfe1fd50b983afd0611674df36f",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 30215,
-      "count": 39,
-      "fallbackUsed": false,
-      "file": "catalog-rabbit-spec.json",
-      "name": "Rabbit-Spec",
-      "sha256": "a6321b63628b3c4e1663f6be1ec7adb101c3d4aadf350d965415edb07cc00b27",
-      "sourceId": "rabbit-spec",
-      "sourceRef": "1497639cf23b1c4ab050561b717883bace9dce5b",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 12950,
-      "count": 13,
-      "fallbackUsed": false,
-      "file": "catalog-hey-sayiwanna.json",
-      "name": "Hey-sayiwanna",
-      "sha256": "45d2f00086cb63e35de164dc6e44205b1df43ce3a048c967b3c65c6fe747fcf2",
-      "sourceId": "hey-sayiwanna",
-      "sourceRef": "489efdace0fffb3a35f576d5ab91b9e4c08d1f59",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 64516,
-      "count": 89,
-      "fallbackUsed": false,
-      "file": "catalog-blackspacee.json",
-      "name": "BlackSpacee",
-      "sha256": "7115fba6d0161982fa3e3ffa491f16bc4c3e3714a40bac36282ade95da2d7753",
-      "sourceId": "blackspacee",
-      "sourceRef": "aa4898d8eeed1cd0ffaa4187e61d18227886665d",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 32271,
-      "count": 45,
-      "fallbackUsed": false,
-      "file": "catalog-zqzess.json",
-      "name": "zqzess",
-      "sha256": "f0e73c6213336fbe49c0cbe62ceb40488743a815efc4abafa8bb50e85ca149b8",
-      "sourceId": "zqzess",
-      "sourceRef": "97d9aa430ccd8e2c012ad2f12119b61d4afff72a",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 20106,
-      "count": 26,
-      "fallbackUsed": false,
-      "file": "catalog-ty7817.json",
-      "name": "ty7817",
-      "sha256": "b5d00b69479d99fb055e8f93963c2835a194603e1ceb8f0a705ec905551260a1",
-      "sourceId": "ty7817",
-      "sourceRef": "5101a3759bfa9aae2dbdc8b3b107ff5d6cad3054",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 4080,
-      "count": 4,
-      "fallbackUsed": false,
-      "file": "catalog-sub-store.json",
-      "name": "Sub-Store",
-      "sha256": "04e6f09b0f7877ac814f876661558311976615f0e7c103c3321366ee842ddff5",
-      "sourceId": "sub-store",
-      "sourceRef": "4e08f54f24795c2a9ac427ebb2da5f33837754ff",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 7345,
-      "count": 10,
-      "fallbackUsed": false,
-      "file": "catalog-chavyleung-scripts.json",
-      "name": "chavyleung · BoxJs",
-      "sha256": "190bd916fd7c842de337c0e2c5be30a674ccf1c6b120e8ff3c6dc970b1b6a10f",
-      "sourceId": "chavyleung-scripts",
-      "sourceRef": "66140b44be9cfbecabfa96e6a24c65d60b88c73a",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 4002,
-      "count": 5,
-      "fallbackUsed": false,
-      "file": "catalog-sukkaw-surge.json",
-      "name": "SukkaW · Surge",
-      "sha256": "3a39da54ad117d3691fca3857665e0772856cb5eabb72aaadffbf91ea9b187f1",
-      "sourceId": "sukkaw-surge",
-      "sourceRef": "8b9335a88c45a5e06550ea4317c19938286dfc24",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 8808,
-      "count": 10,
-      "fallbackUsed": false,
-      "file": "catalog-limbopro-adblock.json",
-      "name": "limbopro · Adblock4limbo",
-      "sha256": "044b466b291a033557da0425b93c38e107e16610685d95c50bf1cd6acbf5b3b0",
-      "sourceId": "limbopro-adblock",
-      "sourceRef": "e15f12cdfbc3764e3e339abee1828fb34b9a57ef",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 1962,
-      "count": 2,
-      "fallbackUsed": false,
-      "file": "catalog-script-hub.json",
-      "name": "Script-Hub",
-      "sha256": "0ecd8d80b8d875ed6f9c773c965fa6d892b973ee1fbf796a3da760f49adcfa7f",
-      "sourceId": "script-hub",
-      "sourceRef": "a9c513f46a40df5a4e08351d150dbabb73d037a5",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 2480,
-      "count": 2,
-      "fallbackUsed": false,
-      "file": "catalog-sirillm-siri-llm.json",
-      "name": "SirilLM · Siri 大模型",
-      "sha256": "61b8b6f06a05fd3075570026ed87ed85279822c649f03472c482d80e21d0f898",
-      "sourceId": "sirillm-siri-llm",
-      "sourceRef": "a4e7673438c1e3d085c6305bd7bf123e621667e5",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 19222,
-      "count": 25,
-      "fallbackUsed": false,
-      "file": "catalog-xream-scripts.json",
-      "name": "xream",
-      "sha256": "06f754a56c6890ab74b8130457635b14f1784e1d3533b50c810506723c53a603",
-      "sourceId": "xream-scripts",
-      "sourceRef": "49248e431b1ebb3f55b6d384a25582f74cde8207",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 3199,
-      "count": 3,
-      "fallbackUsed": false,
-      "file": "catalog-kianuni-appleflow.json",
-      "name": "Kianuni · AppleFlow",
-      "sha256": "a8e611c708eaa13eadd70cabc1f21e6a00eaa9f914dbc916cc4931b08daeadaa",
-      "sourceId": "kianuni-appleflow",
-      "sourceRef": "cdd942851159229da6e461864e3d3400d67866b6",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 6643,
-      "count": 9,
-      "fallbackUsed": false,
-      "file": "catalog-lucalin233-proxy.json",
-      "name": "LucaLin233",
-      "sha256": "6500fef2b1807aa21aeb58248fc7811a7a73b70be4a6acf12a8d48a8739f35d7",
-      "sourceId": "lucalin233-proxy",
-      "sourceRef": "05f1d64519075c8531875b00f771d0a2101c2957",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 18335,
-      "count": 24,
-      "fallbackUsed": false,
-      "file": "catalog-justyura-surge-modules.json",
-      "name": "justyura",
-      "sha256": "e4f68ee9bf14f10031351e55ce65d11da940d6a4f532d91a4ef0dc27b214c603",
-      "sourceId": "justyura-surge-modules",
-      "sourceRef": "1d191f36240bee7ab0752aa85f703553c3eb64c2",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 7707,
-      "count": 11,
-      "fallbackUsed": false,
-      "file": "catalog-vaerios-nyora.json",
-      "name": "Vaerios · Nyora",
-      "sha256": "9c085376604d060472ffcba8772ca828e3cdecd57fb2a1f5017fde0a08d6fe8a",
-      "sourceId": "vaerios-nyora",
-      "sourceRef": "050210333bb674ccf2263797b62dd4036f41bd0b",
+      "file": "catalog-52lxcloud-scriptkit.json",
+      "name": "凉心 · ScriptKit",
+      "sha256": "ac8fd809fcb9b296905527b023d0071026bf633ae9762f65780fe5b39b4a3119",
+      "sourceId": "52lxcloud-scriptkit",
+      "sourceRef": "22b190fdf5ea6c66d10f65856b1f47a42a018bae",
       "sourceType": "third_party"
     },
     {
@@ -446,204 +162,6 @@
       "sha256": "50c726b41199b3185da8501eb85f089f8a9a99e9f424c69f77115b6151e37207",
       "sourceId": "aioneas-surge",
       "sourceRef": "52d97b58d4e9d8aadd5c28eab4a9f26d0347eeea",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 8087,
-      "count": 11,
-      "fallbackUsed": false,
-      "file": "catalog-neurogram-r-surge.json",
-      "name": "Neurogram-R",
-      "sha256": "f8363e6900b5628e0f13f09daf494ef75037b0ea5d60116ce3eb0455c3131940",
-      "sourceId": "neurogram-r-surge",
-      "sourceRef": "5bcaf18a89dab1f88cd817288987eb5e22a8dc4e",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 31366,
-      "count": 43,
-      "fallbackUsed": false,
-      "file": "catalog-githubdulong-script.json",
-      "name": "githubdulong",
-      "sha256": "79bbf96be435c722601cf1d06edfc7d533d693917a1ab3cb9580e8fe06ee3bca",
-      "sourceId": "githubdulong-script",
-      "sourceRef": "18d0d42f7ad68c32e4c934f886780602214ca8cb",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 39398,
-      "count": 49,
-      "fallbackUsed": false,
-      "file": "catalog-zhiaon-modules.json",
-      "name": "zhiaon · Modules",
-      "sha256": "d0609072b807e1e4964dfcecc2479ec7daca4ac8390ee011fb7f203350292dce",
-      "sourceId": "zhiaon-modules",
-      "sourceRef": "1020898dfe3866128959405fec00b470da80d14b",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 1106,
-      "count": 1,
-      "fallbackUsed": false,
-      "file": "catalog-turing1988-groupip.json",
-      "name": "turing1988 · GroupIP",
-      "sha256": "6176ea5ab3d355f51a98b10fc24471d856f140e607d3ae8e5ed2ffa65812827f",
-      "sourceId": "turing1988-groupip",
-      "sourceRef": "b88776338bd0f583cce3ffa3557cfc0836e4e8b6",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 6890,
-      "count": 11,
-      "fallbackUsed": false,
-      "file": "catalog-aoang.json",
-      "name": "Aoang",
-      "sha256": "d5088b2867c4c9c4cfb1a300bf560ab7744817ff6cccb9e66e65db4cd3e2309b",
-      "sourceId": "aoang",
-      "sourceRef": "a57dccbf14a0a10f33fa7e95ef5bb3d2af04a6f0",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 1229,
-      "count": 1,
-      "fallbackUsed": false,
-      "file": "catalog-biliverse-adblock.json",
-      "name": "BiliUniverse · ADBlock",
-      "sha256": "55bcd787b58a32e030d011da607c9ba0d61ef67af8f9cbc2721b40554e412be9",
-      "sourceId": "biliverse-adblock",
-      "sourceRef": "b0051916843f269d4b377aaf177f0d9e7b12e393",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 2049,
-      "count": 2,
-      "fallbackUsed": false,
-      "file": "catalog-biliverse-global.json",
-      "name": "BiliUniverse · Global",
-      "sha256": "b9c5a1ed986fabcd9cf0855389c12434f2f83fc16719ef79d4427ad7b4ea6781",
-      "sourceId": "biliverse-global",
-      "sourceRef": "cf1e8cf92f316c862ef4be732c947f6c4d6df204",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 29114,
-      "count": 36,
-      "fallbackUsed": false,
-      "file": "catalog-black-magic-lab.json",
-      "name": "Black-Magic-Lab",
-      "sha256": "41d8f265ddf2298b0c80295d1fbf5fbd6cdfb6460282c27c1342074b450e8b27",
-      "sourceId": "black-magic-lab",
-      "sourceRef": "5ca28b6c0215f2870e5b5ed691099d801b802630",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 12844,
-      "count": 17,
-      "fallbackUsed": false,
-      "file": "catalog-cyberenchanter.json",
-      "name": "Cyberenchanter",
-      "sha256": "525bbbdab6ec1d11c2235ceb6f056fe7c1ed82bbf8a7b3713003611cf5c4f476",
-      "sourceId": "cyberenchanter",
-      "sourceRef": "a0ea6196568a188b5c5d5e08135ea829eb8e6de3",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 3108,
-      "count": 4,
-      "fallbackUsed": false,
-      "file": "catalog-fokit.json",
-      "name": "FoKit",
-      "sha256": "5eeb72c07ffd61863bfe7ee602fc8e2802eb2520f5ca8903c5eabb586c57788b",
-      "sourceId": "fokit",
-      "sourceRef": "cf504ecbf82aec07504d1bbf5140a58067a8e190",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 6674,
-      "count": 11,
-      "fallbackUsed": false,
-      "file": "catalog-ibl3nd.json",
-      "name": "IBL3ND",
-      "sha256": "1dbdf185545682492b807a354c254ced2d6d429fdaa6c93499b6da8b4b6dabf1",
-      "sourceId": "ibl3nd",
-      "sourceRef": "f65ae14505da460056969d39dd0fc1c91d336b3c",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 4613,
-      "count": 7,
-      "fallbackUsed": false,
-      "file": "catalog-maasea.json",
-      "name": "Maasea",
-      "sha256": "3736e6d4dc28d98707f965e673c9e1130cdb7ec0018386b55bda73526747e1d5",
-      "sourceId": "maasea",
-      "sourceRef": "65075cdb388fc5e3094afd7e7314c67b243f3525",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 20123,
-      "count": 26,
-      "fallbackUsed": false,
-      "file": "catalog-mechencc.json",
-      "name": "MeChenCC",
-      "sha256": "48b986cb4f0dcf2ff8ea4b3ba31ed572b6b6f7f3795e741cd8434fe346cd5bc1",
-      "sourceId": "mechencc",
-      "sourceRef": "ac1243ee009d8d26fb0c5de5956a25e3ff7901fa",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 12805,
-      "count": 15,
-      "fallbackUsed": false,
-      "file": "catalog-nsringo-mapkit.json",
-      "name": "NSRingo · MapKit",
-      "sha256": "a6f8e51564a968541fa754b757a1d8dbead70dbb9ce046f9a0cac1ff3185393c",
-      "sourceId": "nsringo-mapkit",
-      "sourceRef": "c9af737d97c0b3e26bc2f1083e36564da1b05ba4",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 11564,
-      "count": 13,
-      "fallbackUsed": false,
-      "file": "catalog-nsringo-news.json",
-      "name": "NSRingo · News",
-      "sha256": "e527a4e77c89717018e1a4c9533078a681c780a27793953a947024d29aa5be6b",
-      "sourceId": "nsringo-news",
-      "sourceRef": "4b222f8691decf799d01107ce69935f776b6acaf",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 13759,
-      "count": 17,
-      "fallbackUsed": false,
-      "file": "catalog-nobyda.json",
-      "name": "NobyDa",
-      "sha256": "1122bc37ee88c34de74a7071027de175a3f2d2e22da5b387e1ca1e9bb67e2e5c",
-      "sourceId": "nobyda",
-      "sourceRef": "0b8d083d444f4476700cb9d5d059c07b42da85eb",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 9358,
-      "count": 13,
-      "fallbackUsed": false,
-      "file": "catalog-siriusrry.json",
-      "name": "Siriusrry",
-      "sha256": "f45ed4a95f0ecd0f9c8140ac22d96bf24ece856de8bb7c9625c34f5f44a87ec2",
-      "sourceId": "siriusrry",
-      "sourceRef": "4da6f8d7e52ce768cabd9f590f12cd7aa310a740",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 11041,
-      "count": 16,
-      "fallbackUsed": false,
-      "file": "catalog-tartarus2014.json",
-      "name": "Tartarus2014",
-      "sha256": "c6a98c950aa6270eec77803ad3ad16d1217a2e88b73249c7c1aaf2361a2927d3",
-      "sourceId": "tartarus2014",
-      "sourceRef": "79a0bd172924e71bde938f96dd4719609f6d21df",
       "sourceType": "third_party"
     },
     {
@@ -669,6 +187,83 @@
       "sourceType": "third_party"
     },
     {
+      "bytes": 6890,
+      "count": 11,
+      "fallbackUsed": false,
+      "file": "catalog-aoang.json",
+      "name": "Aoang",
+      "sha256": "d5088b2867c4c9c4cfb1a300bf560ab7744817ff6cccb9e66e65db4cd3e2309b",
+      "sourceId": "aoang",
+      "sourceRef": "a57dccbf14a0a10f33fa7e95ef5bb3d2af04a6f0",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 10172,
+      "count": 14,
+      "fallbackUsed": false,
+      "file": "catalog-app2smile.json",
+      "name": "app2smile",
+      "sha256": "cc763fceafad849b5380fcde48b936f69704b46c50fbe7e5d25612f700391188",
+      "sourceId": "app2smile",
+      "sourceRef": "df6366a7024e0b3f0aa3510c5b791eea6f3cba89",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 1229,
+      "count": 1,
+      "fallbackUsed": false,
+      "file": "catalog-biliverse-adblock.json",
+      "name": "BiliUniverse · ADBlock",
+      "sha256": "55bcd787b58a32e030d011da607c9ba0d61ef67af8f9cbc2721b40554e412be9",
+      "sourceId": "biliverse-adblock",
+      "sourceRef": "b0051916843f269d4b377aaf177f0d9e7b12e393",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 2042,
+      "count": 2,
+      "fallbackUsed": false,
+      "file": "catalog-biliverse-enhanced.json",
+      "name": "BiliUniverse · Enhanced",
+      "sha256": "491eefa7743b64a1756ed9126ed253575e6034e8d115d08cb414841aeac14b52",
+      "sourceId": "biliverse-enhanced",
+      "sourceRef": "27dada480261e9857cdb7b95049f5fef8dcc1595",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 2049,
+      "count": 2,
+      "fallbackUsed": false,
+      "file": "catalog-biliverse-global.json",
+      "name": "BiliUniverse · Global",
+      "sha256": "b9c5a1ed986fabcd9cf0855389c12434f2f83fc16719ef79d4427ad7b4ea6781",
+      "sourceId": "biliverse-global",
+      "sourceRef": "cf1e8cf92f316c862ef4be732c947f6c4d6df204",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 1211,
+      "count": 1,
+      "fallbackUsed": false,
+      "file": "catalog-biliverse-redirect.json",
+      "name": "BiliUniverse · Redirect",
+      "sha256": "4fecd94902ab13a83aba433988b4752ab17b09765d5c935168c3c7ca2c714e8a",
+      "sourceId": "biliverse-redirect",
+      "sourceRef": "a4c32dd3de1a4323b8c3b569630565d378da0cda",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 1191,
+      "count": 1,
+      "fallbackUsed": false,
+      "file": "catalog-biliverse-roaming.json",
+      "name": "BiliUniverse · Roaming",
+      "sha256": "ef58280fdc96458babef700474a7513a8a1a4a32a1c3254f3ac5327ca96bae8a",
+      "sourceId": "biliverse-roaming",
+      "sourceRef": "71af46fb354f3ea2ff2aa00981ae3a9489f5cffd",
+      "sourceType": "third_party"
+    },
+    {
       "bytes": 48453,
       "count": 53,
       "fallbackUsed": false,
@@ -677,6 +272,28 @@
       "sha256": "0ec3eb891ab72abdb81c5b3c3db5cf41e66252769087b994f9194d3856613a41",
       "sourceId": "bit-kitchen",
       "sourceRef": "659482302d23ed93684a390f64fd236beee0f9d8",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 29114,
+      "count": 36,
+      "fallbackUsed": false,
+      "file": "catalog-black-magic-lab.json",
+      "name": "Black-Magic-Lab",
+      "sha256": "41d8f265ddf2298b0c80295d1fbf5fbd6cdfb6460282c27c1342074b450e8b27",
+      "sourceId": "black-magic-lab",
+      "sourceRef": "5ca28b6c0215f2870e5b5ed691099d801b802630",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 64516,
+      "count": 89,
+      "fallbackUsed": false,
+      "file": "catalog-blackspacee.json",
+      "name": "BlackSpacee",
+      "sha256": "7115fba6d0161982fa3e3ffa491f16bc4c3e3714a40bac36282ade95da2d7753",
+      "sourceId": "blackspacee",
+      "sourceRef": "aa4898d8eeed1cd0ffaa4187e61d18227886665d",
       "sourceType": "third_party"
     },
     {
@@ -713,6 +330,28 @@
       "sourceType": "third_party"
     },
     {
+      "bytes": 7345,
+      "count": 10,
+      "fallbackUsed": false,
+      "file": "catalog-chavyleung-scripts.json",
+      "name": "chavyleung · BoxJs",
+      "sha256": "190bd916fd7c842de337c0e2c5be30a674ccf1c6b120e8ff3c6dc970b1b6a10f",
+      "sourceId": "chavyleung-scripts",
+      "sourceRef": "66140b44be9cfbecabfa96e6a24c65d60b88c73a",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 12844,
+      "count": 17,
+      "fallbackUsed": false,
+      "file": "catalog-cyberenchanter.json",
+      "name": "Cyberenchanter",
+      "sha256": "525bbbdab6ec1d11c2235ceb6f056fe7c1ed82bbf8a7b3713003611cf5c4f476",
+      "sourceId": "cyberenchanter",
+      "sourceRef": "a0ea6196568a188b5c5d5e08135ea829eb8e6de3",
+      "sourceType": "third_party"
+    },
+    {
       "bytes": 12343,
       "count": 17,
       "fallbackUsed": false,
@@ -721,6 +360,61 @@
       "sha256": "256a5540251bdbc22e5a02914e7f3fff08d7f019ce69038ab0163d06b4491936",
       "sourceId": "deezertidal",
       "sourceRef": "364d0a0a208652c6bac04cbf603a80a4309c2c0b",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 1202,
+      "count": 1,
+      "fallbackUsed": false,
+      "file": "catalog-dualsubs-addon.json",
+      "name": "DualSubs · AddOn",
+      "sha256": "3228b4ce898e1ffd09f55bc52efe5b2fbeecd663d5aaa1a80f047cfe10de524c",
+      "sourceId": "dualsubs-addon",
+      "sourceRef": "110486d9d43db732d780b7265a7a61d208a97cc4",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 3555,
+      "count": 4,
+      "fallbackUsed": false,
+      "file": "catalog-dualsubs-netflix.json",
+      "name": "DualSubs · Netflix",
+      "sha256": "31d380fbd0059284a66c2e86e8c1ddb42545774e3bd21b91cb0087d9701327a0",
+      "sourceId": "dualsubs-netflix",
+      "sourceRef": "789e861e2b51bbfe1fd50b983afd0611674df36f",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 2036,
+      "count": 2,
+      "fallbackUsed": false,
+      "file": "catalog-dualsubs-spotify.json",
+      "name": "DualSubs · Spotify",
+      "sha256": "71ee3154c86f18fdfafa51510fb9a528814fd30a3c680eea25771e73fb4cf7d2",
+      "sourceId": "dualsubs-spotify",
+      "sourceRef": "aff5eb7d29f6dbef53fa03f4fcd68aedbf04c8ab",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 5686,
+      "count": 6,
+      "fallbackUsed": false,
+      "file": "catalog-dualsubs-universal.json",
+      "name": "DualSubs · Universal",
+      "sha256": "4d8e755873f8abed7a2f4015a545e11af6d468eede4a9bdf887c027038af0e11",
+      "sourceId": "dualsubs-universal",
+      "sourceRef": "4c51b939857ba866253fa9f9a538e3b4af699992",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 1133,
+      "count": 1,
+      "fallbackUsed": false,
+      "file": "catalog-dualsubs-youtube.json",
+      "name": "DualSubs · YouTube",
+      "sha256": "72ea7df391001963e8248ca06c63511e4ca0131f4f8c45366701c45ae4ce7b55",
+      "sourceId": "dualsubs-youtube",
+      "sourceRef": "037dce00e0082012df49f89840f9d64feaae38d9",
       "sourceType": "third_party"
     },
     {
@@ -735,6 +429,43 @@
       "sourceType": "third_party"
     },
     {
+      "bytes": 523754,
+      "count": 699,
+      "fallbackUsed": false,
+      "file": "catalog-fmz200-p1.json",
+      "name": "fmz200",
+      "part": 1,
+      "sha256": "59f2569c30b964ab29e7d9abe57f1410cf3f5ce4ba9f8a5ea118a52fe7ad70ee",
+      "sourceId": "fmz200",
+      "sourceRef": "20ffaf000b6b452db93423a4ae25b9aea929d5d5",
+      "sourceType": "third_party",
+      "totalParts": 2
+    },
+    {
+      "bytes": 22335,
+      "count": 29,
+      "fallbackUsed": false,
+      "file": "catalog-fmz200-p2.json",
+      "name": "fmz200",
+      "part": 2,
+      "sha256": "af4c84d6a4e082629ce142d0d64bbb1dda74aa82eac6385c872c5ac705957a8a",
+      "sourceId": "fmz200",
+      "sourceRef": "20ffaf000b6b452db93423a4ae25b9aea929d5d5",
+      "sourceType": "third_party",
+      "totalParts": 2
+    },
+    {
+      "bytes": 3108,
+      "count": 4,
+      "fallbackUsed": false,
+      "file": "catalog-fokit.json",
+      "name": "FoKit",
+      "sha256": "5eeb72c07ffd61863bfe7ee602fc8e2802eb2520f5ca8903c5eabb586c57788b",
+      "sourceId": "fokit",
+      "sourceRef": "cf504ecbf82aec07504d1bbf5140a58067a8e190",
+      "sourceType": "third_party"
+    },
+    {
       "bytes": 11989,
       "count": 17,
       "fallbackUsed": false,
@@ -743,6 +474,17 @@
       "sha256": "6a96ccb1ac6f17c95e91a86fa9cbbadd3c9d700147d0bdf3184defe5d98ca470",
       "sourceId": "funnyzak",
       "sourceRef": "d8829e99508ea691449d4b972fc57dbb1fce5e2c",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 31366,
+      "count": 43,
+      "fallbackUsed": false,
+      "file": "catalog-githubdulong-script.json",
+      "name": "githubdulong",
+      "sha256": "79bbf96be435c722601cf1d06edfc7d533d693917a1ab3cb9580e8fe06ee3bca",
+      "sourceId": "githubdulong-script",
+      "sourceRef": "18d0d42f7ad68c32e4c934f886780602214ca8cb",
       "sourceType": "third_party"
     },
     {
@@ -768,6 +510,160 @@
       "sourceType": "third_party"
     },
     {
+      "bytes": 12950,
+      "count": 13,
+      "fallbackUsed": false,
+      "file": "catalog-hey-sayiwanna.json",
+      "name": "Hey-sayiwanna",
+      "sha256": "45d2f00086cb63e35de164dc6e44205b1df43ce3a048c967b3c65c6fe747fcf2",
+      "sourceId": "hey-sayiwanna",
+      "sourceRef": "489efdace0fffb3a35f576d5ab91b9e4c08d1f59",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 1404,
+      "count": 1,
+      "fallbackUsed": false,
+      "file": "catalog-hey-sayiwanna-bilibili-adblock.json",
+      "name": "Hey-sayiwanna · B站评论预加载",
+      "sha256": "1bc2ce971757be141c44909d3803d67c5c957fa91e371dc66bb446c6d0c2007a",
+      "sourceId": "hey-sayiwanna-bilibili-adblock",
+      "sourceRef": "d3169cbb3ecbccd4976d51023e52e4bbb2bdc2ef",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 1391,
+      "count": 1,
+      "fallbackUsed": false,
+      "file": "catalog-hey-sayiwanna-tencentsports.json",
+      "name": "Hey-sayiwanna · 腾讯体育去广告",
+      "sha256": "ab843586a9c95fec318018d91117c35ca72a0a05d96b5c93ef4e529312fdd7c3",
+      "sourceId": "hey-sayiwanna-tencentsports",
+      "sourceRef": "aebc562942a9294683f794e382eebf488e5a0fcc",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 2023,
+      "count": 1,
+      "fallbackUsed": false,
+      "file": "catalog-hey-sayiwanna-youtube-bilingual.json",
+      "name": "Hey-sayiwanna · YouTube 双语字幕",
+      "sha256": "0a20e5b65bf00316ab0a3bf873ff6f51fe5a28847f3166dc51d2ad4cc451df02",
+      "sourceId": "hey-sayiwanna-youtube-bilingual",
+      "sourceRef": "0ab79b6d7976a1af8aa6cc5c6b46eb945622a4ab",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 1416,
+      "count": 1,
+      "fallbackUsed": false,
+      "file": "catalog-hey-sayiwanna-youtube-chipbar.json",
+      "name": "Hey-sayiwanna · YouTube ChipBar",
+      "sha256": "31596b911f74b5cc40032fca6c939ee2ab6a9dbc65e7affcf80cbd796204d714",
+      "sourceId": "hey-sayiwanna-youtube-chipbar",
+      "sourceRef": "ad2a079de939f6587de0ac85caea8d7be2696205",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 6674,
+      "count": 11,
+      "fallbackUsed": false,
+      "file": "catalog-ibl3nd.json",
+      "name": "IBL3ND",
+      "sha256": "1dbdf185545682492b807a354c254ced2d6d429fdaa6c93499b6da8b4b6dabf1",
+      "sourceId": "ibl3nd",
+      "sourceRef": "f65ae14505da460056969d39dd0fc1c91d336b3c",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 18335,
+      "count": 24,
+      "fallbackUsed": false,
+      "file": "catalog-justyura-surge-modules.json",
+      "name": "justyura",
+      "sha256": "e4f68ee9bf14f10031351e55ce65d11da940d6a4f532d91a4ef0dc27b214c603",
+      "sourceId": "justyura-surge-modules",
+      "sourceRef": "1d191f36240bee7ab0752aa85f703553c3eb64c2",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 3199,
+      "count": 3,
+      "fallbackUsed": false,
+      "file": "catalog-kianuni-appleflow.json",
+      "name": "Kianuni · AppleFlow",
+      "sha256": "a8e611c708eaa13eadd70cabc1f21e6a00eaa9f914dbc916cc4931b08daeadaa",
+      "sourceId": "kianuni-appleflow",
+      "sourceRef": "cdd942851159229da6e461864e3d3400d67866b6",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 1546,
+      "count": 1,
+      "fallbackUsed": false,
+      "file": "catalog-kianuni-wqguard.json",
+      "name": "Kianuni · WQGuard",
+      "sha256": "336f03c2646efe67d6a32defbc42add969b6e041ef453edbe585b485315a320f",
+      "sourceId": "kianuni-wqguard",
+      "sourceRef": "1175fe98aeabd0e7f45fdab6e0e697b4f1044ba7",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 1234,
+      "count": 1,
+      "fallbackUsed": false,
+      "file": "catalog-kokoryh-sparkle.json",
+      "name": "kokoryh · Sparkle",
+      "sha256": "736f22ed936f1f6d2154578a6c97fb0bf0e2ab37cfcecf466ab5067f1440a016",
+      "sourceId": "kokoryh-sparkle",
+      "sourceRef": "357f38185c12739e041e7bffb6b95afb8bfeb0e9",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 8808,
+      "count": 10,
+      "fallbackUsed": false,
+      "file": "catalog-limbopro-adblock.json",
+      "name": "limbopro · Adblock4limbo",
+      "sha256": "044b466b291a033557da0425b93c38e107e16610685d95c50bf1cd6acbf5b3b0",
+      "sourceId": "limbopro-adblock",
+      "sourceRef": "e15f12cdfbc3764e3e339abee1828fb34b9a57ef",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 6643,
+      "count": 9,
+      "fallbackUsed": false,
+      "file": "catalog-lucalin233-proxy.json",
+      "name": "LucaLin233",
+      "sha256": "6500fef2b1807aa21aeb58248fc7811a7a73b70be4a6acf12a8d48a8739f35d7",
+      "sourceId": "lucalin233-proxy",
+      "sourceRef": "05f1d64519075c8531875b00f771d0a2101c2957",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 4613,
+      "count": 7,
+      "fallbackUsed": false,
+      "file": "catalog-maasea.json",
+      "name": "Maasea",
+      "sha256": "3736e6d4dc28d98707f965e673c9e1130cdb7ec0018386b55bda73526747e1d5",
+      "sourceId": "maasea",
+      "sourceRef": "65075cdb388fc5e3094afd7e7314c67b243f3525",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 20123,
+      "count": 26,
+      "fallbackUsed": false,
+      "file": "catalog-mechencc.json",
+      "name": "MeChenCC",
+      "sha256": "48b986cb4f0dcf2ff8ea4b3ba31ed572b6b6f7f3795e741cd8434fe346cd5bc1",
+      "sourceId": "mechencc",
+      "sourceRef": "ac1243ee009d8d26fb0c5de5956a25e3ff7901fa",
+      "sourceType": "third_party"
+    },
+    {
       "bytes": 20109,
       "count": 26,
       "fallbackUsed": false,
@@ -776,72 +672,6 @@
       "sha256": "d02e59d10d3b9e518c3a5c5b82d58dc7dbad8060fdaaa88787efedae32584600",
       "sourceId": "mickeu",
       "sourceRef": "d6acb621370846d80566524f71a8abb6d1cdf11a",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 41696,
-      "count": 40,
-      "fallbackUsed": false,
-      "file": "catalog-nuvora-f44c84.json",
-      "name": "nuvora-f44c84",
-      "sha256": "f444d270e7b4e162a1d605ed3dbd2f57b41b3d5cf4cd7b6c619698bbcfcbb928",
-      "sourceId": "nuvora-f44c84",
-      "sourceRef": "f9fd328875e20786b5313621bf21af370b2e1e28",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 12387,
-      "count": 20,
-      "fallbackUsed": false,
-      "file": "catalog-ppproxy.json",
-      "name": "ppproxy",
-      "sha256": "55e9a065a33dd88eb08a173759d8a32e70c275f2d5815b40e7d02a3e11c36cb2",
-      "sourceId": "ppproxy",
-      "sourceRef": "0bbfce1f27768cb6bc22d0e04cbaf0eb3c7e5f46",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 1811,
-      "count": 2,
-      "fallbackUsed": false,
-      "file": "catalog-tickmao.json",
-      "name": "tickmao",
-      "sha256": "22aaea8d29e47edb6c470f995573e256bda1ff27957e052dd80b7abc18f1a517",
-      "sourceId": "tickmao",
-      "sourceRef": "ef406bbcce3b6e7da756f0e2476ccd4579365667",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 6151,
-      "count": 7,
-      "fallbackUsed": false,
-      "file": "catalog-vfelix7.json",
-      "name": "vfelix7",
-      "sha256": "343d47572dea4b997c3c0b660e664fb524dff126d3977525f707254de779ed41",
-      "sourceId": "vfelix7",
-      "sourceRef": "d6879c39293a22956b5f8575ed5ed3bb1515d4fe",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 15172,
-      "count": 24,
-      "fallbackUsed": false,
-      "file": "catalog-yxjxx.json",
-      "name": "yxjxx",
-      "sha256": "62ca66f536f704827195eea9ccc91af597381d243e5cb755f566d3a9774fa8d8",
-      "sourceId": "yxjxx",
-      "sourceRef": "ff9235be2e164d3e2b6a019b5fe62db16b0536a1",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 1094,
-      "count": 1,
-      "fallbackUsed": false,
-      "file": "catalog-nekosayax-tiebalite.json",
-      "name": "nekosayax · TiebaLite",
-      "sha256": "5a2de416eca6c6c496b50171706f44d76f4c7af993c06eb331ec6e5a83a6c580",
-      "sourceId": "nekosayax-tiebalite",
-      "sourceRef": "8458988f050c409991dc18a6c6bb13af0b07285f",
       "sourceType": "third_party"
     },
     {
@@ -856,14 +686,399 @@
       "sourceType": "third_party"
     },
     {
-      "bytes": 1773,
+      "bytes": 1094,
       "count": 1,
       "fallbackUsed": false,
-      "file": "catalog-xingjiu29-taobao.json",
-      "name": "杏九 · 淘宝",
-      "sha256": "fec50ddc3e9274f009c3bc43f33855409ad2c8395b0cde7b700152ecbdd13ddc",
-      "sourceId": "xingjiu29-taobao",
-      "sourceRef": "d6a9bee6470b0633caca23569b4c1238858af45d",
+      "file": "catalog-nekosayax-tiebalite.json",
+      "name": "nekosayax · TiebaLite",
+      "sha256": "5a2de416eca6c6c496b50171706f44d76f4c7af993c06eb331ec6e5a83a6c580",
+      "sourceId": "nekosayax-tiebalite",
+      "sourceRef": "8458988f050c409991dc18a6c6bb13af0b07285f",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 8087,
+      "count": 11,
+      "fallbackUsed": false,
+      "file": "catalog-neurogram-r-surge.json",
+      "name": "Neurogram-R",
+      "sha256": "f8363e6900b5628e0f13f09daf494ef75037b0ea5d60116ce3eb0455c3131940",
+      "sourceId": "neurogram-r-surge",
+      "sourceRef": "5bcaf18a89dab1f88cd817288987eb5e22a8dc4e",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 13759,
+      "count": 17,
+      "fallbackUsed": false,
+      "file": "catalog-nobyda.json",
+      "name": "NobyDa",
+      "sha256": "1122bc37ee88c34de74a7071027de175a3f2d2e22da5b387e1ca1e9bb67e2e5c",
+      "sourceId": "nobyda",
+      "sourceRef": "0b8d083d444f4476700cb9d5d059c07b42da85eb",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 12805,
+      "count": 15,
+      "fallbackUsed": false,
+      "file": "catalog-nsringo-mapkit.json",
+      "name": "NSRingo · MapKit",
+      "sha256": "a6f8e51564a968541fa754b757a1d8dbead70dbb9ce046f9a0cac1ff3185393c",
+      "sourceId": "nsringo-mapkit",
+      "sourceRef": "c9af737d97c0b3e26bc2f1083e36564da1b05ba4",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 11564,
+      "count": 13,
+      "fallbackUsed": false,
+      "file": "catalog-nsringo-news.json",
+      "name": "NSRingo · News",
+      "sha256": "e527a4e77c89717018e1a4c9533078a681c780a27793953a947024d29aa5be6b",
+      "sourceId": "nsringo-news",
+      "sourceRef": "4b222f8691decf799d01107ce69935f776b6acaf",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 13629,
+      "count": 16,
+      "fallbackUsed": false,
+      "file": "catalog-nsringo-siri.json",
+      "name": "NSRingo · Siri",
+      "sha256": "7b1758ea5b3c0bfa368a5cc2fdf3c72c654a36f93cbab3b57ac89904a4369721",
+      "sourceId": "nsringo-siri",
+      "sourceRef": "4319874e8f09f3956905ce6bc88c92c8ff89d8ea",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 1884,
+      "count": 2,
+      "fallbackUsed": false,
+      "file": "catalog-nsringo-tvkit.json",
+      "name": "NSRingo · TVKit",
+      "sha256": "758f9b6c401710ceb51434d711deaaf77fe8895d0341a6727e843d9f4fe5e25b",
+      "sourceId": "nsringo-tvkit",
+      "sourceRef": "v4.0.1",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 1359,
+      "count": 1,
+      "fallbackUsed": false,
+      "file": "catalog-nsringo-weatherkit.json",
+      "name": "NSRingo · WeatherKit",
+      "sha256": "54b1ce32833c1677e0617052a4feace358483dd956095633acac254f39a927f3",
+      "sourceId": "nsringo-weatherkit",
+      "sourceRef": "f0bd44f889aa0bce43b6f39f73446bd0f1781bba",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 41696,
+      "count": 40,
+      "fallbackUsed": false,
+      "file": "catalog-nuvora-f44c84.json",
+      "name": "nuvora-f44c84",
+      "sha256": "f444d270e7b4e162a1d605ed3dbd2f57b41b3d5cf4cd7b6c619698bbcfcbb928",
+      "sourceId": "nuvora-f44c84",
+      "sourceRef": "f9fd328875e20786b5313621bf21af370b2e1e28",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 1175,
+      "count": 1,
+      "fallbackUsed": false,
+      "file": "catalog-nuvora-f44c84-yingyuan.json",
+      "name": "nuvora-f44c84 · YingYuan",
+      "sha256": "d21799f83e7df222bbf52d5137ec0ebbd288c6915ab06c204646b4b86b458d8a",
+      "sourceId": "nuvora-f44c84-yingyuan",
+      "sourceRef": "a939bdb4b992332325486bcb19fa7b3aec3a6ce2",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 5888,
+      "count": 6,
+      "fallbackUsed": false,
+      "file": "catalog-ouyubaixibao-surge.json",
+      "name": "ouyubaixibao · Surge",
+      "sha256": "56d424701814108bd63ec9af67622360f2f17a8666c944781299a329a4fada05",
+      "sourceId": "ouyubaixibao-surge",
+      "sourceRef": "2562d432e593ba3ba897d82d5dc4265eed78b0b7",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 12387,
+      "count": 20,
+      "fallbackUsed": false,
+      "file": "catalog-ppproxy.json",
+      "name": "ppproxy",
+      "sha256": "55e9a065a33dd88eb08a173759d8a32e70c275f2d5815b40e7d02a3e11c36cb2",
+      "sourceId": "ppproxy",
+      "sourceRef": "0bbfce1f27768cb6bc22d0e04cbaf0eb3c7e5f46",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 30215,
+      "count": 39,
+      "fallbackUsed": false,
+      "file": "catalog-rabbit-spec.json",
+      "name": "Rabbit-Spec",
+      "sha256": "a6321b63628b3c4e1663f6be1ec7adb101c3d4aadf350d965415edb07cc00b27",
+      "sourceId": "rabbit-spec",
+      "sourceRef": "1497639cf23b1c4ab050561b717883bace9dce5b",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 30920,
+      "count": 31,
+      "fallbackUsed": false,
+      "file": "catalog-sanqi37777-surge-modules.json",
+      "name": "sanqi37777 · Surge-Modules",
+      "sha256": "b1d9be1c2ef810ca1cf26f7a05f15052fec7630668be811c0d6b23f2ce2e3eae",
+      "sourceId": "sanqi37777-surge-modules",
+      "sourceRef": "a84fdb24fdfb4d8fddae982b7bd4c527bff3a4bd",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 1962,
+      "count": 2,
+      "fallbackUsed": false,
+      "file": "catalog-script-hub.json",
+      "name": "Script-Hub",
+      "sha256": "0ecd8d80b8d875ed6f9c773c965fa6d892b973ee1fbf796a3da760f49adcfa7f",
+      "sourceId": "script-hub",
+      "sourceRef": "a9c513f46a40df5a4e08351d150dbabb73d037a5",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 2480,
+      "count": 2,
+      "fallbackUsed": false,
+      "file": "catalog-sirillm-siri-llm.json",
+      "name": "SirilLM · Siri 大模型",
+      "sha256": "61b8b6f06a05fd3075570026ed87ed85279822c649f03472c482d80e21d0f898",
+      "sourceId": "sirillm-siri-llm",
+      "sourceRef": "a4e7673438c1e3d085c6305bd7bf123e621667e5",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 9358,
+      "count": 13,
+      "fallbackUsed": false,
+      "file": "catalog-siriusrry.json",
+      "name": "Siriusrry",
+      "sha256": "f45ed4a95f0ecd0f9c8140ac22d96bf24ece856de8bb7c9625c34f5f44a87ec2",
+      "sourceId": "siriusrry",
+      "sourceRef": "4da6f8d7e52ce768cabd9f590f12cd7aa310a740",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 4080,
+      "count": 4,
+      "fallbackUsed": false,
+      "file": "catalog-sub-store.json",
+      "name": "Sub-Store",
+      "sha256": "04e6f09b0f7877ac814f876661558311976615f0e7c103c3321366ee842ddff5",
+      "sourceId": "sub-store",
+      "sourceRef": "4e08f54f24795c2a9ac427ebb2da5f33837754ff",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 4002,
+      "count": 5,
+      "fallbackUsed": false,
+      "file": "catalog-sukkaw-surge.json",
+      "name": "SukkaW · Surge",
+      "sha256": "3a39da54ad117d3691fca3857665e0772856cb5eabb72aaadffbf91ea9b187f1",
+      "sourceId": "sukkaw-surge",
+      "sourceRef": "8b9335a88c45a5e06550ea4317c19938286dfc24",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 11041,
+      "count": 16,
+      "fallbackUsed": false,
+      "file": "catalog-tartarus2014.json",
+      "name": "Tartarus2014",
+      "sha256": "c6a98c950aa6270eec77803ad3ad16d1217a2e88b73249c7c1aaf2361a2927d3",
+      "sourceId": "tartarus2014",
+      "sourceRef": "79a0bd172924e71bde938f96dd4719609f6d21df",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 1811,
+      "count": 2,
+      "fallbackUsed": false,
+      "file": "catalog-tickmao.json",
+      "name": "tickmao",
+      "sha256": "22aaea8d29e47edb6c470f995573e256bda1ff27957e052dd80b7abc18f1a517",
+      "sourceId": "tickmao",
+      "sourceRef": "ef406bbcce3b6e7da756f0e2476ccd4579365667",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 1791,
+      "count": 2,
+      "fallbackUsed": false,
+      "file": "catalog-turing1988-files.json",
+      "name": "turing1988 · files",
+      "sha256": "7657fa82d4b4a7be091b7f70eae633029326d0b774a7cf5690b4fabb406c6e08",
+      "sourceId": "turing1988-files",
+      "sourceRef": "9e4b454668ae68e5b3fd370569f247333d445056",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 1106,
+      "count": 1,
+      "fallbackUsed": false,
+      "file": "catalog-turing1988-groupip.json",
+      "name": "turing1988 · GroupIP",
+      "sha256": "6176ea5ab3d355f51a98b10fc24471d856f140e607d3ae8e5ed2ffa65812827f",
+      "sourceId": "turing1988-groupip",
+      "sourceRef": "b88776338bd0f583cce3ffa3557cfc0836e4e8b6",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 20106,
+      "count": 26,
+      "fallbackUsed": false,
+      "file": "catalog-ty7817.json",
+      "name": "ty7817",
+      "sha256": "b5d00b69479d99fb055e8f93963c2835a194603e1ceb8f0a705ec905551260a1",
+      "sourceId": "ty7817",
+      "sourceRef": "5101a3759bfa9aae2dbdc8b3b107ff5d6cad3054",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 7707,
+      "count": 11,
+      "fallbackUsed": false,
+      "file": "catalog-vaerios-nyora.json",
+      "name": "Vaerios · Nyora",
+      "sha256": "9c085376604d060472ffcba8772ca828e3cdecd57fb2a1f5017fde0a08d6fe8a",
+      "sourceId": "vaerios-nyora",
+      "sourceRef": "050210333bb674ccf2263797b62dd4036f41bd0b",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 6151,
+      "count": 7,
+      "fallbackUsed": false,
+      "file": "catalog-vfelix7.json",
+      "name": "vfelix7",
+      "sha256": "343d47572dea4b997c3c0b660e664fb524dff126d3977525f707254de779ed41",
+      "sourceId": "vfelix7",
+      "sourceRef": "d6879c39293a22956b5f8575ed5ed3bb1515d4fe",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 14337,
+      "count": 19,
+      "fallbackUsed": false,
+      "file": "catalog-virgilclyne.json",
+      "name": "VirgilClyne",
+      "sha256": "48a8a76925a84d836672883d92f6bde5cab2313f11be85b385bac34286b3868e",
+      "sourceId": "virgilclyne",
+      "sourceRef": "b4aa767bcbc4d39bea5b549a3277a00517891d1e",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 1391,
+      "count": 1,
+      "fallbackUsed": false,
+      "file": "catalog-xingjiu29-1688.json",
+      "name": "杏九 · 阿里巴巴",
+      "sha256": "fba0c0272fd51adce362c669b8293ce46a5a5d14231e935230808d180e067d71",
+      "sourceId": "xingjiu29-1688",
+      "sourceRef": "7274dec18b2a7e9b17691e8f06be147d8c835b53",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 1089,
+      "count": 1,
+      "fallbackUsed": false,
+      "file": "catalog-xingjiu29-atour.json",
+      "name": "杏九 · 亚朵",
+      "sha256": "46d81021996902243031df71cdeb0e04a076e9092f406060ba8ccaf6505dbf1a",
+      "sourceId": "xingjiu29-atour",
+      "sourceRef": "defad752cf660dd4ff2133d538cba519efbdd6bf",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 1821,
+      "count": 1,
+      "fallbackUsed": false,
+      "file": "catalog-xingjiu29-baidumap.json",
+      "name": "杏九 · 百度地图",
+      "sha256": "a738814e5655f764480a9c9474e125e81fe6f802c999fbf6591e121905efc555",
+      "sourceId": "xingjiu29-baidumap",
+      "sourceRef": "45b3980691c3b7f77135f0854796947b2b3811cf",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 1313,
+      "count": 1,
+      "fallbackUsed": false,
+      "file": "catalog-xingjiu29-btg-homeinns.json",
+      "name": "杏九 · 首旅如家",
+      "sha256": "8a74f9e89c95201a139ed9c54ec653cdcdcaf4eec68b9b46d45940c697156441",
+      "sourceId": "xingjiu29-btg-homeinns",
+      "sourceRef": "81ac4c607accd415498ed395b44fd749a361d936",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 1387,
+      "count": 1,
+      "fallbackUsed": false,
+      "file": "catalog-xingjiu29-burgerking.json",
+      "name": "杏九 · 汉堡王",
+      "sha256": "1e7f34e614c7cc0d34ab51039944e97e6c8ecf0700be110ac431341417c05e58",
+      "sourceId": "xingjiu29-burgerking",
+      "sourceRef": "de0984c0dc9d88f0cb722208411e361564b06d3f",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 1397,
+      "count": 1,
+      "fallbackUsed": false,
+      "file": "catalog-xingjiu29-cainiao.json",
+      "name": "杏九 · 菜鸟",
+      "sha256": "af8f1b1882537e604fc550898a17322d8e0d96a3e2a73a4ff598c06342baf1ae",
+      "sourceId": "xingjiu29-cainiao",
+      "sourceRef": "2f2c36acb7eed386c297def13919c312d67fa9b4",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 1123,
+      "count": 1,
+      "fallbackUsed": false,
+      "file": "catalog-xingjiu29-car-inc.json",
+      "name": "杏九 · 神州租车",
+      "sha256": "3349be8d60098ac3c1c72c34f2891cc10b8381239ebaba20886fcf7348a1d2f5",
+      "sourceId": "xingjiu29-car-inc",
+      "sourceRef": "9cc26a92ccad347eea467f87e269045689cae41f",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 1271,
+      "count": 1,
+      "fallbackUsed": false,
+      "file": "catalog-xingjiu29-chagee.json",
+      "name": "杏九 · 霸王茶姬",
+      "sha256": "a5448ffe959ae13295bfb138a77ec07bcf306e1bb792140e5608fbf674a9f1a3",
+      "sourceId": "xingjiu29-chagee",
+      "sourceRef": "df5491f7fd694938eda57429e6fb4fed9e4bcac5",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 1207,
+      "count": 1,
+      "fallbackUsed": false,
+      "file": "catalog-xingjiu29-dianping.json",
+      "name": "杏九 · 大众点评",
+      "sha256": "39deaaa4422a3950340c7177e1d0a0ce393f82c56286b3795350f116ce5342af",
+      "sourceId": "xingjiu29-dianping",
+      "sourceRef": "49d3042ff9116fc5fe4dba27d6609a92bb035d8f",
       "sourceType": "third_party"
     },
     {
@@ -878,58 +1093,14 @@
       "sourceType": "third_party"
     },
     {
-      "bytes": 1161,
+      "bytes": 1283,
       "count": 1,
       "fallbackUsed": false,
-      "file": "catalog-xingjiu29-kfc.json",
-      "name": "杏九 · 肯德基",
-      "sha256": "0f4bdb5f6d6919621b6c756bfc0bac83313048cbe04520d0f56bcce3b12dc43e",
-      "sourceId": "xingjiu29-kfc",
-      "sourceRef": "144e9848c602ac5e7b5fa8ef81581f3ad050e334",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 1435,
-      "count": 1,
-      "fallbackUsed": false,
-      "file": "catalog-xingjiu29-luckincoffee.json",
-      "name": "杏九 · 瑞幸咖啡",
-      "sha256": "7e0689468de1880b3a85176d0d09f83ba95f56862f94c2a393b28cfa921d8008",
-      "sourceId": "xingjiu29-luckincoffee",
-      "sourceRef": "fcff62e6edea3b6270e29bb0405710313a659b80",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 1170,
-      "count": 1,
-      "fallbackUsed": false,
-      "file": "catalog-xingjiu29-zhihu.json",
-      "name": "杏九 · 知乎",
-      "sha256": "7a990773def366e0f552472fa392facde2855e1d4276ff1e69ebc96e88ff5db9",
-      "sourceId": "xingjiu29-zhihu",
-      "sourceRef": "bf3513c0cff42e6ad9821d1789711413b5e0da94",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 1129,
-      "count": 1,
-      "fallbackUsed": false,
-      "file": "catalog-xingjiu29-maoyan.json",
-      "name": "杏九 · 猫眼",
-      "sha256": "e857dc1f18f3ea3f082c46424335d88d7b92a3c08ef663e23be412ad4cbacc03",
-      "sourceId": "xingjiu29-maoyan",
-      "sourceRef": "0756e8154f3f995fa463d4e2420a5e4981610da2",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 1275,
-      "count": 1,
-      "fallbackUsed": false,
-      "file": "catalog-xingjiu29-youku.json",
-      "name": "杏九 · 优酷",
-      "sha256": "d85b875ef4abea3a2adcb359b21fd4e4cdb3e04115e7988e51527398e78395f8",
-      "sourceId": "xingjiu29-youku",
-      "sourceRef": "95b71c702b9e36e782779391abee942419f2da85",
+      "file": "catalog-xingjiu29-h-would-group.json",
+      "name": "杏九 · 华住会",
+      "sha256": "0b223fbe0a1506731c6d1c86005e26ed08b4db34b3e42dc04c642f709cdf2ae5",
+      "sourceId": "xingjiu29-h-would-group",
+      "sourceRef": "4ad2ec4a4d780c6e7f9186fcbb28c9c2c5dd155a",
       "sourceType": "third_party"
     },
     {
@@ -955,25 +1126,47 @@
       "sourceType": "third_party"
     },
     {
-      "bytes": 1089,
+      "bytes": 1161,
       "count": 1,
       "fallbackUsed": false,
-      "file": "catalog-xingjiu29-atour.json",
-      "name": "杏九 · 亚朵",
-      "sha256": "46d81021996902243031df71cdeb0e04a076e9092f406060ba8ccaf6505dbf1a",
-      "sourceId": "xingjiu29-atour",
-      "sourceRef": "defad752cf660dd4ff2133d538cba519efbdd6bf",
+      "file": "catalog-xingjiu29-kfc.json",
+      "name": "杏九 · 肯德基",
+      "sha256": "0f4bdb5f6d6919621b6c756bfc0bac83313048cbe04520d0f56bcce3b12dc43e",
+      "sourceId": "xingjiu29-kfc",
+      "sourceRef": "144e9848c602ac5e7b5fa8ef81581f3ad050e334",
       "sourceType": "third_party"
     },
     {
-      "bytes": 1283,
+      "bytes": 1435,
       "count": 1,
       "fallbackUsed": false,
-      "file": "catalog-xingjiu29-h-would-group.json",
-      "name": "杏九 · 华住会",
-      "sha256": "0b223fbe0a1506731c6d1c86005e26ed08b4db34b3e42dc04c642f709cdf2ae5",
-      "sourceId": "xingjiu29-h-would-group",
-      "sourceRef": "4ad2ec4a4d780c6e7f9186fcbb28c9c2c5dd155a",
+      "file": "catalog-xingjiu29-luckincoffee.json",
+      "name": "杏九 · 瑞幸咖啡",
+      "sha256": "7e0689468de1880b3a85176d0d09f83ba95f56862f94c2a393b28cfa921d8008",
+      "sourceId": "xingjiu29-luckincoffee",
+      "sourceRef": "fcff62e6edea3b6270e29bb0405710313a659b80",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 1129,
+      "count": 1,
+      "fallbackUsed": false,
+      "file": "catalog-xingjiu29-maoyan.json",
+      "name": "杏九 · 猫眼",
+      "sha256": "e857dc1f18f3ea3f082c46424335d88d7b92a3c08ef663e23be412ad4cbacc03",
+      "sourceId": "xingjiu29-maoyan",
+      "sourceRef": "0756e8154f3f995fa463d4e2420a5e4981610da2",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 1441,
+      "count": 1,
+      "fallbackUsed": false,
+      "file": "catalog-xingjiu29-meituan-waimai.json",
+      "name": "杏九 · 美团外卖",
+      "sha256": "3f35ac871e090e36b38ab105938e16e09aa15af7384f855d9aa4ac79d8969bd0",
+      "sourceId": "xingjiu29-meituan-waimai",
+      "sourceRef": "dae3fe683d17b4a48f96ac5df0a06784f5458d18",
       "sourceType": "third_party"
     },
     {
@@ -988,116 +1181,6 @@
       "sourceType": "third_party"
     },
     {
-      "bytes": 1391,
-      "count": 1,
-      "fallbackUsed": false,
-      "file": "catalog-xingjiu29-1688.json",
-      "name": "杏九 · 阿里巴巴",
-      "sha256": "fba0c0272fd51adce362c669b8293ce46a5a5d14231e935230808d180e067d71",
-      "sourceId": "xingjiu29-1688",
-      "sourceRef": "7274dec18b2a7e9b17691e8f06be147d8c835b53",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 5888,
-      "count": 6,
-      "fallbackUsed": false,
-      "file": "catalog-ouyubaixibao-surge.json",
-      "name": "ouyubaixibao · Surge",
-      "sha256": "56d424701814108bd63ec9af67622360f2f17a8666c944781299a329a4fada05",
-      "sourceId": "ouyubaixibao-surge",
-      "sourceRef": "2562d432e593ba3ba897d82d5dc4265eed78b0b7",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 4702,
-      "count": 6,
-      "fallbackUsed": false,
-      "file": "catalog-52lxcloud-scriptkit.json",
-      "name": "凉心 · ScriptKit",
-      "sha256": "ac8fd809fcb9b296905527b023d0071026bf633ae9762f65780fe5b39b4a3119",
-      "sourceId": "52lxcloud-scriptkit",
-      "sourceRef": "22b190fdf5ea6c66d10f65856b1f47a42a018bae",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 1234,
-      "count": 1,
-      "fallbackUsed": false,
-      "file": "catalog-kokoryh-sparkle.json",
-      "name": "kokoryh · Sparkle",
-      "sha256": "736f22ed936f1f6d2154578a6c97fb0bf0e2ab37cfcecf466ab5067f1440a016",
-      "sourceId": "kokoryh-sparkle",
-      "sourceRef": "357f38185c12739e041e7bffb6b95afb8bfeb0e9",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 1313,
-      "count": 1,
-      "fallbackUsed": false,
-      "file": "catalog-xingjiu29-btg-homeinns.json",
-      "name": "杏九 · 首旅如家",
-      "sha256": "8a74f9e89c95201a139ed9c54ec653cdcdcaf4eec68b9b46d45940c697156441",
-      "sourceId": "xingjiu29-btg-homeinns",
-      "sourceRef": "81ac4c607accd415498ed395b44fd749a361d936",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 1821,
-      "count": 1,
-      "fallbackUsed": false,
-      "file": "catalog-xingjiu29-baidumap.json",
-      "name": "杏九 · 百度地图",
-      "sha256": "a738814e5655f764480a9c9474e125e81fe6f802c999fbf6591e121905efc555",
-      "sourceId": "xingjiu29-baidumap",
-      "sourceRef": "45b3980691c3b7f77135f0854796947b2b3811cf",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 1387,
-      "count": 1,
-      "fallbackUsed": false,
-      "file": "catalog-xingjiu29-burgerking.json",
-      "name": "杏九 · 汉堡王",
-      "sha256": "1e7f34e614c7cc0d34ab51039944e97e6c8ecf0700be110ac431341417c05e58",
-      "sourceId": "xingjiu29-burgerking",
-      "sourceRef": "de0984c0dc9d88f0cb722208411e361564b06d3f",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 1271,
-      "count": 1,
-      "fallbackUsed": false,
-      "file": "catalog-xingjiu29-chagee.json",
-      "name": "杏九 · 霸王茶姬",
-      "sha256": "a5448ffe959ae13295bfb138a77ec07bcf306e1bb792140e5608fbf674a9f1a3",
-      "sourceId": "xingjiu29-chagee",
-      "sourceRef": "df5491f7fd694938eda57429e6fb4fed9e4bcac5",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 1397,
-      "count": 1,
-      "fallbackUsed": false,
-      "file": "catalog-xingjiu29-cainiao.json",
-      "name": "杏九 · 菜鸟",
-      "sha256": "af8f1b1882537e604fc550898a17322d8e0d96a3e2a73a4ff598c06342baf1ae",
-      "sourceId": "xingjiu29-cainiao",
-      "sourceRef": "2f2c36acb7eed386c297def13919c312d67fa9b4",
-      "sourceType": "third_party"
-    },
-    {
-      "bytes": 1207,
-      "count": 1,
-      "fallbackUsed": false,
-      "file": "catalog-xingjiu29-dianping.json",
-      "name": "杏九 · 大众点评",
-      "sha256": "39deaaa4422a3950340c7177e1d0a0ce393f82c56286b3795350f116ce5342af",
-      "sourceId": "xingjiu29-dianping",
-      "sourceRef": "49d3042ff9116fc5fe4dba27d6609a92bb035d8f",
-      "sourceType": "third_party"
-    },
-    {
       "bytes": 1494,
       "count": 1,
       "fallbackUsed": false,
@@ -1109,18 +1192,95 @@
       "sourceType": "third_party"
     },
     {
-      "bytes": 1441,
+      "bytes": 1773,
       "count": 1,
       "fallbackUsed": false,
-      "file": "catalog-xingjiu29-meituan-waimai.json",
-      "name": "杏九 · 美团外卖",
-      "sha256": "3f35ac871e090e36b38ab105938e16e09aa15af7384f855d9aa4ac79d8969bd0",
-      "sourceId": "xingjiu29-meituan-waimai",
-      "sourceRef": "dae3fe683d17b4a48f96ac5df0a06784f5458d18",
+      "file": "catalog-xingjiu29-taobao.json",
+      "name": "杏九 · 淘宝",
+      "sha256": "fec50ddc3e9274f009c3bc43f33855409ad2c8395b0cde7b700152ecbdd13ddc",
+      "sourceId": "xingjiu29-taobao",
+      "sourceRef": "d6a9bee6470b0633caca23569b4c1238858af45d",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 1539,
+      "count": 1,
+      "fallbackUsed": false,
+      "file": "catalog-xingjiu29-xiaoxiang-supermarket.json",
+      "name": "杏九 · 小象超市",
+      "sha256": "4a5c1014b5f896bf30f89a786ba918a8a484d6dada2a3c5f3147e9a81424530c",
+      "sourceId": "xingjiu29-xiaoxiang-supermarket",
+      "sourceRef": "d1f5380d5e630d3c3c67a8db4ac2b013dc1a2fcf",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 1275,
+      "count": 1,
+      "fallbackUsed": false,
+      "file": "catalog-xingjiu29-youku.json",
+      "name": "杏九 · 优酷",
+      "sha256": "d85b875ef4abea3a2adcb359b21fd4e4cdb3e04115e7988e51527398e78395f8",
+      "sourceId": "xingjiu29-youku",
+      "sourceRef": "95b71c702b9e36e782779391abee942419f2da85",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 1170,
+      "count": 1,
+      "fallbackUsed": false,
+      "file": "catalog-xingjiu29-zhihu.json",
+      "name": "杏九 · 知乎",
+      "sha256": "7a990773def366e0f552472fa392facde2855e1d4276ff1e69ebc96e88ff5db9",
+      "sourceId": "xingjiu29-zhihu",
+      "sourceRef": "bf3513c0cff42e6ad9821d1789711413b5e0da94",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 19222,
+      "count": 25,
+      "fallbackUsed": false,
+      "file": "catalog-xream-scripts.json",
+      "name": "xream",
+      "sha256": "06f754a56c6890ab74b8130457635b14f1784e1d3533b50c810506723c53a603",
+      "sourceId": "xream-scripts",
+      "sourceRef": "49248e431b1ebb3f55b6d384a25582f74cde8207",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 15172,
+      "count": 24,
+      "fallbackUsed": false,
+      "file": "catalog-yxjxx.json",
+      "name": "yxjxx",
+      "sha256": "62ca66f536f704827195eea9ccc91af597381d243e5cb755f566d3a9774fa8d8",
+      "sourceId": "yxjxx",
+      "sourceRef": "ff9235be2e164d3e2b6a019b5fe62db16b0536a1",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 39398,
+      "count": 49,
+      "fallbackUsed": false,
+      "file": "catalog-zhiaon-modules.json",
+      "name": "zhiaon · Modules",
+      "sha256": "d0609072b807e1e4964dfcecc2479ec7daca4ac8390ee011fb7f203350292dce",
+      "sourceId": "zhiaon-modules",
+      "sourceRef": "1020898dfe3866128959405fec00b470da80d14b",
+      "sourceType": "third_party"
+    },
+    {
+      "bytes": 32271,
+      "count": 45,
+      "fallbackUsed": false,
+      "file": "catalog-zqzess.json",
+      "name": "zqzess",
+      "sha256": "f0e73c6213336fbe49c0cbe62ceb40488743a815efc4abafa8bb50e85ca149b8",
+      "sourceId": "zqzess",
+      "sourceRef": "97d9aa430ccd8e2c012ad2f12119b61d4afff72a",
       "sourceType": "third_party"
     }
   ],
-  "snapshotVersion": "snap-c57c1fb1982e",
+  "snapshotVersion": "snap-9b55691197e8",
   "sourceTypes": [
     {
       "badge": "自研",
@@ -1141,9 +1301,12 @@
   "summary": {
     "excludedByReview": 0,
     "fallbackSources": [],
-    "isolatedSources": [],
-    "totalModules": 1787,
-    "totalSources": 88,
+    "isolatedSources": [
+      "hellow2026-network",
+      "oriong-hub-script-lib"
+    ],
+    "totalModules": 1833,
+    "totalSources": 102,
     "unmappedCount": 0
   },
   "taxonomySha256": "eb3471086cb7cc4810e691390a0eabb2f0736eff4bff6669fade19138f2f3983",
