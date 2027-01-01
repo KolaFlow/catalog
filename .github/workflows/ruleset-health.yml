@@ -139,6 +139,10 @@ jobs:
           if git ls-remote --exit-code --heads origin data >/dev/null 2>&1; then
             git fetch --depth 30 origin data
             REF="FETCH_HEAD"
+            git show FETCH_HEAD:dc/mtproto-dc-config.json > /tmp/dc-current.json
+            echo "repo_table=/tmp/dc-current.json" >> "$GITHUB_OUTPUT"
+          else
+            echo "repo_table=dc/mtproto-dc-config.json" >> "$GITHUB_OUTPUT"
           fi
           sha=$(git log -1 --before='7 days ago' --format=%H "$REF" -- dc/mtproto-dc-config.json || true)
           if [ -z "$sha" ]; then
@@ -152,9 +156,10 @@ jobs:
       - name: 检查三个 DC 源
         env:
           BASELINE: ${{ steps.baseline.outputs.path }}
+          REPO_TABLE: ${{ steps.baseline.outputs.repo_table }}
         run: |
           set +e
-          args=(--out /tmp/dc-source-health.txt)
+          args=(--out /tmp/dc-source-health.txt --repo-table "$REPO_TABLE")
           if [ -n "$BASELINE" ]; then
             args+=(--baseline "$BASELINE")
           fi
