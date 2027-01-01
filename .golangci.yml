@@ -16,6 +16,19 @@ linters:
     errcheck:
       check-type-assertions: false
       check-blank: false
+      exclude-functions:
+        - (io.Closer).Close
+        - (*os.File).Close
+        - (io.ReadCloser).Close
+        - fmt.Fprint
+        - fmt.Fprintf
+        - fmt.Fprintln
+    staticcheck:
+      checks:
+        - "all"
+        - "-ST1005"
+        - "-ST1013"
+        - "-QF1003"
   exclusions:
     rules:
       - path: _test\.go
