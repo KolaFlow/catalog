@@ -43,10 +43,10 @@
       "order": 6
     }
   ],
-  "generatedAt": "2027-01-01T07:20:15Z",
+  "generatedAt": "2027-01-01T12:34:30Z",
   "inputs": {
     "52lxcloud-scriptkit": "22b190fdf5ea6c66d10f65856b1f47a42a018bae",
-    "aioneas-surge": "03ba7b997f8b802d453d85566dcce639151da44e",
+    "aioneas-surge": "52d97b58d4e9d8aadd5c28eab4a9f26d0347eeea",
     "androidcn": "1c87a234bac818a73635e56358861d0f5d607eee",
     "anyehttp": "5bf08fcef6bd1232202f79a8686a8404a54f5350",
     "aoang": "a57dccbf14a0a10f33fa7e95ef5bb3d2af04a6f0",
@@ -61,7 +61,7 @@
     "cc63": "8b8efeaa8864c32659e6d1c540234c9c1edef1c7",
     "chavyleung-scripts": "66140b44be9cfbecabfa96e6a24c65d60b88c73a",
     "cyberenchanter": "a0ea6196568a188b5c5d5e08135ea829eb8e6de3",
-    "deezertidal": "e8acd11d26a4ef63ea077708d4fe15b14cecccb1",
+    "deezertidal": "364d0a0a208652c6bac04cbf603a80a4309c2c0b",
     "dualsubs-netflix": "789e861e2b51bbfe1fd50b983afd0611674df36f",
     "dualsubs-spotify": "aff5eb7d29f6dbef53fa03f4fcd68aedbf04c8ab",
     "dualsubs-universal": "4c51b939857ba866253fa9f9a538e3b4af699992",
@@ -100,9 +100,9 @@
     "sirillm-siri-llm": "a4e7673438c1e3d085c6305bd7bf123e621667e5",
     "siriusrry": "4da6f8d7e52ce768cabd9f590f12cd7aa310a740",
     "sub-store": "4e08f54f24795c2a9ac427ebb2da5f33837754ff",
-    "sukkaw-surge": "a4a5e43b54e804273ed3747055bef11e12bcaef2",
+    "sukkaw-surge": "8b9335a88c45a5e06550ea4317c19938286dfc24",
     "tartarus2014": "79a0bd172924e71bde938f96dd4719609f6d21df",
-    "tickmao": "1aa88122e02c5255e8c34700317d9ab6a6d7e4f9",
+    "tickmao": "ef406bbcce3b6e7da756f0e2476ccd4579365667",
     "turing1988-groupip": "b88776338bd0f583cce3ffa3557cfc0836e4e8b6",
     "ty7817": "5101a3759bfa9aae2dbdc8b3b107ff5d6cad3054",
     "vaerios-nyora": "050210333bb674ccf2263797b62dd4036f41bd0b",
@@ -346,7 +346,7 @@
       "name": "SukkaW · Surge",
       "sha256": "3a39da54ad117d3691fca3857665e0772856cb5eabb72aaadffbf91ea9b187f1",
       "sourceId": "sukkaw-surge",
-      "sourceRef": "a4a5e43b54e804273ed3747055bef11e12bcaef2",
+      "sourceRef": "8b9335a88c45a5e06550ea4317c19938286dfc24",
       "sourceType": "third_party"
     },
     {
@@ -443,9 +443,9 @@
       "fallbackUsed": false,
       "file": "catalog-aioneas-surge.json",
       "name": "Aioneas",
-      "sha256": "27c41e378754260b19b231bdd77d6710802b3f5d4e23d4c34f874d97064cadd7",
+      "sha256": "50c726b41199b3185da8501eb85f089f8a9a99e9f424c69f77115b6151e37207",
       "sourceId": "aioneas-surge",
-      "sourceRef": "03ba7b997f8b802d453d85566dcce639151da44e",
+      "sourceRef": "52d97b58d4e9d8aadd5c28eab4a9f26d0347eeea",
       "sourceType": "third_party"
     },
     {
@@ -720,7 +720,7 @@
       "name": "deezertidal",
       "sha256": "256a5540251bdbc22e5a02914e7f3fff08d7f019ce69038ab0163d06b4491936",
       "sourceId": "deezertidal",
-      "sourceRef": "e8acd11d26a4ef63ea077708d4fe15b14cecccb1",
+      "sourceRef": "364d0a0a208652c6bac04cbf603a80a4309c2c0b",
       "sourceType": "third_party"
     },
     {
@@ -808,7 +808,7 @@
       "name": "tickmao",
       "sha256": "22aaea8d29e47edb6c470f995573e256bda1ff27957e052dd80b7abc18f1a517",
       "sourceId": "tickmao",
-      "sourceRef": "1aa88122e02c5255e8c34700317d9ab6a6d7e4f9",
+      "sourceRef": "ef406bbcce3b6e7da756f0e2476ccd4579365667",
       "sourceType": "third_party"
     },
     {
@@ -1120,7 +1120,7 @@
       "sourceType": "third_party"
     }
   ],
-  "snapshotVersion": "snap-fde557c21a82",
+  "snapshotVersion": "snap-c57c1fb1982e",
   "sourceTypes": [
     {
       "badge": "自研",
