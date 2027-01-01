@@ -1,0 +1,6 @@
+{"fields":["id","sourceId","sourceModuleId","sourceType","sourceName","name","description","author","maintainer","categoryId","rawCategory","tags","sourceUrl","canonicalUrl","rawUrl","avatarOwner","version","updatedAt","sourceCommittedAt","blobSha","fetchedAt","platforms","requirements","capabilities","riskFlags","status","reviewStatus"]
+,"rows":[
+["hey-sayiwanna-youtube-chipbar:youtube-chipbar","hey-sayiwanna-youtube-chipbar","youtube-chipbar","third_party","Hey-sayiwanna · YouTube ChipBar","HeyYouTubeChipBar！","v14：支持 YouTube 20.50.9。修复：无 ack 参数的 initplayback 预热请求漏网报 400 的问题，统一由本地 0ms 返回空响应。自定义：模块参数（请放在模块列表最底部）。","Hey-sayiwanna","Hey-sayiwanna","enhance","YouTube增强",[],"https://github.com/Hey-sayiwanna/YouTube-ChipBar-Surge","https://github.com/Hey-sayiwanna/YouTube-ChipBar-Surge/blob/main/YouTube-ChipBar.sgmodule","https://raw.githubusercontent.com/Hey-sayiwanna/YouTube-ChipBar-Surge/main/YouTube-ChipBar.sgmodule","Hey-sayiwanna","14","2026-12-29","","4608721793236b174119e2cfd643fa1127475f5d","2027-01-01T15:16:06Z",["Surge iOS","Surge macOS"],["需要开启 MITM 并信任 Surge CA","包含脚本执行"],["MITM","Script","Rule","Map Local","可配参数"],["mitm_decrypt","remote_script","external_source"],"active","approved"]
+
+],"sourceId":"hey-sayiwanna-youtube-chipbar"
+,"v":1}
