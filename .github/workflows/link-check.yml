@@ -1,8 +1,8 @@
 name: 定时任务 · 外链脚本健康探测
 
-# 每天独立探测 catalog/dist/script-urls.json 中的外部 script-path URL 可达性，
-# 仅更新独立健康通道 catalog/health.json 的 linkCheck 与 deadUrls，不改写 catalog/dist 业务产物。
-# 与 catalog-sync.yml 解耦，避免每 6 小时重复发起 ~1,400 次探测请求。
+# 每天独立探测 script-urls.json 中的外部 script-path URL 可达性，
+# 仅在探测结果产生语义变化时，通过统一 Publisher 发布 catalog/health.json 到 data 分支。
+# 正常流程对 main 0 Commit，仅时间戳变化 0 Commit。
 
 on:
   schedule:
@@ -18,48 +18,77 @@ concurrency:
 
 jobs:
   probe:
-    name: 探测外链脚本可达性
+    name: 探测外链脚本可达性（纯 Go）
     runs-on: ubuntu-26.04
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: ./.github/actions/setup-cached-go
 
-      - name: 并发探测外链脚本并写入临时状态
+      - name: 读取 data 分支基线（过渡期回退 main）
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          DATA_DIR="${RUNNER_TEMP}/prev-data"
+          rm -rf "$DATA_DIR"
+          if git ls-remote --exit-code --heads origin data >/dev/null 2>&1; then
+            git clone --depth 1 --branch data --single-branch "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$DATA_DIR"
+          else
+            mkdir -p "$DATA_DIR/catalog"
+            [ -d catalog/dist ] && cp -r catalog/dist "$DATA_DIR/catalog/dist"
+            [ -f catalog/health.json ] && cp catalog/health.json "$DATA_DIR/catalog/health.json"
+          fi
+
+      - name: 并发探测外链脚本并执行语义去重合并
         id: probe
         run: |
           set -euo pipefail
-          if [ ! -f catalog/dist/script-urls.json ]; then
-            echo "尚未生成 catalog/dist/script-urls.json，先跳过（等待下一次 catalog-sync 生成）"
-            echo "skipped=true" >> "$GITHUB_OUTPUT"
+          DATA_DIR="${RUNNER_TEMP}/prev-data"
+          if [ ! -f "$DATA_DIR/catalog/dist/script-urls.json" ]; then
+            echo "尚未生成 script-urls.json，跳过"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           LINK_TMP="${RUNNER_TEMP}/link-check"
           rm -rf "$LINK_TMP"
           mkdir -p "$LINK_TMP"
-          cp catalog/dist/status.json "$LINK_TMP/status.json"
-          # Go 只读取临时 status.json 并在同目录生成新的 dead-links.json（不依赖旧 dead-links 输入）；
-          # catalog/dist 保持只读，探测结果稍后仅合并进 catalog/health.json。
-          go run ./cmd/feeds check-script-links \
-            --urls-file catalog/dist/script-urls.json \
+          cp "$DATA_DIR/catalog/dist/status.json" "$LINK_TMP/status.json"
+          if [ -f "$DATA_DIR/catalog/health.json" ]; then
+            cp "$DATA_DIR/catalog/health.json" "$LINK_TMP/health.json"
+          fi
+
+          go build -o /tmp/feeds ./cmd/feeds
+          /tmp/feeds check-script-links \
+            --urls-file "$DATA_DIR/catalog/dist/script-urls.json" \
             --status-file "$LINK_TMP/status.json" \
             --workers 16 \
             --timeout 10 | tee -a "$GITHUB_STEP_SUMMARY"
 
-      - name: 合并 linkCheck 到健康通道并提交
-        if: steps.probe.outputs.skipped != 'true'
+          MERGE_OUT="$(/tmp/feeds update-health \
+            --mode link-check \
+            --health-file "$LINK_TMP/health.json" \
+            --status-file "$LINK_TMP/status.json" \
+            --dead-links-file "$LINK_TMP/dead-links.json" \
+            --semantic-skip=true)"
+          echo "$MERGE_OUT" | tee -a "$GITHUB_STEP_SUMMARY"
+          if [[ "$MERGE_OUT" == *"changed=true"* ]]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: 发布语义变化到 data 分支（main 0 Commit）
+        if: steps.probe.outputs.changed == 'true'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           day="$(date -u +%F)"
-          python3 scripts/update_health.py push-with-retry \
-            --mode link-check \
-            --health-file catalog/health.json \
-            --status-file "${RUNNER_TEMP}/link-check/status.json" \
-            --dead-links-file "${RUNNER_TEMP}/link-check/dead-links.json" \
-            --remote origin \
-            --branch main \
-            --attempts 5 \
-            --sleep 2 \
+          /tmp/feeds publish \
+            --target git \
+            --branch data \
+            --bootstrap-orphan=true \
+            --repo-url "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" \
+            --file "${RUNNER_TEMP}/link-check/health.json=catalog/health.json" \
             --message "chore(status): 更新外链脚本健康探测（${day}）"

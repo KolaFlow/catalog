@@ -1,8 +1,9 @@
 name: 定时任务 · MTProto DC 表
 
-# 每天调 Telegram 官方 API help.getConfig 抓一份 DC 表，规整后提交到 dc/。
-# 对外通过 raw.githubusercontent.com/KolaFlow/catalog/main/dc/mtproto-dc-config.json 提供，
-# 无需任何外部 secret。
+# 每天调 Telegram 官方 API help.getConfig 抓取 DC 表，纯 Go 规整与语义比对：
+# - 缓存预编译 mtproto-dc-config 二进制，命中时跳过 rustup 安装与 cargo 编译，显著降低耗时。
+# - 通过 `feeds dc-meta --prev` 忽略 date/expires 易变时间戳；端点无实质变化时 0 Commit。
+# - 有实质变化时通过统一 Publisher 发布至 data 分支（main 0 Commit）。
 
 on:
   schedule:
@@ -23,9 +24,9 @@ concurrency:
 
 jobs:
   publish:
-    name: 抓取、规整并提交
+    name: 抓取、规整并语义发布至 data 分支
     runs-on: ubuntu-26.04
-    timeout-minutes: 20
+    timeout-minutes: 15
     env:
       GENERATOR_REF: ${{ inputs.generator-ref || 'main' }}
 
@@ -35,114 +36,101 @@ jobs:
 
       - uses: ./.github/actions/setup-cached-go
 
-      - name: 安装 Rust 工具链
-        run: |
-          curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs \
-            | sh -s -- -y --profile minimal --default-toolchain stable
-          echo "$HOME/.cargo/bin" >> "$GITHUB_PATH"
-
-      - name: 检出官方生成器
+      - name: 解析生成器最新 commit SHA（免克隆）
         id: gen
         run: |
-          git clone --depth 1 --branch "$GENERATOR_REF" \
-            https://github.com/surge-networks/MTProtoDCConfigGenerator.git /tmp/gen
-          echo "sha=$(git -C /tmp/gen rev-parse --short HEAD)" >> "$GITHUB_OUTPUT"
-          echo "生成器提交：$(git -C /tmp/gen rev-parse HEAD)"
+          set -euo pipefail
+          full_sha="$(git ls-remote https://github.com/surge-networks/MTProtoDCConfigGenerator.git "refs/heads/${GENERATOR_REF}" | awk '{print $1}')"
+          if [ -z "$full_sha" ]; then
+            full_sha="$(git ls-remote https://github.com/surge-networks/MTProtoDCConfigGenerator.git "refs/tags/${GENERATOR_REF}" | awk '{print $1}')"
+          fi
+          echo "sha=${full_sha:0:7}" >> "$GITHUB_OUTPUT"
+          echo "full_sha=${full_sha}" >> "$GITHUB_OUTPUT"
 
-      - name: 缓存 cargo 与构建产物
+      - name: 缓存预编译 mtproto-dc-config 二进制
+        id: bin-cache
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
-          path: |
-            ~/.cargo/registry/index
-            ~/.cargo/registry/cache
-            ~/.cargo/git/db
-            /tmp/gen/target
-          key: mtdc-cargo-${{ runner.os }}-${{ steps.gen.outputs.sha }}
-          restore-keys: |
-            mtdc-cargo-${{ runner.os }}-
+          path: ${{ runner.temp }}/mtdc-bin
+          key: mtdc-bin-${{ runner.os }}-${{ steps.gen.outputs.sha }}
 
-      - name: 编译生成器
-        working-directory: /tmp/gen
-        run: cargo build --release
+      - name: 安装 Rust 并编译生成器（仅缓存未命中时执行）
+        if: steps.bin-cache.outputs.cache-hit != 'true'
+        run: |
+          set -euo pipefail
+          curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs \
+            | sh -s -- -y --profile minimal --default-toolchain stable
+          export PATH="$HOME/.cargo/bin:$PATH"
+          git clone --depth 1 --branch "$GENERATOR_REF" \
+            https://github.com/surge-networks/MTProtoDCConfigGenerator.git /tmp/gen
+          cargo build --release --manifest-path /tmp/gen/Cargo.toml
+          mkdir -p "${RUNNER_TEMP}/mtdc-bin"
+          cp /tmp/gen/target/release/mtproto-dc-config "${RUNNER_TEMP}/mtdc-bin/mtproto-dc-config"
 
-      - name: 抓取、规整并体检
+      - name: 拉取 data 分支上一版 DC 表（过渡期回退 main）
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p "${RUNNER_TEMP}/dc-prev"
+          if git ls-remote --exit-code --heads origin data >/dev/null 2>&1; then
+            git fetch --depth 1 origin data
+            git show FETCH_HEAD:dc/mtproto-dc-config.json > "${RUNNER_TEMP}/dc-prev/mtproto-dc-config.json" 2>/dev/null || true
+          elif [ -f dc/mtproto-dc-config.json ]; then
+            cp dc/mtproto-dc-config.json "${RUNNER_TEMP}/dc-prev/mtproto-dc-config.json"
+          fi
+
+      - name: 抓取、规整并执行语义变更检测（纯 Go）
+        id: build
         env:
           GEN_SHA: ${{ steps.gen.outputs.sha }}
         run: |
           set -euo pipefail
-          /tmp/gen/target/release/mtproto-dc-config "$RUNNER_TEMP/raw.json"
+          "${RUNNER_TEMP}/mtdc-bin/mtproto-dc-config" "${RUNNER_TEMP}/raw.json"
+          mkdir -p "${RUNNER_TEMP}/dc-out"
+          go build -o /tmp/feeds ./cmd/feeds
 
           baseline=()
-          if git show HEAD:dc/mtproto-dc-config.json > "$RUNNER_TEMP/prev.json" 2>/dev/null; then
-            baseline=(--baseline "$RUNNER_TEMP/prev.json")
+          if [ -f "${RUNNER_TEMP}/dc-prev/mtproto-dc-config.json" ]; then
+            baseline=(--baseline "${RUNNER_TEMP}/dc-prev/mtproto-dc-config.json")
+          fi
+          /tmp/feeds normalize-dc \
+            --in "${RUNNER_TEMP}/raw.json" \
+            --out "${RUNNER_TEMP}/dc-out/mtproto-dc-config.json" \
+            "${baseline[@]}" | tee -a "$GITHUB_STEP_SUMMARY"
+
+          META_ARGS=(
+            dc-meta
+            --in "${RUNNER_TEMP}/dc-out/mtproto-dc-config.json"
+            --out "${RUNNER_TEMP}/dc-out/meta.json"
+            --generator-commit "${GEN_SHA}"
+            --repo "${GITHUB_REPOSITORY}"
+            --run-id "${GITHUB_RUN_ID}"
+          )
+          if [ -f "${RUNNER_TEMP}/dc-prev/mtproto-dc-config.json" ]; then
+            META_ARGS+=(--prev "${RUNNER_TEMP}/dc-prev/mtproto-dc-config.json")
+          fi
+          META_OUT="$(/tmp/feeds "${META_ARGS[@]}")"
+          echo "$META_OUT" | tee -a "$GITHUB_STEP_SUMMARY"
+          if [[ "$META_OUT" == *"changed=true"* ]]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
           else
-            echo "仓库里还没有上一版 DC 表，本次跳过漂移护栏"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
           fi
 
-          go run ./cmd/feeds normalize-dc \
-            --in "$RUNNER_TEMP/raw.json" --out dc/mtproto-dc-config.json \
-            "${baseline[@]}" \
-            | tee -a "$GITHUB_STEP_SUMMARY"
-
-          python3 - > dc/meta.json <<'PY'
-          import datetime, json, os
-
-          cfg = json.load(open("dc/mtproto-dc-config.json", encoding="utf-8"))
-          options = cfg["options"]
-          repo = os.environ.get("GITHUB_REPOSITORY", "")
-          meta = {
-              "source": "https://core.telegram.org/method/help.getConfig",
-              "generator": "surge-networks/MTProtoDCConfigGenerator",
-              "generator_commit": os.environ.get("GEN_SHA", ""),
-              "normalized_by": "KolaFlow/catalog (feeds normalize-dc)",
-              "published_at": datetime.datetime.now(datetime.timezone.utc).replace(
-                  microsecond=0).isoformat().replace("+00:00", "Z"),
-              "config_date": cfg.get("date"),
-              "endpoints": len(options),
-              "ipv4": sum(1 for x in options if ":" not in x["ip"]),
-              "ipv6": sum(1 for x in options if ":" in x["ip"]),
-              "repository": repo,
-              "run": f"https://github.com/{repo}/actions/runs/{os.environ.get('GITHUB_RUN_ID', '')}",
-          }
-          print(json.dumps(meta, ensure_ascii=False, indent=2))
-          PY
-
-      - name: 提交并推送
+      - name: 发布语义变化到 data 分支（main 0 Commit）
+        if: steps.build.outputs.changed == 'true'
         env:
+          GITHUB_TOKEN: ${{ github.token }}
           GEN_SHA: ${{ steps.gen.outputs.sha }}
         run: |
           set -euo pipefail
-          git add dc/mtproto-dc-config.json
-          if git diff --cached --quiet; then
-            echo "DC 表内容与上一版一致，跳过提交"
-            exit 0
-          fi
-
-          git add dc/meta.json
-          STATS="$(python3 -c "
-          import json
-          c = json.load(open('dc/mtproto-dc-config.json'))['options']
-          v4 = sum(1 for x in c if ':' not in x['ip'])
-          print(f'{len(c)} 条（IPv4 {v4} / IPv6 {len(c) - v4}）')
-          ")"
-          DATE="$(date -u +%Y-%m-%d)"
-
-          cat > "$RUNNER_TEMP/msg.txt" <<EOF
-          chore(dc): 更新 MTProto DC 表（${DATE}）
-
-          本版 ${STATS}，生成器提交 ${GEN_SHA}。
-          EOF
-
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -F "$RUNNER_TEMP/msg.txt" --quiet
-
-          for attempt in 1 2 3; do
-            if git push; then
-              exit 0
-            fi
-            echo "推送失败，拉取最新 main 后重试（${attempt}/3）"
-            git pull --rebase --autostash origin main
-          done
-          echo "::error::连续三次推送失败，放弃本次提交"
-          exit 1
+          day="$(date -u +%Y-%m-%d)"
+          /tmp/feeds publish \
+            --target git \
+            --branch data \
+            --bootstrap-orphan=true \
+            --repo-url "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" \
+            --file "${RUNNER_TEMP}/dc-out/mtproto-dc-config.json=dc/mtproto-dc-config.json" \
+            --file "${RUNNER_TEMP}/dc-out/meta.json=dc/meta.json" \
+            --message "chore(dc): 更新 MTProto DC 表（${day}，gen ${GEN_SHA}）"
