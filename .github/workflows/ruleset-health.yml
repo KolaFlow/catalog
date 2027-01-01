@@ -9,13 +9,15 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   ruleset:
     name: 规则集体检与并发元数据索引（纯 Go）
     runs-on: ubuntu-26.04
     timeout-minutes: 10
+    permissions:
+      contents: write
     concurrency:
       group: ruleset-health
       cancel-in-progress: false
