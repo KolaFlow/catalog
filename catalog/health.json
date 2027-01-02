@@ -9,8 +9,11 @@
     "https://github.com/NSRingo/TestFlight/releases/latest/download/response.js",
     "https://github.com/ddgksf2013/Scripts/raw/master/xiaohongshu.js",
     "https://raw.githubusercontent.com/001ProMax/Surge/refs/heads/main/Script/Spotify.Crack.Dev.js",
+    "https://raw.githubusercontent.com/Biliverse/Enhanced/beta/js/Biliverse.Enhanced.response.beta.js",
+    "https://raw.githubusercontent.com/Biliverse/Enhanced/main/js/BiliIntl.Enhanced.response.js",
     "https://raw.githubusercontent.com/Biliverse/Global/beta/js/BiliIntl.Global.request.beta.js",
     "https://raw.githubusercontent.com/Biliverse/Global/main/js/BiliIntl.Global.request.js",
+    "https://raw.githubusercontent.com/Biliverse/Redirect/beta/js/BiliBili.Redirect.response.beta.js",
     "https://raw.githubusercontent.com/BlackSpacee/Scripts/main/UnlockVip/AppRaven.js",
     "https://raw.githubusercontent.com/BlackSpacee/Scripts/main/UnlockVip/Github.js",
     "https://raw.githubusercontent.com/BlackSpacee/Scripts/main/UnlockVip/adblockpro.js",
@@ -1448,12 +1451,12 @@
       "updated": 0
     },
     "linkCheck": {
-      "dead": 284,
-      "lastSuccessAt": "2027-01-01T01:30:41Z",
+      "dead": 287,
+      "lastSuccessAt": "2027-01-02T01:26:13Z",
       "note": "链接可达不代表脚本或模块功能有效。",
-      "ok": 1110,
-      "probed": 1438,
-      "unknown": 44
+      "ok": 1162,
+      "probed": 1513,
+      "unknown": 64
     },
     "ruleset": {
       "lastSuccessAt": "2026-12-23T13:04:08Z",
