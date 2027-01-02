@@ -1,6 +1,56 @@
 {
   "events": [
     {
+      "categoryId": "uncategorized",
+      "changeSummary": "脚本 +1 -1 · 面板 +1 -1",
+      "commitDate": "2027-01-02T12:04:55Z",
+      "commitMessage": "Reloc面板删防回弹探测只显示坐标",
+      "commitUrl": "https://github.com/Hellow2026/Network/commit/bb55805443b615c82e483c4ad4673f33be8cfba9",
+      "detectedAt": "2027-01-02T16:27:52Z",
+      "fieldsChanged": [],
+      "id": "hellow2026-network:reloc--surge-reloc-b0c37e0f",
+      "kind": "updated",
+      "name": "Reloc定位改写",
+      "prevVersion": "",
+      "rawUrl": "https://raw.githubusercontent.com/Hellow2026/Network/main/Reloc/Surge-Reloc%E5%AE%9A%E4%BD%8D%E6%94%B9%E5%86%99.sgmodule",
+      "sectionDiff": {
+        "Panel": {
+          "added": 1,
+          "removed": 1
+        },
+        "Script": {
+          "added": 1,
+          "removed": 1
+        }
+      },
+      "sourceId": "hellow2026-network",
+      "sourceName": "Hellow2026 · Network",
+      "sourceUrl": "https://github.com/Hellow2026/Network",
+      "updatedAt": "2027-01-02T12:04:55Z",
+      "version": ""
+    },
+    {
+      "categoryId": "utility",
+      "changeSummary": "版本 1.2.5 → 1.2.8",
+      "commitDate": "2027-01-02T08:29:15Z",
+      "commitMessage": "bili-checkin: v1.2.8 版本号与参数说明同步",
+      "commitUrl": "https://github.com/zhiaon/Modules/commit/0fe03b8f178144f23b857adb6fc045f1d2ff5dc3",
+      "detectedAt": "2027-01-02T16:27:52Z",
+      "fieldsChanged": [
+        "version"
+      ],
+      "id": "zhiaon-modules:bili-checkin",
+      "kind": "updated",
+      "name": "B站签到",
+      "prevVersion": "1.2.5",
+      "rawUrl": "https://raw.githubusercontent.com/zhiaon/Modules/main/bili-checkin.sgmodule",
+      "sourceId": "zhiaon-modules",
+      "sourceName": "zhiaon · Modules",
+      "sourceUrl": "https://github.com/zhiaon/Modules",
+      "updatedAt": "2027-01-02T08:29:15Z",
+      "version": "1.2.8"
+    },
+    {
       "categoryId": "network",
       "changeSummary": "新增收录",
       "commitDate": "2027-01-02T04:41:35Z",
@@ -2601,6 +2651,6 @@
       "version": "1.1.1"
     }
   ],
-  "generatedAt": "2027-01-02T06:51:28Z",
+  "generatedAt": "2027-01-02T16:27:52Z",
   "schemaVersion": 1
 }
