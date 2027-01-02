@@ -43,7 +43,7 @@
       "order": 6
     }
   ],
-  "generatedAt": "2027-01-01T16:45:06Z",
+  "generatedAt": "2027-01-02T06:51:28Z",
   "inputs": {
     "52lxcloud-scriptkit": "22b190fdf5ea6c66d10f65856b1f47a42a018bae",
     "aioneas-surge": "52d97b58d4e9d8aadd5c28eab4a9f26d0347eeea",
@@ -58,41 +58,41 @@
     "biliverse-roaming": "71af46fb354f3ea2ff2aa00981ae3a9489f5cffd",
     "bit-kitchen": "659482302d23ed93684a390f64fd236beee0f9d8",
     "black-magic-lab": "5ca28b6c0215f2870e5b5ed691099d801b802630",
-    "blackspacee": "aa4898d8eeed1cd0ffaa4187e61d18227886665d",
+    "blackspacee": "0d08116b1b456adad2080269be643dec486d224b",
     "blankmagic": "d4ee07ceaad8c24d7cefb7c35c94e7479f3f549e",
     "bunizao": "a64997ac10ef3263f91c548e92b78f3038a47f89",
     "cc63": "8b8efeaa8864c32659e6d1c540234c9c1edef1c7",
     "chavyleung-scripts": "66140b44be9cfbecabfa96e6a24c65d60b88c73a",
     "cyberenchanter": "a0ea6196568a188b5c5d5e08135ea829eb8e6de3",
-    "deezertidal": "9a80736e11ebb13aa21ae36b62811e5d719fefdd",
+    "deezertidal": "1a912dff9a185046a25021093b82e468180b65cc",
     "dualsubs-addon": "110486d9d43db732d780b7265a7a61d208a97cc4",
     "dualsubs-netflix": "789e861e2b51bbfe1fd50b983afd0611674df36f",
     "dualsubs-spotify": "aff5eb7d29f6dbef53fa03f4fcd68aedbf04c8ab",
     "dualsubs-universal": "4c51b939857ba866253fa9f9a538e3b4af699992",
     "dualsubs-youtube": "037dce00e0082012df49f89840f9d64feaae38d9",
-    "elnfnoosm": "5fc84bc39861f4906789f2635a00d96fe1da4522",
+    "elnfnoosm": "5dcd773df41a7663fade207d97d4c95a31bb624b",
     "fmz200": "20ffaf000b6b452db93423a4ae25b9aea929d5d5",
     "fokit": "cf504ecbf82aec07504d1bbf5140a58067a8e190",
     "funnyzak": "d8829e99508ea691449d4b972fc57dbb1fce5e2c",
     "githubdulong-script": "18d0d42f7ad68c32e4c934f886780602214ca8cb",
     "gsons": "9505950728238e983a2970a95d0213b973972376",
     "gys619": "b1055f2f0d94d0b4bfc02b68d7f273ad9721ea24",
-    "hellow2026-network": "b7c744e8af1ef0e0aa974e71c4049cc9b840c5df",
+    "hellow2026-network": "f359f227361277a5f76b75c31ddad279ee3de514",
     "hey-sayiwanna": "489efdace0fffb3a35f576d5ab91b9e4c08d1f59",
     "hey-sayiwanna-bilibili-adblock": "d3169cbb3ecbccd4976d51023e52e4bbb2bdc2ef",
     "hey-sayiwanna-tencentsports": "aebc562942a9294683f794e382eebf488e5a0fcc",
     "hey-sayiwanna-youtube-bilingual": "0ab79b6d7976a1af8aa6cc5c6b46eb945622a4ab",
     "hey-sayiwanna-youtube-chipbar": "ad2a079de939f6587de0ac85caea8d7be2696205",
     "ibl3nd": "f65ae14505da460056969d39dd0fc1c91d336b3c",
-    "justyura-surge-modules": "1d191f36240bee7ab0752aa85f703553c3eb64c2",
+    "justyura-surge-modules": "cd5e35f60fb32f271ee245a5acfac3a892c66ff8",
     "kianuni-appleflow": "cdd942851159229da6e461864e3d3400d67866b6",
     "kianuni-wqguard": "1175fe98aeabd0e7f45fdab6e0e697b4f1044ba7",
-    "kokoryh-sparkle": "357f38185c12739e041e7bffb6b95afb8bfeb0e9",
+    "kokoryh-sparkle": "4c68658746af034e6b92a7034b89309cb16e9bfb",
     "limbopro-adblock": "e15f12cdfbc3764e3e339abee1828fb34b9a57ef",
-    "lucalin233-proxy": "ee532b92c02455272a22a68adcca1d17663194ef",
+    "lucalin233-proxy": "8f1fb97ca3657c5ba76f6d019692b6ba11d12961",
     "maasea": "65075cdb388fc5e3094afd7e7314c67b243f3525",
     "mechencc": "ac1243ee009d8d26fb0c5de5956a25e3ff7901fa",
-    "mickeu": "d6acb621370846d80566524f71a8abb6d1cdf11a",
+    "mickeu": "345df17b6afcefd74fd5ea7a3743c7127a4ebfdd",
     "nekosayax-bilibiliex": "15a3d3e14d751d5efa198ffc051f7f26c0efb2c2",
     "nekosayax-tiebalite": "8458988f050c409991dc18a6c6bb13af0b07285f",
     "neurogram-r-surge": "5bcaf18a89dab1f88cd817288987eb5e22a8dc4e",
@@ -107,7 +107,7 @@
     "oriong-hub-script-lib": "d6ab8704b359cb542ccaada16465a6ad88af1505",
     "ouyubaixibao-surge": "2562d432e593ba3ba897d82d5dc4265eed78b0b7",
     "ppproxy": "0bbfce1f27768cb6bc22d0e04cbaf0eb3c7e5f46",
-    "rabbit-spec": "1497639cf23b1c4ab050561b717883bace9dce5b",
+    "rabbit-spec": "be1224f141b7dd12b42156954854629ef8abcbfc",
     "sanqi37777-surge-modules": "a84fdb24fdfb4d8fddae982b7bd4c527bff3a4bd",
     "script-hub": "a9c513f46a40df5a4e08351d150dbabb73d037a5",
     "sirillm-siri-llm": "a4e7673438c1e3d085c6305bd7bf123e621667e5",
@@ -116,10 +116,10 @@
     "sukkaw-surge": "8b9335a88c45a5e06550ea4317c19938286dfc24",
     "tartarus2014": "79a0bd172924e71bde938f96dd4719609f6d21df",
     "tickmao": "ef406bbcce3b6e7da756f0e2476ccd4579365667",
-    "turing1988-files": "9e4b454668ae68e5b3fd370569f247333d445056",
+    "turing1988-files": "76551707fc74687d873ae4ac6effbe58307bc0a0",
     "turing1988-groupip": "b88776338bd0f583cce3ffa3557cfc0836e4e8b6",
     "ty7817": "5101a3759bfa9aae2dbdc8b3b107ff5d6cad3054",
-    "vaerios-nyora": "050210333bb674ccf2263797b62dd4036f41bd0b",
+    "vaerios-nyora": "31ee5bb92867b27708fe19a56e2fee6262d17b29",
     "vfelix7": "d6879c39293a22956b5f8575ed5ed3bb1515d4fe",
     "virgilclyne": "b4aa767bcbc4d39bea5b549a3277a00517891d1e",
     "xingjiu29-1688": "7274dec18b2a7e9b17691e8f06be147d8c835b53",
@@ -285,7 +285,7 @@
       "name": "Rabbit-Spec",
       "sha256": "a6321b63628b3c4e1663f6be1ec7adb101c3d4aadf350d965415edb07cc00b27",
       "sourceId": "rabbit-spec",
-      "sourceRef": "1497639cf23b1c4ab050561b717883bace9dce5b",
+      "sourceRef": "be1224f141b7dd12b42156954854629ef8abcbfc",
       "sourceType": "third_party"
     },
     {
@@ -307,7 +307,7 @@
       "name": "BlackSpacee",
       "sha256": "7115fba6d0161982fa3e3ffa491f16bc4c3e3714a40bac36282ade95da2d7753",
       "sourceId": "blackspacee",
-      "sourceRef": "aa4898d8eeed1cd0ffaa4187e61d18227886665d",
+      "sourceRef": "0d08116b1b456adad2080269be643dec486d224b",
       "sourceType": "third_party"
     },
     {
@@ -428,7 +428,7 @@
       "name": "LucaLin233",
       "sha256": "6500fef2b1807aa21aeb58248fc7811a7a73b70be4a6acf12a8d48a8739f35d7",
       "sourceId": "lucalin233-proxy",
-      "sourceRef": "ee532b92c02455272a22a68adcca1d17663194ef",
+      "sourceRef": "8f1fb97ca3657c5ba76f6d019692b6ba11d12961",
       "sourceType": "third_party"
     },
     {
@@ -439,7 +439,7 @@
       "name": "justyura",
       "sha256": "e4f68ee9bf14f10031351e55ce65d11da940d6a4f532d91a4ef0dc27b214c603",
       "sourceId": "justyura-surge-modules",
-      "sourceRef": "1d191f36240bee7ab0752aa85f703553c3eb64c2",
+      "sourceRef": "cd5e35f60fb32f271ee245a5acfac3a892c66ff8",
       "sourceType": "third_party"
     },
     {
@@ -450,7 +450,7 @@
       "name": "Vaerios · Nyora",
       "sha256": "9c085376604d060472ffcba8772ca828e3cdecd57fb2a1f5017fde0a08d6fe8a",
       "sourceId": "vaerios-nyora",
-      "sourceRef": "050210333bb674ccf2263797b62dd4036f41bd0b",
+      "sourceRef": "31ee5bb92867b27708fe19a56e2fee6262d17b29",
       "sourceType": "third_party"
     },
     {
@@ -736,7 +736,7 @@
       "name": "deezertidal",
       "sha256": "256a5540251bdbc22e5a02914e7f3fff08d7f019ce69038ab0163d06b4491936",
       "sourceId": "deezertidal",
-      "sourceRef": "9a80736e11ebb13aa21ae36b62811e5d719fefdd",
+      "sourceRef": "1a912dff9a185046a25021093b82e468180b65cc",
       "sourceType": "third_party"
     },
     {
@@ -747,7 +747,7 @@
       "name": "elnfnoosm",
       "sha256": "663d103ae1125e873159b0dc2f8e9c474822d641dd82cc30de6adb5bcd656813",
       "sourceId": "elnfnoosm",
-      "sourceRef": "5fc84bc39861f4906789f2635a00d96fe1da4522",
+      "sourceRef": "5dcd773df41a7663fade207d97d4c95a31bb624b",
       "sourceType": "third_party"
     },
     {
@@ -791,7 +791,7 @@
       "name": "mickeu",
       "sha256": "d02e59d10d3b9e518c3a5c5b82d58dc7dbad8060fdaaa88787efedae32584600",
       "sourceId": "mickeu",
-      "sourceRef": "d6acb621370846d80566524f71a8abb6d1cdf11a",
+      "sourceRef": "345df17b6afcefd74fd5ea7a3743c7127a4ebfdd",
       "sourceType": "third_party"
     },
     {
@@ -1042,9 +1042,9 @@
       "fallbackUsed": false,
       "file": "catalog-kokoryh-sparkle.json",
       "name": "kokoryh · Sparkle",
-      "sha256": "736f22ed936f1f6d2154578a6c97fb0bf0e2ab37cfcecf466ab5067f1440a016",
+      "sha256": "46bad67e96502eb495adde5128fc09a51f8d68c8c1516b3c51d2cf1efa8c439f",
       "sourceId": "kokoryh-sparkle",
-      "sourceRef": "357f38185c12739e041e7bffb6b95afb8bfeb0e9",
+      "sourceRef": "4c68658746af034e6b92a7034b89309cb16e9bfb",
       "sourceType": "third_party"
     },
     {
@@ -1264,7 +1264,7 @@
       "name": "turing1988 · files",
       "sha256": "2e61ed7568937fbb9bd3b210dd729a27e38b107a69162b17005840b99e5ed612",
       "sourceId": "turing1988-files",
-      "sourceRef": "9e4b454668ae68e5b3fd370569f247333d445056",
+      "sourceRef": "76551707fc74687d873ae4ac6effbe58307bc0a0",
       "sourceType": "third_party"
     },
     {
@@ -1301,18 +1301,18 @@
       "sourceType": "third_party"
     },
     {
-      "bytes": 3708,
+      "bytes": 3745,
       "count": 4,
       "fallbackUsed": false,
       "file": "catalog-hellow2026-network.json",
       "name": "Hellow2026 · Network",
-      "sha256": "463c12219951f6eb1bda64b03dda2967fdfc426b6ab8280ec300549f81b85cc5",
+      "sha256": "fb7d57b8e3e063f83c9b3a62a9015e281157da0886e8a6096ae24cff69f88eb7",
       "sourceId": "hellow2026-network",
-      "sourceRef": "b7c744e8af1ef0e0aa974e71c4049cc9b840c5df",
+      "sourceRef": "f359f227361277a5f76b75c31ddad279ee3de514",
       "sourceType": "third_party"
     }
   ],
-  "snapshotVersion": "snap-6589133870d1",
+  "snapshotVersion": "snap-0d2ba2032562",
   "sourceTypes": [
     {
       "badge": "自研",
@@ -1336,7 +1336,7 @@
     "isolatedSources": [],
     "totalModules": 1840,
     "totalSources": 104,
-    "unmappedCount": 3
+    "unmappedCount": 4
   },
   "taxonomySha256": "eb3471086cb7cc4810e691390a0eabb2f0736eff4bff6669fade19138f2f3983",
   "taxonomyVersion": "1.0.0"

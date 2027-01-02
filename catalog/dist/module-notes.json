@@ -830,17 +830,16 @@
         "移除开屏广告、应用内横幅广告及弹窗广告"
       ]
     },
-    "hellow2026-network:surge-self-loopback": {
+    "hellow2026-network:androidmodules--universalforward--source--bin-src--relo-7648163b": {
       "bullets": [
-        "在本机用两条 WireGuard 隧道（127.0.0.1 互连）把 10.7.0.1 回环到设备自身服务，无需 VPS、不额外开 VPN",
-        "参数可留空用默认值",
-        "装上后还需在「配置」中添加 [Proxy] 两行与 [Rule] 一条（见下方注释）"
+        "将 Apple 网络定位的 5 个域名转发给 reloc-revived 处理，Surge 无需开启 MITM 或安装 CA",
+        "使用前请先在主配置 [Proxy] 中定义 RELOC-Revived 策略"
       ]
     },
-    "hellow2026-network:surge-wgloopback": {
+    "hellow2026-network:reloc--surge-reloc-0c111a27": {
       "bullets": [
-        "在本机用两条 WireGuard 隧道（127.0.0.1 互连）把 10.7.0.1 回环到设备自身服务，无需 VPS、不额外开 VPN",
-        "装完打开面板点刷新：自动检查配置，缺隧道则生成密钥并写入当前配置的 [WireGuard local-loop-a] / [WireGuard local-loop-b] 段"
+        "定位改写成功后开启",
+        "重新定位先关，成功后再开"
       ]
     },
     "hey-sayiwanna-bilibili-adblock:bilibilireplypreload": {
